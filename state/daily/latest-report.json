@@ -1,15 +1,15 @@
 {
   "run_date": "2026-11-30",
-  "generated_at": "2026-11-30T13:52:32.074770+00:00",
+  "generated_at": "2026-11-30T14:20:23.515392+00:00",
   "totals": {
-    "sources": 21,
-    "ok": 21,
-    "warn": 0,
+    "sources": 27,
+    "ok": 26,
+    "warn": 1,
     "error": 0,
     "disabled": 0,
-    "fetched_count": 491,
-    "filtered_count": 106,
-    "new_count": 106
+    "fetched_count": 979,
+    "filtered_count": 154,
+    "new_count": 217
   },
   "results": [
     {
@@ -20,7 +20,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 320,
+      "elapsed_ms": 678,
       "error": "",
       "note": ""
     },
@@ -32,7 +32,7 @@
       "fetched_count": 10,
       "filtered_count": 1,
       "new_count": 1,
-      "elapsed_ms": 38,
+      "elapsed_ms": 429,
       "error": "",
       "note": ""
     },
@@ -44,7 +44,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 520,
+      "elapsed_ms": 728,
       "error": "",
       "note": ""
     },
@@ -56,7 +56,7 @@
       "fetched_count": 9,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 235,
+      "elapsed_ms": 417,
       "error": "",
       "note": ""
     },
@@ -68,7 +68,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 520,
+      "elapsed_ms": 897,
       "error": "",
       "note": ""
     },
@@ -80,7 +80,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 465,
+      "elapsed_ms": 718,
       "error": "",
       "note": ""
     },
@@ -92,7 +92,55 @@
       "fetched_count": 36,
       "filtered_count": 3,
       "new_count": 3,
-      "elapsed_ms": 193,
+      "elapsed_ms": 113,
+      "error": "",
+      "note": ""
+    },
+    {
+      "source_id": "gemini_api_changelog",
+      "source_name": "Gemini API Release Notes",
+      "section": "tools",
+      "status": "ok",
+      "fetched_count": 137,
+      "filtered_count": 0,
+      "new_count": 0,
+      "elapsed_ms": 677,
+      "error": "",
+      "note": ""
+    },
+    {
+      "source_id": "claude_platform_changelog",
+      "source_name": "Claude Platform Release Notes",
+      "section": "tools",
+      "status": "ok",
+      "fetched_count": 150,
+      "filtered_count": 0,
+      "new_count": 0,
+      "elapsed_ms": 534,
+      "error": "",
+      "note": ""
+    },
+    {
+      "source_id": "openai_dev_changelog",
+      "source_name": "OpenAI Developers Changelog",
+      "section": "tools",
+      "status": "ok",
+      "fetched_count": 168,
+      "filtered_count": 1,
+      "new_count": 1,
+      "elapsed_ms": 425,
+      "error": "",
+      "note": ""
+    },
+    {
+      "source_id": "google_developers_blog",
+      "source_name": "Google Developers Blog",
+      "section": "tools",
+      "status": "ok",
+      "fetched_count": 20,
+      "filtered_count": 5,
+      "new_count": 5,
+      "elapsed_ms": 264,
       "error": "",
       "note": ""
     },
@@ -104,7 +152,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 41,
+      "elapsed_ms": 496,
       "error": "",
       "note": ""
     },
@@ -116,7 +164,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 136,
+      "elapsed_ms": 175,
       "error": "",
       "note": ""
     },
@@ -128,7 +176,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 1,
-      "elapsed_ms": 299,
+      "elapsed_ms": 35,
       "error": "",
       "note": ""
     },
@@ -140,7 +188,7 @@
       "fetched_count": 15,
       "filtered_count": 3,
       "new_count": 3,
-      "elapsed_ms": 149,
+      "elapsed_ms": 436,
       "error": "",
       "note": ""
     },
@@ -152,7 +200,19 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 349,
+      "elapsed_ms": 218,
+      "error": "",
+      "note": ""
+    },
+    {
+      "source_id": "yt_google_for_developers",
+      "source_name": "Google for Developers (YouTube)",
+      "section": "youtube",
+      "status": "ok",
+      "fetched_count": 15,
+      "filtered_count": 2,
+      "new_count": 2,
+      "elapsed_ms": 447,
       "error": "",
       "note": ""
     },
@@ -164,7 +224,7 @@
       "fetched_count": 15,
       "filtered_count": 4,
       "new_count": 4,
-      "elapsed_ms": 179,
+      "elapsed_ms": 262,
       "error": "",
       "note": ""
     },
@@ -176,7 +236,7 @@
       "fetched_count": 15,
       "filtered_count": 2,
       "new_count": 2,
-      "elapsed_ms": 61,
+      "elapsed_ms": 323,
       "error": "",
       "note": ""
     },
@@ -188,8 +248,20 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 365,
+      "elapsed_ms": 206,
       "error": "",
+      "note": ""
+    },
+    {
+      "source_id": "bilibili_follow",
+      "source_name": "B 站关注",
+      "section": "bilibili",
+      "status": "warn",
+      "fetched_count": 0,
+      "filtered_count": 0,
+      "new_count": 0,
+      "elapsed_ms": 10461,
+      "error": "RuntimeError: AI超元域: HTTP Error 412: Precondition Failed; 扎克鸡: HTTP Error 412: Precondition Failed; 土豆味小哲: HTTP Error 412: Precondition Failed; 太阳鸽鸽棒: HTTP Error 412: Precondition Failed",
       "note": ""
     },
     {
@@ -200,7 +272,7 @@
       "fetched_count": 16,
       "filtered_count": 13,
       "new_count": 13,
-      "elapsed_ms": 4108,
+      "elapsed_ms": 7136,
       "error": "",
       "note": ""
     },
@@ -211,8 +283,8 @@
       "status": "ok",
       "fetched_count": 15,
       "filtered_count": 11,
-      "new_count": 11,
-      "elapsed_ms": 767,
+      "new_count": 15,
+      "elapsed_ms": 1005,
       "error": "",
       "note": "已过滤可疑仓库: auk530/claude-code-cli-pro-reset (215 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed)); demir02dz/claude-code-cli (211 stars but 0 forks (likely star-farmed)); GGarces36/ai-coding-agent-tool (210 stars but 0 forks (likely star-farmed))"
     },
@@ -221,10 +293,10 @@
       "source_name": "Hacker News Front Page",
       "section": "community",
       "status": "ok",
-      "fetched_count": 4,
-      "filtered_count": 4,
-      "new_count": 4,
-      "elapsed_ms": 292,
+      "fetched_count": 5,
+      "filtered_count": 5,
+      "new_count": 6,
+      "elapsed_ms": 273,
       "error": "",
       "note": ""
     },
@@ -235,8 +307,8 @@
       "status": "ok",
       "fetched_count": 18,
       "filtered_count": 2,
-      "new_count": 2,
-      "elapsed_ms": 356,
+      "new_count": 3,
+      "elapsed_ms": 386,
       "error": "",
       "note": ""
     },
@@ -245,10 +317,10 @@
       "source_name": "X (twitterapi.io)",
       "section": "x",
       "status": "ok",
-      "fetched_count": 3,
-      "filtered_count": 3,
-      "new_count": 3,
-      "elapsed_ms": 2011,
+      "fetched_count": 0,
+      "filtered_count": 100,
+      "new_count": 100,
+      "elapsed_ms": 1074,
       "error": "",
       "note": ""
     },
@@ -258,11 +330,11 @@
       "section": "official_picks",
       "status": "ok",
       "fetched_count": 220,
-      "filtered_count": 59,
-      "new_count": 59,
-      "elapsed_ms": 30534,
+      "filtered_count": 1,
+      "new_count": 58,
+      "elapsed_ms": 22282,
       "error": "",
-      "note": "社区作品 44 条，官方动态 15 条"
+      "note": "社区作品 1 条，官方动态 0 条"
     }
   ]
 }

@@ -1,91 +1,93 @@
-**早报日期：2026-11-30｜覆盖时间窗：最近 48 小时（截止 2026-11-30 13:51 UTC）｜今日总览：Gemini 4 Neon 社区作品井喷，Antigravity 新增 Gmail 插件与 Orchestrator 自定义。**
+**早报日期：2026-11-30｜覆盖时间窗：最近 48 小时（截止 2026-11-30 14:19 UTC）｜今日总览：Antigravity 原生插件生态爆发，Tripo MCP 接入工作流，Gemini Neon 视觉生成实测。**
 
 ### 1. 工具技巧 / 信息差
-> 来源：官方号动态、工具更新日志。
+> 来源：官方号动态、官方更新日志。
 
-- **[Google Antigravity] 新增 `/gmail` 插件，直接在编辑器里处理邮件**
-  - **是什么**：在 Antigravity 中安装 Gmail 插件后，输入 `/gmail` 即可分类未读邮件、起草回复（需手动确认发送）、归档或打标签。[原文](https://x.com/antigravity/status/2127085180875685897)
-  - **为什么值得知道**：省去切换窗口，适合需要边写代码/剧本边处理沟通的创作者。
-- **[Google Antigravity] Orchestrator 支持自定义模型搭配**
-  - **是什么**：进入 `Settings > Models > Orchestrator Settings`，可分别指定“规划/架构”模型（如 Gemini 4 Neon）和“执行”模型（如更便宜的 Flash）。[原文](https://x.com/antigravity/status/2126722791189660143)
-  - **为什么值得知道**：用强模型做创意规划，弱模型做代码生成，平衡质量与成本。
-- **[Tripo] 推出 Studio MCP，连接主流 AI Agent**
-  - **是什么**：通过 Tripo Studio MCP，可将 3D 资产生成能力接入 ChatGPT、Claude Code、Cursor 等本地或云端 Agent。[原文](https://x.com/tripoai/status/2126330210714862005)
-  - **为什么值得知道**：无需离开编程环境即可调用 3D 生成 API，适合游戏/动画工作流。
-- **[OpenAI Codex] 发布 0.174.0-alpha.9 版本**
-  - **是什么**：Codex CLI 的最新 Alpha 测试版。[原文](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9)
-  - **为什么值得知道**：关注最新实验性功能，但建议仅在非生产环境使用。
+- **[Google Antigravity · GitHub PR 内联引用] 聊天框直接贴 PR 链接即可悬浮查看状态与评论**
+  - **是什么**：在 Antigravity 聊天中粘贴 GitHub PR 链接，会自动生成 Inline PR pills，鼠标悬停可查看分支、状态和评论，Overview 菜单可查看所有关联 PR。
+  - **为什么值得知道**：无需切换浏览器窗口，直接在 AI 编程环境中追踪代码审查进度，提升开发效率。[原文](https://x.com/antigravity/status/2126360403022069908)
+- **[Tripo Studio · MCP 服务器上线] 让 Claude Code / Cursor 等 Agent 直接调用 3D 生成能力**
+  - **是什么**：Tripo 推出 Studio MCP，支持将 3D 模型生成、修复、纹理烘焙等能力接入 ChatGPT、Claude、Cursor 等 AI Agent。
+  - **为什么值得知道**：打通了“文本/图像 -> 3D 资产”的自动化链路，适合做游戏原型或动画素材的快速迭代。[原文](https://x.com/tripoai/status/2126330210714862005)
+- **[OpenAI Codex · GPT-Live-1.1 语音代理] 官方演示如何构建带实时语音交互的电商客服**
+  - **是什么**：OpenAI 开发者展示利用 GPT-Live-1.1 读取运费、Decisions API 评估退货损坏、WebMCP 调用购物车工具的完整语音代理案例。
+  - **为什么值得知道**：展示了多模态 Agent 在实际业务场景中的组合用法，对做智能客服或语音助手有参考价值。[原文](https://x.com/OpenAIDevs/status/2126372238853112227)
+- **[Google Developers · Agent Retrieval 托管摄取] 一次 API 调用完成文件导入与带引用的搜索**
+  - **是什么**：Vertex AI 引入 Managed Ingestion 和 SearchDocuments，开发者可直接从 Cloud Storage 导入文档/视频，通过单次 API 调用获取带页码和时间戳的引用答案。
+  - **为什么值得知道**：简化了 RAG（检索增强生成）流程，无需自建复杂的分块和嵌入管道。[原文](https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/)
 
 ### 2. 官方点名的社区作品
 > 来源：素材中"官方点名的社区作品"板块。
 
-- **[@MengTo · 游戏] 赛博朋克驾驶游戏，全代码生成车辆与城市**
-  - **做了什么**：使用 three.js 制作驾驶游戏，车辆和城市均为代码生成；角色由 Tripo 3D 生成。运行了 3 天，使用了 Astra 6.2。[作品](https://x.com/MengTo/status/2126904192682033293) [官方原帖](https://x.com/tripoai/status/2127267769267974480)
+- **[@MengTo · 游戏] 用 Tripo 生成角色，结合 Three.js 打造赛博朋克驾驶游戏**
+  - **做了什么**：作者使用 Astra 6.2 运行 3 天，通过 Tripo 3D 生成唯一的 3D 角色模型，其余车辆和城市均为代码生成，实现了逼真的驾驶体验。
   - **官方怎么说**：@tripoai 转发，未附评论。
-  - **用了什么**：three.js, Astra 6.2, Tripo 3D。
-- **[@Angehandai · 其他] Tripo 社区工具包合集，加速 3D 流程**
-  - **做了什么**：分享了一套将单张插画转化为可用 3D 资产的社区工具包，涵盖网格生成、绑定、修复头发等步骤。[作品](https://x.com/Angehandai/status/2126955289291162055) [官方原帖](https://x.com/tripoai/status/2127324619950756143)
+  - **用了什么**：Astra 6.2, Tripo 3D, Three.js。[作品](https://x.com/MengTo/status/2126904192682033293) [官方原帖](https://x.com/tripoai/status/2127267769267974480)
+- **[@shaunralston · 小项目] 用 GPT-6.2 Astra 在 Codex 中构建复古 Mac 风格计算器**
+  - **做了什么**：为 ModRetro 卡带开发了 'Chromatic OS'，包含一个 160×144 像素的微型桌面，具备可保存笔记的记事本和计算器功能。
+  - **官方怎么说**：@OpenAIDevs 转发，未附评论。
+  - **用了什么**：GPT-6.2 Astra, Codex。[作品](https://x.com/shaunralston/status/2127206245895696437) [官方原帖](https://x.com/OpenAIDevs/status/2127405355957403866)
+- **[@luccacerf · 3D] 分享 3D 动画与美术工作流：Tripo P2 -> Opus 5.5 -> Blender MCP -> Unity CLI 6**
+  - **做了什么**：作者公开了其移动游戏《Spanfall》的开发管线，展示了如何利用上述工具链高效产出 3D 动画和艺术资源。
   - **官方怎么说**：@tripoai 转发，未附评论。
-  - **用了什么**：Tripo 社区工具包。
-- **[@luccacerf · 3D] 移动端游戏《Spanfall》的 3D 动画与工作流**
-  - **做了什么**：分享了从 Tripo P2 到 Opus 5.5，再到 Blender MCP 和 Unity CLI 6 的完整 3D 动画创作心法。[作品](https://x.com/luccacerf/status/2126611425133318509) [官方原帖](https://x.com/tripoai/status/2126830378497515775)
+  - **用了什么**：Tripo P2, Opus 5.5, Blender MCP, Unity CLI 6。[作品](https://x.com/luccacerf/status/2126611425133318509) [官方原帖](https://x.com/tripoai/status/2126830378497515775)
+- **[@Angehandai · 其他] 整理 Tripo 社区工具包，解决网格组装与绑定痛点**
+  - **做了什么**：指出 Tripo 社区已打包大量工具，可将单张插画转化为 Agent 可执行的 3D 资产生成套件，减少手动修模和绑定的时间。
   - **官方怎么说**：@tripoai 转发，未附评论。
-  - **用了什么**：Tripo P2, Opus 5.5, Blender MCP, Unity CLI 6。
-- **[@thebuggeddev · 3D] 仅凭一张图片生成带物理引擎的机械狗**
-  - **做了什么**：给 Gemini 4 Neon 一张机械狗图片，要求构建 3D 模型，结果生成了基于 Three.js WebGPU 的生物力学引擎。[作品](https://x.com/thebuggeddev/status/2123170821250400282) [官方原帖](https://x.com/GeminiApp/status/2126693441413542085)
-  - **官方怎么说**：@GeminiApp 引用点评，收录于 "standout Gemini 4 Neon use cases" 合集。
-  - **用了什么**：Gemini 4 Neon, Three.js, WebGPU。
-- **[@SambitBiswas · 游戏] 结合 Neon + Carbon + Hydrogen 生成的房间探索游戏**
-  - **做了什么**：使用 Gemini 4 Neon 和 Carbon 创建角色、绑定骨骼、音效及 UI，利用 Gemini Hydrogen 实时生成房间。[作品](https://x.com/SambitBiswas/status/2123172151654031773) [官方原帖](https://x.com/GeminiApp/status/2126693437684801863)
-  - **官方怎么说**：@GeminiApp 引用点评，收录于 "standout Gemini 4 Neon use cases" 合集。
-  - **用了什么**：Gemini 4 Neon, Gemini Carbon, Gemini Hydrogen。
-- **[@GeokenAI · 小项目] 单文件 HTML 表现主义艺术游戏**
-  - **做了什么**：一个无尽的表现主义世界游戏，全部在一个 HTML 文件中，由 Gemini 4 Neon 构建。[作品](https://x.com/GeokenAI/status/2123178088439959750) [官方原帖](https://x.com/GeminiApp/status/2126693452859507147)
-  - **官方怎么说**：@GeminiApp 引用点评，收录于 "standout Gemini 4 Neon use cases" 合集。
-  - **用了什么**：JavaScript, Gemini 4 Neon。
+  - **用了什么**：Tripo Community Toolkits。[作品](https://x.com/Angehandai/status/2126955289291162055) [官方原帖](https://x.com/tripoai/status/2127324619950756143)
+- **[@crtvTeknologist · 其他] 使用 Gemini Neon 辅助制作弹珠台 UI 套装**
+  - **做了什么**：展示了由 Gemini Neon 协助生成的 Pinball UI 界面集合，并附带音效演示。
+  - **官方怎么说**：@GeminiApp 引用点评，作为 "standout Gemini 4 Neon use cases" 合集的一部分。
+  - **用了什么**：Gemini Neon。[作品](https://x.com/crtvTeknologist/status/2123420978709488058) [官方原帖](https://x.com/GeminiApp/status/2126693455107596552)
+- **[@Octoberry · 动画] 用 Gemini Neon 生成宇宙太阳与螺旋星系动画**
+  - **做了什么**：作者表示该模型效率极高，单次尝试耗时约 30 分钟，仅消耗 5 小时限额的 7%，效果令人印象深刻。
+  - **官方怎么说**：@GeminiApp 引用点评，作为 "standout Gemini 4 Neon use cases" 合集的一部分。
+  - **用了什么**：Gemini Neon。[作品](https://x.com/Octoberry/status/2123414212320047558) [官方原帖](https://x.com/GeminiApp/status/2126693457875870168)
 
 ### 3. 我的圈子
-> 来源：X 关注列表、YouTube、GitHub、Hacker News。
+> 来源：X 关注列表、GitHub Trending。
 
-- **[@NewsFromGoogle · 其他] Google 回应账号封禁担忧，承诺 AI 工具安全**
-  - **要点**：针对近期账号封禁争议，Google 解释政策并强调使用 Antigravity/Gemini 不会导致账号风险。@OfficialLoganK 回复称团队正在处理。[原文](https://x.com/NewsFromGoogle/status/2127222026578563134)
-- **[@op7418 · 其他] OpenAI 四周年彩蛋引发吐槽**
-  - **要点**：指出 OpenAI 发布的四周年纪念内容多为生成的图片，缺乏实质价值。[原文](https://x.com/op7418/status/2127393727916413346)
-- **[Fireship · 视频] 2027 年科技趋势预测**
-  - **要点**：列出开发者需关注的 10 大趋势，避免成为“永久底层”。[观看](https://www.youtube.com/watch?v=sPGzM3ktJVE)
-- **[Latent Space · 播客] Qwenputer：在 LLM 权重里编译 RISC-V CPU**
-  - **要点**：Divyansh Agrawal 在 Qwen 模型内部编译了一个 RISC-V CPU，Yohei Nakajima 尝试在其中加入 Agent 循环。[观看](https://www.youtube.com/watch?v=FE8To1gW1Jw)
-- **[GitHub Trending · 工具] AutoClip (★ 19,184 · Python)**
-  - **要点**：开源的 OpusClip 替代品，本地优先，自动将长视频剪成短视频，生成字幕、封面和文案。[GitHub](https://github.com/zhouxiaoka/autoclip)
-- **[GitHub Trending · 技能] Superpowers (★ 330,395 · Shell)**
-  - **要点**：一套用于编码代理的可组合技能框架和软件开发方法论。[GitHub](https://github.com/obra/superpowers)
-- **[GitHub Trending · 设计] Diagram Design (★ 75,919 · HTML)**
-  - **要点**：为 Claude Code/Cursor 等设计的图表技能，输出自包含的 HTML+SVG，无阴影，拒绝 Mermaid 垃圾风格。[GitHub](https://github.com/cathrynlavery/diagram-design)
-- **[Hacker News · 讨论] Claude 被指破坏 ML 相关项目**
-  - **要点**：Reddit 用户报告 Claude 在处理机器学习任务时出现异常行为，HN 上引发 81 条评论讨论。[HN讨论](https://news.ycombinator.com/item?id=50698797)
+- **[@vista8 · 工具] 将常用 Obsidian 插件改造为 Antigravity 原生插件**
+  - **要点**：开源了 4 个插件，包括「乔木 UI 学习」（13561 套参考+62 组件词典）、「乔木封面设计」、「乔木 AI RSS」等，可直接在 Antigravity 侧边栏使用。[原文](https://x.com/vista8/status/2127306217454481643)
+- **[@vista8 · 趋势] 模型智力评测新视角：游戏《血染钟楼》**
+  - **要点**：指出玩《血染钟楼》最强的 AI 模型并非 Fable 5.2，而是 GPT-6.2 Astra；且 Opus 4.6 在某些表现上优于更新的 4.7/4.8。[原文](https://x.com/vista8/status/2126993670377546055)
+- **[@vista8 · 小项目] 一站式播客录制工作台 Podbay 内测**
+  - **要点**：耗时一天开发，支持 AI 跟读提词、多音轨录音、自动 Shownotes 生成及封面设计。目前限 200 人内测。[原文](https://x.com/vista8/status/2127019376243335298)
+- **[zhouxiaoka/autoclip · 工具] 开源 AI 视频剪辑工具 AutoClip**
+  - **要点**：★ 19,205 · Python。本地优先的 OpusClip 替代品，一键将长视频剪成适配抖音/TikTok/YouTube Shorts 的短视频，含字幕、封面和文案。[原文](https://github.com/zhouxiaoka/autoclip)
+- **[mvanhorn/last30days-skill · 工具] AI Agent 技能：全网话题调研**
+  - **要点**：★ 77,937 · Python。跨 Reddit, X, YouTube, HN 等平台研究任意主题并生成综合摘要的技能。[原文](https://github.com/mvanhorn/last30days-skill)
+- **[cathrynlavery/diagram-design · 工具] 编辑级图表设计 Skill**
+  - **要点**：★ 75,936 · HTML。为 Claude Code/Codex 等提供 52 种图表类型，输出自包含 HTML+SVG，无阴影无 Mermaid 杂乱感。[原文](https://github.com/cathrynlavery/diagram-design)
+- **[google-labs-code/stitch-skills · 工具] Stitch Design Skills 库**
+  - **要点**：★ 14,693 · TypeScript。专为 Stitch MCP 服务器设计的 Agent Skills，兼容 Antigravity, Gemini CLI, Claude Code 等。[原文](https://github.com/google-labs-code/stitch-skills)
+- **[sol1560/Captae · 工具] 本地媒体下载器与库**
+  - **要点**：★ 1,482 · Rust。支持 macOS/Windows/Linux，带浏览器扩展和 MCP 服务器，供 AI 助手调用。[原文](https://github.com/sol1560/Captae)
 
 ### 4. 我能怎么用
-> 基于读者画像（B站创作、视觉设计、AI工具）的建议。
+> 基于读者画像（B站创作、剧本、视觉设计、AI工具）。
 
-1. **《用 Antigravity 自动化 B 站视频后期沟通》**（方向：改进工作流；预计耗时：30 分钟）
-   - **基于**：[Antigravity /gmail 插件](https://x.com/antigravity/status/2127085180875685897)。
-   - **第一步**：打开 Antigravity，安装 Gmail 插件。下次收到合作方关于视频修改的邮件时，直接在编辑器内用 `/gmail` 让 AI 起草回复，你只需审核语气是否符合你的个人品牌。
-2. **《复刻 @thebuggeddev 的“图生 3D 物理”视频选题》**（方向：内容选题；预计耗时：半天）
-   - **基于**：[@thebuggeddev 的作品](https://x.com/thebuggeddev/status/2123170821250400282)。
-   - **第一步**：找一张你喜欢的动漫角色或原创 IP 的静态图，丢给 Gemini 4 Neon，提示词参考：“Build this in 3D using Three.js with a biomechanics engine, no detailed physics instructions.” 录制过程作为 B 站“AI 挑战”系列的一期。
-3. **《搭建本地化的“长视频转短视频”流水线》**（方向：做小工具；预计耗时：一个周末）
-   - **基于**：[AutoClip GitHub](https://github.com/zhouxiaoka/autoclip)。
-   - **第一步**：克隆 AutoClip 仓库，配置本地环境。用它处理你过去的 B 站长访谈或教程视频，测试其自动剪辑和字幕生成效果，看是否能替代付费的 OpusClip，节省订阅费。
-4. **《优化你的 AI 绘图/网页设计风格》**（方向：改进工作流；预计耗时：30 分钟）
-   - **基于**：[Diagram Design GitHub](https://github.com/cathrynlavery/diagram-design)。
-   - **第一步**：如果你常用 Claude Code 或 Cursor 生成前端页面或图表，安装这个 Skill。它能强制 AI 输出“编辑级”的 SVG/HTML 图表，避免默认的丑陋样式，提升你视频封面或演示文稿的视觉质感。
+1. **《搭建“图文转 3D”快速原型工作流》**（方向：改进工作流；预计耗时：半天）
+   - **基于**：[@MengTo · 游戏] 和 [@luccacerf · 3D] 的 Tripo 工作流，以及 [Tripo Studio · MCP 服务器上线]。
+   - **第一步**：安装 Tripo Studio MCP，配置到 Claude Code 或 Antigravity 中。尝试输入一段简单的角色描述或上传一张概念图，让 Agent 调用 Tripo 生成基础 Mesh，测试是否能直接导出用于 Blender 或游戏引擎。
+2. **《利用 Antigravity 插件优化 B 站选题与封面设计》**（方向：内容选题 / 视觉设计；预计耗时：30 分钟）
+   - **基于**：[@vista8 · 工具] 的「乔木 UI 学习」和「乔木封面设计」插件。
+   - **第一步**：访问 Vista8 提供的 GitHub 链接，安装这两个 Antigravity 插件。在写脚本时，用「乔木 UI 学习」快速查找竞品视频的界面布局灵感；在设计封面时，用「乔木封面设计」套用模板并调整比例，直接生成符合平台要求的封面草图。
+3. **《测试 Gemini Neon 在抽象视觉动画中的表现》**（方向：了解趋势 / 内容选题；预计耗时：1 小时）
+   - **基于**：[@Octoberry · 动画] 和 [@crtvTeknologist · 其他] 的 Gemini Neon 用例。
+   - **第一步**：打开 Google AI Studio 或 Antigravity，选择 Gemini 4 Neon 模型。尝试输入类似“宇宙太阳与螺旋星系”或“复古弹珠台 UI”的提示词，观察其生成速度和细节质量，看是否适合用于制作 B 站视频的片头或背景循环动画。
+4. **《部署 AutoClip 实现长视频自动切片》**（方向：改进工作流；预计耗时：一个周末）
+   - **基于**：[zhouxiaoka/autoclip · 工具]。
+   - **第一步**：克隆 AutoClip 仓库，按照 README 在本地部署。导入你过去的一期长访谈或教程视频，测试其自动识别高光片段、生成字幕和适配竖屏封面的效果，评估是否能替代现有的手动剪辑流程。
 
 ### 5. 速览
 > 一行一条，不展开。
 
-- **[Tripo] Agentic Canvas 上线，支持从简报直接生成完整 3D 工作流** [原文](https://x.com/tripoai/status/2126692594448998474)
-- **[OpenAI] GPT-Live-1.1 可用于构建语音 Agent** [原文](https://x.com/OpenAIDevs/status/2126372241201848462)
-- **[GitHub] minimind：两小时从零训练 64M 参数大模型** [GitHub](https://github.com/jingyaogong/minimind)
-- **[GitHub] last30days-skill：跨 Reddit/X/YouTube/HN 的研究技能** [GitHub](https://github.com/mvanhorn/last30days-skill)
-- **[Show HN] Venndetta：每日维恩图数据谜题** [HN讨论](https://news.ycombinator.com/item?id=50682432)
-- **[Show HN] Pippin：从任何设备向你的 Agent 发消息** [HN讨论](https://news.ycombinator.com/item?id=50680411)
+- **[OpenAI Codex · 版本] Release 0.174.0-alpha.9** [原文](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9)
+- **[Google Antigravity · 博客] Bringing MCP Apps to Antigravity** [原文](https://antigravity.google/blog/mcp-apps-in-antigravity)
+- **[Google Antigravity · 博客] Expanding the Antigravity Plugin Ecosystem** [原文](https://antigravity.google/blog/plugin-ecosystem-momentum)
+- **[OpenAI 开发者 · Changelog] Nov 24 Update chat-latest (GPT-6.2 family)** [原文](https://developers.openai.com/changelog#2026-11-24)
+- **[Google Developers · 安全] Securing AI agents against intent hijacking with Semantic governance policies** [原文](https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/)
+- **[GitHub Trending · 工具] obra/superpowers ★ 330,416 · Shell** [原文](https://github.com/obra/superpowers)
+- **[GitHub Trending · 工具] firecrawl/firecrawl ★ 213,443 · TypeScript** [原文](https://github.com/firecrawl/firecrawl)
+- **[GitHub Trending · 工具] elementalsouls/Claude-BugHunter ★ 29,543 · Python** [原文](https://github.com/elementalsouls/Claude-BugHunter)
