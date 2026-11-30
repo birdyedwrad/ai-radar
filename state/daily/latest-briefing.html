@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar 每日情报 · 2026-11-30</title>
+<style>
+  /* 风格：瑞士国际主义（Swiss International Typographic Style）
+     色板：米白纸 #F4F1EA · 墨黑 #111111 · 瑞士红 #DA291C · 辅助三级灰
+     约束：12 栏网格 · 左对齐右不齐 · 仅 Regular(400)/Bold(700) · 无圆角无阴影无渐变 */
+  :root {
+    --c-bg: #F4F1EA;
+    --c-surface: #FFFFFF;
+    --c-text: #111111;
+    --c-text-2: #57534E;
+    --c-line: #111111;
+    --c-line-soft: #D8D4CC;
+    --c-accent: #DA291C;
+    --c-accent-hover: #BC251A;
+    --c-on-accent: #FFFFFF;
+    --c-focus: #DA291C;
+    --c-disabled-bg: #D8D4CC;
+    --c-disabled-text: #57534E;
+    --font: "Helvetica Neue", Helvetica, Inter, Arial, "PingFang SC", "Noto Sans SC", sans-serif;
+    --cols: 12;
+    --gutter: 24px;
+    --margin: 48px;
+    --fs-display: clamp(56px, 9vw, 128px);
+    --fs-number: clamp(38px, 5vw, 72px);
+    --fs-head: clamp(22px, 2.1vw, 30px);
+    --fs-body: 17px;
+    --fs-note: 13px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--c-bg);
+    color: var(--c-text);
+    font-family: var(--font);
+    font-size: var(--fs-body);
+    font-weight: 400;
+    line-height: 1.55;
+    text-align: left;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    column-gap: var(--gutter);
+    padding: 0 var(--margin);
+  }
+  .num { font-variant-numeric: tabular-nums; }
+  .note { font-size: var(--fs-note); line-height: 1.45; }
+  .muted { color: var(--c-text-2); }
+  .red { color: var(--c-accent); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--c-surface);
+    padding: 0 3px;
+    overflow-wrap: anywhere;
+  }
+
+  /* 顶栏 */
+  .top {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    align-items: baseline;
+    border-bottom: 1px solid var(--c-line);
+    row-gap: 8px;
+  }
+  .top .brand { grid-column: 1 / span 3; font-weight: 700; font-size: var(--fs-note); letter-spacing: 0.04em; }
+  .top .meta { grid-column: 4 / span 5; font-size: var(--fs-note); }
+  .top nav {
+    grid-column: 9 / span 4;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: var(--fs-note);
+  }
+  .top nav a { color: var(--c-text); text-decoration: none; font-weight: 700; }
+  .top nav a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .top nav a:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 3px; }
+
+  /* 首屏 */
+  .hero { padding-top: 44px; padding-bottom: 52px; row-gap: 24px; position: relative; }
+  .hero .index { grid-column: 1 / span 1; font-weight: 700; font-size: var(--fs-note); padding-top: 0.4em; }
+  .hero h1 {
+    grid-column: 2 / span 8;
+    margin: 0;
+    font-weight: 700;
+    font-size: var(--fs-display);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+  }
+  .hero h1 .en {
+    display: block;
+    font-size: var(--fs-head);
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    margin-top: 18px;
+    font-weight: 400;
+  }
+  .hero .disc {
+    grid-column: 10 / span 3;
+    align-self: start;
+    aspect-ratio: 1;
+    background: var(--c-text);
+    border-radius: 50%;
+    margin-top: 0.15em;
+    position: relative;
+  }
+  .hero .disc::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -44px;
+    height: 44px;
+    border-left: 1px solid var(--c-line);
+  }
+  .hero .sub {
+    grid-column: 2 / span 5;
+    font-size: var(--fs-head);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+  }
+  .hero .when { grid-column: 7 / span 3; margin: 0; }
+  .hero .when b { display: block; font-size: var(--fs-head); line-height: 1.2; font-weight: 700; }
+  .hero .cta {
+    grid-column: 10 / span 3;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  /* 按钮五态（严格无圆角） */
+  .btn {
+    font: 700 15px/1 var(--font);
+    padding: 14px 22px;
+    border: 1px solid var(--c-accent);
+    background: var(--c-accent);
+    color: var(--c-on-accent);
+    cursor: pointer;
+    border-radius: 0;
+    text-decoration: none;
+    display: inline-block;
+    text-align: left;
+  }
+  .btn:hover { background: var(--c-accent-hover); border-color: var(--c-accent-hover); }
+  .btn:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 4px; }
+  .btn:active { background: var(--c-text); border-color: var(--c-text); }
+  .btn:disabled, .btn[aria-disabled="true"] {
+    background: var(--c-disabled-bg);
+    border-color: var(--c-disabled-bg);
+    color: var(--c-disabled-text);
+    cursor: not-allowed;
+  }
+  .btn-line { background: transparent; color: var(--c-text); border-color: var(--c-line); }
+  .btn-line:hover { background: var(--c-text); color: var(--c-bg); border-color: var(--c-text); }
+  .btn-line:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 4px; }
+  .btn-line:active { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-on-accent); }
+  .btn-line.is-active { background: var(--c-text); color: var(--c-bg); border-color: var(--c-text); }
+  .btn-sm { font-size: var(--fs-note); padding: 10px 14px; }
+
+  /* 关键数字 */
+  .figures { border-top: 1px solid var(--c-line); padding-top: 20px; padding-bottom: 48px; }
+  .figures .index { grid-column: 1 / span 1; font-weight: 700; font-size: var(--fs-note); }
+  .fig { grid-column: span 3; margin: 0; }
+  .fig:nth-of-type(1) { grid-column: 2 / span 3; }
+  .fig dt { font-size: var(--fs-note); color: var(--c-text-2); margin-bottom: 8px; }
+  .fig dd { margin: 0; font-weight: 700; font-size: var(--fs-number); line-height: 1; letter-spacing: -0.03em; }
+  .fig dd small { font-size: var(--fs-body); letter-spacing: 0; margin-left: 6px; font-weight: 400; }
+
+  /* 筛选条 */
+  .filterbar {
+    border-top: 1px solid var(--c-line);
+    padding-top: 16px;
+    padding-bottom: 16px;
+    align-items: center;
+    row-gap: 12px;
+  }
+  .filterbar .label { grid-column: 2 / span 2; font-size: var(--fs-note); font-weight: 700; }
+  .filterbar .controls { grid-column: 4 / span 9; display: flex; flex-wrap: wrap; gap: 8px; }
+
+  /* 正文板块 */
+  .band { border-top: 1px solid var(--c-line); padding-top: 28px; padding-bottom: 56px; row-gap: 20px; }
+  .band.is-hidden { display: none; }
+  .band .index { grid-column: 1 / span 1; font-weight: 700; font-size: var(--fs-note); padding-top: 4px; }
+  .band .rail { grid-column: 2 / span 3; align-self: start; }
+  .band .rail h2 { margin: 0; font-size: var(--fs-head); font-weight: 700; line-height: 1.2; }
+  .band .rail p { margin: 12px 0 0; }
+  .band .entries { grid-column: 5 / span 8; list-style: none; margin: 0; padding: 0; }
+
+  .entry {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--c-line-soft);
+    overflow-wrap: anywhere;
+  }
+  .entry:first-child { padding-top: 0; }
+  .entry:last-child { border-bottom: none; padding-bottom: 0; }
+  .entry-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    align-items: baseline;
+    margin-bottom: 6px;
+  }
+  .entry-tag {
+    font-size: var(--fs-note);
+    font-weight: 700;
+    padding: 2px 8px;
+    border: 1px solid var(--c-line);
+    background: var(--c-surface);
+  }
+  .entry-meta { font-size: var(--fs-note); color: var(--c-text-2); }
+  .entry-title {
+    margin: 0 0 10px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+  .entry-points { margin: 0; padding-left: 18px; }
+  .entry-points li { margin: 6px 0; line-height: 1.75; }
+  .entry-points li b { font-weight: 700; }
+  .entry-links {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .quiet-box {
+    grid-column: 5 / span 8;
+    padding: 20px;
+    background: var(--c-surface);
+    border-left: 2px solid var(--c-line);
+    margin: 0;
+  }
+
+  /* 归档搜索与表格 */
+  .archive-search {
+    grid-column: 2 / span 11;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+  .input-box {
+    font: 400 16px/1.2 var(--font);
+    padding: 12px 14px;
+    border: 1px solid var(--c-line);
+    background: var(--c-surface);
+    color: var(--c-text);
+    border-radius: 0;
+    min-width: 260px;
+    flex: 1 1 280px;
+  }
+  .input-box:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 2px; }
+  .archive-list { grid-column: 2 / span 11; list-style: none; margin: 0; padding: 0; }
+  .archive-row {
+    display: grid;
+    grid-template-columns: 140px 100px 1fr auto;
+    column-gap: var(--gutter);
+    align-items: baseline;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--c-line-soft);
+  }
+  .archive-row.is-hidden { display: none; }
+  .archive-row .date { font-weight: 700; font-size: 20px; }
+  .archive-row .count { font-size: var(--fs-note); color: var(--c-text-2); }
+  .archive-row .sum { font-size: var(--fs-body); }
+  .archive-row .acts { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  /* 页脚 */
+  .foot { border-top: 1px solid var(--c-line); padding-top: 20px; padding-bottom: 36px; row-gap: 12px; }
+  .foot p { grid-column: 2 / span 6; margin: 0; line-height: 1.75; }
+  .foot p + p { grid-column: 8 / span 5; }
+  .foot a { color: var(--c-text); }
+
+  /* 12 栏网格线开关（按 G 键） */
+  .overlay { position: fixed; inset: 0; pointer-events: none; display: none; z-index: 9; }
+  .overlay.on { display: grid; }
+  .overlay span {
+    background: rgba(218, 41, 28, 0.08);
+    border-left: 1px solid rgba(218, 41, 28, 0.35);
+    border-right: 1px solid rgba(218, 41, 28, 0.35);
+  }
+
+  /* 入场动效：只做位移，不动透明度，确保首帧可见 */
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal { animation: rise 500ms cubic-bezier(0.2, 0, 0, 1); animation-delay: calc(var(--i, 0) * 60ms); }
+    @keyframes rise { from { transform: translateY(12px); } to { transform: none; } }
+  }
+  @media print {
+    .reveal { animation: none !important; }
+    .overlay, .filterbar, .archive-search { display: none !important; }
+  }
+
+  @media (max-width: 1024px) {
+    .top .brand { grid-column: 1 / span 4; }
+    .top .meta { grid-column: 5 / span 8; }
+    .top nav { grid-column: 1 / -1; }
+    .hero h1 { grid-column: 2 / span 11; }
+    .hero .disc { display: none; }
+    .hero .sub { grid-column: 2 / span 11; }
+    .hero .when { grid-column: 2 / span 6; }
+    .hero .cta { grid-column: 8 / span 5; }
+    .fig { grid-column: span 4 !important; }
+    .fig:nth-of-type(1) { grid-column: 2 / span 3 !important; }
+    .filterbar .label { grid-column: 2 / span 11; }
+    .filterbar .controls { grid-column: 2 / span 11; }
+    .band .rail { grid-column: 2 / span 11; }
+    .band .entries, .quiet-box { grid-column: 2 / span 11; }
+    .archive-row { grid-template-columns: 120px 1fr; row-gap: 8px; }
+    .archive-row .acts { grid-column: 1 / -1; }
+  }
+
+  @media (max-width: 640px) {
+    :root { --cols: 4; --gutter: 16px; --margin: 16px; --fs-body: 16px; }
+    .top .brand, .top .meta, .top nav { grid-column: 1 / -1; }
+    .hero { padding-top: 28px; padding-bottom: 36px; row-gap: 18px; }
+    .hero .index, .figures .index, .band .index { grid-column: 1 / -1; padding-top: 0; }
+    .hero h1, .hero .sub, .hero .when, .hero .cta { grid-column: 1 / -1; }
+    .hero h1 { font-size: 48px; line-height: 1.1; }
+    .hero h1 .en { font-size: 18px; margin-top: 10px; }
+    .hero .sub { font-size: 20px; }
+    .hero .cta { flex-direction: row; flex-wrap: wrap; }
+    .figures { row-gap: 18px; padding-bottom: 32px; }
+    .fig, .fig:nth-of-type(1) { grid-column: 1 / -1 !important; }
+    .fig {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      align-items: baseline;
+      border-bottom: 1px solid var(--c-line-soft);
+      padding-bottom: 12px;
+    }
+    .filterbar .label, .filterbar .controls { grid-column: 1 / -1; }
+    .band { padding-top: 22px; padding-bottom: 36px; }
+    .band .rail, .band .entries, .quiet-box { grid-column: 1 / -1; }
+    .archive-search, .archive-list { grid-column: 1 / -1; }
+    .input-box { min-width: 0; width: 100%; }
+    .archive-row { grid-template-columns: 1fr; row-gap: 6px; }
+    .foot p, .foot p + p { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+<div class="overlay grid" aria-hidden="true"></div>
+
+<header class="top grid">
+  <div class="brand">AI RADAR · 每日情报</div>
+  <div class="meta muted num">2026-11-30 ｜ 最近 48 小时（截止 2026-11-30 11:10 UTC）</div>
+  <nav aria-label="板块导航"><a href="#sec-big5">02 工具 &amp; X</a><a href="#sec-tips">03 GitHub &amp; HN</a><a href="#sec-youtube">04 YouTube</a><a href="#sec-sparks">05 灵感火花</a><a href="index.html">往期归档</a><a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot.news ↗</a></nav>
+</header>
+
+<main>
+  <section class="hero grid" aria-labelledby="title">
+    <div class="index red num">00</div>
+    <h1 id="title" class="reveal" style="--i:0">AI 每日<br>情报<span class="en">Daily Intelligence Briefing</span></h1>
+    <div class="disc" aria-hidden="true"></div>
+    <p class="sub reveal" style="--i:1">智能体技能与本地工具密集上新，长视频补位。</p>
+    <p class="when reveal" style="--i:2"><b class="num">2026-11-30</b><span class="muted">预计阅读 <span class="num">3</span> 分钟 · 简明中文版</span></p>
+    <div class="cta reveal" style="--i:3">
+      <a class="btn" href="#sec-big5">开始阅读今日简报</a>
+      <a class="btn btn-line btn-sm" href="index.html">查看往期归档</a>
+      <button class="btn btn-line btn-sm" type="button" disabled>暂无更早一期</button>
+    </div>
+  </section>
+
+  <section id="figures" class="figures grid" aria-label="本期数据">
+    <div class="index red num">01</div>
+    <dl class="fig"><dt>本期精选</dt><dd class="num">2<small>条</small></dd></dl>
+    <dl class="fig"><dt>监测信源</dt><dd class="num">19<small>个</small></dd></dl>
+    <dl class="fig"><dt>预计阅读</dt><dd class="num">3<small>分钟</small></dd></dl>
+  </section>
+
+  <section class="filterbar grid" aria-label="板块筛选">
+    <div class="label">快速筛选</div>
+    <div class="controls"><button class="btn btn-line btn-sm is-active" type="button" data-filter="all">全部板块</button><button class="btn btn-line btn-sm" type="button" data-filter="big5" disabled>02 核心工具更新 &amp; X 社区实操 (<span class="num">0</span>)</button><button class="btn btn-line btn-sm" type="button" data-filter="tips" disabled>03 GitHub 新工具 &amp; HN 硬核讨论 (<span class="num">0</span>)</button><button class="btn btn-line btn-sm" type="button" data-filter="youtube" disabled>04 YouTube 精选（看演示 / 傍晚健身纯听） (<span class="num">0</span>)</button><button class="btn btn-line btn-sm" type="button" data-filter="sparks">05 灵感火花 (<span class="num">2</span>)</button></div>
+  </section>
+  
+  <section id="sec-big5" class="band grid" data-section="big5" aria-labelledby="h-big5">
+    <div class="index red num">02</div>
+    <div class="rail">
+      <h2 id="h-big5">核心工具更新 &amp; X 社区实操</h2>
+      
+    </div>
+    <p class="quiet-box muted">今日暂无高信号更新。</p>
+  </section>
+  <section id="sec-tips" class="band grid" data-section="tips" aria-labelledby="h-tips">
+    <div class="index red num">03</div>
+    <div class="rail">
+      <h2 id="h-tips">GitHub 新工具 &amp; HN 硬核讨论</h2>
+      
+    </div>
+    <p class="quiet-box muted">今日暂无高信号更新。</p>
+  </section>
+  <section id="sec-youtube" class="band grid" data-section="youtube" aria-labelledby="h-youtube">
+    <div class="index red num">04</div>
+    <div class="rail">
+      <h2 id="h-youtube">YouTube 精选（看演示 / 傍晚健身纯听）</h2>
+      
+    </div>
+    <p class="quiet-box muted">今日暂无高信号更新。</p>
+  </section>
+  <section id="sec-sparks" class="band grid" data-section="sparks" aria-labelledby="h-sparks">
+    <div class="index red num">05</div>
+    <div class="rail">
+      <h2 id="h-sparks">灵感火花</h2>
+      
+    </div>
+    <ol class="entries"><li class="entry"><div class="entry-top"><span class="entry-tag">B 站短片选题</span></div><h3 class="entry-title">《别再让 Agent 只会聊天：给它装一个“最近30天研究技能”》</h3><ul class="entry-points"><li>演示脚本：用 last30days-skill 对“Claude Code Skills”做 30 秒演示：输入主题，输出 Reddit、X、HN 高赞信号合成摘要，对比普通搜索的噪音。</li></ul></li><li class="entry"><div class="entry-top"><span class="entry-tag">轻量小项目 / Skill 点子</span></div><h3 class="entry-title">《把 Superpowers 和 diagram-design 拼成个人 Agent 工具箱》</h3><ul class="entry-points"><li>MVP 思路：先用 Superpowers 固化“需求拆解—编码—测试—汇报”流程，再挂上 diagram-design 自动生成架构图，形成可复用的开发 Agent Skill。</li></ul></li></ol>
+  </section>
+</main>
+
+<footer class="foot grid">
+  <p class="note">AI Radar 个人轻量级每日情报雷达 · 风格：瑞士国际主义 ｜ <a href="2026-11-30-raw.md">查看本期原始素材</a></p>
+  <p class="note muted">按 <b>G</b> 显示 / 隐藏 12 栏网格 ｜ 生成于 <span class="num">2026-11-30 11:12 UTC</span></p>
+</footer>
+
+<script>
+
+  (function () {
+    var ov = document.querySelector('.overlay');
+    function build() {
+      var n = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--cols'), 10) || 12;
+      ov.innerHTML = '';
+      for (var i = 0; i < n; i++) ov.appendChild(document.createElement('span'));
+    }
+    build();
+    addEventListener('resize', build);
+    addEventListener('keydown', function (e) {
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+      if (e.key === 'g' || e.key === 'G') ov.classList.toggle('on');
+    });
+  })();
+
+  (function () {
+    var btns = document.querySelectorAll('.filterbar [data-filter]');
+    var bands = document.querySelectorAll('.band[data-section]');
+    btns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (btn.disabled) return;
+        var target = btn.getAttribute('data-filter');
+        btns.forEach(function (b) { b.classList.remove('is-active'); });
+        btn.classList.add('is-active');
+        bands.forEach(function (sec) {
+          var show = target === 'all' || sec.getAttribute('data-section') === target;
+          sec.classList.toggle('is-hidden', !show);
+        });
+      });
+    });
+  })();
+</script>
+</body>
+</html>

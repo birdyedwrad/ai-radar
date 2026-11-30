@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-30",
+  "window_text": "最近 48 小时（截止 2026-11-30 11:10 UTC）",
+  "overview": "智能体技能与本地工具密集上新，长视频补位。",
+  "sections": [
+    {
+      "key": "big5",
+      "index_num": "02",
+      "title": "核心工具更新 & X 社区实操",
+      "note": "",
+      "empty_note": "今日暂无高信号更新。",
+      "items": []
+    },
+    {
+      "key": "tips",
+      "index_num": "03",
+      "title": "GitHub 新工具 & HN 硬核讨论",
+      "note": "",
+      "empty_note": "今日暂无高信号更新。",
+      "items": []
+    },
+    {
+      "key": "youtube",
+      "index_num": "04",
+      "title": "YouTube 精选（看演示 / 傍晚健身纯听）",
+      "note": "",
+      "empty_note": "今日暂无高信号更新。",
+      "items": []
+    },
+    {
+      "key": "sparks",
+      "index_num": "05",
+      "title": "灵感火花",
+      "note": "",
+      "empty_note": "今日暂无高信号更新。",
+      "items": [
+        {
+          "tag": "B 站短片选题",
+          "title": "《别再让 Agent 只会聊天：给它装一个“最近30天研究技能”》",
+          "meta": "",
+          "points": [
+            {
+              "label": "",
+              "text": "演示脚本：用 last30days-skill 对“Claude Code Skills”做 30 秒演示：输入主题，输出 Reddit、X、HN 高赞信号合成摘要，对比普通搜索的噪音。"
+            }
+          ],
+          "links": []
+        },
+        {
+          "tag": "轻量小项目 / Skill 点子",
+          "title": "《把 Superpowers 和 diagram-design 拼成个人 Agent 工具箱》",
+          "meta": "",
+          "points": [
+            {
+              "label": "",
+              "text": "MVP 思路：先用 Superpowers 固化“需求拆解—编码—测试—汇报”流程，再挂上 diagram-design 自动生成架构图，形成可复用的开发 Agent Skill。"
+            }
+          ],
+          "links": []
+        }
+      ]
+    }
+  ],
+  "source_count": 19,
+  "raw_item_count": 49,
+  "curated_count": 2,
+  "reading_minutes": 3,
+  "generated_at": "2026-11-30 11:12 UTC"
+}
