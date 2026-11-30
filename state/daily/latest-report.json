@@ -1,15 +1,15 @@
 {
   "run_date": "2026-11-30",
-  "generated_at": "2026-11-30T11:52:05.160480+00:00",
+  "generated_at": "2026-11-30T13:52:32.074770+00:00",
   "totals": {
-    "sources": 20,
-    "ok": 20,
+    "sources": 21,
+    "ok": 21,
     "warn": 0,
     "error": 0,
     "disabled": 0,
-    "fetched_count": 271,
-    "filtered_count": 49,
-    "new_count": 0
+    "fetched_count": 491,
+    "filtered_count": 106,
+    "new_count": 106
   },
   "results": [
     {
@@ -20,8 +20,9 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 50,
-      "error": ""
+      "elapsed_ms": 320,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "codex_cli_releases",
@@ -30,9 +31,10 @@
       "status": "ok",
       "fetched_count": 10,
       "filtered_count": 1,
-      "new_count": 0,
-      "elapsed_ms": 277,
-      "error": ""
+      "new_count": 1,
+      "elapsed_ms": 38,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "gemini_cli_releases",
@@ -42,8 +44,9 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 497,
-      "error": ""
+      "elapsed_ms": 520,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "mcp_spec_releases",
@@ -53,8 +56,9 @@
       "fetched_count": 9,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 187,
-      "error": ""
+      "elapsed_ms": 235,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "mcp_python_sdk_releases",
@@ -64,8 +68,9 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 457,
-      "error": ""
+      "elapsed_ms": 520,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "mcp_ts_sdk_releases",
@@ -75,8 +80,9 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 399,
-      "error": ""
+      "elapsed_ms": 465,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "google_antigravity_blog",
@@ -85,9 +91,10 @@
       "status": "ok",
       "fetched_count": 36,
       "filtered_count": 3,
-      "new_count": 0,
-      "elapsed_ms": 173,
-      "error": ""
+      "new_count": 3,
+      "elapsed_ms": 193,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "yt_andrej_karpathy",
@@ -97,8 +104,9 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 28,
-      "error": ""
+      "elapsed_ms": 41,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "yt_ai_jason",
@@ -108,8 +116,9 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 363,
-      "error": ""
+      "elapsed_ms": 136,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "yt_indydevdan",
@@ -118,9 +127,10 @@
       "status": "ok",
       "fetched_count": 15,
       "filtered_count": 1,
-      "new_count": 0,
-      "elapsed_ms": 225,
-      "error": ""
+      "new_count": 1,
+      "elapsed_ms": 299,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "yt_fireship",
@@ -129,9 +139,10 @@
       "status": "ok",
       "fetched_count": 15,
       "filtered_count": 3,
-      "new_count": 0,
-      "elapsed_ms": 128,
-      "error": ""
+      "new_count": 3,
+      "elapsed_ms": 149,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "yt_ai_explained",
@@ -141,8 +152,9 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 276,
-      "error": ""
+      "elapsed_ms": 349,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "yt_latent_space",
@@ -151,9 +163,10 @@
       "status": "ok",
       "fetched_count": 15,
       "filtered_count": 4,
-      "new_count": 0,
-      "elapsed_ms": 180,
-      "error": ""
+      "new_count": 4,
+      "elapsed_ms": 179,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "yt_dwarkesh_patel",
@@ -162,9 +175,10 @@
       "status": "ok",
       "fetched_count": 15,
       "filtered_count": 2,
-      "new_count": 0,
-      "elapsed_ms": 175,
-      "error": ""
+      "new_count": 2,
+      "elapsed_ms": 61,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "yt_no_priors",
@@ -174,8 +188,9 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 186,
-      "error": ""
+      "elapsed_ms": 365,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "github_trending",
@@ -184,9 +199,10 @@
       "status": "ok",
       "fetched_count": 16,
       "filtered_count": 13,
-      "new_count": 0,
-      "elapsed_ms": 50,
-      "error": ""
+      "new_count": 13,
+      "elapsed_ms": 4108,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "github_emerging_skills",
@@ -194,43 +210,59 @@
       "section": "community",
       "status": "ok",
       "fetched_count": 15,
-      "filtered_count": 15,
-      "new_count": 0,
-      "elapsed_ms": 728,
-      "error": ""
+      "filtered_count": 11,
+      "new_count": 11,
+      "elapsed_ms": 767,
+      "error": "",
+      "note": "已过滤可疑仓库: auk530/claude-code-cli-pro-reset (215 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed)); demir02dz/claude-code-cli (211 stars but 0 forks (likely star-farmed)); GGarces36/ai-coding-agent-tool (210 stars but 0 forks (likely star-farmed))"
     },
     {
       "source_id": "hacker_news_front",
       "source_name": "Hacker News Front Page",
       "section": "community",
       "status": "ok",
-      "fetched_count": 5,
+      "fetched_count": 4,
       "filtered_count": 4,
-      "new_count": 0,
-      "elapsed_ms": 256,
-      "error": ""
+      "new_count": 4,
+      "elapsed_ms": 292,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "hacker_news_show",
       "source_name": "Show HN (AI Projects)",
       "section": "community",
       "status": "ok",
-      "fetched_count": 20,
-      "filtered_count": 3,
-      "new_count": 0,
-      "elapsed_ms": 281,
-      "error": ""
+      "fetched_count": 18,
+      "filtered_count": 2,
+      "new_count": 2,
+      "elapsed_ms": 356,
+      "error": "",
+      "note": ""
     },
     {
       "source_id": "x_provider",
       "source_name": "X (twitterapi.io)",
       "section": "x",
       "status": "ok",
-      "fetched_count": 0,
-      "filtered_count": 0,
-      "new_count": 0,
-      "elapsed_ms": 469,
-      "error": ""
+      "fetched_count": 3,
+      "filtered_count": 3,
+      "new_count": 3,
+      "elapsed_ms": 2011,
+      "error": "",
+      "note": ""
+    },
+    {
+      "source_id": "x_official",
+      "source_name": "X 官方号点名",
+      "section": "official_picks",
+      "status": "ok",
+      "fetched_count": 220,
+      "filtered_count": 59,
+      "new_count": 59,
+      "elapsed_ms": 30534,
+      "error": "",
+      "note": "社区作品 44 条，官方动态 15 条"
     }
   ]
 }

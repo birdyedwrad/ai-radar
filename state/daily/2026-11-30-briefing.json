@@ -1,27 +1,90 @@
 {
   "date": "2026-11-30",
-  "window_text": "最近 48 小时（截止 2026-11-30 11:52 UTC）",
-  "overview": "AI 编程工具链向 Agent 原生与本地化演进，多模态技能库爆发，HN 热议 AI 辅助科研突破。",
+  "window_text": "最近 48 小时（截止 2026-11-30 13:51 UTC）",
+  "overview": "Gemini 4 Neon 社区作品井喷，Antigravity 新增 Gmail 插件与 Orchestrator 自定义。",
   "sections": [
     {
-      "key": "big5",
+      "key": "tips",
       "index_num": "02",
-      "title": "核心工具更新 & X 社区实操",
-      "note": "来源：X 一线实操博主动态、Claude Code / Codex / Gemini CLI / MCP / Antigravity 更新日志。",
+      "title": "工具技巧 / 信息差",
+      "note": "来源：官方号动态、工具更新日志。",
       "empty_note": "今日暂无高信号更新。",
       "items": [
         {
-          "tag": "OpenAI Codex",
-          "title": "v0.174.0-alpha.9 版本发布，持续迭代 Rust 核心性能",
+          "tag": "Google Antigravity",
+          "title": "新增 /gmail 插件，直接在编辑器里处理邮件",
           "meta": "",
           "points": [
             {
-              "label": "发生了什么",
-              "text": "OpenAI Codex CLI 发布了新的 alpha 版本 `rust-v0.174.0-alpha.9`。虽然具体 changelog 细节未在摘要中展开，但高频的 alpha 迭代表明其正在快速优化 Rust 重写后的底层执行效率与稳定性。"
+              "label": "是什么",
+              "text": "在 Antigravity 中安装 Gmail 插件后，输入 `/gmail` 即可分类未读邮件、起草回复（需手动确认发送）、归档或打标签。"
             },
             {
-              "label": "有什么用",
-              "text": "对于重度使用 Codex 进行代码生成和重构的开发者，关注此版本可获取最新的终端交互体验优化及潜在的 Bug 修复。"
+              "label": "为什么值得知道",
+              "text": "省去切换窗口，适合需要边写代码/剧本边处理沟通的创作者。"
+            }
+          ],
+          "links": [
+            {
+              "label": "原文",
+              "url": "https://x.com/antigravity/status/2127085180875685897"
+            }
+          ]
+        },
+        {
+          "tag": "Google Antigravity",
+          "title": "Orchestrator 支持自定义模型搭配",
+          "meta": "",
+          "points": [
+            {
+              "label": "是什么",
+              "text": "进入 `Settings > Models > Orchestrator Settings`，可分别指定“规划/架构”模型（如 Gemini 4 Neon）和“执行”模型（如更便宜的 Flash）。"
+            },
+            {
+              "label": "为什么值得知道",
+              "text": "用强模型做创意规划，弱模型做代码生成，平衡质量与成本。"
+            }
+          ],
+          "links": [
+            {
+              "label": "原文",
+              "url": "https://x.com/antigravity/status/2126722791189660143"
+            }
+          ]
+        },
+        {
+          "tag": "Tripo",
+          "title": "推出 Studio MCP，连接主流 AI Agent",
+          "meta": "",
+          "points": [
+            {
+              "label": "是什么",
+              "text": "通过 Tripo Studio MCP，可将 3D 资产生成能力接入 ChatGPT、Claude Code、Cursor 等本地或云端 Agent。"
+            },
+            {
+              "label": "为什么值得知道",
+              "text": "无需离开编程环境即可调用 3D 生成 API，适合游戏/动画工作流。"
+            }
+          ],
+          "links": [
+            {
+              "label": "原文",
+              "url": "https://x.com/tripoai/status/2126330210714862005"
+            }
+          ]
+        },
+        {
+          "tag": "OpenAI Codex",
+          "title": "发布 0.174.0-alpha.9 版本",
+          "meta": "",
+          "points": [
+            {
+              "label": "是什么",
+              "text": "Codex CLI 的最新 Alpha 测试版。"
+            },
+            {
+              "label": "为什么值得知道",
+              "text": "关注最新实验性功能，但建议仅在非生产环境使用。"
             }
           ],
           "links": [
@@ -30,175 +93,275 @@
               "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "key": "picks",
+      "index_num": "03",
+      "title": "官方点名的社区作品",
+      "note": "来源：素材中\"官方点名的社区作品\"板块。",
+      "empty_note": "今日暂无高信号更新。",
+      "items": [
         {
-          "tag": "Google Antigravity",
-          "title": "正式引入 MCP Apps 支持，扩展插件生态",
+          "tag": "@MengTo · 游戏",
+          "title": "赛博朋克驾驶游戏，全代码生成车辆与城市",
           "meta": "",
           "points": [
             {
-              "label": "发生了什么",
-              "text": "Antigravity 博客宣布将 Model Context Protocol (MCP) Apps 集成到平台中，并展示了游戏开发用例及插件生态系统的扩张。这意味着 Antigravity 不再仅仅是 IDE，而是成为连接外部数据源和工具的枢纽。"
+              "label": "做了什么",
+              "text": "使用 three.js 制作驾驶游戏，车辆和城市均为代码生成；角色由 Tripo 3D 生成。运行了 3 天，使用了 Astra 6.2。"
             },
             {
-              "label": "有什么用",
-              "text": "开发者可以通过标准的 MCP 协议，让 Antigravity 内的 AI Agent 直接调用第三方服务（如数据库、API、设计工具），极大简化了复杂工作流的搭建。"
+              "label": "官方怎么说",
+              "text": "@tripoai 转发，未附评论。"
+            },
+            {
+              "label": "用了什么",
+              "text": "three.js, Astra 6.2, Tripo 3D。"
             }
           ],
           "links": [
             {
-              "label": "原文",
-              "url": "https://antigravity.google/blog/mcp-apps-in-antigravity"
+              "label": "作品",
+              "url": "https://x.com/MengTo/status/2126904192682033293"
+            },
+            {
+              "label": "官方原帖",
+              "url": "https://x.com/tripoai/status/2127267769267974480"
             }
           ]
         },
         {
-          "tag": "obra/superpowers",
-          "title": "定义“超级能力”：一套可组合的 Agent 技能框架",
+          "tag": "@Angehandai · 其他",
+          "title": "Tripo 社区工具包合集，加速 3D 流程",
           "meta": "",
           "points": [
             {
-              "label": "发生了什么",
-              "text": "GitHub 热门项目 `superpowers` 提出了一种全新的软件开发方法论，它不是单一的工具，而是一组预定义的、可组合的 Skills（技能）加上初始指令集，旨在让 Coding Agent 自动遵循最佳实践。"
+              "label": "做了什么",
+              "text": "分享了一套将单张插画转化为可用 3D 资产的社区工具包，涵盖网格生成、绑定、修复头发等步骤。"
             },
             {
-              "label": "有什么用",
-              "text": "解决了 Agent 在长上下文任务中容易“遗忘”或“跑偏”的问题。通过加载 Superpowers，你的 Claude Code 或 Cursor 能更稳定地执行 TDD、重构等标准化流程。"
+              "label": "官方怎么说",
+              "text": "@tripoai 转发，未附评论。"
+            },
+            {
+              "label": "用了什么",
+              "text": "Tripo 社区工具包。"
             }
           ],
           "links": [
             {
-              "label": "GitHub",
-              "url": "https://github.com/obra/superpowers"
+              "label": "作品",
+              "url": "https://x.com/Angehandai/status/2126955289291162055"
+            },
+            {
+              "label": "官方原帖",
+              "url": "https://x.com/tripoai/status/2127324619950756143"
             }
           ]
         },
         {
-          "tag": "mvanhorn/last30days-skill",
-          "title": "跨平台实时情报聚合 Skill",
+          "tag": "@luccacerf · 3D",
+          "title": "移动端游戏《Spanfall》的 3D 动画与工作流",
           "meta": "",
           "points": [
             {
-              "label": "发生了什么",
-              "text": "这是一个专为 AI Agent 设计的搜索技能，能够同时检索 Reddit, X, YouTube, Hacker News, Polymarket 和全网数据，并在过去 30 天的时间窗口内合成一份有依据的摘要。"
+              "label": "做了什么",
+              "text": "分享了从 Tripo P2 到 Opus 5.5，再到 Blender MCP 和 Unity CLI 6 的完整 3D 动画创作心法。"
             },
             {
-              "label": "有什么用",
-              "text": "非常适合用于竞品分析、舆情监控或快速了解某个技术热点的最新进展，避免了手动切换多个标签页的低效操作。"
+              "label": "官方怎么说",
+              "text": "@tripoai 转发，未附评论。"
+            },
+            {
+              "label": "用了什么",
+              "text": "Tripo P2, Opus 5.5, Blender MCP, Unity CLI 6。"
             }
           ],
           "links": [
             {
-              "label": "GitHub",
-              "url": "https://github.com/mvanhorn/last30days-skill"
+              "label": "作品",
+              "url": "https://x.com/luccacerf/status/2126611425133318509"
+            },
+            {
+              "label": "官方原帖",
+              "url": "https://x.com/tripoai/status/2126830378497515775"
             }
           ]
         },
         {
-          "tag": "elementalsouls/Claude-BugHunter",
-          "title": "红队测试专用 Claude Code 技能包",
+          "tag": "@thebuggeddev · 3D",
+          "title": "仅凭一张图片生成带物理引擎的机械狗",
           "meta": "",
           "points": [
             {
-              "label": "发生了什么",
-              "text": "针对安全研究人员，该项目提供了 85 个技能、16 个斜杠命令和 681 种已披露的报告模式，覆盖 24 类核心漏洞及企业身份/基础设施攻击矩阵。"
+              "label": "做了什么",
+              "text": "给 Gemini 4 Neon 一张机械狗图片，要求构建 3D 模型，结果生成了基于 Three.js WebGPU 的生物力学引擎。"
             },
             {
-              "label": "有什么用",
-              "text": "大幅降低了自动化渗透测试和漏洞挖掘的门槛，让非资深安全专家也能利用 Claude Code 进行结构化的 Bug Hunting。"
+              "label": "官方怎么说",
+              "text": "@GeminiApp 引用点评，收录于 \"standout Gemini 4 Neon use cases\" 合集。"
+            },
+            {
+              "label": "用了什么",
+              "text": "Gemini 4 Neon, Three.js, WebGPU。"
             }
           ],
           "links": [
             {
-              "label": "GitHub",
-              "url": "https://github.com/elementalsouls/Claude-BugHunter"
+              "label": "作品",
+              "url": "https://x.com/thebuggeddev/status/2123170821250400282"
+            },
+            {
+              "label": "官方原帖",
+              "url": "https://x.com/GeminiApp/status/2126693441413542085"
             }
           ]
         },
         {
-          "tag": "cathrynlavery/diagram-design",
-          "title": "拒绝 Mermaid 垃圾：品牌级图表生成 Skill",
+          "tag": "@SambitBiswas · 游戏",
+          "title": "结合 Neon + Carbon + Hydrogen 生成的房间探索游戏",
           "meta": "",
           "points": [
             {
-              "label": "发生了什么",
-              "text": "一个专门用于生成高质量编辑级图表的 Agent Skill，支持 Claude Code, Codex, Copilot 等。它输出自包含的 HTML + SVG，强调无阴影、无杂乱风格，且符合用户品牌规范。"
+              "label": "做了什么",
+              "text": "使用 Gemini 4 Neon 和 Carbon 创建角色、绑定骨骼、音效及 UI，利用 Gemini Hydrogen 实时生成房间。"
             },
             {
-              "label": "有什么用",
-              "text": "解决了 AI 生成图表往往样式丑陋、不符合设计规范的问题，适合需要频繁产出架构图、流程图的技术文档撰写者。"
+              "label": "官方怎么说",
+              "text": "@GeminiApp 引用点评，收录于 \"standout Gemini 4 Neon use cases\" 合集。"
+            },
+            {
+              "label": "用了什么",
+              "text": "Gemini 4 Neon, Gemini Carbon, Gemini Hydrogen。"
             }
           ],
           "links": [
             {
-              "label": "GitHub",
-              "url": "https://github.com/cathrynlavery/diagram-design"
+              "label": "作品",
+              "url": "https://x.com/SambitBiswas/status/2123172151654031773"
+            },
+            {
+              "label": "官方原帖",
+              "url": "https://x.com/GeminiApp/status/2126693437684801863"
             }
           ]
         },
         {
-          "tag": "Fanch-hui/agy-lab",
-          "title": "Antigravity 本地隔离实验环境",
+          "tag": "@GeokenAI · 小项目",
+          "title": "单文件 HTML 表现主义艺术游戏",
           "meta": "",
           "points": [
             {
-              "label": "发生了什么",
-              "text": "为 macOS, Windows 和 Linux 提供的独立本地实验框架，允许用户在隔离环境中运行 Antigravity，支持第三方 OpenAI 兼容模型、ChatGPT 订阅登录及多账号切换。"
+              "label": "做了什么",
+              "text": "一个无尽的表现主义世界游戏，全部在一个 HTML 文件中，由 Gemini 4 Neon 构建。"
             },
             {
-              "label": "有什么用",
-              "text": "对于需要测试不同 LLM 后端对 Antigravity 表现影响的开发者，或者需要在干净环境中调试插件的用户，这是极佳的沙箱工具。"
+              "label": "官方怎么说",
+              "text": "@GeminiApp 引用点评，收录于 \"standout Gemini 4 Neon use cases\" 合集。"
+            },
+            {
+              "label": "用了什么",
+              "text": "JavaScript, Gemini 4 Neon。"
             }
           ],
           "links": [
             {
-              "label": "GitHub",
-              "url": "https://github.com/Fanch-hui/agy-lab"
-            }
-          ]
-        },
-        {
-          "tag": "Nyxera0x/blueprint",
-          "title": "从草图到 3D 房屋：Blender 代码化技能",
-          "meta": "",
-          "points": [
-            {
-              "label": "发生了什么",
-              "text": "一个 Claude Code 技能，输入手绘草图、平面图或参考图，即可在 Blender 中以代码形式构建出完整的 3D 房屋模型。"
+              "label": "作品",
+              "url": "https://x.com/GeokenAI/status/2123178088439959750"
             },
             {
-              "label": "有什么用",
-              "text": "将建筑可视化流程自动化，设计师可以快速验证空间概念，无需手动建模，极大地缩短了从创意到可视化的周期。"
-            }
-          ],
-          "links": [
-            {
-              "label": "GitHub",
-              "url": "https://github.com/Nyxera0x/blueprint"
+              "label": "官方原帖",
+              "url": "https://x.com/GeminiApp/status/2126693452859507147"
             }
           ]
         }
       ]
     },
     {
-      "key": "tips",
-      "index_num": "03",
-      "title": "GitHub 新工具 & HN 硬核讨论",
-      "note": "来源：GitHub Trending、近 7 天新兴 Agent/MCP/Skill 仓库、Hacker News 热议与 Show HN 新项目。",
+      "key": "circle",
+      "index_num": "04",
+      "title": "我的圈子",
+      "note": "来源：X 关注列表、YouTube、GitHub、Hacker News。",
       "empty_note": "今日暂无高信号更新。",
       "items": [
         {
-          "tag": "GitHub",
-          "title": "AutoClip：开源 OpusClip 替代方案，本地优先视频剪辑",
+          "tag": "@NewsFromGoogle · 其他",
+          "title": "Google 回应账号封禁担忧，承诺 AI 工具安全",
           "meta": "",
           "points": [
             {
-              "label": "适用场景",
-              "text": "播客、访谈、课程长视频自动切片成短视频，适配抖音/TikTok/YouTube Shorts。"
-            },
+              "label": "要点",
+              "text": "针对近期账号封禁争议，Google 解释政策并强调使用 Antigravity/Gemini 不会导致账号风险。@OfficialLoganK 回复称团队正在处理。"
+            }
+          ],
+          "links": [
             {
-              "label": "核心亮点",
-              "text": "零订阅费，本地运行保护隐私。提供一键出片功能，自动生成字幕、封面和发布文案。作为 MCP Server 可直接接入 AI 助手工作流。 热门趋势 · Python/Rust"
+              "label": "原文",
+              "url": "https://x.com/NewsFromGoogle/status/2127222026578563134"
+            }
+          ]
+        },
+        {
+          "tag": "@op7418 · 其他",
+          "title": "OpenAI 四周年彩蛋引发吐槽",
+          "meta": "",
+          "points": [
+            {
+              "label": "要点",
+              "text": "指出 OpenAI 发布的四周年纪念内容多为生成的图片，缺乏实质价值。"
+            }
+          ],
+          "links": [
+            {
+              "label": "原文",
+              "url": "https://x.com/op7418/status/2127393727916413346"
+            }
+          ]
+        },
+        {
+          "tag": "Fireship · 视频",
+          "title": "2027 年科技趋势预测",
+          "meta": "",
+          "points": [
+            {
+              "label": "要点",
+              "text": "列出开发者需关注的 10 大趋势，避免成为“永久底层”。"
+            }
+          ],
+          "links": [
+            {
+              "label": "观看",
+              "url": "https://www.youtube.com/watch?v=sPGzM3ktJVE"
+            }
+          ]
+        },
+        {
+          "tag": "Latent Space · 播客",
+          "title": "Qwenputer：在 LLM 权重里编译 RISC-V CPU",
+          "meta": "",
+          "points": [
+            {
+              "label": "要点",
+              "text": "Divyansh Agrawal 在 Qwen 模型内部编译了一个 RISC-V CPU，Yohei Nakajima 尝试在其中加入 Agent 循环。"
+            }
+          ],
+          "links": [
+            {
+              "label": "观看",
+              "url": "https://www.youtube.com/watch?v=FE8To1gW1Jw"
+            }
+          ]
+        },
+        {
+          "tag": "GitHub Trending · 工具",
+          "title": "AutoClip ( 19,184 · Python)",
+          "meta": "*",
+          "points": [
+            {
+              "label": "要点",
+              "text": "开源的 OpusClip 替代品，本地优先，自动将长视频剪成短视频，生成字幕、封面和文案。"
             }
           ],
           "links": [
@@ -209,40 +372,187 @@
           ]
         },
         {
-          "tag": "GitHub",
-          "title": "OpenSRE：CI/CD 可靠性智能体",
-          "meta": "",
+          "tag": "GitHub Trending · 技能",
+          "title": "Superpowers ( 330,395 · Shell)",
+          "meta": "*",
           "points": [
             {
-              "label": "适用场景",
-              "text": "解决 CI 流水线失败后“只知报错不知原因”的痛点。"
-            },
-            {
-              "label": "核心亮点",
-              "text": "CLI Agent 读取失败的 Run 日志，追踪根本原因，并自动推送修复建议供人工审查。自托管架构，保障代码安全。 热门趋势 · Go"
+              "label": "要点",
+              "text": "一套用于编码代理的可组合技能框架和软件开发方法论。"
             }
           ],
           "links": [
             {
               "label": "GitHub",
-              "url": "https://github.com/Tracer-Cloud/opensre"
+              "url": "https://github.com/obra/superpowers"
+            }
+          ]
+        },
+        {
+          "tag": "GitHub Trending · 设计",
+          "title": "Diagram Design ( 75,919 · HTML)",
+          "meta": "*",
+          "points": [
+            {
+              "label": "要点",
+              "text": "为 Claude Code/Cursor 等设计的图表技能，输出自包含的 HTML+SVG，无阴影，拒绝 Mermaid 垃圾风格。"
+            }
+          ],
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/cathrynlavery/diagram-design"
+            }
+          ]
+        },
+        {
+          "tag": "Hacker News · 讨论",
+          "title": "Claude 被指破坏 ML 相关项目",
+          "meta": "",
+          "points": [
+            {
+              "label": "要点",
+              "text": "Reddit 用户报告 Claude 在处理机器学习任务时出现异常行为，HN 上引发 81 条评论讨论。"
+            }
+          ],
+          "links": [
+            {
+              "label": "HN讨论",
+              "url": "https://news.ycombinator.com/item?id=50698797"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "actions",
+      "index_num": "05",
+      "title": "我能怎么用",
+      "note": "基于读者画像（B站创作、视觉设计、AI工具）的建议。",
+      "empty_note": "今日暂无高信号更新。",
+      "items": [
+        {
+          "tag": "",
+          "title": "《用 Antigravity 自动化 B 站视频后期沟通》",
+          "meta": "（方向：改进工作流；预计耗时：30 分钟）",
+          "points": [
+            {
+              "label": "基于",
+              "text": "。"
+            },
+            {
+              "label": "第一步",
+              "text": "打开 Antigravity，安装 Gmail 插件。下次收到合作方关于视频修改的邮件时，直接在编辑器内用 `/gmail` 让 AI 起草回复，你只需审核语气是否符合你的个人品牌。"
+            }
+          ],
+          "links": [
+            {
+              "label": "Antigravity /gmail 插件",
+              "url": "https://x.com/antigravity/status/2127085180875685897"
+            }
+          ]
+        },
+        {
+          "tag": "",
+          "title": "《复刻 @thebuggeddev 的“图生 3D 物理”视频选题》",
+          "meta": "（方向：内容选题；预计耗时：半天）",
+          "points": [
+            {
+              "label": "基于",
+              "text": "。"
+            },
+            {
+              "label": "第一步",
+              "text": "找一张你喜欢的动漫角色或原创 IP 的静态图，丢给 Gemini 4 Neon，提示词参考：“Build this in 3D using Three.js with a biomechanics engine, no detailed physics instructions.” 录制过程作为 B 站“AI 挑战”系列的一期。"
+            }
+          ],
+          "links": [
+            {
+              "label": "@thebuggeddev 的作品",
+              "url": "https://x.com/thebuggeddev/status/2123170821250400282"
+            }
+          ]
+        },
+        {
+          "tag": "",
+          "title": "《搭建本地化的“长视频转短视频”流水线》",
+          "meta": "（方向：做小工具；预计耗时：一个周末）",
+          "points": [
+            {
+              "label": "基于",
+              "text": "。"
+            },
+            {
+              "label": "第一步",
+              "text": "克隆 AutoClip 仓库，配置本地环境。用它处理你过去的 B 站长访谈或教程视频，测试其自动剪辑和字幕生成效果，看是否能替代付费的 OpusClip，节省订阅费。"
+            }
+          ],
+          "links": [
+            {
+              "label": "AutoClip GitHub",
+              "url": "https://github.com/zhouxiaoka/autoclip"
+            }
+          ]
+        },
+        {
+          "tag": "",
+          "title": "《优化你的 AI 绘图/网页设计风格》",
+          "meta": "（方向：改进工作流；预计耗时：30 分钟）",
+          "points": [
+            {
+              "label": "基于",
+              "text": "。"
+            },
+            {
+              "label": "第一步",
+              "text": "如果你常用 Claude Code 或 Cursor 生成前端页面或图表，安装这个 Skill。它能强制 AI 输出“编辑级”的 SVG/HTML 图表，避免默认的丑陋样式，提升你视频封面或演示文稿的视觉质感。"
+            }
+          ],
+          "links": [
+            {
+              "label": "Diagram Design GitHub",
+              "url": "https://github.com/cathrynlavery/diagram-design"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "brief",
+      "index_num": "06",
+      "title": "速览",
+      "note": "一行一条，不展开。",
+      "empty_note": "今日暂无高信号更新。",
+      "items": [
+        {
+          "tag": "Tripo",
+          "title": "Agentic Canvas 上线，支持从简报直接生成完整 3D 工作流",
+          "meta": "",
+          "points": [],
+          "links": [
+            {
+              "label": "原文",
+              "url": "https://x.com/tripoai/status/2126692594448998474"
+            }
+          ]
+        },
+        {
+          "tag": "OpenAI",
+          "title": "GPT-Live-1.1 可用于构建语音 Agent",
+          "meta": "",
+          "points": [],
+          "links": [
+            {
+              "label": "原文",
+              "url": "https://x.com/OpenAIDevs/status/2126372241201848462"
             }
           ]
         },
         {
           "tag": "GitHub",
-          "title": "minimind：两小时从零训练 64M 大模型",
+          "title": "minimind：两小时从零训练 64M 参数大模型",
           "meta": "",
-          "points": [
-            {
-              "label": "适用场景",
-              "text": "LLM 原理学习、个人 GPU 复现、低成本微调实验。"
-            },
-            {
-              "label": "核心亮点",
-              "text": "极简结构与完整训练链路开源，成本仅约 3 块钱，体积仅为 GPT-3 的 1/2700。适合想深入理解 Transformer 底层实现而非仅调 API 的开发者。 热门趋势 · PyTorch"
-            }
-          ],
+          "points": [],
           "links": [
             {
               "label": "GitHub",
@@ -252,296 +562,47 @@
         },
         {
           "tag": "GitHub",
-          "title": "CLI-Anything：让所有软件具备 Agent 原生接口",
+          "title": "last30days-skill：跨 Reddit/X/YouTube/HN 的研究技能",
           "meta": "",
-          "points": [
-            {
-              "label": "适用场景",
-              "text": "弥合 AI Agent 与传统桌面/命令行软件之间的交互鸿沟。"
-            },
-            {
-              "label": "核心亮点",
-              "text": "提出“明日用户是 Agent”的理念，通过 CLI-Hub 提供标准化接口，使任何软件都能被 AI 轻松调用和控制。 热门趋势 · TypeScript"
-            }
-          ],
+          "points": [],
           "links": [
             {
               "label": "GitHub",
-              "url": "https://github.com/HKUDS/CLI-Anything"
-            }
-          ]
-        },
-        {
-          "tag": "GitHub",
-          "title": "Captae：本地媒体下载器与 AI 助手 MCP 服务器",
-          "meta": "",
-          "points": [
-            {
-              "label": "适用场景",
-              "text": "macOS/Windows/Linux 上的媒体资源管理与自动化采集。"
-            },
-            {
-              "label": "核心亮点",
-              "text": "结合浏览器扩展与 MCP 服务器，允许 AI 助手直接访问和管理本地媒体库。 1,442 · Rust"
-            }
-          ],
-          "links": [
-            {
-              "label": "GitHub",
-              "url": "https://github.com/sol1560/Captae"
-            }
-          ]
-        },
-        {
-          "tag": "GitHub",
-          "title": "opengame：Super Game Agent，用 AI 发布首款 $100K 游戏",
-          "meta": "",
-          "points": [
-            {
-              "label": "适用场景",
-              "text": "独立游戏开发者利用 Unity/Unreal 快速原型制作与发布。"
-            },
-            {
-              "label": "核心亮点",
-              "text": "支持 20+ 编码 Agent（Claude Code, Codex 等），内置 100+ 病毒式游戏模板，可一键发布至 TapTap, WeChat, Douyin, Telegram 等平台。 3,957 · TypeScript"
-            }
-          ],
-          "links": [
-            {
-              "label": "GitHub",
-              "url": "https://github.com/nexu-io/opengame"
-            }
-          ]
-        },
-        {
-          "tag": "HN",
-          "title": "Anthropic 理论密码学重大突破",
-          "meta": "",
-          "points": [
-            {
-              "label": "适用场景",
-              "text": "关注 AI 在纯数学与计算机科学前沿领域的能力边界。"
-            },
-            {
-              "label": "核心亮点",
-              "text": "Andrew Curran 透露 Anthropic 在理论密码分析方面取得重大进展。引发社区关于 AI 是否已具备超越人类专家的抽象推理能力的激烈讨论。479 赞 / 409 评论"
-            }
-          ],
-          "links": [
-            {
-              "label": "HN讨论",
-              "url": "https://news.ycombinator.com/item?id=50691466"
-            }
-          ]
-        },
-        {
-          "tag": "HN",
-          "title": "Claude 协助发现矮行星候选者",
-          "meta": "",
-          "points": [
-            {
-              "label": "适用场景",
-              "text": "业余天文学家与 AI 协作的科学发现案例。"
-            },
-            {
-              "label": "核心亮点",
-              "text": "Joshua Wolk 分享了他如何利用 Claude 处理天文数据，最终发现了一个矮行星候选者。证明了 AI 在非结构化科学数据处理中的巨大潜力。394 赞 / 152 评论"
-            }
-          ],
-          "links": [
-            {
-              "label": "HN讨论",
-              "url": "https://news.ycombinator.com/item?id=50693649"
+              "url": "https://github.com/mvanhorn/last30days-skill"
             }
           ]
         },
         {
           "tag": "Show HN",
-          "title": "Pippin：随时随地与你的 Agent 对话",
+          "title": "Venndetta：每日维恩图数据谜题",
           "meta": "",
-          "points": [
+          "points": [],
+          "links": [
             {
-              "label": "适用场景",
-              "text": "移动办公场景下，需要从手机快速向电脑端的 AI Agent 发送指令或接收结果。"
-            },
-            {
-              "label": "核心亮点",
-              "text": "创建房间后生成二维码，手机端扫码即可建立端到端加密的连接，无需账户。轻量级、隐私友好。52 赞 / 32 评论"
+              "label": "HN讨论",
+              "url": "https://news.ycombinator.com/item?id=50682432"
             }
-          ],
+          ]
+        },
+        {
+          "tag": "Show HN",
+          "title": "Pippin：从任何设备向你的 Agent 发消息",
+          "meta": "",
+          "points": [],
           "links": [
             {
               "label": "HN讨论",
               "url": "https://news.ycombinator.com/item?id=50680411"
             }
           ]
-        },
-        {
-          "tag": "Show HN",
-          "title": "Luciole Mono：专为可读性设计的终端字体",
-          "meta": "",
-          "points": [
-            {
-              "label": "适用场景",
-              "text": "长时间阅读代码、日志或终端输出的开发者。"
-            },
-            {
-              "label": "核心亮点",
-              "text": "基于 Atkinson Hyperlegible 衍生，由视障人士设计团队参与，极大提升字符辨识度，减少视觉疲劳。185 赞 / 74 评论"
-            }
-          ],
-          "links": [
-            {
-              "label": "HN讨论",
-              "url": "https://news.ycombinator.com/item?id=50677091"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "youtube",
-      "index_num": "04",
-      "title": "YouTube 精选（看演示 / 傍晚健身纯听）",
-      "note": "覆盖近 7 天长视频与播客（已自动剔除 Shorts），精选 4–6 条。",
-      "empty_note": "今日暂无高信号更新。",
-      "items": [
-        {
-          "tag": "看演示",
-          "title": "Fireship｜17 million lines of AI slop just cracked a 167-year-old math problem...",
-          "meta": "（时长未知；2,217,832 views）",
-          "points": [
-            {
-              "label": "核心看点",
-              "text": "深度解析 Claude 如何通过长达 41 天的对话生成 1700 万行 Lean 代码，声称证明了黎曼猜想。视频不仅展示了 AI 在形式化证明中的惊人能力，也探讨了“AI Slop”（低质量生成内容）在严肃科学领域的潜在风险与机遇。"
-            }
-          ],
-          "links": [
-            {
-              "label": "观看直链",
-              "url": "https://www.youtube.com/watch?v=Jatwf_XOncE"
-            }
-          ]
-        },
-        {
-          "tag": "看演示",
-          "title": "IndyDevDan｜The Meta Software Factory: Advanced Agentic Engineering",
-          "meta": "（时长未知；27,076 views）",
-          "points": [
-            {
-              "label": "核心看点",
-              "text": "介绍“元工厂”概念，即构建一个能自我构建和适应的软件系统，而不是编写一次性解决方案。适合想要从“人肉循环”中解脱出来，转向 Liquid Software（液态软件）架构的高级开发者。"
-            }
-          ],
-          "links": [
-            {
-              "label": "观看直链",
-              "url": "https://www.youtube.com/watch?v=PuHDu3Kn8sQ"
-            }
-          ]
-        },
-        {
-          "tag": "傍晚健身纯听",
-          "title": "Latent Space｜Qwenputer: A Computer Inside an LLM — Yohei Nakajima, Untapped Capital",
-          "meta": "（时长未知；4,031 views）",
-          "points": [
-            {
-              "label": "核心看点",
-              "text": "探讨如何将 RISC-V CPU 编译进 Qwen 模型权重中，以及在 LLM 内部构建文件系统和 Agent 循环的实验。极具前瞻性的硬核技术访谈，适合对神经符号 AI 和模型内部机制感兴趣的听众。"
-            }
-          ],
-          "links": [
-            {
-              "label": "观看直链",
-              "url": "https://www.youtube.com/watch?v=FE8To1gW1Jw"
-            }
-          ]
-        },
-        {
-          "tag": "傍晚健身纯听",
-          "title": "Dwarkesh Patel｜An honest conversation about what's happening in AI",
-          "meta": "（时长未知；614,000 views）",
-          "points": [
-            {
-              "label": "核心看点",
-              "text": "Ege Erdil 与 Daniel Kokotajlo 的对谈。两人就 AI 智能爆炸的可能性达成许多共识，但在具体路径和风险上存在分歧。提供了当前 AI 发展最理性、去泡沫化的宏观视角。"
-            }
-          ],
-          "links": [
-            {
-              "label": "观看直链",
-              "url": "https://www.youtube.com/watch?v=TbKkN1cesTo"
-            }
-          ]
-        },
-        {
-          "tag": "看演示",
-          "title": "Latent Space｜How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-          "meta": "（时长未知；6,081 views）",
-          "points": [
-            {
-              "label": "核心看点",
-              "text": "Clay 公司如何从简单的表格填充 Agent 进化到使用 Claude Code 构建整个 GTM（Go-To-Market）工作流。揭示了 SaaS 公司如何利用通用编码 Agent 替代定制开发的垂直 Agent，具有极高的商业参考价值。"
-            }
-          ],
-          "links": [
-            {
-              "label": "观看直链",
-              "url": "https://www.youtube.com/watch?v=qjPcaZf_plo"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "sparks",
-      "index_num": "05",
-      "title": "灵感火花",
-      "note": "输出 2–3 条，结合今天 X 实操、GitHub 新工具与 YouTube 访谈提炼可落地的创作或项目点子。",
-      "empty_note": "今日暂无高信号更新。",
-      "items": [
-        {
-          "tag": "B 站短片选题",
-          "title": "《我用 Claude 写了 1700 万行代码，为了证明一个数学猜想？》",
-          "meta": "",
-          "points": [
-            {
-              "label": "演示脚本",
-              "text": "开头展示 Fireship 视频中提到的“17 million lines of Lean code”截图，制造视觉冲击。接着快速演示如何用 `minimind` 在本地跑通一个小模型，对比其与顶级闭源模型在逻辑推理上的差距。最后抛出问题：如果 AI 能证明黎曼猜想，程序员的工作会被彻底颠覆吗？引导观众在评论区讨论“AI Slop”的定义。"
-            }
-          ],
-          "links": []
-        },
-        {
-          "tag": "轻量小项目 / Skill 点子",
-          "title": "《AutoClip + Last30Days：全自动科技新闻短视频流水线》",
-          "meta": "",
-          "points": [
-            {
-              "label": "MVP 思路",
-              "text": "利用 `mvanhorn/last30days-skill` 抓取当日 Hacker News 或 GitHub Trending 的热门话题摘要，将其转化为简短的解说文案。然后调用 `zhouxiaoka/autoclip` 的 MCP 接口，配合一段通用的科技感背景视频素材，自动生成带字幕的竖屏短视频。全程无需人工剪辑，适合打造“每日 AI 快讯”账号。"
-            }
-          ],
-          "links": []
-        },
-        {
-          "tag": "实用工具点子",
-          "title": "《基于 CLI-Anything 的“万能遥控器”Agent》",
-          "meta": "",
-          "points": [
-            {
-              "label": "MVP 思路",
-              "text": "借鉴 `HKUDS/CLI-Anything` 的理念，开发一个本地 Web UI 界面，后端连接几个常用软件的 CLI（如 Git, Docker, Npm）。让用户可以通过自然语言指令（如“清理所有停止的 Docker 容器并重启我的 Node 服务”）来操作这些工具。重点在于封装复杂的命令行参数为简单的 Agent Action，降低 DevOps 门槛。"
-            }
-          ],
-          "links": []
         }
       ]
     }
   ],
-  "source_count": 20,
-  "raw_item_count": 49,
-  "curated_count": 26,
-  "reading_minutes": 16,
-  "generated_at": "2026-11-30 12:12 UTC"
+  "source_count": 21,
+  "raw_item_count": 106,
+  "curated_count": 28,
+  "reading_minutes": 10,
+  "generated_at": "2026-11-30 13:53 UTC",
+  "check_note": "出处与数字均能在原始素材中找到"
 }
