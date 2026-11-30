@@ -14,6 +14,7 @@ from ai_radar.models import (
     make_item_key,
     parse_datetime,
     strip_html,
+    strip_sponsor_text,
 )
 
 _DC_NS = "http://purl.org/dc/elements/1.1/"
@@ -213,6 +214,8 @@ def _parse_atom_entry(entry_el: ET.Element, source: SourceConfig) -> RadarItem |
     title = strip_html(raw_title, max_len=240)
     media_desc, extra = _extract_media_extra(entry_el)
     raw_summary = media_desc or _find_child_text(entry_el, ((None, "summary"), (None, "content")))
+    if raw_summary and source.type == "youtube":
+        raw_summary = strip_sponsor_text(strip_html(raw_summary, max_len=0))
     summary = strip_html(raw_summary, max_len=400) if raw_summary else ""
     if not title and summary:
         title = summary[:80].rstrip() + ("…" if len(summary) > 80 else "")

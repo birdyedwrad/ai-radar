@@ -43,11 +43,13 @@ _STANDALONE_BOLD_ITEM_RE = re.compile(
 )
 
 _SECTION_META: dict[str, tuple[str, str]] = {
-    "1": ("big5", "02"),
-    "2": ("tips", "03"),
-    "3": ("youtube", "04"),
-    "4": ("sparks", "05"),
+    "1": ("tips", "02"),
+    "2": ("picks", "03"),
+    "3": ("circle", "04"),
+    "4": ("actions", "05"),
+    "5": ("brief", "06"),
 }
+_RAW_INDEX = "07"
 
 
 @dataclass(slots=True)
@@ -115,6 +117,7 @@ class BriefingDocument:
     curated_count: int = 0
     reading_minutes: int = 10
     generated_at: str = ""
+    check_note: str = ""
 
     def to_dict(self) -> dict[str, Any]:
         """Serialize to a JSON-compatible dictionary."""
@@ -165,6 +168,7 @@ class BriefingDocument:
             curated_count=int(data.get("curated_count", sum(len(s.items) for s in sections)) or 0),
             reading_minutes=int(data.get("reading_minutes", 10) or 10),
             generated_at=str(data.get("generated_at", "")),
+            check_note=str(data.get("check_note", "")),
         )
 
 
@@ -429,6 +433,7 @@ def parse_briefing_markdown(
 _RAW_ITEM_LINE_RE = re.compile(r"^- \*\*\[(.*)\]\((https?://[^\s)]+)\)\*\*\s*$")
 _RAW_MEDIA_TAIL_RE = re.compile(r"\s*\|\s*媒体:\s*.*$")
 _RAW_CAT_ORDER: tuple[tuple[str, str], ...] = (
+    ("official", "官方点名"),
     ("x", "X 社区"),
     ("github", "GitHub"),
     ("hn", "HN 讨论"),
@@ -441,7 +446,9 @@ _RAW_CAT_ORDER: tuple[tuple[str, str], ...] = (
 def _classify_raw_category(h2_title: str, h3_title: str) -> tuple[str, str]:
     h2_low = h2_title.lower()
     h3_low = h3_title.lower()
-    if "x 动态" in h2_title or h3_title.startswith("@"):
+    if "官方" in h2_title:
+        return "official", "官方点名"
+    if "x 动态" in h2_low or h3_title.startswith("@"):
         return "x", "X 社区"
     if "核心工具" in h2_title or "五大厂" in h2_title:
         return "tools", "工具更新"
@@ -912,18 +919,24 @@ _GRID_SCRIPT = """
 
 
 _SHORT_NAV_LABELS: dict[str, str] = {
-    "big5": "五大厂",
-    "tips": "技巧与社区",
-    "youtube": "YouTube",
-    "sparks": "灵感火花",
+    "tips": "工具技巧",
+    "picks": "官方点名",
+    "circle": "我的圈子",
+    "actions": "我能怎么用",
+    "brief": "速览",
 }
 
 
 def _short_nav_label(sec: BriefingSection) -> str:
+    # Older archived briefings used different section titles; label them by title.
     if "核心工具" in sec.title:
         return "工具 & X"
     if "GitHub" in sec.title:
         return "GitHub & HN"
+    if "YouTube" in sec.title:
+        return "YouTube"
+    if "灵感" in sec.title:
+        return "灵感火花"
     return _SHORT_NAV_LABELS.get(sec.key, sec.title[:6])
 
 
@@ -995,7 +1008,7 @@ def _render_raw_explorer_section(
 
     return f"""
   <section id="sec-raw" class="band grid" data-section="raw" aria-labelledby="h-raw">
-    <div class="index red num">06</div>
+    <div class="index red num">{_RAW_INDEX}</div>
     <div class="rail">
       <h2 id="h-raw">{html.escape(section_title)}</h2>
       <p class="note muted">{cap_note}</p>
@@ -1029,7 +1042,7 @@ def render_briefing_html(
         for sec in doc.sections
     ]
     if raw_list:
-        nav_links.append('<a href="#sec-raw">06 全量速览</a>')
+        nav_links.append(f'<a href="#sec-raw">{_RAW_INDEX} 全量速览</a>')
     nav_links.append(f'<a href="{html.escape(archive_href)}">往期归档</a>')
     if research_href:
         nav_links.append(f'<a href="{html.escape(research_href)}">30天调研</a>')
@@ -1056,7 +1069,7 @@ def render_briefing_html(
     if raw_list:
         filter_buttons.append(
             f'<button class="btn btn-line btn-sm" type="button" data-filter="raw">'
-            f'06 全量速览 (<span class="num">{len(raw_list)}</span>)</button>'
+            f'{_RAW_INDEX} 全量速览 (<span class="num">{len(raw_list)}</span>)</button>'
         )
 
     sections_html: list[str] = []
@@ -1123,6 +1136,9 @@ def render_briefing_html(
         else f'<dl class="fig"><dt>监测信源</dt><dd class="num">{doc.source_count}<small>个</small></dd></dl>'
     )
     raw_explorer_html = _render_raw_explorer_section(raw_list, section_title=raw_section_title)
+    check_html = (
+        f" ｜ 自动核验：{html.escape(doc.check_note)}" if doc.check_note else ""
+    )
     resolved_raw_href = raw_href or f"{doc.date}-raw.md"
     research_cta_html = (
         f'<a class="btn btn-line btn-sm" href="{html.escape(research_href)}">查看 30 天调研</a>'
@@ -1178,7 +1194,7 @@ def render_briefing_html(
 </main>
 
 <footer class="foot grid">
-  <p class="note">AI Radar 个人轻量级每日情报雷达 · 风格：瑞士国际主义 ｜ <a href="{html.escape(resolved_raw_href)}">查看本期原始素材</a></p>
+  <p class="note">AI Radar 个人轻量级每日情报雷达 · 风格：瑞士国际主义 ｜ <a href="{html.escape(resolved_raw_href)}">查看本期原始素材</a>{check_html}</p>
   <p class="note muted">按 <b>G</b> 显示 / 隐藏 12 栏网格 ｜ 生成于 <span class="num">{html.escape(doc.generated_at or doc.date)}</span></p>
 </footer>
 
@@ -1468,6 +1484,14 @@ def build_daily_html(
             fallback_date=_infer_date_from_path(resolved_input),
             report_meta=report_meta,
         )
+
+    check_path = target_dir / f"{doc.date}-briefing-check.json"
+    if check_path.exists():
+        try:
+            check_data = json.loads(check_path.read_text(encoding="utf-8"))
+            doc.check_note = str(check_data.get("summary") or "出处与数字均能在原始素材中找到")
+        except (json.JSONDecodeError, OSError):
+            pass
 
     json_path = target_dir / f"{doc.date}-briefing.json"
     _atomic_write_text(json_path, json.dumps(doc.to_dict(), ensure_ascii=False, indent=2) + "\n")

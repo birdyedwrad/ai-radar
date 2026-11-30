@@ -54,6 +54,10 @@ class AppConfig:
     x_list_id: str = ""
     x_handles: list[str] = field(default_factory=list)
     x_include_replies: bool = False
+    x_official_enabled: bool = False
+    x_official_accounts: list[dict[str, Any]] = field(default_factory=list)
+    x_official_lookback_hours: int = 72
+    x_official_not_community: list[str] = field(default_factory=list)
     llm_provider: str = "none"
     llm_base_url: str = ""
     llm_api_key: str = ""
@@ -153,6 +157,7 @@ def load_config(
 
     ai_keywords: list[str] = []
     sources: list[SourceConfig] = []
+    x_official_cfg: dict[str, Any] = {}
     if resolved_sources_path.is_file():
         loaded = yaml.safe_load(resolved_sources_path.read_text(encoding="utf-8")) or {}
         if not isinstance(loaded, dict):
@@ -161,6 +166,9 @@ def load_config(
         ai_keywords = [str(kw).strip() for kw in raw_keywords if str(kw).strip()]
         raw_sources = loaded.get("sources") or []
         sources = [_build_source_config(entry) for entry in raw_sources if isinstance(entry, dict)]
+        raw_official = loaded.get("x_official") or {}
+        if isinstance(raw_official, dict):
+            x_official_cfg = raw_official
 
     raw_data_dir = get_setting("RADAR_DATA_DIR", "").strip()
     if raw_data_dir:
@@ -190,6 +198,17 @@ def load_config(
         x_list_id=get_setting("X_LIST_ID", "").strip(),
         x_handles=_parse_handles(get_setting("X_HANDLES", "")),
         x_include_replies=x_include_replies,
+        x_official_enabled=bool(x_official_cfg.get("enabled", False))
+        and get_setting("X_OFFICIAL_ENABLED", "true").strip().lower() not in {"0", "false", "no", "off"},
+        x_official_accounts=[
+            {"handle": str(a.get("handle", "")).lstrip("@"), "org": str(a.get("org", ""))}
+            for a in (x_official_cfg.get("accounts") or [])
+            if isinstance(a, dict) and a.get("handle")
+        ],
+        x_official_lookback_hours=int(x_official_cfg.get("lookback_hours", 72) or 72),
+        x_official_not_community=[
+            str(h).lstrip("@") for h in (x_official_cfg.get("not_community") or []) if str(h).strip()
+        ],
         llm_provider=(get_setting("LLM_PROVIDER", "none").strip().lower() or "none"),
         llm_base_url=get_setting("LLM_BASE_URL", "").strip(),
         llm_api_key=get_setting("LLM_API_KEY", "").strip(),
@@ -200,8 +219,8 @@ def load_config(
 def matches_ai_keywords(text: str, keywords: list[str]) -> bool:
     """Return True if text matches any AI keyword.
 
-    Short keywords (len <= 4) require regex word boundaries to prevent false positives
-    such as 'ai' matching 'email'/'daily' or 'ml' matching 'html'.
+    ASCII keywords require whole-word matches to prevent false positives such as
+    'ai' matching 'email' or 'claude' matching 'vibe-clauded'.
     """
     if not text or not keywords:
         return False
@@ -211,8 +230,11 @@ def matches_ai_keywords(text: str, keywords: list[str]) -> bool:
         kw = raw_kw.strip()
         if not kw:
             continue
-        if len(kw) <= 4:
-            if re.search(rf"\b{re.escape(kw)}\b", text, re.IGNORECASE):
+        if kw.isascii():
+            # Whole-word match for every ASCII keyword so that e.g. "claude" does not
+            # match "vibe-clauded" and "ai" does not match "email".
+            pattern = rf"(?<![A-Za-z0-9]){re.escape(kw)}(?![A-Za-z0-9])"
+            if re.search(pattern, text, re.IGNORECASE):
                 return True
         elif kw.lower() in text_lower:
             return True
