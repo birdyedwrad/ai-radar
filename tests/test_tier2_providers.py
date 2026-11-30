@@ -1,9 +1,11 @@
 from __future__ import annotations
 
+import io
 from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+import urllib.error
 
 from ai_radar.config import AppConfig
 from ai_radar.providers.llm_provider import maybe_generate_briefing
@@ -157,6 +159,43 @@ class TestXProvider(unittest.TestCase):
 
         self.assertEqual(len(requested), 1)
         self.assertIn("includeReplies=true", requested[0])
+
+    def test_twitterapi_io_retains_page1_if_page2_hits_429(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg = _make_config(
+                Path(tmp),
+                x_provider="twitterapi_io",
+                x_api_key="test-key-io",
+                x_list_id="987654321",
+            )
+            with RadarStorage(cfg.db_path) as storage:
+                page1 = {
+                    "tweets": [
+                        {
+                            "id": "5001",
+                            "text": "First page tweet",
+                            "createdAt": "2026-11-30T10:00:00Z",
+                            "author": {"userName": "op7418"},
+                        }
+                    ],
+                    "has_next_page": True,
+                    "next_cursor": "c2",
+                }
+
+                def fake_fetch_json(url: str, headers=None, timeout=20):
+                    if "cursor=c2" in url:
+                        raise urllib.error.HTTPError(
+                            url, 429, "Too Many Requests", {}, io.BytesIO(b"")
+                        )
+                    return page1
+
+                with patch("ai_radar.providers.x_provider.time.sleep"):
+                    with patch("ai_radar.providers.x_provider.fetch_json", side_effect=fake_fetch_json):
+                        items, result = fetch_x_items(cfg, storage)
+
+        self.assertEqual(result.status, "ok")
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0].author, "@op7418")
 
     def test_socialdata_batched_self_threads_and_on_demand_parent_lookup(self) -> None:
         handles = [f"user{i}" for i in range(10)]  # > batch size (8) -> 2 batches

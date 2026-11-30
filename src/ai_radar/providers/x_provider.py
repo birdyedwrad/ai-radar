@@ -5,6 +5,7 @@ from __future__ import annotations
 import time
 from datetime import datetime, timedelta, timezone
 from typing import Any
+import urllib.error
 from urllib.parse import quote, urlencode
 
 from ai_radar.config import AppConfig
@@ -336,7 +337,9 @@ def _fetch_twitterapi_io(
 
     raw_tweets: list[dict[str, Any]] = []
     cursor: str | None = None
-    for _ in range(_MAX_PAGES):
+    for page_idx in range(_MAX_PAGES):
+        if page_idx > 0:
+            time.sleep(0.5)
         params: dict[str, str] = {
             "listId": list_id,
             "includeReplies": "true" if config.x_include_replies else "false",
@@ -346,7 +349,12 @@ def _fetch_twitterapi_io(
         if cursor:
             params["cursor"] = cursor
         request_url = f"{_TWITTERAPI_IO_LIST_URL}?{urlencode(params)}"
-        payload = fetch_json(request_url, headers=headers, timeout=config.http_timeout)
+        try:
+            payload = fetch_json(request_url, headers=headers, timeout=config.http_timeout)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429 and raw_tweets:
+                break
+            raise
 
         page_tweets = _extract_tweet_list(payload)
         raw_tweets.extend(page_tweets)

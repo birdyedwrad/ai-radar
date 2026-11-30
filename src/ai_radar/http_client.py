@@ -81,6 +81,7 @@ def _request_bytes(
     last_exc: Exception | None = None
     for attempt in range(retries + 1):
         req = urllib.request.Request(url, data=data, headers=merged_headers, method=method)
+        retry_delay: float | None = None
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 raw = resp.read()
@@ -90,11 +91,19 @@ def _request_bytes(
             if exc.code in _NON_RETRYABLE_STATUSES or (400 <= exc.code < 500 and exc.code != 429):
                 raise
             last_exc = exc
+            if exc.code == 429:
+                retry_after = ""
+                if exc.headers is not None:
+                    retry_after = str(exc.headers.get("Retry-After") or "").strip()
+                if retry_after.isdigit():
+                    retry_delay = max(1.0, min(float(retry_after), 15.0))
+                else:
+                    retry_delay = max(2.0, 2.0 * (2**attempt))
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             last_exc = exc
 
         if attempt < retries:
-            time.sleep(0.8 * (2**attempt))
+            time.sleep(retry_delay if retry_delay is not None else 0.8 * (2**attempt))
 
     assert last_exc is not None
     raise last_exc

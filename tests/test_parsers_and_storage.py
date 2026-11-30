@@ -98,7 +98,8 @@ class TestModelsAndConfig(unittest.TestCase):
 
     def test_load_config_loads_project_sources(self) -> None:
         repo_root = Path(__file__).resolve().parents[1]
-        cfg = load_config(project_root=repo_root)
+        with patch("ai_radar.config.load_dotenv", return_value={}):
+            cfg = load_config(project_root=repo_root)
         self.assertGreaterEqual(len(cfg.sources), 18)
         source_types = {s.type for s in cfg.sources}
         self.assertIn("github_search", source_types)

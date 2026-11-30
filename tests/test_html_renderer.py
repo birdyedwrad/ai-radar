@@ -167,6 +167,40 @@ class TestHtmlRenderer(unittest.TestCase):
             self.assertIn('href="archive.html"', index_text)
             self.assertIn('href="index.html"', archive_text)
 
+    def test_parses_unbulleted_bold_items_and_field_lines_from_qwen(self) -> None:
+        md = """**早报日期：2026-11-30｜覆盖时间窗：最近 48 小时｜今日总览：工具与长视频更新。**
+
+### 1. 核心工具更新 & X 社区实操
+
+**[Codex] 0.174.0-alpha.9 进入 alpha 迭代**
+**发生了什么**：Codex CLI 发布预发布版本。[原文](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9)
+**有什么用**：可提前测试新命令。
+
+### 2. GitHub 新工具 & HN 硬核讨论
+
+#### [GitHub] Superpowers：可组合技能框架
+**适用场景**：固化 Agent 工作流。
+**核心亮点**：兼容多款编程 Agent。[GitHub](https://github.com/obra/superpowers)
+
+### 3. YouTube 精选（看演示 / 傍晚健身纯听）
+
+**[傍晚健身纯听] Latent Space｜Qwenputer**
+（时长未知；[观看直链](https://www.youtube.com/watch?v=FE8To1gW1Jw)）
+**核心看点**：把文件系统和 Agent 循环编译进模型权重。
+"""
+        doc = parse_briefing_markdown(md, fallback_date="2026-11-30")
+        self.assertEqual([len(s.items) for s in doc.sections], [1, 1, 1])
+        self.assertEqual(doc.sections[0].items[0].tag, "Codex")
+        self.assertEqual(doc.sections[0].items[0].points[0].label, "发生了什么")
+        self.assertEqual(doc.sections[1].items[0].tag, "GitHub")
+        self.assertEqual(doc.sections[2].items[0].meta, "时长未知")
+        self.assertEqual(
+            doc.sections[2].items[0].links[0].url,
+            "https://www.youtube.com/watch?v=FE8To1gW1Jw",
+        )
+        page = render_briefing_html(doc)
+        self.assertNotIn("**", page)
+
 
 if __name__ == "__main__":
     unittest.main()

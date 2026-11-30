@@ -31,9 +31,16 @@ _BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
 _CODE_RE = re.compile(r"`([^`]+)`")
 _DATE_PREFIX_RE = re.compile(r"(\d{4}-\d{2}-\d{2})")
 _SECTION_HEADING_RE = re.compile(r"^#{2,3}\s*(\d+)\.\s*(.+)$")
+_ITEM_HEADING_RE = re.compile(r"^#{4,6}\s+(.+)$")
 _TAG_PREFIX_RE = re.compile(r"^\[([^\]]+)\]\s*(.+)$")
 _TOP_BULLET_RE = re.compile(r"^(?:[-*]|\d+\.)\s+(.+)$")
 _SUB_BULLET_RE = re.compile(r"^\s{2,}[-*]\s+(.+)$")
+_BOLD_FIELD_RE = re.compile(
+    r"^\*\*([^*]+)\*\*\s*(?:([（(][^）)]+[）)])\s*)?[：:]\s*(.+)$"
+)
+_STANDALONE_BOLD_ITEM_RE = re.compile(
+    r"^\*\*[^*]+\*\*(?:\s*[（(][^）)]*[）)])?(?:\s*[·•|｜]?\s*\[[^\]]+\]\(https?://[^\s)]+\))*\s*$"
+)
 
 _SECTION_META: dict[str, tuple[str, str]] = {
     "1": ("big5", "02"),
@@ -172,9 +179,9 @@ def _extract_links_and_clean(text: str) -> tuple[str, list[BriefingLink]]:
             seen_urls.add(clean_url)
             links.append(BriefingLink(label=clean_label, url=clean_url))
 
-    # Strip trailing link clusters like "· [原文](...) · [讨论](...)" or "[原文](...)"
+    # Strip trailing link clusters like "· [原文](...) · [讨论](...)" or "（时长未知；[观看直链](...)）"
     stripped = re.sub(
-        r"(?:\s*[·•|｜]?\s*\[[^\]]+\]\(https?://[^\s)]+\))+\s*[。；;.]*\s*$",
+        r"(?:\s*[·•|｜；;]?\s*\[[^\]]+\]\(https?://[^\s)]+\))+(?=\s*[）)。；;.]*\s*$)",
         "",
         text,
     )
@@ -184,6 +191,7 @@ def _extract_links_and_clean(text: str) -> tuple[str, list[BriefingLink]]:
     stripped = stripped.replace("**", "")
     stripped = _strip_emojis(stripped)
     stripped = re.sub(r"[（(]\s*[；;，,·\s]*[）)]", "", stripped)
+    stripped = re.sub(r"\s*[；;，,·]+\s*([）)])", r"\1", stripped)
     stripped = re.sub(r"\s*[·｜|]\s*$", "", stripped)
     stripped = re.sub(r"\s+", " ", stripped).strip()
     return stripped, links
@@ -306,15 +314,13 @@ def parse_briefing_markdown(
                 current_section.note = f"{current_section.note} {note_text}".strip()
             continue
 
-        # Sub-bullet under an item (indented 2+ spaces)
+        # Sub-bullet under an item (indented 2+ spaces, or unindented "**label**：text" field line)
         sub_match = _SUB_BULLET_RE.match(line)
-        if sub_match and current_item is not None:
-            body_raw = sub_match.group(1).strip()
+        field_match = _BOLD_FIELD_RE.match(stripped) if current_item is not None else None
+        if (sub_match or field_match) and current_item is not None:
+            body_raw = sub_match.group(1).strip() if sub_match else stripped
             point_label = ""
-            bold_label = re.match(
-                r"^\*\*([^*]+)\*\*\s*(?:([（(][^）)]+[）)])\s*)?[：:]\s*(.+)$",
-                body_raw,
-            )
+            bold_label = _BOLD_FIELD_RE.match(body_raw)
             if bold_label:
                 point_label = _clean_md_inline(bold_label.group(1))
                 meta_suffix = (bold_label.group(2) or "").strip()
@@ -337,16 +343,23 @@ def parse_briefing_markdown(
                     existing_urls.add(lk.url)
             continue
 
-        # Top-level item bullet or numbered item
+        # Top-level item bullet, numbered item, #### heading, or standalone **title** line
         top_match = _TOP_BULLET_RE.match(stripped)
-        if top_match:
+        item_heading_match = _ITEM_HEADING_RE.match(stripped)
+        standalone_bold = bool(_STANDALONE_BOLD_ITEM_RE.match(stripped))
+        if top_match or item_heading_match or standalone_bold:
             _flush_item()
-            tag, title, meta, links = _split_heading_and_links(top_match.group(1))
+            raw_heading = (
+                top_match.group(1)
+                if top_match
+                else (item_heading_match.group(1) if item_heading_match else stripped)
+            )
+            tag, title, meta, links = _split_heading_and_links(raw_heading)
             if title:
                 current_item = BriefingItem(tag=tag, title=title, meta=meta, links=links)
             continue
 
-        # Continuation / standalone line inside a section (e.g., quiet day note)
+        # Continuation / standalone line inside a section (e.g., quiet day note or meta+link line)
         if current_item is None:
             clean_note = _clean_md_inline(stripped)
             if clean_note and "暂无" in clean_note:
@@ -354,7 +367,16 @@ def parse_briefing_markdown(
         else:
             clean_text, extra_links = _extract_links_and_clean(stripped)
             if clean_text:
-                current_item.points.append(BriefingPoint(label="", text=clean_text))
+                inner_meta = clean_text.strip("（）() ")
+                if (
+                    not current_item.meta
+                    and clean_text.startswith(("（", "("))
+                    and clean_text.endswith(("）", ")"))
+                    and any(k in inner_meta for k in ("时长", "观看", "分钟", "views", "赞"))
+                ):
+                    current_item.meta = inner_meta
+                else:
+                    current_item.points.append(BriefingPoint(label="", text=clean_text))
             existing_urls = {lk.url for lk in current_item.links}
             for lk in extra_links:
                 if lk.url not in existing_urls:
