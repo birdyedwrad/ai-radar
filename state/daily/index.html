@@ -238,6 +238,24 @@
     margin: 0;
   }
 
+  /* 全量速览区 */
+  .raw-controls {
+    grid-column: 5 / span 8;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .raw-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .raw-list { grid-column: 5 / span 8; list-style: none; margin: 0; padding: 0; }
+  .raw-row { padding: 12px 0; border-bottom: 1px solid var(--c-line-soft); overflow-wrap: anywhere; }
+  .raw-row.is-hidden, .raw-row.is-collapsed { display: none; }
+  .raw-head { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; margin-bottom: 4px; }
+  .raw-title { font-weight: 700; font-size: 16px; color: var(--c-text); text-decoration: none; line-height: 1.4; }
+  .raw-title:hover { color: var(--c-accent); text-decoration: underline; }
+  .raw-sum { margin: 4px 0 0; font-size: 14px; color: var(--c-text-2); line-height: 1.55; }
+  .raw-more { grid-column: 5 / span 8; margin-top: 16px; display: flex; align-items: center; gap: 12px; }
+
   /* 归档搜索与表格 */
   .archive-search {
     grid-column: 2 / span 11;
@@ -312,7 +330,7 @@
     .filterbar .label { grid-column: 2 / span 11; }
     .filterbar .controls { grid-column: 2 / span 11; }
     .band .rail { grid-column: 2 / span 11; }
-    .band .entries, .quiet-box { grid-column: 2 / span 11; }
+    .band .entries, .quiet-box, .raw-controls, .raw-list, .raw-more { grid-column: 2 / span 11; }
     .archive-row { grid-template-columns: 120px 1fr; row-gap: 8px; }
     .archive-row .acts { grid-column: 1 / -1; }
   }
@@ -338,7 +356,7 @@
     }
     .filterbar .label, .filterbar .controls { grid-column: 1 / -1; }
     .band { padding-top: 22px; padding-bottom: 36px; }
-    .band .rail, .band .entries, .quiet-box { grid-column: 1 / -1; }
+    .band .rail, .band .entries, .quiet-box, .raw-controls, .raw-list, .raw-more { grid-column: 1 / -1; }
     .archive-search, .archive-list { grid-column: 1 / -1; }
     .input-box { min-width: 0; width: 100%; }
     .archive-row { grid-template-columns: 1fr; row-gap: 6px; }
@@ -374,7 +392,7 @@
       <label class="note" for="q"><b>按日期或关键词检索归档：</b></label>
       <input id="q" class="input-box" type="search" placeholder="输入日期（如 2026-11）或关键词（如 Google / AutoClip）">
     </div>
-    <ol class="archive-list"><li class="archive-row" data-search="2026-11-30 智能体技能与本地工具密集上新，长视频补位。"><span class="date num">2026-11-30</span><span class="count num">11 条精选</span><span class="sum">智能体技能与本地工具密集上新，长视频补位。</span><span class="acts"><a class="btn btn-sm" href="2026-11-30-briefing.html">阅读本期</a><a class="btn btn-line btn-sm" href="2026-11-30-raw.md">原始素材</a></span></li></ol>
+    <ol class="archive-list"><li class="archive-row" data-search="2026-11-30 ai 编程工具链向 agent 原生与本地化演进，多模态技能库爆发，hn 热议 ai 辅助科研突破。"><span class="date num">2026-11-30</span><span class="count num">26 条精选</span><span class="sum">AI 编程工具链向 Agent 原生与本地化演进，多模态技能库爆发，HN 热议 AI 辅助科研突破。</span><span class="acts"><a class="btn btn-sm" href="2026-11-30-briefing.html">阅读本期</a><a class="btn btn-line btn-sm" href="2026-11-30-raw.md">原始素材</a></span></li></ol>
   </section>
 </main>
 
