@@ -83,6 +83,16 @@ def _format_item_lines(item: RadarItem) -> list[str]:
             star_str = f"★ {extra['stars']}"
         lang = str(extra.get("language") or "").strip()
         meta_parts.append(f"{star_str} · {lang}" if lang else star_str)
+    if any(k in extra for k in ("likes", "retweets", "bookmarks")):
+        eng_parts: list[str] = []
+        if extra.get("likes") is not None:
+            eng_parts.append(f"{int(extra['likes']):,} likes")
+        if extra.get("retweets") is not None:
+            eng_parts.append(f"{int(extra['retweets']):,} RTs")
+        if extra.get("bookmarks") is not None:
+            eng_parts.append(f"{int(extra['bookmarks']):,} bookmarks")
+        if eng_parts:
+            meta_parts.append(" / ".join(eng_parts))
     if extra.get("hn_url") and extra.get("hn_url") != item.url:
         meta_parts.append(f"[HN 讨论]({extra['hn_url']})")
 

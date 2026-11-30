@@ -261,6 +261,18 @@ def _tweet_to_item(
         "provider": provider_tag,
         "tweet_id": tweet_id,
     }
+    for out_key, candidates in (
+        ("likes", ("likeCount", "favorite_count", "likes")),
+        ("retweets", ("retweetCount", "retweet_count", "retweets")),
+        ("replies", ("replyCount", "reply_count", "replies")),
+        ("bookmarks", ("bookmarkCount", "bookmark_count", "bookmarks")),
+        ("views", ("viewCount", "views")),
+    ):
+        for cand in candidates:
+            val = _safe_int(tweet.get(cand))
+            if val is not None and val >= 0:
+                extra[out_key] = val
+                break
     tags = ["x", provider_tag]
 
     in_reply_to_id = str(

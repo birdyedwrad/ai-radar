@@ -232,16 +232,25 @@ def main(argv: list[str] | None = None) -> int:
             include_seen=args.include_seen,
         )
 
+        if x_result.status != "disabled":
+            seen_keys = {item.item_key for item in selected_items}
+            earlier_x = storage.get_items_for_date(run_date, section="x")
+            for x_item in earlier_x:
+                if x_item.item_key not in seen_keys:
+                    selected_items.append(x_item)
+                    seen_keys.add(x_item.item_key)
+
         selected_counts: dict[str, int] = {}
         for item in selected_items:
             selected_counts[item.source_id] = selected_counts.get(item.source_id, 0) + 1
 
-        if new_total == 0:
-            for res in ordered_results:
-                res.new_count = 0
-        else:
-            for res in ordered_results:
-                res.new_count = selected_counts.get(res.source_id, 0)
+        for res in ordered_results:
+            if res.source_id == "x_provider":
+                res.new_count = sum(1 for item in selected_items if item.section == "x")
+                if res.filtered_count == 0:
+                    res.filtered_count = res.new_count
+            else:
+                res.new_count = selected_counts.get(res.source_id, 0) if new_total else 0
 
         markdown_text = render_daily_markdown(
             selected_items,

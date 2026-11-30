@@ -927,16 +927,21 @@ def _short_nav_label(sec: BriefingSection) -> str:
     return _SHORT_NAV_LABELS.get(sec.key, sec.title[:6])
 
 
-def _render_raw_explorer_section(raw_items: list[RawFeedItem]) -> str:
+def _render_raw_explorer_section(
+    raw_items: list[RawFeedItem],
+    section_title: str = "全量原始情报速览",
+    max_rows: int = 250,
+) -> str:
     if not raw_items:
         return ""
 
+    display_items = raw_items[:max_rows] if max_rows > 0 else raw_items
     counts: dict[str, int] = {}
-    for it in raw_items:
+    for it in display_items:
         counts[it.category] = counts.get(it.category, 0) + 1
 
     pill_btns: list[str] = [
-        f'<button class="btn btn-line btn-sm is-active" type="button" data-raw-cat="all">全部 (<span class="num">{len(raw_items)}</span>)</button>'
+        f'<button class="btn btn-line btn-sm is-active" type="button" data-raw-cat="all">全部 (<span class="num">{len(display_items)}</span>)</button>'
     ]
     for cat_key, cat_label in _RAW_CAT_ORDER:
         cnt = counts.get(cat_key, 0)
@@ -948,7 +953,7 @@ def _render_raw_explorer_section(raw_items: list[RawFeedItem]) -> str:
 
     rows_html: list[str] = []
     initial_limit = 24
-    for idx, it in enumerate(raw_items):
+    for idx, it in enumerate(display_items):
         collapsed_cls = " is-collapsed" if idx >= initial_limit else ""
         search_blob = f"{it.category_label} {it.group} {it.title} {it.meta} {it.summary}".lower()
         group_badge = (
@@ -973,25 +978,31 @@ def _render_raw_explorer_section(raw_items: list[RawFeedItem]) -> str:
         )
 
     toggle_html = ""
-    if len(raw_items) > initial_limit:
+    if len(display_items) > initial_limit:
         toggle_html = (
             f'<div class="raw-more">'
             f'<button id="raw-toggle" class="btn btn-line btn-sm" type="button" data-limit="{initial_limit}">'
-            f'展开全部 <span class="num">{len(raw_items)}</span> 条</button>'
-            f'<span id="raw-status" class="note muted num">当前显示前 {initial_limit} / {len(raw_items)} 条</span>'
+            f'展开全部 <span class="num">{len(display_items)}</span> 条</button>'
+            f'<span id="raw-status" class="note muted num">当前显示前 {initial_limit} / {len(display_items)} 条</span>'
             f"</div>"
         )
+
+    cap_note = (
+        f"完整收录今日抓回的 {len(display_items)} 条高信号原始条目，支持按渠道筛选或关键词实时检索。"
+        if len(raw_items) <= len(display_items)
+        else f"已截取热度最高的 {len(display_items)} / {len(raw_items)} 条原始条目，支持按渠道筛选或关键词实时检索。"
+    )
 
     return f"""
   <section id="sec-raw" class="band grid" data-section="raw" aria-labelledby="h-raw">
     <div class="index red num">06</div>
     <div class="rail">
-      <h2 id="h-raw">全量原始情报速览</h2>
-      <p class="note muted">完整收录今日抓回的 {len(raw_items)} 条高信号原始条目，支持按渠道筛选或关键词实时检索。</p>
+      <h2 id="h-raw">{html.escape(section_title)}</h2>
+      <p class="note muted">{cap_note}</p>
     </div>
     <div class="raw-controls">
       <div class="raw-pills">{"".join(pill_btns)}</div>
-      <input id="raw-q" class="input-box" type="search" placeholder="筛选全量 {len(raw_items)} 条：输入 @博主、仓库名、工具或关键词…">
+      <input id="raw-q" class="input-box" type="search" placeholder="筛选全量 {len(display_items)} 条：输入 @博主、仓库名、工具或关键词…">
     </div>
     <ol id="raw-list" class="raw-list">{"".join(rows_html)}</ol>
     {toggle_html}
@@ -1004,6 +1015,12 @@ def render_briefing_html(
     archive_href: str = "index.html",
     show_aihot_link: bool = True,
     raw_items: list[RawFeedItem] | None = None,
+    research_href: str | None = None,
+    page_title_prefix: str = "AI Radar 每日情报",
+    brand_label: str = "AI RADAR · 每日情报",
+    hero_title_html: str = 'AI 每日<br>情报<span class="en">Daily Intelligence Briefing</span>',
+    raw_href: str | None = None,
+    raw_section_title: str = "全量原始情报速览",
 ) -> str:
     """Render a BriefingDocument to a single-file Swiss International Style HTML page."""
     raw_list = raw_items or []
@@ -1014,6 +1031,8 @@ def render_briefing_html(
     if raw_list:
         nav_links.append('<a href="#sec-raw">06 全量速览</a>')
     nav_links.append(f'<a href="{html.escape(archive_href)}">往期归档</a>')
+    if research_href:
+        nav_links.append(f'<a href="{html.escape(research_href)}">30天调研</a>')
     if show_aihot_link:
         nav_links.append('<a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot.news ↗</a>')
 
@@ -1103,21 +1122,27 @@ def render_briefing_html(
         if raw_list
         else f'<dl class="fig"><dt>监测信源</dt><dd class="num">{doc.source_count}<small>个</small></dd></dl>'
     )
-    raw_explorer_html = _render_raw_explorer_section(raw_list)
+    raw_explorer_html = _render_raw_explorer_section(raw_list, section_title=raw_section_title)
+    resolved_raw_href = raw_href or f"{doc.date}-raw.md"
+    research_cta_html = (
+        f'<a class="btn btn-line btn-sm" href="{html.escape(research_href)}">查看 30 天调研</a>'
+        if research_href
+        else ""
+    )
 
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Radar 每日情报 · {html.escape(doc.date)}</title>
+<title>{html.escape(page_title_prefix)} · {html.escape(doc.date)}</title>
 <style>{_SWISS_CSS}</style>
 </head>
 <body>
 <div class="overlay grid" aria-hidden="true"></div>
 
 <header class="top grid">
-  <div class="brand">AI RADAR · 每日情报</div>
+  <div class="brand">{html.escape(brand_label)}</div>
   <div class="meta muted num">{html.escape(doc.date)} ｜ {html.escape(doc.window_text)}</div>
   <nav aria-label="板块导航">{"".join(nav_links)}</nav>
 </header>
@@ -1125,13 +1150,14 @@ def render_briefing_html(
 <main>
   <section class="hero grid" aria-labelledby="title">
     <div class="index red num">00</div>
-    <h1 id="title" class="reveal" style="--i:0">AI 每日<br>情报<span class="en">Daily Intelligence Briefing</span></h1>
+    <h1 id="title" class="reveal" style="--i:0">{hero_title_html}</h1>
     <div class="disc" aria-hidden="true"></div>
     <p class="sub reveal" style="--i:1">{html.escape(doc.overview)}</p>
     <p class="when reveal" style="--i:2"><b class="num">{html.escape(doc.date)}</b><span class="muted">预计阅读 <span class="num">{doc.reading_minutes}</span> 分钟 · 简明中文版</span></p>
     <div class="cta reveal" style="--i:3">
       <a class="btn" href="{html.escape(first_sec_anchor)}">开始阅读今日简报</a>
       <a class="btn btn-line btn-sm" href="{html.escape(archive_href)}">查看往期归档</a>
+      {research_cta_html}
       {prev_action_html}
     </div>
   </section>
@@ -1152,7 +1178,7 @@ def render_briefing_html(
 </main>
 
 <footer class="foot grid">
-  <p class="note">AI Radar 个人轻量级每日情报雷达 · 风格：瑞士国际主义 ｜ <a href="{html.escape(doc.date)}-raw.md">查看本期原始素材</a></p>
+  <p class="note">AI Radar 个人轻量级每日情报雷达 · 风格：瑞士国际主义 ｜ <a href="{html.escape(resolved_raw_href)}">查看本期原始素材</a></p>
   <p class="note muted">按 <b>G</b> 显示 / 隐藏 12 栏网格 ｜ 生成于 <span class="num">{html.escape(doc.generated_at or doc.date)}</span></p>
 </footer>
 
@@ -1240,6 +1266,7 @@ def render_archive_index_html(
     entries: list[dict[str, Any]],
     latest_href: str = "latest-briefing.html",
     show_aihot_link: bool = True,
+    research_href: str | None = None,
 ) -> str:
     """Render the Swiss International Style historical archive page (index.html / archive.html)."""
     latest_date = entries[0]["date"] if entries else "暂无"
@@ -1247,6 +1274,11 @@ def render_archive_index_html(
         f'<a class="btn" href="{html.escape(latest_href)}">阅读最新一期 ({html.escape(latest_date)})</a>'
         if entries
         else '<button class="btn" type="button" disabled>暂无已归档早报</button>'
+    )
+    research_nav = (
+        f'<a href="{html.escape(research_href)}">30天调研</a>'
+        if research_href
+        else ""
     )
     aihot_nav = (
         '<a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot.news ↗</a>'
@@ -1293,7 +1325,7 @@ def render_archive_index_html(
 <header class="top grid">
   <div class="brand">AI RADAR · 往期归档</div>
   <div class="meta muted num">共收录 {len(entries)} 期 ｜ 最新一期：{html.escape(latest_date)}</div>
-  <nav aria-label="归档导航"><a href="{html.escape(latest_href)}">最新一期</a><a href="#archive">全部期数</a>{aihot_nav}</nav>
+  <nav aria-label="归档导航"><a href="{html.escape(latest_href)}">最新一期</a><a href="#archive">全部期数</a>{research_nav}{aihot_nav}</nav>
 </header>
 
 <main>
@@ -1536,9 +1568,77 @@ def _render_empty_pages_landing(daily_dir: Path) -> str:
 """
 
 
+def _discover_research_entries(monthly_dir: Path) -> list[tuple[str, BriefingDocument]]:
+    if not monthly_dir.is_dir():
+        return []
+    docs_by_stem: dict[str, BriefingDocument] = {}
+    for json_path in sorted(monthly_dir.glob("????-??-research.json")):
+        stem = json_path.name.removesuffix("-research.json")
+        try:
+            payload = json.loads(json_path.read_text(encoding="utf-8"))
+            doc = BriefingDocument.from_dict(payload)
+            docs_by_stem[stem] = doc
+        except (OSError, ValueError, TypeError):
+            continue
+
+    for md_path in sorted(monthly_dir.glob("????-??-research.md")):
+        stem = md_path.name.removesuffix("-research.md")
+        if stem in docs_by_stem:
+            continue
+        try:
+            doc = parse_briefing_markdown(
+                md_path.read_text(encoding="utf-8"),
+                fallback_date=f"{stem}-01",
+            )
+            docs_by_stem[stem] = doc
+        except OSError:
+            continue
+
+    return [(stem, docs_by_stem[stem]) for stem in sorted(docs_by_stem.keys(), reverse=True)]
+
+
+def build_research_html(
+    input_path: Path,
+    monthly_dir: Path | None = None,
+) -> tuple[Path, Path, Path]:
+    """Build monthly research JSON, dated HTML, and latest-research.html."""
+    resolved_input = input_path.resolve()
+    target_dir = (monthly_dir or resolved_input.parent).resolve()
+    target_dir.mkdir(parents=True, exist_ok=True)
+
+    stem = resolved_input.name.removesuffix("-research.md").removesuffix("-research.json")
+    raw_text = resolved_input.read_text(encoding="utf-8")
+    if resolved_input.suffix.lower() == ".json":
+        doc = BriefingDocument.from_dict(json.loads(raw_text))
+    else:
+        doc = parse_briefing_markdown(raw_text, fallback_date=datetime.now(timezone.utc).strftime("%Y-%m-%d"))
+
+    json_path = target_dir / f"{stem}-research.json"
+    _atomic_write_text(json_path, json.dumps(doc.to_dict(), ensure_ascii=False, indent=2) + "\n")
+
+    raw_items = _load_raw_items_for_date(target_dir, stem)
+    rendered_html = render_briefing_html(
+        doc,
+        archive_href="archive.html",
+        research_href="research.html",
+        raw_items=raw_items,
+        page_title_prefix="AI Radar 30天深度调研",
+        brand_label="AI RADAR · 30天深度调研",
+        hero_title_html='30天深度<br>调研<span class="en">30-Day AI Intelligence Research</span>',
+        raw_href=f"{stem}-research-raw.md",
+        raw_section_title="过去 30 天高信号全量素材速览",
+    )
+    dated_html = target_dir / f"{stem}-research.html"
+    latest_html = target_dir / "latest-research.html"
+    _atomic_write_text(dated_html, rendered_html)
+    _atomic_write_text(latest_html, rendered_html)
+    return json_path, dated_html, latest_html
+
+
 def publish_pages_site(
     daily_dir: Path,
     publish_dir: Path,
+    monthly_dir: Path | None = None,
 ) -> tuple[Path, Path]:
     """Assemble a GitHub Pages root directory where index.html is the latest briefing."""
     src_dir = daily_dir.resolve()
@@ -1551,6 +1651,32 @@ def publish_pages_site(
     latest_report = src_dir / "latest-report.json"
     if latest_report.is_file():
         shutil.copy2(latest_report, out_dir / "latest-report.json")
+
+    resolved_monthly = (monthly_dir or (src_dir.parent / "monthly")).resolve()
+    research_entries = _discover_research_entries(resolved_monthly)
+    research_href = "research.html" if research_entries else None
+
+    if resolved_monthly.is_dir():
+        for m_raw in resolved_monthly.glob("????-??-raw.md"):
+            stem = m_raw.name.removesuffix("-raw.md")
+            shutil.copy2(m_raw, out_dir / f"{stem}-research-raw.md")
+
+    for idx, (stem, r_doc) in enumerate(research_entries):
+        r_raw_items = _load_raw_items_for_date(resolved_monthly, stem)
+        r_html = render_briefing_html(
+            r_doc,
+            archive_href="archive.html",
+            research_href="research.html",
+            raw_items=r_raw_items,
+            page_title_prefix="AI Radar 30天深度调研",
+            brand_label="AI RADAR · 30天深度调研",
+            hero_title_html='30天深度<br>调研<span class="en">30-Day AI Intelligence Research</span>',
+            raw_href=f"{stem}-research-raw.md",
+            raw_section_title="过去 30 天高信号全量素材速览",
+        )
+        _atomic_write_text(out_dir / f"{stem}-research.html", r_html)
+        if idx == 0:
+            _atomic_write_text(out_dir / "research.html", r_html)
 
     archive_docs = _discover_archive_docs(src_dir)
     all_dates = [d.date for d in archive_docs]
@@ -1575,7 +1701,11 @@ def publish_pages_site(
     archive_path = out_dir / "archive.html"
     _atomic_write_text(
         archive_path,
-        render_archive_index_html(archive_entries, latest_href="index.html"),
+        render_archive_index_html(
+            archive_entries,
+            latest_href="index.html",
+            research_href=research_href,
+        ),
     )
 
     index_path = out_dir / "index.html"
@@ -1589,6 +1719,7 @@ def publish_pages_site(
             prev_date=_prev_date_for(arch_doc.date),
             archive_href="archive.html",
             raw_items=_load_raw_items_for_date(src_dir, arch_doc.date),
+            research_href=research_href,
         )
         _atomic_write_text(out_dir / f"{arch_doc.date}-briefing.html", rendered_html)
         if idx == 0:

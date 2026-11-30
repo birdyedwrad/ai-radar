@@ -8,7 +8,7 @@ from pathlib import Path
 import sqlite3
 from typing import Any
 
-from ai_radar.models import RadarItem
+from ai_radar.models import RadarItem, parse_datetime
 
 
 def _utc_now_iso() -> str:
@@ -183,6 +183,57 @@ class RadarStorage:
                         selected_items.append(item)
 
         return selected_items, newly_inserted
+
+    def get_items_for_date(
+        self,
+        run_date: str,
+        section: str | None = None,
+    ) -> list[RadarItem]:
+        """Load stored items whose first_seen_date matches run_date (optionally filtered by section)."""
+        if section is not None:
+            rows = self.conn.execute(
+                "SELECT * FROM items WHERE first_seen_date = ? AND section = ? ORDER BY rowid ASC",
+                (run_date, section),
+            ).fetchall()
+        else:
+            rows = self.conn.execute(
+                "SELECT * FROM items WHERE first_seen_date = ? ORDER BY rowid ASC",
+                (run_date,),
+            ).fetchall()
+
+        loaded: list[RadarItem] = []
+        for row in rows:
+            try:
+                tags = json.loads(row["tags_json"] or "[]")
+                if not isinstance(tags, list):
+                    tags = []
+            except json.JSONDecodeError:
+                tags = []
+            try:
+                extra = json.loads(row["extra_json"] or "{}")
+                if not isinstance(extra, dict):
+                    extra = {}
+            except json.JSONDecodeError:
+                extra = {}
+
+            loaded.append(
+                RadarItem(
+                    item_key=str(row["item_key"]),
+                    canonical_url=str(row["canonical_url"]),
+                    source_id=str(row["source_id"]),
+                    source_name=str(row["source_name"]),
+                    section=str(row["section"]),
+                    group=str(row["group_name"]),
+                    title=str(row["title"]),
+                    url=str(row["url"]),
+                    published_at=parse_datetime(row["published_at"]),
+                    summary=str(row["summary"] or ""),
+                    author=str(row["author"] or ""),
+                    tags=[str(t) for t in tags],
+                    extra=extra,
+                )
+            )
+        return loaded
 
     def get_state(self, key: str) -> str | None:
         """Fetch a persisted key-value state entry, or None if absent."""
