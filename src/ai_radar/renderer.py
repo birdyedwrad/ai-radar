@@ -17,6 +17,7 @@ _SECTION_LAYOUT: tuple[tuple[str, str, bool], ...] = (
     ("tools", "核心工具更新与 Changelog", True),
     ("x", "X 动态 (Tier 2)", False),
     ("youtube", "YouTube 精选视频", True),
+    ("bilibili", "B 站关注", False),
     ("community", "开源与技术社区", True),
     ("big5", "五大厂官方动态", False),
     ("tips_and_news", "主流 AI 资讯与实用技巧", False),
@@ -207,6 +208,45 @@ def render_daily_markdown(
     return "\n".join(lines)
 
 
+def media_key(url: str) -> str:
+    """Normalize a URL so briefing links and raw item URLs match (scheme, www, twitter.com, slash)."""
+    u = (url or "").strip()
+    for prefix in ("https://", "http://"):
+        if u.lower().startswith(prefix):
+            u = u[len(prefix):]
+    if u.lower().startswith("www."):
+        u = u[4:]
+    if u.lower().startswith("twitter.com/"):
+        u = "x.com/" + u[len("twitter.com/"):]
+    return u.split("#", 1)[0].rstrip("/").lower()
+
+
+def _thumbnail_for(item: RadarItem) -> str:
+    extra = item.extra or {}
+    thumb = str(extra.get("thumbnail_url") or "")
+    if thumb:
+        return thumb
+    for media in extra.get("media_urls") or []:
+        m = str(media)
+        if "pbs.twimg.com" in m and not m.endswith((".mp4", ".m3u8")):
+            return m
+    url = item.url or ""
+    if url.startswith("https://github.com/") and url.count("/") == 4:
+        owner_repo = url[len("https://github.com/"):].strip("/")
+        return f"https://opengraph.githubassets.com/1/{owner_repo}"
+    return ""
+
+
+def build_media_map(items: list[RadarItem]) -> dict[str, str]:
+    """Map item URL -> thumbnail image URL for the web page (only real images from the sources)."""
+    media: dict[str, str] = {}
+    for item in items:
+        thumb = _thumbnail_for(item)
+        if thumb:
+            media[media_key(item.url)] = thumb
+    return media
+
+
 def _atomic_write_text(target_path: Path, content: str) -> None:
     target_path.parent.mkdir(parents=True, exist_ok=True)
     tmp_path: str | None = None
@@ -237,6 +277,7 @@ def write_daily_outputs(
     run_date: str,
     markdown_text: str,
     results: list[SourceRunResult],
+    items: list[RadarItem] | None = None,
 ) -> tuple[Path, Path, Path]:
     """Write dated raw Markdown, atomically update latest-raw.md, and write latest-report.json."""
     daily_dir.mkdir(parents=True, exist_ok=True)
@@ -246,6 +287,12 @@ def write_daily_outputs(
 
     latest_path = daily_dir / "latest-raw.md"
     _atomic_write_text(latest_path, markdown_text)
+
+    if items is not None:
+        _atomic_write_text(
+            daily_dir / f"{run_date}-media.json",
+            json.dumps(build_media_map(items), ensure_ascii=False, indent=1) + "\n",
+        )
 
     report_payload = {
         "run_date": run_date,

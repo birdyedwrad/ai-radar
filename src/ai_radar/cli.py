@@ -14,7 +14,7 @@ from ai_radar.fetchers import fetch_source
 from ai_radar.models import RadarItem, SourceConfig, SourceRunResult
 from ai_radar.providers.llm_provider import maybe_generate_briefing
 from ai_radar.providers.x_official import fetch_official_items
-from ai_radar.providers.x_provider import fetch_x_items
+from ai_radar.providers.x_provider import fetch_x_items, filter_and_rank_x_items
 from ai_radar.repo_safety import enrich_and_filter_github_items
 from ai_radar.renderer import render_daily_markdown, write_daily_outputs
 from ai_radar.storage import RadarStorage
@@ -28,6 +28,7 @@ _SECTION_PRIORITY: dict[str, int] = {
     "tools": 5,
     "big5": 5,
     "youtube": 4,
+    "bilibili": 4,
     "x": 3,
     "tips_and_news": 2,
     "community": 1,
@@ -230,7 +231,10 @@ def main(argv: list[str] | None = None) -> int:
                     it for it in x_items
                     if it.published_at is None or _ensure_utc(it.published_at) >= cutoff
                 ]
+                x_items, x_dropped = filter_and_rank_x_items(x_items, config.ai_keywords)
                 x_result.filtered_count = len(x_items)
+                if x_dropped:
+                    x_result.note = f"已过滤 {x_dropped} 条闲聊 / 纯链接 / 低互动推文"
         except Exception as exc:
             x_items = []
             x_result = SourceRunResult(
@@ -271,6 +275,7 @@ def main(argv: list[str] | None = None) -> int:
         backlog = storage.get_unbriefed_items(
             backlog_since,
             exclude_keys={item.item_key for item in selected_items},
+            run_date=run_date,
         )
         selected_items.extend(backlog)
 
@@ -299,6 +304,7 @@ def main(argv: list[str] | None = None) -> int:
             run_date,
             markdown_text,
             ordered_results,
+            items=selected_items,
         )
 
         briefing_path: Path | None = None

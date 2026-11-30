@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import time
 from datetime import datetime, timedelta, timezone
 from typing import Any
@@ -251,10 +252,15 @@ def _tweet_to_item(
         tweet,
         ("quoted_tweet", "quotedTweet", "quoted_status"),
     )
+    retweeted = (
+        _extract_nested_tweet(tweet, ("retweeted_tweet", "retweetedTweet", "retweeted_status"))
+        if tweet.get("isRetweet") or tweet.get("retweeted_tweet") or tweet.get("retweeted_status")
+        else None
+    )
     media_urls = _extract_media_urls(tweet)
 
     summary_parts: list[str] = []
-    if text:
+    if text and not retweeted:
         summary_parts.append(text)
 
     extra: dict[str, Any] = {
@@ -290,6 +296,17 @@ def _tweet_to_item(
         extra["parent_tweet"] = parent_payload
         tags.append("reply")
 
+    if retweeted:
+        rt_line, rt_payload = _summarize_nested("转发", retweeted)
+        summary_parts.append(rt_line)
+        extra["retweeted_tweet"] = rt_payload
+        tags.append("retweet")
+        # Rank by the original post's engagement, not the retweet shell.
+        for out_key, key in (("likes", "likeCount"), ("retweets", "retweetCount"), ("bookmarks", "bookmarkCount")):
+            val = _safe_int(retweeted.get(key))
+            if val is not None:
+                extra[out_key] = val
+
     if quoted:
         quoted_line, quoted_payload = _summarize_nested("引用", quoted)
         summary_parts.append(quoted_line)
@@ -311,7 +328,11 @@ def _tweet_to_item(
         source_name=f"X ({provider_tag})",
         section="x",
         group=f"@{handle}" if handle else "X List",
-        title=_build_title(handle, text),
+        title=(
+            f"@{handle} 转发 {rt_payload['author']}: {_build_title('', _extract_tweet_text(retweeted))}"
+            if retweeted
+            else _build_title(handle, text)
+        ),
         url=url,
         published_at=published_at,
         summary=" | ".join(summary_parts),
@@ -516,3 +537,44 @@ def _extract_tweet_list(payload: Any) -> list[dict[str, Any]]:
             if isinstance(val, list):
                 return [item for item in val if isinstance(item, dict)]
     return []
+
+
+_CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+_LINK_OR_MENTION_RE = re.compile(r"https?://\S+|@[A-Za-z0-9_]{1,15}")
+
+
+def engagement_score(item: RadarItem) -> float:
+    extra = item.extra or {}
+    return (
+        float(extra.get("likes") or 0)
+        + 2.0 * float(extra.get("retweets") or 0)
+        + 2.0 * float(extra.get("bookmarks") or 0)
+        + float(extra.get("views") or 0) / 200.0
+    )
+
+
+def filter_and_rank_x_items(
+    items: list[RadarItem],
+    keywords: list[str],
+    max_items: int = 40,
+) -> tuple[list[RadarItem], int]:
+    """Drop link-only / off-topic tweets, keep the most engaging ones. Returns (kept, dropped_count)."""
+    from ai_radar.config import matches_ai_keywords
+
+    kept: list[RadarItem] = []
+    for item in items:
+        blob = item.summary or item.title
+        own_text = _LINK_OR_MENTION_RE.sub("", blob).strip()
+        # Chinese packs more meaning per character than English.
+        min_len = 8 if _CJK_RE.search(own_text) else 15
+        if len(own_text) < min_len:
+            continue
+        if keywords and not matches_ai_keywords(blob, keywords):
+            continue
+        kept.append(item)
+    dropped = len(items) - len(kept)
+    kept.sort(key=engagement_score, reverse=True)
+    if max_items > 0 and len(kept) > max_items:
+        dropped += len(kept) - max_items
+        kept = kept[:max_items]
+    return kept, dropped

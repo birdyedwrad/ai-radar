@@ -251,8 +251,12 @@ class RadarStorage:
         self,
         since_iso: str,
         exclude_keys: set[str] | None = None,
+        run_date: str | None = None,
     ) -> list[RadarItem]:
         """Load items never delivered in a briefing that are still fresh (first seen since since_iso).
+
+        With run_date, items already delivered *today* are included too, so a same-day re-run
+        regenerates the full issue even for cursor-based sources that are not re-fetched.
 
         Covers cursor-based sources (e.g. X) whose items are not re-fetched on the next run,
         so a failed briefing day does not silently drop them.
@@ -260,12 +264,12 @@ class RadarStorage:
         rows = self.conn.execute(
             """
             SELECT * FROM items
-            WHERE briefed_date IS NULL
+            WHERE (briefed_date IS NULL OR briefed_date = ?)
               AND first_seen_at >= ?
               AND (published_at IS NULL OR published_at >= ?)
             ORDER BY rowid ASC
             """,
-            (since_iso, since_iso),
+            (run_date or "", since_iso, since_iso),
         ).fetchall()
         skip = exclude_keys or set()
         return [self._row_to_item(row) for row in rows if str(row["item_key"]) not in skip]

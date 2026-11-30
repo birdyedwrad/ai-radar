@@ -20,7 +20,8 @@ from urllib.parse import urlparse
 _EMOJI_RE = re.compile(
     "["
     "\U0001F300-\U0001FAFF"
-    "\U00002600-\U000027BF"
+    "\U00002600-\U00002604"
+    "\U00002607-\U000027BF"
     "\U0000FE00-\U0000FE0F"
     "\U0000200D"
     "]+",
@@ -435,6 +436,7 @@ _RAW_MEDIA_TAIL_RE = re.compile(r"\s*\|\s*媒体:\s*.*$")
 _RAW_CAT_ORDER: tuple[tuple[str, str], ...] = (
     ("official", "官方点名"),
     ("x", "X 社区"),
+    ("bilibili", "B 站"),
     ("github", "GitHub"),
     ("hn", "HN 讨论"),
     ("youtube", "YouTube"),
@@ -448,6 +450,8 @@ def _classify_raw_category(h2_title: str, h3_title: str) -> tuple[str, str]:
     h3_low = h3_title.lower()
     if "官方" in h2_title:
         return "official", "官方点名"
+    if "B 站" in h2_title:
+        return "bilibili", "B 站"
     if "x 动态" in h2_low or h3_title.startswith("@"):
         return "x", "X 社区"
     if "核心工具" in h2_title or "五大厂" in h2_title:
@@ -1034,8 +1038,25 @@ def render_briefing_html(
     hero_title_html: str = 'AI 每日<br>情报<span class="en">Daily Intelligence Briefing</span>',
     raw_href: str | None = None,
     raw_section_title: str = "全量原始情报速览",
+    media: dict[str, str] | None = None,
+    theme: str = "minimal",
 ) -> str:
-    """Render a BriefingDocument to a single-file Swiss International Style HTML page."""
+    """Render a BriefingDocument to a single-file HTML page (default: Minimalism theme)."""
+    if theme == "minimal":
+        from ai_radar.html_minimal import render_minimal_page
+
+        return render_minimal_page(
+            doc,
+            media=media,
+            raw_items=raw_items,
+            prev_date=prev_date,
+            archive_href=archive_href,
+            research_href=research_href,
+            raw_href=raw_href,
+            page_title_prefix=page_title_prefix,
+            brand_label=brand_label.split("·")[0].strip() or "AI RADAR",
+            raw_title=None if raw_section_title == "全量原始情报速览" else raw_section_title,
+        )
     raw_list = raw_items or []
     nav_links = [
         f'<a href="#sec-{html.escape(sec.key)}">{html.escape(sec.index_num)} {html.escape(_short_nav_label(sec))}</a>'
@@ -1283,8 +1304,13 @@ def render_archive_index_html(
     latest_href: str = "latest-briefing.html",
     show_aihot_link: bool = True,
     research_href: str | None = None,
+    theme: str = "minimal",
 ) -> str:
-    """Render the Swiss International Style historical archive page (index.html / archive.html)."""
+    """Render the historical archive page (index.html / archive.html)."""
+    if theme == "minimal":
+        from ai_radar.html_minimal import render_minimal_archive
+
+        return render_minimal_archive(entries, latest_href=latest_href, research_href=research_href)
     latest_date = entries[0]["date"] if entries else "暂无"
     latest_btn = (
         f'<a class="btn" href="{html.escape(latest_href)}">阅读最新一期 ({html.escape(latest_date)})</a>'
@@ -1454,6 +1480,17 @@ def _discover_archive_docs(daily_dir: Path) -> list[BriefingDocument]:
     return [docs_by_date[d] for d in sorted(docs_by_date.keys(), reverse=True)]
 
 
+def _load_media_for_date(daily_dir: Path, date_str: str) -> dict[str, str]:
+    path = daily_dir / f"{date_str}-media.json"
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    return {str(k): str(v) for k, v in data.items()} if isinstance(data, dict) else {}
+
+
 def _load_raw_items_for_date(daily_dir: Path, date_str: str) -> list[RawFeedItem]:
     raw_path = daily_dir / f"{date_str}-raw.md"
     if not raw_path.is_file():
@@ -1512,6 +1549,7 @@ def build_daily_html(
         doc,
         prev_date=_prev_date_for(doc.date),
         raw_items=_load_raw_items_for_date(target_dir, doc.date),
+        media=_load_media_for_date(target_dir, doc.date),
     )
     _atomic_write_text(dated_html_path, rendered_html)
     _atomic_write_text(latest_html_path, rendered_html)
@@ -1530,6 +1568,7 @@ def build_daily_html(
                 arch_doc,
                 prev_date=_prev_date_for(arch_doc.date),
                 raw_items=_load_raw_items_for_date(target_dir, arch_doc.date),
+                media=_load_media_for_date(target_dir, arch_doc.date),
             )
             _atomic_write_text(target_dir / f"{arch_doc.date}-briefing.html", arch_html)
 
@@ -1744,6 +1783,7 @@ def publish_pages_site(
             archive_href="archive.html",
             raw_items=_load_raw_items_for_date(src_dir, arch_doc.date),
             research_href=research_href,
+            media=_load_media_for_date(src_dir, arch_doc.date),
         )
         _atomic_write_text(out_dir / f"{arch_doc.date}-briefing.html", rendered_html)
         if idx == 0:

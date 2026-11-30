@@ -87,6 +87,43 @@ ai_keywords:
   - tool use
   - function calling
   - computer use
+  - vibe coding
+  - skill
+  - skills
+  - prompt
+  - three.js
+  - blender
+  - comfyui
+  - seedance
+  - kling
+  - tripo
+  - runway
+  - veo
+  - sora
+  # Chinese (substring match)
+  - 大模型
+  - 模型
+  - 智能体
+  - 提示词
+  - 编程
+  - 开源
+  - 插件
+  - 生成
+  - 工作流
+  - 自动化
+  - 人工智能
+  - 机器学习
+  - 豆包
+  - 千问
+  - 通义
+  - 可灵
+  - 即梦
+  - 混元
+  - 文心
+  - 智谱
+  - 月之暗面
+  - 漫剧
+  - 建模
 
 sources:
   # ----------------------------------------------------------------------------
@@ -170,6 +207,54 @@ sources:
     require_date: true
     max_items: 10
 
+  # Official changelog pages without RSS (information-edge source: models, quotas, pricing).
+  - id: gemini_api_changelog
+    name: "Gemini API Release Notes"
+    type: changelog_page
+    url: "https://ai.google.dev/gemini-api/docs/changelog"
+    section: tools
+    group: "Gemini API"
+    enabled: true
+    optional: true
+    window_hours: 168
+    require_date: true
+    max_items: 5
+
+  - id: claude_platform_changelog
+    name: "Claude Platform Release Notes"
+    type: changelog_page
+    url: "https://docs.claude.com/en/release-notes/overview"
+    section: tools
+    group: "Claude 平台"
+    enabled: true
+    optional: true
+    window_hours: 168
+    require_date: true
+    max_items: 5
+
+  - id: openai_dev_changelog
+    name: "OpenAI Developers Changelog"
+    type: changelog_page
+    url: "https://developers.openai.com/changelog"
+    section: tools
+    group: "OpenAI 开发者"
+    enabled: true
+    optional: true
+    window_hours: 168
+    require_date: true
+    max_items: 5
+
+  - id: google_developers_blog
+    name: "Google Developers Blog"
+    type: rss
+    url: "https://developers.googleblog.com/rss/"
+    section: tools
+    group: "Google for Developers"
+    enabled: true
+    optional: true
+    # The feed has no dates; the database's first-seen check makes each post appear once.
+    max_items: 5
+
   # ----------------------------------------------------------------------------
   # 2. YouTube Long-Form & Podcasts (playlist_id=UULF... excludes Shorts)
   # ----------------------------------------------------------------------------
@@ -223,6 +308,16 @@ sources:
     window_hours: 168
     max_items: 10
 
+  - id: yt_google_for_developers
+    name: "Google for Developers (YouTube)"
+    type: youtube
+    url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF_x5XG1OV2P6uZZ5FSM9Ttw"
+    section: youtube
+    group: "Official"
+    enabled: true
+    window_hours: 168
+    max_items: 5
+
   - id: yt_latent_space
     name: "Latent Space (YouTube)"
     type: youtube
@@ -252,6 +347,29 @@ sources:
     enabled: true
     window_hours: 168
     max_items: 10
+
+  # ----------------------------------------------------------------------------
+  # 2b. Bilibili uploaders (public medialist endpoint, no login; optional source)
+  #     topic: 工具 / 游戏 / 动画 / 3D — shown as a tag in the briefing.
+  # ----------------------------------------------------------------------------
+  - id: bilibili_follow
+    name: "B 站关注"
+    type: bilibili
+    url: "https://api.bilibili.com/x/v2/medialist/resource/list"
+    section: bilibili
+    group: "B 站关注"
+    enabled: true
+    optional: true
+    window_hours: 168
+    max_items: 20
+    extra:
+      per_uploader: 5
+      delay_seconds: 3
+      uploaders:
+        - { uid: "3493277319825652", name: "AI超元域", topic: 工具 }
+        - { uid: "131682633", name: "扎克鸡", topic: 游戏 }
+        - { uid: "1987439458", name: "土豆味小哲", topic: 游戏 }
+        - { uid: "25078231", name: "太阳鸽鸽棒", topic: 3D }
 
   # ----------------------------------------------------------------------------
   # 3. GitHub Open-Source Tools, Emerging Skills & Hacker News Engineering

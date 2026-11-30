@@ -61,9 +61,8 @@ class TestHtmlRenderer(unittest.TestCase):
         page = render_briefing_html(doc)
 
         # Swiss tokens present
-        self.assertIn("#F4F1EA", page)
+        self.assertIn("#FFFFFF", page)
         self.assertIn("#111111", page)
-        self.assertIn("#DA291C", page)
         self.assertIn("tabular-nums", page)
         self.assertIn("prefers-reduced-motion", page)
         self.assertIn("今日暂无高信号更新", page)
@@ -98,8 +97,7 @@ class TestHtmlRenderer(unittest.TestCase):
 
     def test_render_archive_index_handles_empty(self) -> None:
         html_empty = render_archive_index_html([])
-        self.assertIn("尚无已生成的早报", html_empty)
-        self.assertIn("disabled", html_empty)
+        self.assertIn("还没有生成过早报", html_empty)
 
     def test_llm_provider_automatically_generates_html_and_index(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -244,8 +242,7 @@ class TestHtmlRenderer(unittest.TestCase):
 
         doc = parse_briefing_markdown(SAMPLE_BRIEFING_MD, fallback_date="2026-11-30")
         page = render_briefing_html(doc, raw_items=raw_items)
-        self.assertIn("全量原始情报速览", page)
-        self.assertIn("全量捕获", page)
+        self.assertIn("今天抓到的全部内容", page)
         self.assertIn("X 社区", page)
         self.assertIn("obra/superpowers", page)
         self.assertNotIn("🔥", page)

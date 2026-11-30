@@ -206,7 +206,7 @@ class TestMonthlyResearchAndSameDayRetention(unittest.TestCase):
             r_html = research_path.read_text(encoding="utf-8")
             self.assertIn("30天深度", r_html)
             self.assertIn("2026-11-research-raw.md", r_html)
-            self.assertIn("全量捕获", r_html)
+            self.assertIn("过去 30 天高信号全量素材速览", r_html)
 
 
 if __name__ == "__main__":

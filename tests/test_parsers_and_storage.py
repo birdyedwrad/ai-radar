@@ -148,9 +148,11 @@ class TestRadarStorage(unittest.TestCase):
                 backlog = storage.get_unbriefed_items(since)
                 self.assertEqual([i.item_key for i in backlog], [x_item.item_key])
 
-                # Once delivered, it no longer appears in the backlog.
+                # Once delivered, it no longer appears in the backlog of later days...
                 storage.mark_briefed([x_item.item_key], "2026-12-01")
-                self.assertEqual(storage.get_unbriefed_items(since), [])
+                self.assertEqual(storage.get_unbriefed_items(since, run_date="2026-12-02"), [])
+                # ...but a same-day re-run still includes it.
+                self.assertEqual(len(storage.get_unbriefed_items(since, run_date="2026-12-01")), 1)
                 # exclude_keys avoids duplicates with items already selected this run
                 storage.conn.execute("UPDATE items SET briefed_date = NULL")
                 self.assertEqual(storage.get_unbriefed_items(since, exclude_keys={x_item.item_key}), [])
