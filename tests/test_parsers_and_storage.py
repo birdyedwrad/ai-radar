@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
 import tempfile
@@ -123,6 +123,60 @@ class TestModelsAndConfig(unittest.TestCase):
 
 
 class TestRadarStorage(unittest.TestCase):
+    def test_unbriefed_items_carry_over_after_failed_briefing(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            db_path = Path(tmpdir) / "radar.db"
+            x_item = RadarItem(
+                item_key=make_item_key("https://x.com/a/status/1"),
+                canonical_url="https://x.com/a/status/1",
+                source_id="x_twitterapi_io",
+                source_name="X",
+                section="x",
+                group="@a",
+                title="@a: tip",
+                url="https://x.com/a/status/1",
+                published_at=datetime.now(timezone.utc),
+            )
+            with RadarStorage(db_path) as storage:
+                # Day 1: fetched (cursor advances) but the LLM step failed -> never marked briefed.
+                storage.upsert_items([x_item], run_date="2026-11-30")
+                since = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
+
+                # Day 2: cursor-based source returns nothing new, backlog still has the item.
+                selected, _ = storage.upsert_items([], run_date="2026-12-01")
+                self.assertEqual(selected, [])
+                backlog = storage.get_unbriefed_items(since)
+                self.assertEqual([i.item_key for i in backlog], [x_item.item_key])
+
+                # Once delivered, it no longer appears in the backlog.
+                storage.mark_briefed([x_item.item_key], "2026-12-01")
+                self.assertEqual(storage.get_unbriefed_items(since), [])
+                # exclude_keys avoids duplicates with items already selected this run
+                storage.conn.execute("UPDATE items SET briefed_date = NULL")
+                self.assertEqual(storage.get_unbriefed_items(since, exclude_keys={x_item.item_key}), [])
+
+    def test_migration_marks_existing_rows_briefed(self) -> None:
+        import sqlite3
+
+        with tempfile.TemporaryDirectory() as tmpdir:
+            db_path = Path(tmpdir) / "radar.db"
+            conn = sqlite3.connect(db_path)
+            conn.execute(
+                "CREATE TABLE items (item_key TEXT PRIMARY KEY, canonical_url TEXT NOT NULL, source_id TEXT NOT NULL,"
+                " source_name TEXT NOT NULL, section TEXT NOT NULL, group_name TEXT NOT NULL DEFAULT '',"
+                " title TEXT NOT NULL, url TEXT NOT NULL, published_at TEXT, summary TEXT NOT NULL DEFAULT '',"
+                " author TEXT NOT NULL DEFAULT '', tags_json TEXT NOT NULL DEFAULT '[]', extra_json TEXT NOT NULL DEFAULT '{}',"
+                " first_seen_date TEXT NOT NULL, first_seen_at TEXT NOT NULL, last_seen_at TEXT NOT NULL)"
+            )
+            conn.execute(
+                "INSERT INTO items VALUES ('k','u','s','S','x','','t','u',NULL,'','','[]','{}','2026-11-29','2026-11-29T00:00:00+00:00','2026-11-29T00:00:00+00:00')"
+            )
+            conn.commit()
+            conn.close()
+            with RadarStorage(db_path) as storage:
+                row = storage.conn.execute("SELECT briefed_date FROM items WHERE item_key='k'").fetchone()
+                self.assertEqual(row["briefed_date"], "2026-11-29")
+
     def test_same_day_rerun_idempotent_and_next_day_dedup(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             db_path = Path(tmp) / "radar.db"
@@ -159,6 +213,9 @@ class TestRadarStorage(unittest.TestCase):
                 selected_2, new_2 = storage.upsert_items([item1], run_date="2026-11-30")
                 self.assertEqual(new_2, 0)
                 self.assertEqual([i.item_key for i in selected_2], [item1.item_key])
+
+                # Day 1 briefing delivered -> item1 marked as briefed.
+                self.assertEqual(storage.mark_briefed([item1.item_key], "2026-11-30"), 1)
 
                 # Next-day run skips item1 when include_seen=False, includes only item2.
                 selected_3, new_3 = storage.upsert_items([item1, item2], run_date="2026-12-01")

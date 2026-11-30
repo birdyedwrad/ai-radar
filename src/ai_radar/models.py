@@ -73,6 +73,7 @@ class SourceRunResult:
     new_count: int = 0
     elapsed_ms: int = 0
     error: str = ""
+    note: str = ""
 
 
 def canonicalize_url(url: str) -> str:
@@ -193,3 +194,34 @@ def parse_datetime(value: str | int | float | None) -> datetime | None:
             continue
 
     return None
+
+
+_SPONSOR_SPLIT_RE = re.compile(r"(?<=[.!?。！？])\s+|\n+")
+_SPONSOR_HINT_RE = re.compile(
+    r"(sponsor|use code|promo code|coupon|discount|% off|\boff\b.*\bsale\b|free trial|"
+    r"referral|affiliate|black friday|newsletter|courses?:|patreon|merch|join (my|our)|"
+    r"subscribe|start (a|your) free|no credit card|赞助|优惠码|折扣)",
+    re.IGNORECASE,
+)
+_URL_RE = re.compile(r"https?://\S+")
+
+
+def strip_sponsor_text(text: str) -> str:
+    """Drop sponsor / self-promo sentences (ads, promo codes, newsletter plugs) from video descriptions.
+
+    A sentence is removed when it matches an ad hint, or when it is mostly a bare link.
+    """
+    if not text:
+        return ""
+    kept: list[str] = []
+    for seg in _SPONSOR_SPLIT_RE.split(text):
+        seg_clean = seg.strip()
+        if not seg_clean:
+            continue
+        if _SPONSOR_HINT_RE.search(seg_clean):
+            continue
+        without_urls = _URL_RE.sub("", seg_clean).strip(" -:|·•")
+        if _URL_RE.search(seg_clean) and len(without_urls) < 25:
+            continue
+        kept.append(seg_clean)
+    return " ".join(kept)

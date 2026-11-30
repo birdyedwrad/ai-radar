@@ -2,12 +2,15 @@
 
 from __future__ import annotations
 
+import json
 import os
 import re
+import sys
 import tempfile
 from pathlib import Path
 from typing import Any
 
+from ai_radar.briefing_check import check_briefing
 from ai_radar.config import AppConfig
 from ai_radar.html_renderer import build_daily_html
 from ai_radar.http_client import post_json
@@ -118,6 +121,9 @@ def maybe_generate_briefing(
     )
 
     system_prompt = _load_prompt(config.prompt_path)
+    profile_text = _load_profile(config.project_root / "config" / "profile.yaml")
+    if profile_text:
+        system_prompt = f"{system_prompt}\n\n---\n\n## 读者画像（config/profile.yaml）\n\n```yaml\n{profile_text}\n```\n"
     raw_content = raw_md_path.read_text(encoding="utf-8")
     compact_raw = _prepare_raw_for_llm(raw_content)
 
@@ -147,6 +153,9 @@ def maybe_generate_briefing(
     timeout = max(180, int(config.http_timeout or 20))
     response = post_json(endpoint, payload, headers=headers, timeout=timeout)
     briefing_text = _extract_completion_text(response)
+    briefing_text, check_report = check_briefing(briefing_text, raw_content)
+    if check_report.summary():
+        print(f"[warn] briefing check: {check_report.summary()}", file=sys.stderr)
 
     config.daily_dir.mkdir(parents=True, exist_ok=True)
     dated_path = config.daily_dir / f"{run_date}-briefing.md"
@@ -154,8 +163,18 @@ def maybe_generate_briefing(
 
     _atomic_write_text(dated_path, briefing_text)
     _atomic_write_text(latest_path, briefing_text)
+    _atomic_write_text(
+        config.daily_dir / f"{run_date}-briefing-check.json",
+        json.dumps(check_report.to_dict(), ensure_ascii=False, indent=2) + "\n",
+    )
     build_daily_html(dated_path, daily_dir=config.daily_dir)
     return dated_path
+
+
+def _load_profile(profile_path: Path) -> str:
+    if profile_path.is_file():
+        return profile_path.read_text(encoding="utf-8").strip()
+    return ""
 
 
 def _load_prompt(prompt_path: Path) -> str:

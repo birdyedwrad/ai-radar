@@ -72,6 +72,14 @@ class RadarStorage:
             );
             """
         )
+        columns = {row["name"] for row in self.conn.execute("PRAGMA table_info(items)")}
+        if "briefed_date" not in columns:
+            # Migration: rows that existed before this column was added were already delivered.
+            self.conn.execute("ALTER TABLE items ADD COLUMN briefed_date TEXT")
+            self.conn.execute("UPDATE items SET briefed_date = first_seen_date")
+        self.conn.execute(
+            "CREATE INDEX IF NOT EXISTS idx_items_briefed_date ON items (briefed_date)"
+        )
         self.conn.commit()
 
     def upsert_items(
@@ -83,7 +91,8 @@ class RadarStorage:
         """Insert new items and refresh seen items while preserving first_seen_date.
 
         Returns (selected_items, newly_inserted_count) where selected_items contains
-        items whose first_seen_date == run_date (or all items when include_seen=True).
+        items that have not been delivered in a briefing yet (first seen today, or seen
+        earlier but never briefed), or all items when include_seen=True.
         """
         now_iso = _utc_now_iso()
         selected_items: list[RadarItem] = []
@@ -97,7 +106,7 @@ class RadarStorage:
                 seen_in_batch.add(item.item_key)
 
                 row = self.conn.execute(
-                    "SELECT first_seen_date, summary, extra_json FROM items WHERE item_key = ?",
+                    "SELECT first_seen_date, briefed_date, summary, extra_json FROM items WHERE item_key = ?",
                     (item.item_key,),
                 ).fetchone()
 
@@ -179,7 +188,12 @@ class RadarStorage:
                             item.item_key,
                         ),
                     )
-                    if include_seen or row["first_seen_date"] == run_date:
+                    if (
+                        include_seen
+                        or row["first_seen_date"] == run_date
+                        or row["briefed_date"] is None
+                        or row["briefed_date"] == run_date
+                    ):
                         selected_items.append(item)
 
         return selected_items, newly_inserted
@@ -201,39 +215,74 @@ class RadarStorage:
                 (run_date,),
             ).fetchall()
 
-        loaded: list[RadarItem] = []
-        for row in rows:
-            try:
-                tags = json.loads(row["tags_json"] or "[]")
-                if not isinstance(tags, list):
-                    tags = []
-            except json.JSONDecodeError:
-                tags = []
-            try:
-                extra = json.loads(row["extra_json"] or "{}")
-                if not isinstance(extra, dict):
-                    extra = {}
-            except json.JSONDecodeError:
-                extra = {}
+        return [self._row_to_item(row) for row in rows]
 
-            loaded.append(
-                RadarItem(
-                    item_key=str(row["item_key"]),
-                    canonical_url=str(row["canonical_url"]),
-                    source_id=str(row["source_id"]),
-                    source_name=str(row["source_name"]),
-                    section=str(row["section"]),
-                    group=str(row["group_name"]),
-                    title=str(row["title"]),
-                    url=str(row["url"]),
-                    published_at=parse_datetime(row["published_at"]),
-                    summary=str(row["summary"] or ""),
-                    author=str(row["author"] or ""),
-                    tags=[str(t) for t in tags],
-                    extra=extra,
+    @staticmethod
+    def _row_to_item(row: sqlite3.Row) -> RadarItem:
+        try:
+            tags = json.loads(row["tags_json"] or "[]")
+            if not isinstance(tags, list):
+                tags = []
+        except json.JSONDecodeError:
+            tags = []
+        try:
+            extra = json.loads(row["extra_json"] or "{}")
+            if not isinstance(extra, dict):
+                extra = {}
+        except json.JSONDecodeError:
+            extra = {}
+        return RadarItem(
+            item_key=str(row["item_key"]),
+            canonical_url=str(row["canonical_url"]),
+            source_id=str(row["source_id"]),
+            source_name=str(row["source_name"]),
+            section=str(row["section"]),
+            group=str(row["group_name"]),
+            title=str(row["title"]),
+            url=str(row["url"]),
+            published_at=parse_datetime(row["published_at"]),
+            summary=str(row["summary"] or ""),
+            author=str(row["author"] or ""),
+            tags=[str(t) for t in tags],
+            extra=extra,
+        )
+
+    def get_unbriefed_items(
+        self,
+        since_iso: str,
+        exclude_keys: set[str] | None = None,
+    ) -> list[RadarItem]:
+        """Load items never delivered in a briefing that are still fresh (first seen since since_iso).
+
+        Covers cursor-based sources (e.g. X) whose items are not re-fetched on the next run,
+        so a failed briefing day does not silently drop them.
+        """
+        rows = self.conn.execute(
+            """
+            SELECT * FROM items
+            WHERE briefed_date IS NULL
+              AND first_seen_at >= ?
+              AND (published_at IS NULL OR published_at >= ?)
+            ORDER BY rowid ASC
+            """,
+            (since_iso, since_iso),
+        ).fetchall()
+        skip = exclude_keys or set()
+        return [self._row_to_item(row) for row in rows if str(row["item_key"]) not in skip]
+
+    def mark_briefed(self, item_keys: list[str], run_date: str) -> int:
+        """Mark items as delivered in the briefing for run_date. Returns rows updated."""
+        if not item_keys:
+            return 0
+        updated = 0
+        with self.conn:
+            for key in item_keys:
+                cur = self.conn.execute(
+                    "UPDATE items SET briefed_date = ? WHERE item_key = ? AND briefed_date IS NULL",
+                    (run_date, key),
                 )
-            )
-        return loaded
+                updated += cur.rowcount
+        return updated
 
     def get_state(self, key: str) -> str | None:
         """Fetch a persisted key-value state entry, or None if absent."""

@@ -10,15 +10,16 @@ from typing import Any
 
 from ai_radar.models import RadarItem, SourceRunResult
 
-_SECTION_ORDER: tuple[tuple[str, str], ...] = (
-    ("tools", "1. 核心工具更新与 Changelog"),
-    ("youtube", "2. YouTube 精选视频"),
-    ("community", "3. 开源与技术社区"),
-)
-_OPTIONAL_SECTIONS: tuple[tuple[str, str], ...] = (
-    ("big5", "五大厂官方动态"),
-    ("tips_and_news", "主流 AI 资讯与实用技巧"),
-    ("x", "X 动态 (Tier 2)"),
+# (section_key, title, always_render). Empty optional sections are omitted.
+_SECTION_LAYOUT: tuple[tuple[str, str, bool], ...] = (
+    ("official_picks", "官方点名的社区作品", False),
+    ("official_posts", "官方号动态（工具技巧 / 信息差来源）", False),
+    ("tools", "核心工具更新与 Changelog", True),
+    ("x", "X 动态 (Tier 2)", False),
+    ("youtube", "YouTube 精选视频", True),
+    ("community", "开源与技术社区", True),
+    ("big5", "五大厂官方动态", False),
+    ("tips_and_news", "主流 AI 资讯与实用技巧", False),
 )
 
 
@@ -93,6 +94,8 @@ def _format_item_lines(item: RadarItem) -> list[str]:
             eng_parts.append(f"{int(extra['bookmarks']):,} bookmarks")
         if eng_parts:
             meta_parts.append(" / ".join(eng_parts))
+    if extra.get("endorsement_count", 0) > 1:
+        meta_parts.append(f"被 {extra['endorsement_count']} 个官方号点名")
     if extra.get("hn_url") and extra.get("hn_url") != item.url:
         meta_parts.append(f"[HN 讨论]({extra['hn_url']})")
 
@@ -107,7 +110,21 @@ def _format_item_lines(item: RadarItem) -> list[str]:
         lines.append(f"  - {' · '.join(meta_parts)}")
     if item.summary:
         lines.append(f"  - {item.summary}")
+    for endorser in extra.get("endorsers") or []:
+        parts = [f"官方点名: {endorser.get('by', '')}（{endorser.get('kind', '')}）"]
+        if endorser.get("context"):
+            parts.append(f"所在帖串: {_one_line(str(endorser['context']), 120)}")
+        if endorser.get("comment"):
+            parts.append(f"官方原话: {_one_line(str(endorser['comment']), 160)}")
+        if endorser.get("url"):
+            parts.append(f"[官方原帖]({endorser['url']})")
+        lines.append(f"  - {' · '.join(parts)}")
     return lines
+
+
+def _one_line(text: str, limit: int) -> str:
+    flat = " ".join(text.split())
+    return flat if len(flat) <= limit else flat[: limit - 1].rstrip() + "…"
 
 
 def _render_section(section_title: str, section_items: list[RadarItem]) -> list[str]:
@@ -160,13 +177,13 @@ def render_daily_markdown(
         "",
     ]
 
-    for section_key, section_title in _SECTION_ORDER:
-        lines.extend(_render_section(section_title, by_section.get(section_key, [])))
-
-    for section_key, section_title in _OPTIONAL_SECTIONS:
+    number = 0
+    for section_key, section_title, always in _SECTION_LAYOUT:
         sec_items = by_section.get(section_key, [])
-        if sec_items:
-            lines.extend(_render_section(section_title, sec_items))
+        if not sec_items and not always:
+            continue
+        number += 1
+        lines.extend(_render_section(f"{number}. {section_title}", sec_items))
 
     lines.extend(
         [
@@ -178,7 +195,8 @@ def render_daily_markdown(
     )
 
     for res in results:
-        note = _escape_table_cell(res.error) if res.error else "-"
+        note_parts = [part for part in (res.error, res.note) if part]
+        note = _escape_table_cell(" / ".join(note_parts)) if note_parts else "-"
         lines.append(
             f"| {_escape_table_cell(res.source_name)} | {_escape_table_cell(res.section)} | "
             f"{res.status} | {res.fetched_count} | {res.filtered_count} | {res.new_count} | "

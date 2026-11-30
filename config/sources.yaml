@@ -9,8 +9,6 @@ ai_keywords:
   - mcp
   - agi
   - vlm
-  - gpu
-  - tpu
   - xai
   - moe
   - asr
@@ -267,6 +265,9 @@ sources:
     enabled: true
     ai_filter: true
     max_items: 20
+    extra:
+      # Fill real stars/forks/language from the GitHub API and drop star-farmed repos.
+      github_enrich: true
 
   - id: github_emerging_skills
     name: "GitHub Emerging AI / MCP / Skills"
@@ -283,6 +284,8 @@ sources:
       query: "(mcp OR \"claude code\" OR \"agent skill\" OR \"coding agent\" OR antigravity) created:>{since_date} stars:>=50"
       lookback_days: 7
       min_stars: 50
+      # Owners to always drop (add any account found pushing fake / malware repos).
+      blocked_owners: []
 
   - id: hacker_news_front
     name: "Hacker News Front Page"
@@ -305,3 +308,37 @@ sources:
     ai_filter: true
     min_points: 30
     max_items: 15
+
+# ----------------------------------------------------------------------------
+# Official accounts: community projects they retweet / quote / reply to / curate.
+# Uses X_API_KEY (twitterapi.io, user timeline endpoint). ~20 tweets per account
+# per run (~$0.003 each). Set X_OFFICIAL_ENABLED=false to switch off.
+# ----------------------------------------------------------------------------
+x_official:
+  enabled: true
+  lookback_hours: 72
+  # Accounts that are never "community work" (company execs, staff news accounts).
+  # Sub-accounts whose handle starts with an org name (e.g. TripoAI_Japan, GoogleCloudTech)
+  # are already treated as official automatically.
+  not_community:
+    - sundarpichai
+    - demishassabis
+    - sama
+    - DarioAmodei
+    - kevinweil
+  accounts:
+    # Google
+    - { handle: googledevs, org: Google }
+    - { handle: GoogleAIStudio, org: Google }
+    - { handle: OfficialLoganK, org: Google }
+    - { handle: antigravity, org: Google }
+    - { handle: GoogleDeepMind, org: Google }
+    - { handle: GeminiApp, org: Google }
+    # Anthropic
+    - { handle: ClaudeDevs, org: Anthropic }
+    - { handle: claudeai, org: Anthropic }
+    # OpenAI
+    - { handle: OpenAIDevs, org: OpenAI }
+    # Creative tools (3D / video)
+    - { handle: tripoai, org: Tripo }
+    - { handle: huggingface, org: Hugging Face }
