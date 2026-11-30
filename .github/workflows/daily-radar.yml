@@ -34,7 +34,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          python -m pip install --upgrade pip
+          python -m pip install --upgrade pip setuptools wheel
           pip install -r requirements.txt
           pip install -e . --no-build-isolation
 
@@ -73,6 +73,7 @@ jobs:
 
       - name: Commit updated state to main
         run: |
+          rm -f state/*.db-wal state/*.db-shm
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/
