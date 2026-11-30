@@ -10,6 +10,7 @@ from ai_radar.config import AppConfig
 from ai_radar.html_renderer import (
     build_daily_html,
     parse_briefing_markdown,
+    parse_raw_markdown_items,
     publish_pages_site,
     render_archive_index_html,
     render_briefing_html,
@@ -200,6 +201,55 @@ class TestHtmlRenderer(unittest.TestCase):
         )
         page = render_briefing_html(doc)
         self.assertNotIn("**", page)
+
+    def test_parse_raw_markdown_items_and_render_explorer(self) -> None:
+        raw_md = """# AI Radar 每日原始情报 (2026-11-30)
+
+## 1. 核心工具更新与 Changelog
+
+### OpenAI Codex
+
+- **[0.174.0-alpha.9](https://github.com/openai/codex/releases/tag/v1)**
+  - OpenAI Codex CLI Releases · 2026-11-30 01:00 UTC
+  - Alpha release notes.
+
+## 3. 开源与技术社区
+
+### GitHub Trending
+
+- **[obra/superpowers](https://github.com/obra/superpowers)**
+  - GitHub Trending (Daily)
+  - Agentic skills framework.
+
+### Hacker News 热议
+
+- **[Claude cryptanalysis](https://news.ycombinator.com/item?id=1)**
+  - Hacker News Front Page · 464 pts / 403 comments
+
+## X 动态 (Tier 2)
+
+### @vista8
+
+- **[@vista8: 4 Obsidian plugins 🔥](https://x.com/vista8/status/1)**
+  - X (twitterapi_io) · 2026-11-30 07:38 UTC
+  - Built 4 Antigravity plugins | 媒体: https://pbs.twimg.com/a.jpg
+
+## 抓取状态汇总
+| a | b |
+"""
+        raw_items = parse_raw_markdown_items(raw_md)
+        self.assertEqual([it.category for it in raw_items], ["tools", "github", "hn", "x"])
+        self.assertNotIn("🔥", raw_items[3].title)
+        self.assertNotIn("pbs.twimg.com", raw_items[3].summary)
+
+        doc = parse_briefing_markdown(SAMPLE_BRIEFING_MD, fallback_date="2026-11-30")
+        page = render_briefing_html(doc, raw_items=raw_items)
+        self.assertIn("全量原始情报速览", page)
+        self.assertIn("全量捕获", page)
+        self.assertIn("X 社区", page)
+        self.assertIn("obra/superpowers", page)
+        self.assertNotIn("🔥", page)
+        self.assertNotIn("box-shadow", page)
 
 
 if __name__ == "__main__":

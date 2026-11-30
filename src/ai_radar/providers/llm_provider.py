@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import re
 import tempfile
 from pathlib import Path
 from typing import Any
@@ -14,9 +15,79 @@ from ai_radar.http_client import post_json
 _DEFAULT_OPENAI_BASE_URL = "https://api.openai.com/v1"
 _FALLBACK_SYSTEM_PROMPT = (
     "你是资深 AI 工程师与技术编辑。请阅读原始抓取 Markdown，去重并提炼重点，"
-    "按四大板块输出中文每日早报：五大厂重大发布与更新、官方社区演示 & 实用 AI 技巧、"
-    "YouTube 精选（看点 + 时长/直链）、灵感火花（最多 2 条）。"
+    "按四大板块输出中文每日早报：核心工具更新 & X 社区实操、GitHub 新工具 & HN 硬核讨论、"
+    "YouTube 精选（看演示 / 傍晚健身纯听）、灵感火花（2–3 条）。"
 )
+_MEDIA_TAIL_RE = re.compile(r"\s*\|\s*媒体:\s*.*$")
+
+
+def _compact_section_lines(section_text: str, max_summary_len: int = 300) -> str:
+    compacted: list[str] = []
+    for line in section_text.splitlines():
+        if line.startswith("  - ") and not line.startswith("  - ["):
+            cleaned = _MEDIA_TAIL_RE.sub("", line).strip()
+            if len(cleaned) > max_summary_len:
+                cleaned = cleaned[: max_summary_len - 1].rstrip() + "…"
+            compacted.append(f"  - {cleaned[2:].strip()}" if cleaned.startswith("- ") else f"  {cleaned}" if not cleaned.startswith("  - ") else cleaned)
+        else:
+            compacted.append(line)
+    return "\n".join(compacted)
+
+
+def _trim_section_to_budget(section_text: str, budget: int) -> str:
+    if len(section_text) <= budget:
+        return section_text
+    lines = section_text.splitlines()
+    kept: list[str] = []
+    used = 0
+    for line in lines:
+        if used + len(line) + 1 > budget:
+            # Stop cleanly before starting a dangling item if we already kept some items.
+            if line.startswith("- **[") and kept:
+                break
+            if kept:
+                break
+        kept.append(line)
+        used += len(line) + 1
+    while kept and kept[-1].startswith("### "):
+        kept.pop()
+    kept.append("_(本区部分条目已截断以控制上下文长度)_")
+    return "\n".join(kept)
+
+
+def _prepare_raw_for_llm(raw_content: str, max_chars: int = 42000) -> str:
+    """Strip status tables/media URLs and budget across sections so no section is starved."""
+    body = raw_content.split("\n## 抓取状态汇总", 1)[0].strip()
+    parts = re.split(r"(?=^## )", body, flags=re.MULTILINE)
+    header = parts[0].strip() if parts and not parts[0].startswith("## ") else ""
+    sections = [p.strip() for p in parts if p.strip().startswith("## ")]
+
+    compacted_sections = [_compact_section_lines(sec) for sec in sections]
+    if not compacted_sections:
+        return body[:max_chars]
+
+    joined = "\n\n".join(([header] if header else []) + compacted_sections)
+    if len(joined) <= max_chars:
+        return joined
+
+    remaining_budget = max(4000, max_chars - len(header) - 200)
+    per_sec_base = remaining_budget // len(compacted_sections)
+
+    # Give surplus from shorter sections to longer sections (e.g., X or community).
+    surplus = 0
+    short_flags = [len(sec) <= per_sec_base for sec in compacted_sections]
+    for sec, is_short in zip(compacted_sections, short_flags):
+        if is_short:
+            surplus += per_sec_base - len(sec)
+
+    long_count = sum(1 for is_short in short_flags if not is_short)
+    extra_per_long = (surplus // long_count) if long_count else 0
+
+    trimmed_sections = [
+        sec if is_short else _trim_section_to_budget(sec, per_sec_base + extra_per_long)
+        for sec, is_short in zip(compacted_sections, short_flags)
+    ]
+    return "\n\n".join(([header] if header else []) + trimmed_sections)
 
 
 def maybe_generate_briefing(
@@ -48,6 +119,7 @@ def maybe_generate_briefing(
 
     system_prompt = _load_prompt(config.prompt_path)
     raw_content = raw_md_path.read_text(encoding="utf-8")
+    compact_raw = _prepare_raw_for_llm(raw_content)
 
     payload: dict[str, Any] = {
         "model": model,
@@ -57,18 +129,22 @@ def maybe_generate_briefing(
                 "role": "user",
                 "content": (
                     f"以下是 {run_date} 的 AI Radar 原始抓取摘要（源文件：{raw_md_path.name}）。"
-                    f"请严格遵循系统提示词中的结构、去重规则和篇幅控制生成今日中文早报：\n\n"
-                    f"{raw_content}"
+                    f"请严格遵循系统提示词中的结构、条数预算和格式规范生成今日中文早报：\n\n"
+                    f"{compact_raw}"
                 ),
             },
         ],
         "temperature": 0.3,
+        "max_tokens": 8192,
     }
+    if "dashscope" in base_url.lower():
+        payload["enable_thinking"] = False
+
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
     }
-    timeout = max(90, int(config.http_timeout or 20))
+    timeout = max(180, int(config.http_timeout or 20))
     response = post_json(endpoint, payload, headers=headers, timeout=timeout)
     briefing_text = _extract_completion_text(response)
 

@@ -59,6 +59,19 @@ class BriefingLink:
 
 
 @dataclass(slots=True)
+class RawFeedItem:
+    """Single item parsed from daily raw Markdown for full-feed browsing."""
+
+    category: str
+    category_label: str
+    group: str
+    title: str
+    url: str
+    meta: str = ""
+    summary: str = ""
+
+
+@dataclass(slots=True)
 class BriefingPoint:
     """Structured plain-language bullet inside a briefing item."""
 
@@ -391,7 +404,7 @@ def parse_briefing_markdown(
         for sec in sections
         for it in sec.items
     )
-    reading_minutes = max(3, min(15, round(total_chars / 260) or 3))
+    reading_minutes = max(3, min(20, round(total_chars / 280) or 3))
 
     source_count = 28
     raw_item_count = 0
@@ -411,6 +424,97 @@ def parse_briefing_markdown(
         reading_minutes=reading_minutes,
         generated_at=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
     )
+
+
+_RAW_ITEM_LINE_RE = re.compile(r"^- \*\*\[(.*)\]\((https?://[^\s)]+)\)\*\*\s*$")
+_RAW_MEDIA_TAIL_RE = re.compile(r"\s*\|\s*媒体:\s*.*$")
+_RAW_CAT_ORDER: tuple[tuple[str, str], ...] = (
+    ("x", "X 社区"),
+    ("github", "GitHub"),
+    ("hn", "HN 讨论"),
+    ("youtube", "YouTube"),
+    ("tools", "工具更新"),
+    ("other", "其他"),
+)
+
+
+def _classify_raw_category(h2_title: str, h3_title: str) -> tuple[str, str]:
+    h2_low = h2_title.lower()
+    h3_low = h3_title.lower()
+    if "x 动态" in h2_title or h3_title.startswith("@"):
+        return "x", "X 社区"
+    if "核心工具" in h2_title or "五大厂" in h2_title:
+        return "tools", "工具更新"
+    if "youtube" in h2_low:
+        return "youtube", "YouTube"
+    if "github" in h3_low:
+        return "github", "GitHub"
+    if "hacker news" in h3_low or "show hn" in h3_low:
+        return "hn", "HN 讨论"
+    return "other", "其他"
+
+
+def parse_raw_markdown_items(raw_md_text: str) -> list[RawFeedItem]:
+    """Parse YYYY-MM-DD-raw.md into structured items for the interactive raw explorer."""
+    items: list[RawFeedItem] = []
+    current_h2 = ""
+    current_h3 = ""
+    current: RawFeedItem | None = None
+
+    def _flush_raw() -> None:
+        nonlocal current
+        if current is not None:
+            items.append(current)
+            current = None
+
+    for raw_line in raw_md_text.splitlines():
+        stripped = raw_line.strip()
+        if stripped.startswith("## 抓取状态汇总"):
+            break
+        if stripped.startswith("## "):
+            _flush_raw()
+            current_h2 = stripped[3:].strip()
+            current_h3 = ""
+            continue
+        if stripped.startswith("### "):
+            _flush_raw()
+            current_h3 = stripped[4:].strip()
+            continue
+
+        item_match = _RAW_ITEM_LINE_RE.match(stripped)
+        if item_match:
+            _flush_raw()
+            cat, cat_label = _classify_raw_category(current_h2, current_h3)
+            raw_title = item_match.group(1).replace("\\[", "[").replace("\\]", "]")
+            title = _strip_emojis(raw_title)
+            url = item_match.group(2).strip()
+            group = _strip_emojis(current_h3 or current_h2)
+            current = RawFeedItem(
+                category=cat,
+                category_label=cat_label,
+                group=group,
+                title=title or url,
+                url=url,
+            )
+            continue
+
+        if current is not None and raw_line.startswith("  - "):
+            body = raw_line[4:].strip()
+            if not current.meta and (
+                " · " in body or "UTC" in body or "views" in body or "pts /" in body or "★ " in body
+            ):
+                clean_meta = _strip_emojis(_MD_LINK_RE.sub(r"\1", body)).replace("`", "")
+                current.meta = clean_meta
+            else:
+                clean_sum = _RAW_MEDIA_TAIL_RE.sub("", body).strip()
+                clean_sum = _clean_md_inline(clean_sum)
+                if len(clean_sum) > 220:
+                    clean_sum = clean_sum[:219].rstrip() + "…"
+                if clean_sum:
+                    current.summary = f"{current.summary} {clean_sum}".strip()
+
+    _flush_raw()
+    return items
 
 
 def _domain_label(url: str) -> str:
@@ -663,6 +767,24 @@ _SWISS_CSS = """
     margin: 0;
   }
 
+  /* 全量速览区 */
+  .raw-controls {
+    grid-column: 5 / span 8;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .raw-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .raw-list { grid-column: 5 / span 8; list-style: none; margin: 0; padding: 0; }
+  .raw-row { padding: 12px 0; border-bottom: 1px solid var(--c-line-soft); overflow-wrap: anywhere; }
+  .raw-row.is-hidden, .raw-row.is-collapsed { display: none; }
+  .raw-head { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; margin-bottom: 4px; }
+  .raw-title { font-weight: 700; font-size: 16px; color: var(--c-text); text-decoration: none; line-height: 1.4; }
+  .raw-title:hover { color: var(--c-accent); text-decoration: underline; }
+  .raw-sum { margin: 4px 0 0; font-size: 14px; color: var(--c-text-2); line-height: 1.55; }
+  .raw-more { grid-column: 5 / span 8; margin-top: 16px; display: flex; align-items: center; gap: 12px; }
+
   /* 归档搜索与表格 */
   .archive-search {
     grid-column: 2 / span 11;
@@ -737,7 +859,7 @@ _SWISS_CSS = """
     .filterbar .label { grid-column: 2 / span 11; }
     .filterbar .controls { grid-column: 2 / span 11; }
     .band .rail { grid-column: 2 / span 11; }
-    .band .entries, .quiet-box { grid-column: 2 / span 11; }
+    .band .entries, .quiet-box, .raw-controls, .raw-list, .raw-more { grid-column: 2 / span 11; }
     .archive-row { grid-template-columns: 120px 1fr; row-gap: 8px; }
     .archive-row .acts { grid-column: 1 / -1; }
   }
@@ -763,7 +885,7 @@ _SWISS_CSS = """
     }
     .filterbar .label, .filterbar .controls { grid-column: 1 / -1; }
     .band { padding-top: 22px; padding-bottom: 36px; }
-    .band .rail, .band .entries, .quiet-box { grid-column: 1 / -1; }
+    .band .rail, .band .entries, .quiet-box, .raw-controls, .raw-list, .raw-more { grid-column: 1 / -1; }
     .archive-search, .archive-list { grid-column: 1 / -1; }
     .input-box { min-width: 0; width: 100%; }
     .archive-row { grid-template-columns: 1fr; row-gap: 6px; }
@@ -805,17 +927,92 @@ def _short_nav_label(sec: BriefingSection) -> str:
     return _SHORT_NAV_LABELS.get(sec.key, sec.title[:6])
 
 
+def _render_raw_explorer_section(raw_items: list[RawFeedItem]) -> str:
+    if not raw_items:
+        return ""
+
+    counts: dict[str, int] = {}
+    for it in raw_items:
+        counts[it.category] = counts.get(it.category, 0) + 1
+
+    pill_btns: list[str] = [
+        f'<button class="btn btn-line btn-sm is-active" type="button" data-raw-cat="all">全部 (<span class="num">{len(raw_items)}</span>)</button>'
+    ]
+    for cat_key, cat_label in _RAW_CAT_ORDER:
+        cnt = counts.get(cat_key, 0)
+        if cnt:
+            pill_btns.append(
+                f'<button class="btn btn-line btn-sm" type="button" data-raw-cat="{html.escape(cat_key)}">'
+                f'{html.escape(cat_label)} (<span class="num">{cnt}</span>)</button>'
+            )
+
+    rows_html: list[str] = []
+    initial_limit = 24
+    for idx, it in enumerate(raw_items):
+        collapsed_cls = " is-collapsed" if idx >= initial_limit else ""
+        search_blob = f"{it.category_label} {it.group} {it.title} {it.meta} {it.summary}".lower()
+        group_badge = (
+            f'<span class="entry-meta">{html.escape(it.group)}</span>'
+            if it.group and it.group != it.category_label
+            else ""
+        )
+        meta_span = (
+            f'<span class="entry-meta num">{html.escape(it.meta)}</span>'
+            if it.meta
+            else ""
+        )
+        sum_p = f'<p class="raw-sum">{html.escape(it.summary)}</p>' if it.summary else ""
+        rows_html.append(
+            f'<li class="raw-row{collapsed_cls}" data-raw-cat="{html.escape(it.category)}" '
+            f'data-raw-search="{html.escape(search_blob)}">'
+            f'<div class="raw-head"><span class="entry-tag">{html.escape(it.category_label)}</span>'
+            f"{group_badge}{meta_span}</div>"
+            f'<a class="raw-title" href="{html.escape(it.url)}" target="_blank" rel="noopener noreferrer">'
+            f"{html.escape(it.title)}</a>"
+            f"{sum_p}</li>"
+        )
+
+    toggle_html = ""
+    if len(raw_items) > initial_limit:
+        toggle_html = (
+            f'<div class="raw-more">'
+            f'<button id="raw-toggle" class="btn btn-line btn-sm" type="button" data-limit="{initial_limit}">'
+            f'展开全部 <span class="num">{len(raw_items)}</span> 条</button>'
+            f'<span id="raw-status" class="note muted num">当前显示前 {initial_limit} / {len(raw_items)} 条</span>'
+            f"</div>"
+        )
+
+    return f"""
+  <section id="sec-raw" class="band grid" data-section="raw" aria-labelledby="h-raw">
+    <div class="index red num">06</div>
+    <div class="rail">
+      <h2 id="h-raw">全量原始情报速览</h2>
+      <p class="note muted">完整收录今日抓回的 {len(raw_items)} 条高信号原始条目，支持按渠道筛选或关键词实时检索。</p>
+    </div>
+    <div class="raw-controls">
+      <div class="raw-pills">{"".join(pill_btns)}</div>
+      <input id="raw-q" class="input-box" type="search" placeholder="筛选全量 {len(raw_items)} 条：输入 @博主、仓库名、工具或关键词…">
+    </div>
+    <ol id="raw-list" class="raw-list">{"".join(rows_html)}</ol>
+    {toggle_html}
+  </section>"""
+
+
 def render_briefing_html(
     doc: BriefingDocument,
     prev_date: str | None = None,
     archive_href: str = "index.html",
     show_aihot_link: bool = True,
+    raw_items: list[RawFeedItem] | None = None,
 ) -> str:
     """Render a BriefingDocument to a single-file Swiss International Style HTML page."""
+    raw_list = raw_items or []
     nav_links = [
         f'<a href="#sec-{html.escape(sec.key)}">{html.escape(sec.index_num)} {html.escape(_short_nav_label(sec))}</a>'
         for sec in doc.sections
     ]
+    if raw_list:
+        nav_links.append('<a href="#sec-raw">06 全量速览</a>')
     nav_links.append(f'<a href="{html.escape(archive_href)}">往期归档</a>')
     if show_aihot_link:
         nav_links.append('<a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot.news ↗</a>')
@@ -836,6 +1033,11 @@ def render_briefing_html(
             f'<button class="btn btn-line btn-sm" type="button" data-filter="{html.escape(sec.key)}"{disabled_attr}>'
             f'{html.escape(sec.index_num)} {html.escape(sec.title)}'
             f' (<span class="num">{len(sec.items)}</span>)</button>'
+        )
+    if raw_list:
+        filter_buttons.append(
+            f'<button class="btn btn-line btn-sm" type="button" data-filter="raw">'
+            f'06 全量速览 (<span class="num">{len(raw_list)}</span>)</button>'
         )
 
     sections_html: list[str] = []
@@ -896,6 +1098,13 @@ def render_briefing_html(
   </section>"""
         )
 
+    mid_kpi_html = (
+        f'<dl class="fig"><dt>全量捕获</dt><dd class="num">{len(raw_list)}<small>条</small></dd></dl>'
+        if raw_list
+        else f'<dl class="fig"><dt>监测信源</dt><dd class="num">{doc.source_count}<small>个</small></dd></dl>'
+    )
+    raw_explorer_html = _render_raw_explorer_section(raw_list)
+
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -930,7 +1139,7 @@ def render_briefing_html(
   <section id="figures" class="figures grid" aria-label="本期数据">
     <div class="index red num">01</div>
     <dl class="fig"><dt>本期精选</dt><dd class="num">{doc.curated_count}<small>条</small></dd></dl>
-    <dl class="fig"><dt>监测信源</dt><dd class="num">{doc.source_count}<small>个</small></dd></dl>
+    {mid_kpi_html}
     <dl class="fig"><dt>预计阅读</dt><dd class="num">{doc.reading_minutes}<small>分钟</small></dd></dl>
   </section>
 
@@ -939,6 +1148,7 @@ def render_briefing_html(
     <div class="controls">{"".join(filter_buttons)}</div>
   </section>
   {"".join(sections_html)}
+  {raw_explorer_html}
 </main>
 
 <footer class="foot grid">
@@ -963,6 +1173,62 @@ def render_briefing_html(
         }});
       }});
     }});
+
+    var rawPills = document.querySelectorAll('.raw-pills [data-raw-cat]');
+    var rawInput = document.getElementById('raw-q');
+    var rawRows = document.querySelectorAll('#raw-list .raw-row');
+    var rawToggle = document.getElementById('raw-toggle');
+    var rawStatus = document.getElementById('raw-status');
+    var activeCat = 'all';
+    var expanded = false;
+    var limit = rawToggle ? parseInt(rawToggle.getAttribute('data-limit') || '24', 10) : 24;
+
+    function updateRawList() {{
+      if (!rawRows.length) return;
+      var q = rawInput ? rawInput.value.trim().toLowerCase() : '';
+      var filtering = activeCat !== 'all' || q !== '';
+      var matched = 0;
+      var shown = 0;
+      rawRows.forEach(function (row) {{
+        var cat = row.getAttribute('data-raw-cat') || '';
+        var blob = row.getAttribute('data-raw-search') || '';
+        var ok = (activeCat === 'all' || cat === activeCat) && (q === '' || blob.indexOf(q) !== -1);
+        row.classList.toggle('is-hidden', !ok);
+        if (ok) {{
+          matched++;
+          var collapse = !filtering && !expanded && matched > limit;
+          row.classList.toggle('is-collapsed', collapse);
+          if (!collapse) shown++;
+        }} else {{
+          row.classList.remove('is-collapsed');
+        }}
+      }});
+      if (rawToggle) {{
+        rawToggle.style.display = filtering || matched <= limit ? 'none' : '';
+        rawToggle.textContent = expanded ? '收起部分条目' : '展开全部 ' + matched + ' 条';
+      }}
+      if (rawStatus) {{
+        rawStatus.textContent = filtering
+          ? '命中 ' + matched + ' / ' + rawRows.length + ' 条'
+          : '当前显示 ' + shown + ' / ' + matched + ' 条';
+      }}
+    }}
+
+    rawPills.forEach(function (pill) {{
+      pill.addEventListener('click', function () {{
+        activeCat = pill.getAttribute('data-raw-cat') || 'all';
+        rawPills.forEach(function (p) {{ p.classList.remove('is-active'); }});
+        pill.classList.add('is-active');
+        updateRawList();
+      }});
+    }});
+    if (rawInput) rawInput.addEventListener('input', updateRawList);
+    if (rawToggle) {{
+      rawToggle.addEventListener('click', function () {{
+        expanded = !expanded;
+        updateRawList();
+      }});
+    }}
   }})();
 </script>
 </body>
@@ -1140,6 +1406,16 @@ def _discover_archive_docs(daily_dir: Path) -> list[BriefingDocument]:
     return [docs_by_date[d] for d in sorted(docs_by_date.keys(), reverse=True)]
 
 
+def _load_raw_items_for_date(daily_dir: Path, date_str: str) -> list[RawFeedItem]:
+    raw_path = daily_dir / f"{date_str}-raw.md"
+    if not raw_path.is_file():
+        return []
+    try:
+        return parse_raw_markdown_items(raw_path.read_text(encoding="utf-8"))
+    except OSError:
+        return []
+
+
 def build_daily_html(
     input_path: Path,
     daily_dir: Path | None = None,
@@ -1176,7 +1452,11 @@ def build_daily_html(
 
     dated_html_path = target_dir / f"{doc.date}-briefing.html"
     latest_html_path = target_dir / "latest-briefing.html"
-    rendered_html = render_briefing_html(doc, prev_date=_prev_date_for(doc.date))
+    rendered_html = render_briefing_html(
+        doc,
+        prev_date=_prev_date_for(doc.date),
+        raw_items=_load_raw_items_for_date(target_dir, doc.date),
+    )
     _atomic_write_text(dated_html_path, rendered_html)
     _atomic_write_text(latest_html_path, rendered_html)
 
@@ -1190,7 +1470,11 @@ def build_daily_html(
                     arch_json,
                     json.dumps(arch_doc.to_dict(), ensure_ascii=False, indent=2) + "\n",
                 )
-            arch_html = render_briefing_html(arch_doc, prev_date=_prev_date_for(arch_doc.date))
+            arch_html = render_briefing_html(
+                arch_doc,
+                prev_date=_prev_date_for(arch_doc.date),
+                raw_items=_load_raw_items_for_date(target_dir, arch_doc.date),
+            )
             _atomic_write_text(target_dir / f"{arch_doc.date}-briefing.html", arch_html)
 
     archive_entries = [
@@ -1304,6 +1588,7 @@ def publish_pages_site(
             arch_doc,
             prev_date=_prev_date_for(arch_doc.date),
             archive_href="archive.html",
+            raw_items=_load_raw_items_for_date(src_dir, arch_doc.date),
         )
         _atomic_write_text(out_dir / f"{arch_doc.date}-briefing.html", rendered_html)
         if idx == 0:

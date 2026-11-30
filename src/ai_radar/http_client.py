@@ -165,6 +165,7 @@ def post_json(
     payload: dict[str, Any],
     headers: dict[str, str] | None = None,
     timeout: int = 90,
+    retries: int = 2,
 ) -> Any:
     """POST a JSON payload and parse the JSON response."""
     req_headers = _merge_headers(
@@ -181,6 +182,6 @@ def post_json(
         data=body,
         headers=req_headers,
         timeout=timeout,
-        retries=2,
+        retries=retries,
     )
     return json.loads(raw.decode("utf-8", errors="replace"))

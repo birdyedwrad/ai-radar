@@ -8,7 +8,7 @@ from unittest.mock import patch
 import urllib.error
 
 from ai_radar.config import AppConfig
-from ai_radar.providers.llm_provider import maybe_generate_briefing
+from ai_radar.providers.llm_provider import _prepare_raw_for_llm, maybe_generate_briefing
 from ai_radar.providers.x_provider import fetch_x_items
 from ai_radar.storage import RadarStorage
 
@@ -325,6 +325,54 @@ class TestLLMProvider(unittest.TestCase):
         self.assertEqual(captured["payload"]["model"], "glm-4.7-flash")
         self.assertEqual(captured["payload"]["messages"][0]["content"], "System briefing prompt.")
         self.assertIn("# Raw Data", captured["payload"]["messages"][1]["content"])
+
+    def test_prepare_raw_for_llm_strips_status_and_preserves_x_under_budget(self) -> None:
+        raw = (
+            "# AI Radar (2026-11-30)\n\n"
+            "## 1. 核心工具更新与 Changelog\n\n- **[Tool A](https://example.com/a)**\n  - Summary A\n\n"
+            "## 3. 开源与技术社区\n\n"
+            + "\n".join(
+                f"- **[Repo {i}](https://github.com/org/repo-{i})**\n  - {'x' * 500}"
+                for i in range(40)
+            )
+            + "\n\n## X 动态 (Tier 2)\n\n### @op7418\n\n"
+            "- **[@op7418: Workflow tip](https://x.com/op7418/status/1)**\n"
+            "  - Great Claude Code trick | 媒体: https://video.twimg.com/foo.mp4\n\n"
+            "## 抓取状态汇总\n\n| Source | ok |\n"
+        )
+        compacted = _prepare_raw_for_llm(raw, max_chars=4500)
+        self.assertNotIn("抓取状态汇总", compacted)
+        self.assertNotIn("video.twimg.com", compacted)
+        self.assertIn("## X 动态 (Tier 2)", compacted)
+        self.assertIn("Great Claude Code trick", compacted)
+        self.assertLessEqual(len(compacted), 4800)
+
+    def test_dashscope_sets_enable_thinking_false_and_extended_timeout(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg = _make_config(
+                Path(tmp),
+                llm_provider="openai_compatible",
+                llm_base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
+                llm_api_key="sk-qwen",
+                llm_model="qwen3.8-flash",
+            )
+            cfg.daily_dir.mkdir(parents=True, exist_ok=True)
+            raw_md = cfg.daily_dir / "latest-raw.md"
+            raw_md.write_text("# Raw\n- Item", encoding="utf-8")
+
+            captured: dict[str, object] = {}
+
+            def fake_post_json(url: str, payload, headers=None, timeout=90):
+                captured["payload"] = payload
+                captured["timeout"] = timeout
+                return {"choices": [{"message": {"content": "### 1. 核心工具更新\n- **[Test] Hi**"}}]}
+
+            with patch("ai_radar.providers.llm_provider.post_json", side_effect=fake_post_json):
+                maybe_generate_briefing(cfg, raw_md, "2026-11-30")
+
+        self.assertFalse(captured["payload"]["enable_thinking"])
+        self.assertEqual(captured["payload"]["max_tokens"], 8192)
+        self.assertGreaterEqual(int(captured["timeout"]), 180)
 
 
 if __name__ == "__main__":
