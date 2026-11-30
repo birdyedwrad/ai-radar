@@ -9,7 +9,54 @@
       "title": "核心工具更新 & X 社区实操",
       "note": "",
       "empty_note": "今日暂无高信号更新。",
-      "items": []
+      "items": [
+        {
+          "tag": "Codex",
+          "title": "0.174.0-alpha.9 进入 alpha 迭代",
+          "meta": "",
+          "points": [
+            {
+              "label": "发生了什么",
+              "text": "OpenAI Codex CLI 发布 0.174.0-alpha.9，属于 Rust 版本线的预发布更新。"
+            },
+            {
+              "label": "有什么用",
+              "text": "跟进 Codex CLI 可观察后续稳定版是否带来新命令、模型路由或 Agent 工作流变化。"
+            }
+          ],
+          "links": [
+            {
+              "label": "原文",
+              "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9"
+            }
+          ]
+        },
+        {
+          "tag": "Antigravity",
+          "title": "MCP Apps 与插件生态进入产品主线",
+          "meta": "",
+          "points": [
+            {
+              "label": "发生了什么",
+              "text": "Google Antigravity 博客宣布把 MCP Apps 带入 Antigravity，并扩展插件生态。"
+            },
+            {
+              "label": "有什么用",
+              "text": "如果已在用 Antigravity / Gemini CLI，可优先验证 MCP Apps 是否能替代部分自定义插件，降低 Agent 接入外部工具的重复开发。"
+            }
+          ],
+          "links": [
+            {
+              "label": "原文",
+              "url": "https://antigravity.google/blog/mcp-apps-in-antigravity"
+            },
+            {
+              "label": "原文",
+              "url": "https://antigravity.google/blog/plugin-ecosystem-momentum"
+            }
+          ]
+        }
+      ]
     },
     {
       "key": "tips",
@@ -17,7 +64,96 @@
       "title": "GitHub 新工具 & HN 硬核讨论",
       "note": "",
       "empty_note": "今日暂无高信号更新。",
-      "items": []
+      "items": [
+        {
+          "tag": "GitHub",
+          "title": "Superpowers：给编码 Agent 装上可组合技能框架",
+          "meta": "",
+          "points": [
+            {
+              "label": "适用场景",
+              "text": "解决 Agent 每次都要重新解释流程、不会稳定遵循开发方法的问题。"
+            },
+            {
+              "label": "核心亮点",
+              "text": "项目把“技能 + 初始指令”做成框架，兼容 Claude Code、Antigravity、Codex、Cursor，适合沉淀团队级 Agent 工作流。"
+            }
+          ],
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/obra/superpowers"
+            }
+          ]
+        },
+        {
+          "tag": "GitHub",
+          "title": "last30days-skill：让 Agent 按真实社区信号做研究",
+          "meta": "",
+          "points": [
+            {
+              "label": "适用场景",
+              "text": "产品调研、热点复盘、竞品观察时，需要把 Reddit、X、YouTube、HN、Polymarket 等信号合成摘要。"
+            },
+            {
+              "label": "核心亮点",
+              "text": "它不是普通搜索，而是用点赞、收藏、真实资金等信号排序，可作为 Claude Code / Agent 的 `/last30days` 类研究技能。"
+            }
+          ],
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/mvanhorn/last30days-skill"
+            }
+          ]
+        },
+        {
+          "tag": "GitHub",
+          "title": "diagram-design：用 Agent Skill 输出可编辑 HTML/SVG 图表",
+          "meta": "",
+          "points": [
+            {
+              "label": "适用场景",
+              "text": "写方案、做汇报、画架构图时，不想让 AI 生成丑陋 Mermaid 图。"
+            },
+            {
+              "label": "核心亮点",
+              "text": "提供 52 种图表类型，输出自包含 HTML + SVG，可接入 Claude Code、Codex、Cursor 等编码 Agent。"
+            }
+          ],
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/cathrynlavery/diagram-design"
+            }
+          ]
+        },
+        {
+          "tag": "HN",
+          "title": "TrojanMaxxing：用权重空间编程一次性移除 VLM 后门",
+          "meta": "",
+          "points": [
+            {
+              "label": "适用场景",
+              "text": "大模型安全、后门检测与模型供应链审计。"
+            },
+            {
+              "label": "核心亮点",
+              "text": "论文提出直接修改权重空间来清除 VLM 后门，HN 235 分、73 条评论，适合关注模型安全的工程师跟进。"
+            }
+          ],
+          "links": [
+            {
+              "label": "原文",
+              "url": "https://arxiv.org/abs/2611.27425"
+            },
+            {
+              "label": "HN讨论",
+              "url": "https://news.ycombinator.com/item?id=50689903"
+            }
+          ]
+        }
+      ]
     },
     {
       "key": "youtube",
@@ -25,7 +161,59 @@
       "title": "YouTube 精选（看演示 / 傍晚健身纯听）",
       "note": "",
       "empty_note": "今日暂无高信号更新。",
-      "items": []
+      "items": [
+        {
+          "tag": "傍晚健身纯听",
+          "title": "Latent Space｜把 BabyAGI 塞进 Qwen：Qwenputer 与模型内计算机",
+          "meta": "时长未知",
+          "points": [
+            {
+              "label": "核心看点",
+              "text": "访谈围绕“在模型权重里放文件系统、CPU、Agent 循环”的极端实验，适合理解 Agent 与模型内部表征的边界。"
+            }
+          ],
+          "links": [
+            {
+              "label": "观看直链",
+              "url": "https://www.youtube.com/watch?v=FE8To1gW1Jw"
+            }
+          ]
+        },
+        {
+          "tag": "傍晚健身纯听",
+          "title": "Dwarkesh Patel｜关于 AI 现状的诚实对话：2029 前智能爆炸有多可能？",
+          "meta": "时长未知",
+          "points": [
+            {
+              "label": "核心看点",
+              "text": "Ege Erdil 与 Daniel Kokotajlo 对 AI 能力跃迁概率分歧清晰，适合建立对近期智能体 / AGI 风险的判断框架。"
+            }
+          ],
+          "links": [
+            {
+              "label": "观看直链",
+              "url": "https://www.youtube.com/watch?v=TbKkN1cesTo"
+            }
+          ]
+        },
+        {
+          "tag": "看演示",
+          "title": "IndyDevDan｜Meta Software Factory：让 Agent 搭建自己的小型软件工厂",
+          "meta": "时长未知",
+          "points": [
+            {
+              "label": "核心看点",
+              "text": "核心观点是人不应永远在 loop 里，而是构建能持续生成、部署、修复小软件系统的系统，适合做 Agent 工程化参考。"
+            }
+          ],
+          "links": [
+            {
+              "label": "观看直链",
+              "url": "https://www.youtube.com/watch?v=PuHDu3Kn8sQ"
+            }
+          ]
+        }
+      ]
     },
     {
       "key": "sparks",
@@ -40,8 +228,8 @@
           "meta": "",
           "points": [
             {
-              "label": "",
-              "text": "演示脚本：用 last30days-skill 对“Claude Code Skills”做 30 秒演示：输入主题，输出 Reddit、X、HN 高赞信号合成摘要，对比普通搜索的噪音。"
+              "label": "演示脚本",
+              "text": "用 last30days-skill 对“Claude Code Skills”做 30 秒演示：输入主题，输出 Reddit、X、HN 高赞信号合成摘要，对比普通搜索的噪音。"
             }
           ],
           "links": []
@@ -52,8 +240,8 @@
           "meta": "",
           "points": [
             {
-              "label": "",
-              "text": "MVP 思路：先用 Superpowers 固化“需求拆解—编码—测试—汇报”流程，再挂上 diagram-design 自动生成架构图，形成可复用的开发 Agent Skill。"
+              "label": "MVP 思路",
+              "text": "先用 Superpowers 固化“需求拆解—编码—测试—汇报”流程，再挂上 diagram-design 自动生成架构图，形成可复用的开发 Agent Skill。"
             }
           ],
           "links": []
@@ -61,9 +249,9 @@
       ]
     }
   ],
-  "source_count": 19,
-  "raw_item_count": 49,
-  "curated_count": 2,
-  "reading_minutes": 3,
-  "generated_at": "2026-11-30 11:12 UTC"
+  "source_count": 20,
+  "raw_item_count": 146,
+  "curated_count": 11,
+  "reading_minutes": 6,
+  "generated_at": "2026-11-30 11:30 UTC"
 }
