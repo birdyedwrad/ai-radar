@@ -1,0 +1,307 @@
+ai_keywords:
+  # Short acronyms (matched with regex word boundaries \b...\b)
+  - ai
+  - ml
+  - llm
+  - llms
+  - gpt
+  - rag
+  - mcp
+  - agi
+  - vlm
+  - gpu
+  - tpu
+  - xai
+  - moe
+  - asr
+  - tts
+  - vllm
+  - rlhf
+  - lora
+  - sota
+  # Labs, models & products
+  - openai
+  - chatgpt
+  - codex
+  - sora
+  - anthropic
+  - claude
+  - deepmind
+  - gemini
+  - antigravity
+  - veo
+  - grok
+  - llama
+  - meta ai
+  - qwen
+  - deepseek
+  - mistral
+  - hugging face
+  - huggingface
+  - midjourney
+  - cursor
+  - windsurf
+  - copilot
+  - openclaw
+  - notebooklm
+  # Technical & agentic AI terms
+  - agent
+  - agents
+  - agentic
+  - multi-agent
+  - model context protocol
+  - mcp server
+  - transformer
+  - transformers
+  - diffusion
+  - multimodal
+  - reasoning
+  - embedding
+  - embeddings
+  - vector database
+  - fine-tuning
+  - finetuning
+  - post-training
+  - pretraining
+  - inference
+  - quantization
+  - benchmark
+  - benchmarks
+  - machine learning
+  - deep learning
+  - reinforcement learning
+  - neural network
+  - foundation model
+  - language model
+  - vision-language
+  - coding assistant
+  - ai coding
+  - generative ai
+  - pytorch
+  - ollama
+  - llama.cpp
+  - mlx
+  - langchain
+  - langgraph
+  - crewai
+  - autogen
+  - prompt engineering
+  - tool use
+  - function calling
+  - computer use
+
+sources:
+  # ----------------------------------------------------------------------------
+  # 1. Core AI Coding Tools & Protocol Changelogs (Releases Atom / Blog RSS)
+  # ----------------------------------------------------------------------------
+  - id: claude_code_releases
+    name: "Claude Code Releases"
+    type: rss
+    url: "https://github.com/anthropics/claude-code/releases.atom"
+    section: tools
+    group: "Claude Code"
+    enabled: true
+    window_hours: 72
+    require_date: true
+    max_items: 10
+
+  - id: codex_cli_releases
+    name: "OpenAI Codex CLI Releases"
+    type: rss
+    url: "https://github.com/openai/codex/releases.atom"
+    section: tools
+    group: "OpenAI Codex"
+    enabled: true
+    window_hours: 72
+    require_date: true
+    max_items: 10
+
+  - id: gemini_cli_releases
+    name: "Google Gemini CLI Releases"
+    type: rss
+    url: "https://github.com/google-gemini/gemini-cli/releases.atom"
+    section: tools
+    group: "Gemini CLI"
+    enabled: true
+    window_hours: 72
+    require_date: true
+    max_items: 10
+
+  - id: mcp_spec_releases
+    name: "MCP Spec Releases"
+    type: rss
+    url: "https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom"
+    section: tools
+    group: "MCP Protocol & SDKs"
+    enabled: true
+    window_hours: 168
+    require_date: true
+    max_items: 10
+
+  - id: mcp_python_sdk_releases
+    name: "MCP Python SDK Releases"
+    type: rss
+    url: "https://github.com/modelcontextprotocol/python-sdk/releases.atom"
+    section: tools
+    group: "MCP Protocol & SDKs"
+    enabled: true
+    window_hours: 168
+    require_date: true
+    max_items: 10
+
+  - id: mcp_ts_sdk_releases
+    name: "MCP TypeScript SDK Releases"
+    type: rss
+    url: "https://github.com/modelcontextprotocol/typescript-sdk/releases.atom"
+    section: tools
+    group: "MCP Protocol & SDKs"
+    enabled: true
+    window_hours: 168
+    require_date: true
+    max_items: 10
+
+  - id: google_antigravity_blog
+    name: "Google Antigravity Blog"
+    type: rss
+    url: "https://antigravity.google/blog/rss.xml"
+    section: tools
+    group: "Google Antigravity"
+    enabled: true
+    optional: true
+    window_hours: 168
+    require_date: true
+    max_items: 10
+
+  # ----------------------------------------------------------------------------
+  # 2. YouTube Long-Form & Podcasts (playlist_id=UULF... excludes Shorts)
+  # ----------------------------------------------------------------------------
+  - id: yt_andrej_karpathy
+    name: "Andrej Karpathy (YouTube)"
+    type: youtube
+    url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXUPKJO5MZQN11PqgIvyuvQ"
+    section: youtube
+    group: "Practitioner"
+    enabled: true
+    window_hours: 168
+    max_items: 10
+
+  - id: yt_ai_jason
+    name: "AI Jason (YouTube)"
+    type: youtube
+    url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFrXSVX9a1mj8l0CMLwKgMVw"
+    section: youtube
+    group: "Practitioner"
+    enabled: true
+    window_hours: 168
+    max_items: 10
+
+  - id: yt_indydevdan
+    name: "IndyDevDan (YouTube)"
+    type: youtube
+    url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF_x36zCEGilGpB1m-V4gmjg"
+    section: youtube
+    group: "Practitioner"
+    enabled: true
+    window_hours: 168
+    max_items: 10
+
+  - id: yt_fireship
+    name: "Fireship (YouTube)"
+    type: youtube
+    url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFsBjURrPoezykLs9EqgamOA"
+    section: youtube
+    group: "Practitioner"
+    enabled: true
+    window_hours: 168
+    max_items: 10
+
+  - id: yt_ai_explained
+    name: "AI Explained (YouTube)"
+    type: youtube
+    url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFNJ1Ymd5yFuUPtn21xtRbbw"
+    section: youtube
+    group: "Practitioner"
+    enabled: true
+    window_hours: 168
+    max_items: 10
+
+  - id: yt_latent_space
+    name: "Latent Space (YouTube)"
+    type: youtube
+    url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFxBcwypKK-W3GHd_RZ9FZrQ"
+    section: youtube
+    group: "Podcast"
+    enabled: true
+    window_hours: 168
+    max_items: 10
+
+  - id: yt_dwarkesh_patel
+    name: "Dwarkesh Patel (YouTube)"
+    type: youtube
+    url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFXl4i9dYBrFOabk0xGmbkRA"
+    section: youtube
+    group: "Podcast"
+    enabled: true
+    window_hours: 168
+    max_items: 10
+
+  - id: yt_no_priors
+    name: "No Priors (YouTube)"
+    type: youtube
+    url: "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFSI7h9hydQ40K5MJHnCrQvw"
+    section: youtube
+    group: "Podcast"
+    enabled: true
+    window_hours: 168
+    max_items: 10
+
+  # ----------------------------------------------------------------------------
+  # 3. GitHub Open-Source Tools, Emerging Skills & Hacker News Engineering
+  # ----------------------------------------------------------------------------
+  - id: github_trending
+    name: "GitHub Trending (Daily)"
+    type: rss
+    url: "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml"
+    section: community
+    group: "GitHub Trending"
+    enabled: true
+    ai_filter: true
+    max_items: 20
+
+  - id: github_emerging_skills
+    name: "GitHub Emerging AI / MCP / Skills"
+    type: github_search
+    url: "https://api.github.com/search/repositories"
+    section: community
+    group: "GitHub 新兴 Agent / MCP 工具"
+    enabled: true
+    optional: true
+    window_hours: 168
+    min_points: 50
+    max_items: 15
+    extra:
+      query: "(mcp OR \"claude code\" OR \"agent skill\" OR \"coding agent\" OR antigravity) created:>{since_date} stars:>=50"
+      lookback_days: 7
+      min_stars: 50
+
+  - id: hacker_news_front
+    name: "Hacker News Front Page"
+    type: hackernews
+    url: "https://hn.algolia.com/api/v1/search?tags=front_page"
+    section: community
+    group: "Hacker News 热议"
+    enabled: true
+    ai_filter: true
+    min_points: 50
+    max_items: 20
+
+  - id: hacker_news_show
+    name: "Show HN (AI Projects)"
+    type: hackernews
+    url: "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=points>=30&hitsPerPage=40"
+    section: community
+    group: "Show HN 新项目"
+    enabled: true
+    ai_filter: true
+    min_points: 30
+    max_items: 15

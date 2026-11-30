@@ -1,0 +1,1372 @@
+"""Swiss International Style HTML briefing & historical archive generator."""
+
+from __future__ import annotations
+
+import argparse
+from dataclasses import asdict, dataclass, field
+from datetime import datetime, timezone
+import html
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from typing import Any
+from urllib.parse import urlparse
+
+_EMOJI_RE = re.compile(
+    "["
+    "\U0001F300-\U0001FAFF"
+    "\U00002600-\U000027BF"
+    "\U0000FE00-\U0000FE0F"
+    "\U0000200D"
+    "]+",
+    flags=re.UNICODE,
+)
+_MD_LINK_RE = re.compile(r"\[([^\]]+)\]\((https?://[^\s)]+)\)")
+_BOLD_RE = re.compile(r"\*\*([^*]+)\*\*")
+_CODE_RE = re.compile(r"`([^`]+)`")
+_DATE_PREFIX_RE = re.compile(r"(\d{4}-\d{2}-\d{2})")
+_SECTION_HEADING_RE = re.compile(r"^#{2,3}\s*(\d+)\.\s*(.+)$")
+_TAG_PREFIX_RE = re.compile(r"^\[([^\]]+)\]\s*(.+)$")
+_TOP_BULLET_RE = re.compile(r"^(?:[-*]|\d+\.)\s+(.+)$")
+_SUB_BULLET_RE = re.compile(r"^\s{2,}[-*]\s+(.+)$")
+
+_SECTION_META: dict[str, tuple[str, str]] = {
+    "1": ("big5", "02"),
+    "2": ("tips", "03"),
+    "3": ("youtube", "04"),
+    "4": ("sparks", "05"),
+}
+
+
+@dataclass(slots=True)
+class BriefingLink:
+    """External reference link attached to a briefing item."""
+
+    label: str
+    url: str
+
+
+@dataclass(slots=True)
+class BriefingPoint:
+    """Structured plain-language bullet inside a briefing item."""
+
+    label: str
+    text: str
+
+
+@dataclass(slots=True)
+class BriefingItem:
+    """Single curated item in the daily briefing."""
+
+    tag: str
+    title: str
+    meta: str = ""
+    points: list[BriefingPoint] = field(default_factory=list)
+    links: list[BriefingLink] = field(default_factory=list)
+
+
+@dataclass(slots=True)
+class BriefingSection:
+    """One of the 4 fixed sections in a daily briefing."""
+
+    key: str
+    index_num: str
+    title: str
+    note: str = ""
+    empty_note: str = "今日暂无高信号更新。"
+    items: list[BriefingItem] = field(default_factory=list)
+
+
+@dataclass(slots=True)
+class BriefingDocument:
+    """Canonical structured representation of one day's briefing."""
+
+    date: str
+    window_text: str
+    overview: str
+    sections: list[BriefingSection] = field(default_factory=list)
+    source_count: int = 28
+    raw_item_count: int = 0
+    curated_count: int = 0
+    reading_minutes: int = 10
+    generated_at: str = ""
+
+    def to_dict(self) -> dict[str, Any]:
+        """Serialize to a JSON-compatible dictionary."""
+        return asdict(self)
+
+    @classmethod
+    def from_dict(cls, data: dict[str, Any]) -> BriefingDocument:
+        """Deserialize from canonical briefing JSON."""
+        sections: list[BriefingSection] = []
+        for sec in data.get("sections", []):
+            items: list[BriefingItem] = []
+            for item in sec.get("items", []):
+                points = [
+                    BriefingPoint(label=str(p.get("label", "")), text=str(p.get("text", "")))
+                    for p in item.get("points", [])
+                ]
+                links = [
+                    BriefingLink(label=str(lk.get("label", "")), url=str(lk.get("url", "")))
+                    for lk in item.get("links", [])
+                    if lk.get("url")
+                ]
+                items.append(
+                    BriefingItem(
+                        tag=str(item.get("tag", "")),
+                        title=str(item.get("title", "")),
+                        meta=str(item.get("meta", "")),
+                        points=points,
+                        links=links,
+                    )
+                )
+            sections.append(
+                BriefingSection(
+                    key=str(sec.get("key", "")),
+                    index_num=str(sec.get("index_num", "")),
+                    title=str(sec.get("title", "")),
+                    note=str(sec.get("note", "")),
+                    empty_note=str(sec.get("empty_note", "今日暂无高信号更新。")),
+                    items=items,
+                )
+            )
+        return cls(
+            date=str(data.get("date", "")),
+            window_text=str(data.get("window_text", "最近 48 小时")),
+            overview=str(data.get("overview", "")),
+            sections=sections,
+            source_count=int(data.get("source_count", 28) or 28),
+            raw_item_count=int(data.get("raw_item_count", 0) or 0),
+            curated_count=int(data.get("curated_count", sum(len(s.items) for s in sections)) or 0),
+            reading_minutes=int(data.get("reading_minutes", 10) or 10),
+            generated_at=str(data.get("generated_at", "")),
+        )
+
+
+def _strip_emojis(text: str) -> str:
+    return _EMOJI_RE.sub("", text or "").strip()
+
+
+def _clean_md_inline(text: str) -> str:
+    cleaned = _strip_emojis(text)
+    cleaned = _MD_LINK_RE.sub(r"\1", cleaned)
+    cleaned = _BOLD_RE.sub(r"\1", cleaned)
+    cleaned = cleaned.replace("**", "")
+    cleaned = _CODE_RE.sub(r"\1", cleaned)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+    return cleaned
+
+
+def _extract_links_and_clean(text: str) -> tuple[str, list[BriefingLink]]:
+    links: list[BriefingLink] = []
+    seen_urls: set[str] = set()
+    for label, url in _MD_LINK_RE.findall(text):
+        clean_label = _clean_md_inline(label) or "原文"
+        clean_url = url.strip()
+        if clean_url and clean_url not in seen_urls:
+            seen_urls.add(clean_url)
+            links.append(BriefingLink(label=clean_label, url=clean_url))
+
+    # Strip trailing link clusters like "· [原文](...) · [讨论](...)" or "[原文](...)"
+    stripped = re.sub(
+        r"(?:\s*[·•|｜]?\s*\[[^\]]+\]\(https?://[^\s)]+\))+\s*[。；;.]*\s*$",
+        "",
+        text,
+    )
+    # Remove any leftover inline markdown links inside prose, keeping link label
+    stripped = _MD_LINK_RE.sub(r"\1", stripped)
+    stripped = _BOLD_RE.sub(r"\1", stripped)
+    stripped = stripped.replace("**", "")
+    stripped = _strip_emojis(stripped)
+    stripped = re.sub(r"[（(]\s*[；;，,·\s]*[）)]", "", stripped)
+    stripped = re.sub(r"\s*[·｜|]\s*$", "", stripped)
+    stripped = re.sub(r"\s+", " ", stripped).strip()
+    return stripped, links
+
+
+def _split_heading_and_links(raw_line: str) -> tuple[str, str, str, list[BriefingLink]]:
+    """Parse item headline into (tag, title, meta, links)."""
+    text_no_links, links = _extract_links_and_clean(raw_line)
+    bold_match = _BOLD_RE.search(_strip_emojis(raw_line))
+    if bold_match:
+        core = _clean_md_inline(bold_match.group(1))
+        after_bold = _strip_emojis(raw_line[bold_match.end() :])
+        after_clean, _ = _extract_links_and_clean(after_bold)
+        after_clean = after_clean.strip(" ：:—-·|｜")
+    else:
+        core = text_no_links
+        after_clean = ""
+
+    tag = ""
+    title = core
+    tag_match = _TAG_PREFIX_RE.match(core)
+    if tag_match:
+        tag = tag_match.group(1).strip()
+        title = tag_match.group(2).strip()
+    elif "：" in core:
+        head, tail = core.split("：", 1)
+        if len(head.strip()) <= 24:
+            tag = head.strip()
+            title = tail.strip() or core
+    elif ":" in core:
+        head, tail = core.split(":", 1)
+        if len(head.strip()) <= 24:
+            tag = head.strip()
+            title = tail.strip() or core
+
+    # Detect 《...》 or trailing meta inside parentheses
+    meta = after_clean
+    if not meta and "（" in title and title.endswith("）"):
+        idx = title.rfind("（")
+        candidate = title[idx + 1 : -1].strip()
+        if any(k in candidate for k in ("赞", "时长", "观看", "分钟", "views")):
+            meta = candidate
+            title = title[:idx].strip()
+
+    return tag, title, meta, links
+
+
+def _parse_header_line(line: str, date: str, window_text: str, overview: str) -> tuple[str, str, str]:
+    clean = _clean_md_inline(line)
+    parts = [p.strip() for p in re.split(r"[|｜]", clean) if p.strip()]
+    for part in parts:
+        sep = "：" if "：" in part else ":"
+        if part.startswith("早报日期"):
+            m = _DATE_PREFIX_RE.search(part)
+            if m:
+                date = m.group(1)
+        elif part.startswith("覆盖时间窗") and sep in part:
+            window_text = part.split(sep, 1)[1].strip()
+        elif part.startswith("今日总览") and sep in part:
+            overview = part.split(sep, 1)[1].strip()
+    return date, window_text, overview
+
+
+def parse_briefing_markdown(
+    md_text: str,
+    fallback_date: str = "",
+    report_meta: dict[str, Any] | None = None,
+) -> BriefingDocument:
+    """Parse structured Chinese daily briefing Markdown into a BriefingDocument."""
+    date = fallback_date or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    window_text = "最近 48 小时"
+    overview = ""
+
+    sections: list[BriefingSection] = []
+    current_section: BriefingSection | None = None
+    current_item: BriefingItem | None = None
+    in_self_check = False
+
+    def _flush_item() -> None:
+        nonlocal current_item
+        if current_section is not None and current_item is not None:
+            current_section.items.append(current_item)
+        current_item = None
+
+    for raw_line in md_text.splitlines():
+        line = raw_line.rstrip()
+        stripped = line.strip()
+        if not stripped or stripped == "---":
+            continue
+
+        if stripped.startswith("## 输出自检") or stripped.startswith("## 自检"):
+            in_self_check = True
+            _flush_item()
+            continue
+        if in_self_check:
+            continue
+
+        if "早报日期" in stripped and ("今日总览" in stripped or "覆盖时间窗" in stripped):
+            date, window_text, overview = _parse_header_line(stripped, date, window_text, overview)
+            continue
+
+        sec_match = _SECTION_HEADING_RE.match(stripped)
+        if sec_match:
+            _flush_item()
+            num_str = sec_match.group(1).strip()
+            raw_title = _clean_md_inline(sec_match.group(2))
+            key, index_num = _SECTION_META.get(num_str, (f"sec_{num_str}", f"{int(num_str) + 1:02d}"))
+            current_section = BriefingSection(key=key, index_num=index_num, title=raw_title)
+            sections.append(current_section)
+            continue
+
+        if current_section is None:
+            if not overview and not stripped.startswith("#") and not stripped.startswith(">"):
+                overview = _clean_md_inline(stripped)
+            continue
+
+        if stripped.startswith(">"):
+            note_text = _clean_md_inline(stripped.lstrip(">").strip())
+            if note_text:
+                current_section.note = f"{current_section.note} {note_text}".strip()
+            continue
+
+        # Sub-bullet under an item (indented 2+ spaces)
+        sub_match = _SUB_BULLET_RE.match(line)
+        if sub_match and current_item is not None:
+            body_raw = sub_match.group(1).strip()
+            point_label = ""
+            bold_label = re.match(
+                r"^\*\*([^*]+)\*\*\s*(?:([（(][^）)]+[）)])\s*)?[：:]\s*(.+)$",
+                body_raw,
+            )
+            if bold_label:
+                point_label = _clean_md_inline(bold_label.group(1))
+                meta_suffix = (bold_label.group(2) or "").strip()
+                if meta_suffix:
+                    point_label = f"{point_label} {meta_suffix}"
+                body_raw = bold_label.group(3).strip()
+            elif not body_raw.startswith("**") and "：" in body_raw:
+                maybe_lbl, rest = body_raw.split("：", 1)
+                if len(_clean_md_inline(maybe_lbl)) <= 12:
+                    point_label = _clean_md_inline(maybe_lbl)
+                    body_raw = rest.strip()
+
+            clean_text, sub_links = _extract_links_and_clean(body_raw)
+            if clean_text:
+                current_item.points.append(BriefingPoint(label=point_label, text=clean_text))
+            existing_urls = {lk.url for lk in current_item.links}
+            for lk in sub_links:
+                if lk.url not in existing_urls:
+                    current_item.links.append(lk)
+                    existing_urls.add(lk.url)
+            continue
+
+        # Top-level item bullet or numbered item
+        top_match = _TOP_BULLET_RE.match(stripped)
+        if top_match:
+            _flush_item()
+            tag, title, meta, links = _split_heading_and_links(top_match.group(1))
+            if title:
+                current_item = BriefingItem(tag=tag, title=title, meta=meta, links=links)
+            continue
+
+        # Continuation / standalone line inside a section (e.g., quiet day note)
+        if current_item is None:
+            clean_note = _clean_md_inline(stripped)
+            if clean_note and "暂无" in clean_note:
+                current_section.empty_note = clean_note
+        else:
+            clean_text, extra_links = _extract_links_and_clean(stripped)
+            if clean_text:
+                current_item.points.append(BriefingPoint(label="", text=clean_text))
+            existing_urls = {lk.url for lk in current_item.links}
+            for lk in extra_links:
+                if lk.url not in existing_urls:
+                    current_item.links.append(lk)
+                    existing_urls.add(lk.url)
+
+    _flush_item()
+
+    curated_count = sum(len(sec.items) for sec in sections)
+    total_chars = len(overview) + sum(
+        len(it.title) + sum(len(p.text) for p in it.points)
+        for sec in sections
+        for it in sec.items
+    )
+    reading_minutes = max(3, min(15, round(total_chars / 260) or 3))
+
+    source_count = 28
+    raw_item_count = 0
+    if report_meta and isinstance(report_meta.get("totals"), dict):
+        totals = report_meta["totals"]
+        source_count = int(totals.get("ok", 0) or 0) or int(totals.get("sources", 28) or 28)
+        raw_item_count = int(totals.get("filtered_count", 0) or 0)
+
+    return BriefingDocument(
+        date=date,
+        window_text=window_text,
+        overview=overview or "今日全球 AI 核心动态、实用工程工具与精选视听汇总。",
+        sections=sections,
+        source_count=source_count,
+        raw_item_count=raw_item_count,
+        curated_count=curated_count,
+        reading_minutes=reading_minutes,
+        generated_at=datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+    )
+
+
+def _domain_label(url: str) -> str:
+    host = urlparse(url).netloc.lower()
+    return host.removeprefix("www.") or "外链"
+
+
+def _render_inline_code_html(text: str) -> str:
+    parts = re.split(r"(`[^`]+`)", text)
+    rendered: list[str] = []
+    for part in parts:
+        if len(part) >= 2 and part.startswith("`") and part.endswith("`"):
+            rendered.append(f"<code>{html.escape(part[1:-1])}</code>")
+        else:
+            rendered.append(html.escape(part))
+    return "".join(rendered)
+
+
+_SWISS_CSS = """
+  /* 风格：瑞士国际主义（Swiss International Typographic Style）
+     色板：米白纸 #F4F1EA · 墨黑 #111111 · 瑞士红 #DA291C · 辅助三级灰
+     约束：12 栏网格 · 左对齐右不齐 · 仅 Regular(400)/Bold(700) · 无圆角无阴影无渐变 */
+  :root {
+    --c-bg: #F4F1EA;
+    --c-surface: #FFFFFF;
+    --c-text: #111111;
+    --c-text-2: #57534E;
+    --c-line: #111111;
+    --c-line-soft: #D8D4CC;
+    --c-accent: #DA291C;
+    --c-accent-hover: #BC251A;
+    --c-on-accent: #FFFFFF;
+    --c-focus: #DA291C;
+    --c-disabled-bg: #D8D4CC;
+    --c-disabled-text: #57534E;
+    --font: "Helvetica Neue", Helvetica, Inter, Arial, "PingFang SC", "Noto Sans SC", sans-serif;
+    --cols: 12;
+    --gutter: 24px;
+    --margin: 48px;
+    --fs-display: clamp(56px, 9vw, 128px);
+    --fs-number: clamp(38px, 5vw, 72px);
+    --fs-head: clamp(22px, 2.1vw, 30px);
+    --fs-body: 17px;
+    --fs-note: 13px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--c-bg);
+    color: var(--c-text);
+    font-family: var(--font);
+    font-size: var(--fs-body);
+    font-weight: 400;
+    line-height: 1.55;
+    text-align: left;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+    column-gap: var(--gutter);
+    padding: 0 var(--margin);
+  }
+  .num { font-variant-numeric: tabular-nums; }
+  .note { font-size: var(--fs-note); line-height: 1.45; }
+  .muted { color: var(--c-text-2); }
+  .red { color: var(--c-accent); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--c-surface);
+    padding: 0 3px;
+    overflow-wrap: anywhere;
+  }
+
+  /* 顶栏 */
+  .top {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    align-items: baseline;
+    border-bottom: 1px solid var(--c-line);
+    row-gap: 8px;
+  }
+  .top .brand { grid-column: 1 / span 3; font-weight: 700; font-size: var(--fs-note); letter-spacing: 0.04em; }
+  .top .meta { grid-column: 4 / span 5; font-size: var(--fs-note); }
+  .top nav {
+    grid-column: 9 / span 4;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: var(--fs-note);
+  }
+  .top nav a { color: var(--c-text); text-decoration: none; font-weight: 700; }
+  .top nav a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .top nav a:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 3px; }
+
+  /* 首屏 */
+  .hero { padding-top: 44px; padding-bottom: 52px; row-gap: 24px; position: relative; }
+  .hero .index { grid-column: 1 / span 1; font-weight: 700; font-size: var(--fs-note); padding-top: 0.4em; }
+  .hero h1 {
+    grid-column: 2 / span 8;
+    margin: 0;
+    font-weight: 700;
+    font-size: var(--fs-display);
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+  }
+  .hero h1 .en {
+    display: block;
+    font-size: var(--fs-head);
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    margin-top: 18px;
+    font-weight: 400;
+  }
+  .hero .disc {
+    grid-column: 10 / span 3;
+    align-self: start;
+    aspect-ratio: 1;
+    background: var(--c-text);
+    border-radius: 50%;
+    margin-top: 0.15em;
+    position: relative;
+  }
+  .hero .disc::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -44px;
+    height: 44px;
+    border-left: 1px solid var(--c-line);
+  }
+  .hero .sub {
+    grid-column: 2 / span 5;
+    font-size: var(--fs-head);
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+  }
+  .hero .when { grid-column: 7 / span 3; margin: 0; }
+  .hero .when b { display: block; font-size: var(--fs-head); line-height: 1.2; font-weight: 700; }
+  .hero .cta {
+    grid-column: 10 / span 3;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  /* 按钮五态（严格无圆角） */
+  .btn {
+    font: 700 15px/1 var(--font);
+    padding: 14px 22px;
+    border: 1px solid var(--c-accent);
+    background: var(--c-accent);
+    color: var(--c-on-accent);
+    cursor: pointer;
+    border-radius: 0;
+    text-decoration: none;
+    display: inline-block;
+    text-align: left;
+  }
+  .btn:hover { background: var(--c-accent-hover); border-color: var(--c-accent-hover); }
+  .btn:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 4px; }
+  .btn:active { background: var(--c-text); border-color: var(--c-text); }
+  .btn:disabled, .btn[aria-disabled="true"] {
+    background: var(--c-disabled-bg);
+    border-color: var(--c-disabled-bg);
+    color: var(--c-disabled-text);
+    cursor: not-allowed;
+  }
+  .btn-line { background: transparent; color: var(--c-text); border-color: var(--c-line); }
+  .btn-line:hover { background: var(--c-text); color: var(--c-bg); border-color: var(--c-text); }
+  .btn-line:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 4px; }
+  .btn-line:active { background: var(--c-accent); border-color: var(--c-accent); color: var(--c-on-accent); }
+  .btn-line.is-active { background: var(--c-text); color: var(--c-bg); border-color: var(--c-text); }
+  .btn-sm { font-size: var(--fs-note); padding: 10px 14px; }
+
+  /* 关键数字 */
+  .figures { border-top: 1px solid var(--c-line); padding-top: 20px; padding-bottom: 48px; }
+  .figures .index { grid-column: 1 / span 1; font-weight: 700; font-size: var(--fs-note); }
+  .fig { grid-column: span 3; margin: 0; }
+  .fig:nth-of-type(1) { grid-column: 2 / span 3; }
+  .fig dt { font-size: var(--fs-note); color: var(--c-text-2); margin-bottom: 8px; }
+  .fig dd { margin: 0; font-weight: 700; font-size: var(--fs-number); line-height: 1; letter-spacing: -0.03em; }
+  .fig dd small { font-size: var(--fs-body); letter-spacing: 0; margin-left: 6px; font-weight: 400; }
+
+  /* 筛选条 */
+  .filterbar {
+    border-top: 1px solid var(--c-line);
+    padding-top: 16px;
+    padding-bottom: 16px;
+    align-items: center;
+    row-gap: 12px;
+  }
+  .filterbar .label { grid-column: 2 / span 2; font-size: var(--fs-note); font-weight: 700; }
+  .filterbar .controls { grid-column: 4 / span 9; display: flex; flex-wrap: wrap; gap: 8px; }
+
+  /* 正文板块 */
+  .band { border-top: 1px solid var(--c-line); padding-top: 28px; padding-bottom: 56px; row-gap: 20px; }
+  .band.is-hidden { display: none; }
+  .band .index { grid-column: 1 / span 1; font-weight: 700; font-size: var(--fs-note); padding-top: 4px; }
+  .band .rail { grid-column: 2 / span 3; align-self: start; }
+  .band .rail h2 { margin: 0; font-size: var(--fs-head); font-weight: 700; line-height: 1.2; }
+  .band .rail p { margin: 12px 0 0; }
+  .band .entries { grid-column: 5 / span 8; list-style: none; margin: 0; padding: 0; }
+
+  .entry {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--c-line-soft);
+    overflow-wrap: anywhere;
+  }
+  .entry:first-child { padding-top: 0; }
+  .entry:last-child { border-bottom: none; padding-bottom: 0; }
+  .entry-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    align-items: baseline;
+    margin-bottom: 6px;
+  }
+  .entry-tag {
+    font-size: var(--fs-note);
+    font-weight: 700;
+    padding: 2px 8px;
+    border: 1px solid var(--c-line);
+    background: var(--c-surface);
+  }
+  .entry-meta { font-size: var(--fs-note); color: var(--c-text-2); }
+  .entry-title {
+    margin: 0 0 10px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+  .entry-points { margin: 0; padding-left: 18px; }
+  .entry-points li { margin: 6px 0; line-height: 1.75; }
+  .entry-points li b { font-weight: 700; }
+  .entry-links {
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .quiet-box {
+    grid-column: 5 / span 8;
+    padding: 20px;
+    background: var(--c-surface);
+    border-left: 2px solid var(--c-line);
+    margin: 0;
+  }
+
+  /* 归档搜索与表格 */
+  .archive-search {
+    grid-column: 2 / span 11;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+  .input-box {
+    font: 400 16px/1.2 var(--font);
+    padding: 12px 14px;
+    border: 1px solid var(--c-line);
+    background: var(--c-surface);
+    color: var(--c-text);
+    border-radius: 0;
+    min-width: 260px;
+    flex: 1 1 280px;
+  }
+  .input-box:focus-visible { outline: 2px solid var(--c-focus); outline-offset: 2px; }
+  .archive-list { grid-column: 2 / span 11; list-style: none; margin: 0; padding: 0; }
+  .archive-row {
+    display: grid;
+    grid-template-columns: 140px 100px 1fr auto;
+    column-gap: var(--gutter);
+    align-items: baseline;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--c-line-soft);
+  }
+  .archive-row.is-hidden { display: none; }
+  .archive-row .date { font-weight: 700; font-size: 20px; }
+  .archive-row .count { font-size: var(--fs-note); color: var(--c-text-2); }
+  .archive-row .sum { font-size: var(--fs-body); }
+  .archive-row .acts { display: flex; flex-wrap: wrap; gap: 8px; }
+
+  /* 页脚 */
+  .foot { border-top: 1px solid var(--c-line); padding-top: 20px; padding-bottom: 36px; row-gap: 12px; }
+  .foot p { grid-column: 2 / span 6; margin: 0; line-height: 1.75; }
+  .foot p + p { grid-column: 8 / span 5; }
+  .foot a { color: var(--c-text); }
+
+  /* 12 栏网格线开关（按 G 键） */
+  .overlay { position: fixed; inset: 0; pointer-events: none; display: none; z-index: 9; }
+  .overlay.on { display: grid; }
+  .overlay span {
+    background: rgba(218, 41, 28, 0.08);
+    border-left: 1px solid rgba(218, 41, 28, 0.35);
+    border-right: 1px solid rgba(218, 41, 28, 0.35);
+  }
+
+  /* 入场动效：只做位移，不动透明度，确保首帧可见 */
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal { animation: rise 500ms cubic-bezier(0.2, 0, 0, 1); animation-delay: calc(var(--i, 0) * 60ms); }
+    @keyframes rise { from { transform: translateY(12px); } to { transform: none; } }
+  }
+  @media print {
+    .reveal { animation: none !important; }
+    .overlay, .filterbar, .archive-search { display: none !important; }
+  }
+
+  @media (max-width: 1024px) {
+    .top .brand { grid-column: 1 / span 4; }
+    .top .meta { grid-column: 5 / span 8; }
+    .top nav { grid-column: 1 / -1; }
+    .hero h1 { grid-column: 2 / span 11; }
+    .hero .disc { display: none; }
+    .hero .sub { grid-column: 2 / span 11; }
+    .hero .when { grid-column: 2 / span 6; }
+    .hero .cta { grid-column: 8 / span 5; }
+    .fig { grid-column: span 4 !important; }
+    .fig:nth-of-type(1) { grid-column: 2 / span 3 !important; }
+    .filterbar .label { grid-column: 2 / span 11; }
+    .filterbar .controls { grid-column: 2 / span 11; }
+    .band .rail { grid-column: 2 / span 11; }
+    .band .entries, .quiet-box { grid-column: 2 / span 11; }
+    .archive-row { grid-template-columns: 120px 1fr; row-gap: 8px; }
+    .archive-row .acts { grid-column: 1 / -1; }
+  }
+
+  @media (max-width: 640px) {
+    :root { --cols: 4; --gutter: 16px; --margin: 16px; --fs-body: 16px; }
+    .top .brand, .top .meta, .top nav { grid-column: 1 / -1; }
+    .hero { padding-top: 28px; padding-bottom: 36px; row-gap: 18px; }
+    .hero .index, .figures .index, .band .index { grid-column: 1 / -1; padding-top: 0; }
+    .hero h1, .hero .sub, .hero .when, .hero .cta { grid-column: 1 / -1; }
+    .hero h1 { font-size: 48px; line-height: 1.1; }
+    .hero h1 .en { font-size: 18px; margin-top: 10px; }
+    .hero .sub { font-size: 20px; }
+    .hero .cta { flex-direction: row; flex-wrap: wrap; }
+    .figures { row-gap: 18px; padding-bottom: 32px; }
+    .fig, .fig:nth-of-type(1) { grid-column: 1 / -1 !important; }
+    .fig {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      align-items: baseline;
+      border-bottom: 1px solid var(--c-line-soft);
+      padding-bottom: 12px;
+    }
+    .filterbar .label, .filterbar .controls { grid-column: 1 / -1; }
+    .band { padding-top: 22px; padding-bottom: 36px; }
+    .band .rail, .band .entries, .quiet-box { grid-column: 1 / -1; }
+    .archive-search, .archive-list { grid-column: 1 / -1; }
+    .input-box { min-width: 0; width: 100%; }
+    .archive-row { grid-template-columns: 1fr; row-gap: 6px; }
+    .foot p, .foot p + p { grid-column: 1 / -1; }
+  }
+"""
+
+_GRID_SCRIPT = """
+  (function () {
+    var ov = document.querySelector('.overlay');
+    function build() {
+      var n = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--cols'), 10) || 12;
+      ov.innerHTML = '';
+      for (var i = 0; i < n; i++) ov.appendChild(document.createElement('span'));
+    }
+    build();
+    addEventListener('resize', build);
+    addEventListener('keydown', function (e) {
+      if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) return;
+      if (e.key === 'g' || e.key === 'G') ov.classList.toggle('on');
+    });
+  })();
+"""
+
+
+_SHORT_NAV_LABELS: dict[str, str] = {
+    "big5": "五大厂",
+    "tips": "技巧与社区",
+    "youtube": "YouTube",
+    "sparks": "灵感火花",
+}
+
+
+def _short_nav_label(sec: BriefingSection) -> str:
+    if "核心工具" in sec.title:
+        return "工具 & X"
+    if "GitHub" in sec.title:
+        return "GitHub & HN"
+    return _SHORT_NAV_LABELS.get(sec.key, sec.title[:6])
+
+
+def render_briefing_html(
+    doc: BriefingDocument,
+    prev_date: str | None = None,
+    archive_href: str = "index.html",
+    show_aihot_link: bool = True,
+) -> str:
+    """Render a BriefingDocument to a single-file Swiss International Style HTML page."""
+    nav_links = [
+        f'<a href="#sec-{html.escape(sec.key)}">{html.escape(sec.index_num)} {html.escape(_short_nav_label(sec))}</a>'
+        for sec in doc.sections
+    ]
+    nav_links.append(f'<a href="{html.escape(archive_href)}">往期归档</a>')
+    if show_aihot_link:
+        nav_links.append('<a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot.news ↗</a>')
+
+    first_sec_anchor = f"#sec-{doc.sections[0].key}" if doc.sections else "#figures"
+    prev_action_html = (
+        f'<a class="btn btn-line btn-sm" href="{html.escape(prev_date)}-briefing.html">上一期 ({html.escape(prev_date)})</a>'
+        if prev_date
+        else '<button class="btn btn-line btn-sm" type="button" disabled>暂无更早一期</button>'
+    )
+
+    filter_buttons: list[str] = [
+        '<button class="btn btn-line btn-sm is-active" type="button" data-filter="all">全部板块</button>'
+    ]
+    for sec in doc.sections:
+        disabled_attr = " disabled" if not sec.items else ""
+        filter_buttons.append(
+            f'<button class="btn btn-line btn-sm" type="button" data-filter="{html.escape(sec.key)}"{disabled_attr}>'
+            f'{html.escape(sec.index_num)} {html.escape(sec.title)}'
+            f' (<span class="num">{len(sec.items)}</span>)</button>'
+        )
+
+    sections_html: list[str] = []
+    for sec in doc.sections:
+        if sec.items:
+            entries_html: list[str] = []
+            for item in sec.items:
+                tag_html = (
+                    f'<span class="entry-tag">{html.escape(item.tag)}</span>'
+                    if item.tag
+                    else ""
+                )
+                meta_html = (
+                    f'<span class="entry-meta num">{html.escape(item.meta)}</span>'
+                    if item.meta
+                    else ""
+                )
+                top_row = f'<div class="entry-top">{tag_html}{meta_html}</div>' if (tag_html or meta_html) else ""
+
+                points_html = ""
+                if item.points:
+                    li_rows: list[str] = []
+                    for pt in item.points:
+                        body_html = _render_inline_code_html(pt.text)
+                        if pt.label:
+                            li_rows.append(f"<li><b>{html.escape(pt.label)}：</b>{body_html}</li>")
+                        else:
+                            li_rows.append(f"<li>{body_html}</li>")
+                    points_html = f'<ul class="entry-points">{"".join(li_rows)}</ul>'
+
+                links_html = ""
+                if item.links:
+                    lk_btns = [
+                        f'<a class="btn btn-line btn-sm" href="{html.escape(lk.url)}" target="_blank" rel="noopener noreferrer">'
+                        f'{html.escape(lk.label)} ({html.escape(_domain_label(lk.url))})</a>'
+                        for lk in item.links
+                    ]
+                    links_html = f'<div class="entry-links">{"".join(lk_btns)}</div>'
+
+                entries_html.append(
+                    f'<li class="entry">{top_row}<h3 class="entry-title">{_render_inline_code_html(item.title)}</h3>'
+                    f"{points_html}{links_html}</li>"
+                )
+            body_block = f'<ol class="entries">{"".join(entries_html)}</ol>'
+        else:
+            body_block = f'<p class="quiet-box muted">{html.escape(sec.empty_note)}</p>'
+
+        note_html = f'<p class="note muted">{html.escape(sec.note)}</p>' if sec.note else ""
+        sections_html.append(
+            f"""
+  <section id="sec-{html.escape(sec.key)}" class="band grid" data-section="{html.escape(sec.key)}" aria-labelledby="h-{html.escape(sec.key)}">
+    <div class="index red num">{html.escape(sec.index_num)}</div>
+    <div class="rail">
+      <h2 id="h-{html.escape(sec.key)}">{html.escape(sec.title)}</h2>
+      {note_html}
+    </div>
+    {body_block}
+  </section>"""
+        )
+
+    return f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar 每日情报 · {html.escape(doc.date)}</title>
+<style>{_SWISS_CSS}</style>
+</head>
+<body>
+<div class="overlay grid" aria-hidden="true"></div>
+
+<header class="top grid">
+  <div class="brand">AI RADAR · 每日情报</div>
+  <div class="meta muted num">{html.escape(doc.date)} ｜ {html.escape(doc.window_text)}</div>
+  <nav aria-label="板块导航">{"".join(nav_links)}</nav>
+</header>
+
+<main>
+  <section class="hero grid" aria-labelledby="title">
+    <div class="index red num">00</div>
+    <h1 id="title" class="reveal" style="--i:0">AI 每日<br>情报<span class="en">Daily Intelligence Briefing</span></h1>
+    <div class="disc" aria-hidden="true"></div>
+    <p class="sub reveal" style="--i:1">{html.escape(doc.overview)}</p>
+    <p class="when reveal" style="--i:2"><b class="num">{html.escape(doc.date)}</b><span class="muted">预计阅读 <span class="num">{doc.reading_minutes}</span> 分钟 · 简明中文版</span></p>
+    <div class="cta reveal" style="--i:3">
+      <a class="btn" href="{html.escape(first_sec_anchor)}">开始阅读今日简报</a>
+      <a class="btn btn-line btn-sm" href="{html.escape(archive_href)}">查看往期归档</a>
+      {prev_action_html}
+    </div>
+  </section>
+
+  <section id="figures" class="figures grid" aria-label="本期数据">
+    <div class="index red num">01</div>
+    <dl class="fig"><dt>本期精选</dt><dd class="num">{doc.curated_count}<small>条</small></dd></dl>
+    <dl class="fig"><dt>监测信源</dt><dd class="num">{doc.source_count}<small>个</small></dd></dl>
+    <dl class="fig"><dt>预计阅读</dt><dd class="num">{doc.reading_minutes}<small>分钟</small></dd></dl>
+  </section>
+
+  <section class="filterbar grid" aria-label="板块筛选">
+    <div class="label">快速筛选</div>
+    <div class="controls">{"".join(filter_buttons)}</div>
+  </section>
+  {"".join(sections_html)}
+</main>
+
+<footer class="foot grid">
+  <p class="note">AI Radar 个人轻量级每日情报雷达 · 风格：瑞士国际主义 ｜ <a href="{html.escape(doc.date)}-raw.md">查看本期原始素材</a></p>
+  <p class="note muted">按 <b>G</b> 显示 / 隐藏 12 栏网格 ｜ 生成于 <span class="num">{html.escape(doc.generated_at or doc.date)}</span></p>
+</footer>
+
+<script>
+{_GRID_SCRIPT}
+  (function () {{
+    var btns = document.querySelectorAll('.filterbar [data-filter]');
+    var bands = document.querySelectorAll('.band[data-section]');
+    btns.forEach(function (btn) {{
+      btn.addEventListener('click', function () {{
+        if (btn.disabled) return;
+        var target = btn.getAttribute('data-filter');
+        btns.forEach(function (b) {{ b.classList.remove('is-active'); }});
+        btn.classList.add('is-active');
+        bands.forEach(function (sec) {{
+          var show = target === 'all' || sec.getAttribute('data-section') === target;
+          sec.classList.toggle('is-hidden', !show);
+        }});
+      }});
+    }});
+  }})();
+</script>
+</body>
+</html>
+"""
+
+
+def render_archive_index_html(
+    entries: list[dict[str, Any]],
+    latest_href: str = "latest-briefing.html",
+    show_aihot_link: bool = True,
+) -> str:
+    """Render the Swiss International Style historical archive page (index.html / archive.html)."""
+    latest_date = entries[0]["date"] if entries else "暂无"
+    latest_btn = (
+        f'<a class="btn" href="{html.escape(latest_href)}">阅读最新一期 ({html.escape(latest_date)})</a>'
+        if entries
+        else '<button class="btn" type="button" disabled>暂无已归档早报</button>'
+    )
+    aihot_nav = (
+        '<a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot.news ↗</a>'
+        if show_aihot_link
+        else ""
+    )
+
+    rows_html: list[str] = []
+    for entry in entries:
+        d = html.escape(str(entry["date"]))
+        cnt = int(entry.get("curated_count", 0) or 0)
+        ov = html.escape(str(entry.get("overview", "")))
+        raw_link = (
+            f'<a class="btn btn-line btn-sm" href="{d}-raw.md">原始素材</a>'
+            if entry.get("has_raw")
+            else '<button class="btn btn-line btn-sm" type="button" disabled>无原始文件</button>'
+        )
+        rows_html.append(
+            f'<li class="archive-row" data-search="{d} {ov.lower()}">'
+            f'<span class="date num">{d}</span>'
+            f'<span class="count num">{cnt} 条精选</span>'
+            f'<span class="sum">{ov}</span>'
+            f'<span class="acts"><a class="btn btn-sm" href="{d}-briefing.html">阅读本期</a>{raw_link}</span>'
+            f"</li>"
+        )
+
+    body_list = (
+        f'<ol class="archive-list">{"".join(rows_html)}</ol>'
+        if rows_html
+        else '<p class="quiet-box muted">尚无已生成的早报。</p>'
+    )
+
+    return f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar 往期归档</title>
+<style>{_SWISS_CSS}</style>
+</head>
+<body>
+<div class="overlay grid" aria-hidden="true"></div>
+
+<header class="top grid">
+  <div class="brand">AI RADAR · 往期归档</div>
+  <div class="meta muted num">共收录 {len(entries)} 期 ｜ 最新一期：{html.escape(latest_date)}</div>
+  <nav aria-label="归档导航"><a href="{html.escape(latest_href)}">最新一期</a><a href="#archive">全部期数</a>{aihot_nav}</nav>
+</header>
+
+<main>
+  <section class="hero grid" aria-labelledby="title">
+    <div class="index red num">00</div>
+    <h1 id="title" class="reveal" style="--i:0">早报<br>归档<span class="en">AI Radar Daily Archive</span></h1>
+    <div class="disc" aria-hidden="true"></div>
+    <p class="sub reveal" style="--i:1">每天 10 分钟，按日沉淀可回溯的 AI 情报与实操工具库。</p>
+    <p class="when reveal" style="--i:2"><b class="num">{html.escape(latest_date)}</b><span class="muted">纯静态单文件 · 本地双击即开</span></p>
+    <div class="cta reveal" style="--i:3">
+      {latest_btn}
+      <a class="btn btn-line btn-sm" href="#archive">浏览全部期数</a>
+    </div>
+  </section>
+
+  <section id="archive" class="band grid" aria-labelledby="h-arch">
+    <div class="index red num">01</div>
+    <div class="archive-search">
+      <label class="note" for="q"><b>按日期或关键词检索归档：</b></label>
+      <input id="q" class="input-box" type="search" placeholder="输入日期（如 2026-11）或关键词（如 Google / AutoClip）">
+    </div>
+    {body_list}
+  </section>
+</main>
+
+<footer class="foot grid">
+  <p class="note">AI Radar 归档索引 · 风格：瑞士国际主义</p>
+  <p class="note muted">按 <b>G</b> 显示 / 隐藏 12 栏网格</p>
+</footer>
+
+<script>
+{_GRID_SCRIPT}
+  (function () {{
+    var input = document.getElementById('q');
+    var rows = document.querySelectorAll('.archive-row');
+    if (!input) return;
+    input.addEventListener('input', function () {{
+      var q = input.value.trim().toLowerCase();
+      rows.forEach(function (row) {{
+        var text = (row.getAttribute('data-search') || '').toLowerCase();
+        row.classList.toggle('is-hidden', q !== '' && text.indexOf(q) === -1);
+      }});
+    }});
+  }})();
+</script>
+</body>
+</html>
+"""
+
+
+def _atomic_write_text(target_path: Path, content: str) -> None:
+    target_path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp_name = tempfile.mkstemp(
+        prefix=f".{target_path.name}.",
+        suffix=".tmp",
+        dir=str(target_path.parent),
+    )
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as handle:
+            handle.write(content)
+        os.replace(tmp_name, target_path)
+    except Exception:
+        if os.path.exists(tmp_name):
+            os.unlink(tmp_name)
+        raise
+
+
+def _infer_date_from_path(path: Path) -> str:
+    m = _DATE_PREFIX_RE.search(path.name)
+    if m:
+        return m.group(1)
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+def _load_report_meta(daily_dir: Path) -> dict[str, Any] | None:
+    report_path = daily_dir / "latest-report.json"
+    if not report_path.exists():
+        return None
+    try:
+        data = json.loads(report_path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else None
+    except (OSError, ValueError):
+        return None
+
+
+def _discover_archive_docs(daily_dir: Path) -> list[BriefingDocument]:
+    docs_by_date: dict[str, BriefingDocument] = {}
+    for json_path in sorted(daily_dir.glob("????-??-??-briefing.json")):
+        try:
+            payload = json.loads(json_path.read_text(encoding="utf-8"))
+            doc = BriefingDocument.from_dict(payload)
+            if doc.date:
+                docs_by_date[doc.date] = doc
+        except (OSError, ValueError, TypeError):
+            continue
+
+    for md_path in sorted(daily_dir.glob("????-??-??-briefing.md")):
+        date_str = _infer_date_from_path(md_path)
+        if date_str in docs_by_date:
+            continue
+        try:
+            doc = parse_briefing_markdown(
+                md_path.read_text(encoding="utf-8"),
+                fallback_date=date_str,
+            )
+            docs_by_date[doc.date] = doc
+        except OSError:
+            continue
+
+    return [docs_by_date[d] for d in sorted(docs_by_date.keys(), reverse=True)]
+
+
+def build_daily_html(
+    input_path: Path,
+    daily_dir: Path | None = None,
+    rebuild_all: bool = False,
+) -> tuple[Path, Path, Path, Path]:
+    """Build dated JSON, dated HTML, latest-briefing.html, and archive index.html."""
+    resolved_input = input_path.resolve()
+    target_dir = (daily_dir or resolved_input.parent).resolve()
+    target_dir.mkdir(parents=True, exist_ok=True)
+    report_meta = _load_report_meta(target_dir)
+
+    raw_text = resolved_input.read_text(encoding="utf-8")
+    if resolved_input.suffix.lower() == ".json":
+        doc = BriefingDocument.from_dict(json.loads(raw_text))
+    else:
+        doc = parse_briefing_markdown(
+            raw_text,
+            fallback_date=_infer_date_from_path(resolved_input),
+            report_meta=report_meta,
+        )
+
+    json_path = target_dir / f"{doc.date}-briefing.json"
+    _atomic_write_text(json_path, json.dumps(doc.to_dict(), ensure_ascii=False, indent=2) + "\n")
+
+    archive_docs = _discover_archive_docs(target_dir)
+    all_dates = [d.date for d in archive_docs]
+
+    def _prev_date_for(cur_date: str) -> str | None:
+        try:
+            idx = all_dates.index(cur_date)
+        except ValueError:
+            return None
+        return all_dates[idx + 1] if idx + 1 < len(all_dates) else None
+
+    dated_html_path = target_dir / f"{doc.date}-briefing.html"
+    latest_html_path = target_dir / "latest-briefing.html"
+    rendered_html = render_briefing_html(doc, prev_date=_prev_date_for(doc.date))
+    _atomic_write_text(dated_html_path, rendered_html)
+    _atomic_write_text(latest_html_path, rendered_html)
+
+    if rebuild_all:
+        for arch_doc in archive_docs:
+            if arch_doc.date == doc.date:
+                continue
+            arch_json = target_dir / f"{arch_doc.date}-briefing.json"
+            if not arch_json.exists():
+                _atomic_write_text(
+                    arch_json,
+                    json.dumps(arch_doc.to_dict(), ensure_ascii=False, indent=2) + "\n",
+                )
+            arch_html = render_briefing_html(arch_doc, prev_date=_prev_date_for(arch_doc.date))
+            _atomic_write_text(target_dir / f"{arch_doc.date}-briefing.html", arch_html)
+
+    archive_entries = [
+        {
+            "date": d.date,
+            "curated_count": d.curated_count,
+            "overview": d.overview,
+            "has_raw": (target_dir / f"{d.date}-raw.md").exists(),
+        }
+        for d in archive_docs
+    ]
+    index_html_path = target_dir / "index.html"
+    _atomic_write_text(index_html_path, render_archive_index_html(archive_entries))
+
+    return json_path, dated_html_path, latest_html_path, index_html_path
+
+
+def _render_empty_pages_landing(daily_dir: Path) -> str:
+    has_raw = (daily_dir / "latest-raw.md").exists()
+    raw_btn = (
+        '<a class="btn" href="latest-raw.md">查看最新原始抓取 (latest-raw.md)</a>'
+        if has_raw
+        else '<button class="btn" type="button" disabled>尚无抓取记录</button>'
+    )
+    return f"""<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar · 等待首次早报生成</title>
+<style>{_SWISS_CSS}</style>
+</head>
+<body>
+<div class="overlay grid" aria-hidden="true"></div>
+<header class="top grid">
+  <div class="brand">AI RADAR · 每日情报</div>
+  <div class="meta muted num">GitHub Pages 部署就绪</div>
+  <nav aria-label="导航"><a href="archive.html">往期归档</a><a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot.news ↗</a></nav>
+</header>
+<main>
+  <section class="hero grid" aria-labelledby="title">
+    <div class="index red num">00</div>
+    <h1 id="title" class="reveal" style="--i:0">AI 每日<br>情报<span class="en">Waiting for First Briefing</span></h1>
+    <div class="disc" aria-hidden="true"></div>
+    <p class="sub reveal" style="--i:1">静态站点已就绪。请在仓库 Secrets 中配置 <code>LLM_API_KEY</code>、<code>LLM_BASE_URL</code> 与 <code>LLM_MODEL</code>，并手动触发一次 Run workflow 生成首期中文早报。</p>
+    <div class="cta reveal" style="--i:3">
+      {raw_btn}
+      <a class="btn btn-line btn-sm" href="archive.html">查看归档页</a>
+    </div>
+  </section>
+</main>
+<footer class="foot grid">
+  <p class="note">AI Radar · 瑞士国际主义风格</p>
+  <p class="note muted">按 <b>G</b> 显示 / 隐藏 12 栏网格</p>
+</footer>
+<script>{_GRID_SCRIPT}</script>
+</body>
+</html>
+"""
+
+
+def publish_pages_site(
+    daily_dir: Path,
+    publish_dir: Path,
+) -> tuple[Path, Path]:
+    """Assemble a GitHub Pages root directory where index.html is the latest briefing."""
+    src_dir = daily_dir.resolve()
+    out_dir = publish_dir.resolve()
+    out_dir.mkdir(parents=True, exist_ok=True)
+    _atomic_write_text(out_dir / ".nojekyll", "")
+
+    for raw_file in src_dir.glob("*-raw.md"):
+        shutil.copy2(raw_file, out_dir / raw_file.name)
+    latest_report = src_dir / "latest-report.json"
+    if latest_report.is_file():
+        shutil.copy2(latest_report, out_dir / "latest-report.json")
+
+    archive_docs = _discover_archive_docs(src_dir)
+    all_dates = [d.date for d in archive_docs]
+
+    def _prev_date_for(cur_date: str) -> str | None:
+        try:
+            idx = all_dates.index(cur_date)
+        except ValueError:
+            return None
+        return all_dates[idx + 1] if idx + 1 < len(all_dates) else None
+
+    archive_entries = [
+        {
+            "date": d.date,
+            "curated_count": d.curated_count,
+            "overview": d.overview,
+            "has_raw": (src_dir / f"{d.date}-raw.md").exists(),
+        }
+        for d in archive_docs
+    ]
+
+    archive_path = out_dir / "archive.html"
+    _atomic_write_text(
+        archive_path,
+        render_archive_index_html(archive_entries, latest_href="index.html"),
+    )
+
+    index_path = out_dir / "index.html"
+    if not archive_docs:
+        _atomic_write_text(index_path, _render_empty_pages_landing(src_dir))
+        return index_path, archive_path
+
+    for idx, arch_doc in enumerate(archive_docs):
+        rendered_html = render_briefing_html(
+            arch_doc,
+            prev_date=_prev_date_for(arch_doc.date),
+            archive_href="archive.html",
+        )
+        _atomic_write_text(out_dir / f"{arch_doc.date}-briefing.html", rendered_html)
+        if idx == 0:
+            _atomic_write_text(index_path, rendered_html)
+            _atomic_write_text(out_dir / "latest-briefing.html", rendered_html)
+
+    return index_path, archive_path
+
+
+def _build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="ai-radar-html",
+        description="Render daily AI Radar briefing Markdown/JSON into Swiss International Style HTML.",
+    )
+    parser.add_argument(
+        "input_path",
+        nargs="?",
+        type=Path,
+        default=None,
+        help="Path to briefing .md or .json (defaults to data/daily/latest-briefing.md).",
+    )
+    parser.add_argument(
+        "--daily-dir",
+        type=Path,
+        default=None,
+        help="Output directory for HTML & archive index (defaults to input file's parent).",
+    )
+    parser.add_argument(
+        "--rebuild-all",
+        action="store_true",
+        help="Re-render all historical YYYY-MM-DD-briefing.html pages in daily-dir.",
+    )
+    parser.add_argument(
+        "--publish-dir",
+        type=Path,
+        default=None,
+        help="Optional GitHub Pages output directory (places latest briefing at index.html and archive at archive.html).",
+    )
+    parser.add_argument(
+        "--open",
+        action="store_true",
+        help="Open generated latest-briefing.html in the default macOS browser.",
+    )
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = _build_parser()
+    args = parser.parse_args(argv)
+
+    project_root = Path(__file__).resolve().parents[2]
+    daily_dir = args.daily_dir or (project_root / "data" / "daily")
+    input_path = args.input_path or (daily_dir / "latest-briefing.md")
+
+    if not input_path.exists():
+        if args.publish_dir is not None:
+            index_html, archive_html = publish_pages_site(daily_dir, args.publish_dir)
+            print(f"Pages Index:   {index_html}")
+            print(f"Pages Archive: {archive_html}")
+            return 0
+        print(f"Error: briefing file not found: {input_path}", file=sys.stderr)
+        return 1
+
+    json_path, dated_html, latest_html, index_html = build_daily_html(
+        input_path=input_path,
+        daily_dir=args.daily_dir,
+        rebuild_all=args.rebuild_all,
+    )
+    print(f"JSON:   {json_path}")
+    print(f"HTML:   {dated_html}")
+    print(f"Latest: {latest_html}")
+    print(f"Index:  {index_html}")
+
+    if args.publish_dir is not None:
+        pages_index, pages_archive = publish_pages_site(
+            args.daily_dir or input_path.resolve().parent,
+            args.publish_dir,
+        )
+        print(f"Pages Index:   {pages_index}")
+        print(f"Pages Archive: {pages_archive}")
+
+    if args.open and sys.platform == "darwin":
+        subprocess.run(["open", str(latest_html)], check=False)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

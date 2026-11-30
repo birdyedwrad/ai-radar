@@ -1,0 +1,232 @@
+"""WAL-mode SQLite persistence for deduplicated radar items, state, and runs."""
+
+from __future__ import annotations
+
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+import sqlite3
+from typing import Any
+
+from ai_radar.models import RadarItem
+
+
+def _utc_now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+class RadarStorage:
+    """SQLite storage backing AI Radar deduplication and incremental state."""
+
+    def __init__(self, db_path: Path) -> None:
+        self.db_path = Path(db_path)
+        self.db_path.parent.mkdir(parents=True, exist_ok=True)
+        self.conn = sqlite3.connect(str(self.db_path), timeout=30.0)
+        self.conn.row_factory = sqlite3.Row
+        self.conn.execute("PRAGMA journal_mode=WAL;")
+        self.conn.execute("PRAGMA synchronous=NORMAL;")
+        self._init_schema()
+
+    def _init_schema(self) -> None:
+        self.conn.executescript(
+            """
+            CREATE TABLE IF NOT EXISTS items (
+                item_key TEXT PRIMARY KEY,
+                canonical_url TEXT NOT NULL,
+                source_id TEXT NOT NULL,
+                source_name TEXT NOT NULL,
+                section TEXT NOT NULL,
+                group_name TEXT NOT NULL DEFAULT '',
+                title TEXT NOT NULL,
+                url TEXT NOT NULL,
+                published_at TEXT,
+                summary TEXT NOT NULL DEFAULT '',
+                author TEXT NOT NULL DEFAULT '',
+                tags_json TEXT NOT NULL DEFAULT '[]',
+                extra_json TEXT NOT NULL DEFAULT '{}',
+                first_seen_date TEXT NOT NULL,
+                first_seen_at TEXT NOT NULL,
+                last_seen_at TEXT NOT NULL
+            );
+
+            CREATE INDEX IF NOT EXISTS idx_items_first_seen_date
+                ON items (first_seen_date);
+
+            CREATE INDEX IF NOT EXISTS idx_items_canonical_url
+                ON items (canonical_url);
+
+            CREATE INDEX IF NOT EXISTS idx_items_source_id
+                ON items (source_id);
+
+            CREATE TABLE IF NOT EXISTS source_state (
+                key TEXT PRIMARY KEY,
+                value TEXT NOT NULL,
+                updated_at TEXT NOT NULL
+            );
+
+            CREATE TABLE IF NOT EXISTS runs (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                run_date TEXT NOT NULL,
+                created_at TEXT NOT NULL,
+                summary_json TEXT NOT NULL
+            );
+            """
+        )
+        self.conn.commit()
+
+    def upsert_items(
+        self,
+        items: list[RadarItem],
+        run_date: str,
+        include_seen: bool = False,
+    ) -> tuple[list[RadarItem], int]:
+        """Insert new items and refresh seen items while preserving first_seen_date.
+
+        Returns (selected_items, newly_inserted_count) where selected_items contains
+        items whose first_seen_date == run_date (or all items when include_seen=True).
+        """
+        now_iso = _utc_now_iso()
+        selected_items: list[RadarItem] = []
+        newly_inserted = 0
+        seen_in_batch: set[str] = set()
+
+        with self.conn:
+            for item in items:
+                if item.item_key in seen_in_batch:
+                    continue
+                seen_in_batch.add(item.item_key)
+
+                row = self.conn.execute(
+                    "SELECT first_seen_date, summary, extra_json FROM items WHERE item_key = ?",
+                    (item.item_key,),
+                ).fetchone()
+
+                published_iso = (
+                    item.published_at.astimezone(timezone.utc).isoformat()
+                    if item.published_at is not None
+                    else None
+                )
+                tags_json = json.dumps(item.tags, ensure_ascii=False)
+                extra_json = json.dumps(item.extra, ensure_ascii=False)
+
+                if row is None:
+                    self.conn.execute(
+                        """
+                        INSERT INTO items (
+                            item_key, canonical_url, source_id, source_name, section,
+                            group_name, title, url, published_at, summary, author,
+                            tags_json, extra_json, first_seen_date, first_seen_at, last_seen_at
+                        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        """,
+                        (
+                            item.item_key,
+                            item.canonical_url,
+                            item.source_id,
+                            item.source_name,
+                            item.section,
+                            item.group,
+                            item.title,
+                            item.url,
+                            published_iso,
+                            item.summary,
+                            item.author,
+                            tags_json,
+                            extra_json,
+                            run_date,
+                            now_iso,
+                            now_iso,
+                        ),
+                    )
+                    newly_inserted += 1
+                    selected_items.append(item)
+                else:
+                    existing_summary = row["summary"] or ""
+                    next_summary = item.summary if item.summary else existing_summary
+
+                    try:
+                        existing_extra = json.loads(row["extra_json"] or "{}")
+                        if not isinstance(existing_extra, dict):
+                            existing_extra = {}
+                    except json.JSONDecodeError:
+                        existing_extra = {}
+
+                    if item.extra:
+                        merged_extra = {**existing_extra, **item.extra}
+                    else:
+                        merged_extra = existing_extra
+
+                    self.conn.execute(
+                        """
+                        UPDATE items
+                        SET last_seen_at = ?,
+                            summary = ?,
+                            extra_json = ?,
+                            title = CASE WHEN ? != '' THEN ? ELSE title END,
+                            author = CASE WHEN ? != '' THEN ? ELSE author END,
+                            tags_json = CASE WHEN ? != '[]' THEN ? ELSE tags_json END
+                        WHERE item_key = ?
+                        """,
+                        (
+                            now_iso,
+                            next_summary,
+                            json.dumps(merged_extra, ensure_ascii=False),
+                            item.title,
+                            item.title,
+                            item.author,
+                            item.author,
+                            tags_json,
+                            tags_json,
+                            item.item_key,
+                        ),
+                    )
+                    if include_seen or row["first_seen_date"] == run_date:
+                        selected_items.append(item)
+
+        return selected_items, newly_inserted
+
+    def get_state(self, key: str) -> str | None:
+        """Fetch a persisted key-value state entry, or None if absent."""
+        row = self.conn.execute(
+            "SELECT value FROM source_state WHERE key = ?",
+            (key,),
+        ).fetchone()
+        return str(row["value"]) if row is not None else None
+
+    def set_state(self, key: str, value: str) -> None:
+        """Upsert a persisted key-value state entry."""
+        now_iso = _utc_now_iso()
+        with self.conn:
+            self.conn.execute(
+                """
+                INSERT INTO source_state (key, value, updated_at)
+                VALUES (?, ?, ?)
+                ON CONFLICT(key) DO UPDATE SET
+                    value = excluded.value,
+                    updated_at = excluded.updated_at
+                """,
+                (key, value, now_iso),
+            )
+
+    def record_run(self, run_date: str, summary_json: str | dict[str, Any] | list[Any]) -> None:
+        """Record a run summary entry in the runs table."""
+        payload = (
+            summary_json
+            if isinstance(summary_json, str)
+            else json.dumps(summary_json, ensure_ascii=False)
+        )
+        now_iso = _utc_now_iso()
+        with self.conn:
+            self.conn.execute(
+                "INSERT INTO runs (run_date, created_at, summary_json) VALUES (?, ?, ?)",
+                (run_date, now_iso, payload),
+            )
+
+    def close(self) -> None:
+        """Close the underlying SQLite connection."""
+        self.conn.close()
+
+    def __enter__(self) -> RadarStorage:
+        return self
+
+    def __exit__(self, exc_type: Any, exc_val: Any, exc_tb: Any) -> None:
+        self.close()
