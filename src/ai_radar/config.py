@@ -62,6 +62,7 @@ class AppConfig:
     llm_base_url: str = ""
     llm_api_key: str = ""
     llm_model: str = ""
+    hf_token: str = ""
 
 
 def load_dotenv(env_path: Path) -> dict[str, str]:
@@ -213,6 +214,7 @@ def load_config(
         llm_base_url=get_setting("LLM_BASE_URL", "").strip(),
         llm_api_key=get_setting("LLM_API_KEY", "").strip(),
         llm_model=get_setting("LLM_MODEL", "").strip(),
+        hf_token=get_setting("HF_TOKEN", "").strip(),
     )
 
 

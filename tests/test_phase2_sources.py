@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 from pathlib import Path
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -125,3 +126,70 @@ class TestMinimalPage(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HfSpacesRateLimitTests(unittest.TestCase):
+    def _setup(self, tmp):
+        from ai_radar.config import AppConfig
+        from ai_radar.models import SourceConfig
+        root = Path(tmp)
+        cfg = AppConfig(project_root=root, data_dir=root, db_path=root / "x.db", daily_dir=root / "daily",
+                        sources_path=root / "s.yaml", prompt_path=root / "p.md")
+        src = SourceConfig(id="hf_trending_spaces", name="HF", type="showcase", url="https://huggingface.co/spaces",
+                           section="showcase", min_points=0, extra={"kind": "hf_spaces", "limit": 5})
+        return cfg, src
+
+    @staticmethod
+    def _http_429(t="40"):
+        import email.message
+        import urllib.error
+        h = email.message.Message()
+        h["RateLimit"] = f'"api";r=0;t={t}'
+        return urllib.error.HTTPError("u", 429, "Too Many Requests", h, None)
+
+    def test_waits_for_window_then_succeeds_and_caches(self):
+        from unittest import mock
+        from ai_radar.fetchers import showcase
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg, src = self._setup(tmp)
+            sleeps = []
+            calls = [self._http_429("40"), [{"id": "a/b", "likes": 50, "cardData": {"title": "B"}}]]
+
+            def fake(*a, **k):
+                r = calls.pop(0)
+                if isinstance(r, Exception):
+                    raise r
+                return r
+
+            with mock.patch.object(showcase, "fetch_json", side_effect=fake):
+                items = showcase.fetch_hf_spaces(src, cfg, sleep=sleeps.append)
+            self.assertEqual(sleeps, [41.0])
+            self.assertEqual(len(items), 1)
+            self.assertTrue((Path(tmp) / "cache" / "hf_spaces.json").is_file())
+
+            # Next run fully rate-limited: served from cache.
+            with mock.patch.object(showcase, "fetch_json", side_effect=self._http_429("500")):
+                items = showcase.fetch_hf_spaces(src, cfg, sleep=sleeps.append)
+            self.assertEqual(len(items), 1)
+            self.assertTrue(items[0].extra.get("from_cache"))
+            self.assertEqual(sleeps[-1], 75.0)
+
+    def test_no_cache_raises_original_error(self):
+        import urllib.error
+        from unittest import mock
+        from ai_radar.fetchers import showcase
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg, src = self._setup(tmp)
+            with mock.patch.object(showcase, "fetch_json", side_effect=self._http_429()):
+                with self.assertRaises(urllib.error.HTTPError):
+                    showcase.fetch_hf_spaces(src, cfg, sleep=lambda s: None)
+
+    def test_sends_token_when_configured(self):
+        from unittest import mock
+        from ai_radar.fetchers import showcase
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg, src = self._setup(tmp)
+            cfg.hf_token = "hf_test"
+            with mock.patch.object(showcase, "fetch_json", return_value=[]) as m:
+                showcase.fetch_hf_spaces(src, cfg, sleep=lambda s: None)
+            self.assertEqual(m.call_args.kwargs["headers"], {"Authorization": "Bearer hf_test"})

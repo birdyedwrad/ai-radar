@@ -7,6 +7,7 @@
 #   GH_REPO       例如 birdyedwrad/ai-radar
 #   LLM_API_KEY / LLM_BASE_URL / LLM_MODEL
 #   X_API_KEY / X_LIST_ID（可选）
+#   HF_TOKEN（可选，Hugging Face 只读令牌；不填也行，被限流时用最近 3 天的缓存）
 set -euo pipefail
 
 : "${GH_TOKEN:?missing GH_TOKEN}"

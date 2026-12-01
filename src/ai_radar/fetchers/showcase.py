@@ -7,10 +7,13 @@ front-end endpoints, so their sources are marked optional in sources.yaml.
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+import json
+from pathlib import Path
 import re
 import time
 from typing import Any
+import urllib.error
 from urllib.parse import urlencode
 
 from ai_radar.config import AppConfig
@@ -45,13 +48,74 @@ def _item(source: SourceConfig, url: str, title: str, *, summary: str = "", publ
 
 # ---------------------------------------------------------------- Hugging Face
 
-def fetch_hf_spaces(source: SourceConfig, config: AppConfig) -> list[RadarItem]:
+_HF_CACHE_MAX_AGE = timedelta(days=3)
+_HF_MAX_WAIT_SECONDS = 75.0
+
+
+def _hf_wait_seconds(exc: urllib.error.HTTPError) -> float:
+    """Seconds until HF's rate-limit window resets (RateLimit `t=` or Retry-After), capped."""
+    headers = exc.headers
+    wait = 0.0
+    if headers is not None:
+        match = re.search(r"\bt=(\d+)", str(headers.get("RateLimit") or ""))
+        retry_after = str(headers.get("Retry-After") or "").strip()
+        if match:
+            wait = float(match.group(1))
+        elif retry_after.isdigit():
+            wait = float(retry_after)
+    return max(5.0, min(wait + 1.0 if wait else 20.0, _HF_MAX_WAIT_SECONDS))
+
+
+def _hf_cache_path(config: AppConfig) -> Path:
+    return Path(config.data_dir) / "cache" / "hf_spaces.json"
+
+
+def _fetch_hf_spaces_raw(url: str, config: AppConfig, sleep=time.sleep) -> list[dict[str, Any]]:
+    """GET the Spaces list. Anonymous calls share a per-IP quota (Cloud Run IPs are shared
+    with other GCP users), so send HF_TOKEN when set and wait out the window on 429."""
+    headers = {"Authorization": f"Bearer {config.hf_token}"} if config.hf_token else None
+    attempts = 3
+    for attempt in range(attempts):
+        try:
+            data = fetch_json(url, headers=headers, timeout=config.http_timeout, retries=1)
+            return data if isinstance(data, list) else []
+        except urllib.error.HTTPError as exc:
+            if exc.code != 429 or attempt == attempts - 1:
+                raise
+            sleep(_hf_wait_seconds(exc))
+    return []
+
+
+def fetch_hf_spaces(source: SourceConfig, config: AppConfig, sleep=time.sleep) -> list[RadarItem]:
     limit = int((source.extra or {}).get("limit") or 30)
     min_likes = int(source.min_points or 0)
-    data = fetch_json(
-        f"https://huggingface.co/api/spaces?{urlencode({'sort': 'trendingScore', 'limit': limit, 'full': 'true'})}",
-        timeout=config.http_timeout,
-    )
+    url = f"https://huggingface.co/api/spaces?{urlencode({'sort': 'trendingScore', 'limit': limit, 'full': 'true'})}"
+    cache_path = _hf_cache_path(config)
+    from_cache = False
+    try:
+        data = _fetch_hf_spaces_raw(url, config, sleep=sleep)
+        try:
+            keep = ("id", "likes", "cardData", "tags", "lastModified", "createdAt", "trendingScore", "sdk")
+            slim = [{k: sp.get(k) for k in keep} for sp in data if isinstance(sp, dict)]
+            cache_path.parent.mkdir(parents=True, exist_ok=True)
+            cache_path.write_text(
+                json.dumps({"saved_at": datetime.now(timezone.utc).isoformat(), "spaces": slim}, ensure_ascii=False),
+                encoding="utf-8",
+            )
+        except OSError:
+            pass
+    except Exception as exc:
+        # Still rate-limited: fall back to the last good list if it is recent, otherwise report the error.
+        try:
+            cached = json.loads(cache_path.read_text(encoding="utf-8"))
+            saved_at = parse_datetime(cached.get("saved_at"))
+        except (OSError, ValueError, AttributeError):
+            raise exc from None
+        if saved_at is None or datetime.now(timezone.utc) - saved_at > _HF_CACHE_MAX_AGE:
+            raise exc
+        data = cached.get("spaces") or []
+        from_cache = True
+
     items: list[RadarItem] = []
     for sp in data if isinstance(data, list) else []:
         sid = str(sp.get("id") or "")
@@ -62,6 +126,9 @@ def fetch_hf_spaces(source: SourceConfig, config: AppConfig) -> list[RadarItem]:
         title = str(card.get("title") or sid.split("/")[-1])
         desc = str(card.get("short_description") or "")
         tags = [t for t in (sp.get("tags") or []) if isinstance(t, str) and not t.startswith("region:")][:5]
+        extra = {"likes": likes, "trending": sp.get("trendingScore"), "sdk": sp.get("sdk")}
+        if from_cache:
+            extra["from_cache"] = True
         items.append(
             _item(
                 source,
@@ -71,7 +138,7 @@ def fetch_hf_spaces(source: SourceConfig, config: AppConfig) -> list[RadarItem]:
                 # Trending is about now; use last modification so the window filter keeps active Spaces.
                 published=parse_datetime(sp.get("lastModified") or sp.get("createdAt")),
                 author=sid.split("/")[0],
-                extra={"likes": likes, "trending": sp.get("trendingScore"), "sdk": sp.get("sdk")},
+                extra=extra,
                 tags=tags,
             )
         )

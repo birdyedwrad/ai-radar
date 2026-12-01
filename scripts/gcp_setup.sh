@@ -16,6 +16,7 @@ deploy_job() {
   local secrets="GH_TOKEN=radar-gh-token:latest,LLM_API_KEY=radar-llm-key:latest"
   gcloud secrets describe radar-x-key >/dev/null 2>&1 && secrets+=",X_API_KEY=radar-x-key:latest"
   gcloud secrets describe radar-x-list >/dev/null 2>&1 && secrets+=",X_LIST_ID=radar-x-list:latest"
+  gcloud secrets describe radar-hf-token >/dev/null 2>&1 && secrets+=",HF_TOKEN=radar-hf-token:latest"
   gcloud run jobs deploy "$JOB" \
     --source . \
     --region "$REGION" \
@@ -50,7 +51,7 @@ done
 step "专用运行账号 ${SA_NAME}"
 gcloud iam service-accounts describe "$SA" >/dev/null 2>&1 \
   || gcloud iam service-accounts create "$SA_NAME" --display-name "AI Radar daily runner"
-for s in radar-gh-token radar-llm-key radar-x-key radar-x-list; do
+for s in radar-gh-token radar-llm-key radar-x-key radar-x-list radar-hf-token; do
   gcloud secrets describe "$s" >/dev/null 2>&1 || continue
   for try in 1 2 3 4 5 6; do   # 新建的运行账号要几十秒才在各服务里生效
     gcloud secrets add-iam-policy-binding "$s" --member "serviceAccount:${SA}" \

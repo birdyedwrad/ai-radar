@@ -22,7 +22,7 @@ from_env() {  # VAR -> value from .env (empty if missing)
 }
 
 if [[ "${1:-}" != "github" ]]; then
-  for pair in "radar-llm-key:LLM_API_KEY" "radar-x-key:X_API_KEY" "radar-x-list:X_LIST_ID"; do
+  for pair in "radar-llm-key:LLM_API_KEY" "radar-x-key:X_API_KEY" "radar-x-list:X_LIST_ID" "radar-hf-token:HF_TOKEN"; do
     name="${pair%%:*}"; var="${pair##*:}"
     val="$(from_env "$var")"
     if [[ -z "$val" ]]; then
