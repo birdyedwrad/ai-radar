@@ -1,8 +1,8 @@
 # AI Radar 每日原始情报 (2026-12-01)
 
-- 生成时间: `2026-12-01 07:21:49 UTC`
+- 生成时间: `2026-12-01 08:16:28 UTC`
 - 时间窗口: 最近 `48` 小时
-- 收录条目: `169` 条
+- 收录条目: `181` 条
 
 ## 1. 官方点名的社区作品
 
@@ -219,47 +219,38 @@
 
 ## 3. 可以直接试的 AI 作品与应用（HF Spaces / Product Hunt / TapTap / B站）
 
-### Hugging Face Spaces
-
-- **[Kandinsky ImageSR 2.0 (kandinskylab/Kandinsky-ImageSR-2.0-Demo)](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo)**
-  - Hugging Face Trending Spaces · 2026-11-30 22:04 UTC · by kandinskylab · 183 likes · `#gradio` `#ml-intern`
-  - One-step image enhancement and super-resolution
-- **[Granite Docling V2 Playground (ibm-granite/granite-docling-v2-playground)](https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground)**
-  - Hugging Face Trending Spaces · 2026-11-30 17:26 UTC · by ibm-granite · 45 likes · `#gradio`
-  - Drop a page, get DocLang
-- **[Harness Leaderboard (joelniklaus/harness-leaderboard)](https://huggingface.co/spaces/joelniklaus/harness-leaderboard)**
-  - Hugging Face Trending Spaces · 2026-11-30 17:02 UTC · by joelniklaus · 592 likes · `#docker`
-  - Which coding-agent harness should you use for your model?
-- **[Qwen 2.1 Turbo | Fast MOSS | Relight | Camera | Face Swap (amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)](https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)**
-  - Hugging Face Trending Spaces · 2026-11-30 08:50 UTC · by amisima · 190 likes · `#gradio` `#image-to-image` `#image-editing` `#outpainting`
-  - Fast, cheap MOSS Edit + Qwen Turbo, Relight, Face Swap
-- **[Krea 2 Turbo Revamped: Image Editor (waitinghere/Krea2T-Revamped)](https://huggingface.co/spaces/waitinghere/Krea2T-Revamped)**
-  - Hugging Face Trending Spaces · 2026-11-27 05:42 UTC · by waitinghere · 251 likes · `#gradio`
-  - Edit one image from a prompt. Keep the look consistent.
-- **[Qwen-Image-2.1-Studio (xyzanonimous5/Qwen-Image-2.1-Studio)](https://huggingface.co/spaces/xyzanonimous5/Qwen-Image-2.1-Studio)**
-  - Hugging Face Trending Spaces · 2026-11-26 05:13 UTC · by xyzanonimous5 · 115 likes · `#gradio`
-  - Edit, swap & batch-generate images with Qwen-Image 2.1
-- **[Scaling swarms to thousands of agents (HuggingFaceSwarms/scaling-swarms)](https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms)**
-  - Hugging Face Trending Spaces · 2026-11-25 15:28 UTC · by HuggingFaceSwarms · 62 likes · `#docker`
-  - A field report from building PyBot
-- **[Looped transformers: thinking twice with the same weights (dlouapre/looped-transformers)](https://huggingface.co/spaces/dlouapre/looped-transformers)**
-  - Hugging Face Trending Spaces · 2026-11-25 13:01 UTC · by dlouapre · 108 likes · `#docker` `#research-article-template`
-  - How looped transformers work, tested on tiny models
-- **[pi-H3 (Lakonik/pi-H3)](https://huggingface.co/spaces/Lakonik/pi-H3)**
-  - Hugging Face Trending Spaces · 2026-11-22 02:45 UTC · by Lakonik · 236 likes · `#gradio`
-  - Minimax H3 Video in 2–4 Steps Without a VAE Decoder
-- **[MiniMax H3 Ref2VA Revamped (waitinghere/MINIMAX-H3-Ref2VA-Revamped)](https://huggingface.co/spaces/waitinghere/MINIMAX-H3-Ref2VA-Revamped)**
-  - Hugging Face Trending Spaces · 2026-11-20 15:51 UTC · by waitinghere · 124 likes · `#gradio`
-  - Uncensored video from a prompt, up to 12 typed references
-- **[Voice Isolator (mrfakename/voice-isolator)](https://huggingface.co/spaces/mrfakename/voice-isolator)**
-  - Hugging Face Trending Spaces · 2026-11-19 00:11 UTC · by mrfakename · 82 likes · `#gradio`
-  - Remove background noise from speech, from files or live
-- **[PyBot (HuggingFaceSwarms/PyBot)](https://huggingface.co/spaces/HuggingFaceSwarms/PyBot)**
-  - Hugging Face Trending Spaces · 2026-11-18 14:01 UTC · by HuggingFaceSwarms · 131 likes · `#docker`
-  - Can Python be a chatbot?
-
 ### Product Hunt
 
+- **[Tend](https://www.producthunt.com/products/tend-6)**
+  - Product Hunt · AI · 2026-12-01 04:29 UTC · by Hong Xuan Kow
+  - let anyone book a paid meeting with you Discussion | Link
+- **[AWS Quick Docs, Sheets & Slides](https://www.producthunt.com/products/aws-quick-docs-sheets-slides)**
+  - Product Hunt · AI · 2026-12-01 03:08 UTC · by Justin Jincaid
+  - Amazon's AI-native alternative to Microsoft Office Discussion | Link
+- **[Besydr](https://www.producthunt.com/products/besydr)**
+  - Product Hunt · AI · 2026-12-01 01:59 UTC · by Don Karter
+  - A self-learning supervisor for coding agents Discussion | Link
+- **[Inba](https://www.producthunt.com/products/inba)**
+  - Product Hunt · AI · 2026-11-30 22:58 UTC · by Jaison Jayaraj
+  - A group chat where your AI agents share context Discussion | Link
+- **[Tably](https://www.producthunt.com/products/tably-5)**
+  - Product Hunt · AI · 2026-11-30 19:38 UTC · by G Andrew Wilson
+  - A new way to type: autocomplete that knows your work Discussion | Link
+- **[Browser Layer](https://www.producthunt.com/products/browser-layer)**
+  - Product Hunt · AI · 2026-11-30 17:02 UTC · by Naman Rai
+  - A terminal browser for AI agents Discussion | Link
+- **[Reckon](https://www.producthunt.com/products/reckon-2)**
+  - Product Hunt · AI · 2026-11-30 14:30 UTC · by Santosh Kumar Surabi
+  - a natural-language calculator Discussion | Link
+- **[Mistral Clipstral](https://www.producthunt.com/products/mistral-7b)**
+  - Product Hunt · AI · 2026-11-30 14:13 UTC · by Rohan Chaubey
+  - Mistral's 1.2B open model for multimodal retrieval Discussion | Link
+- **[Wrap](https://www.producthunt.com/products/wrap-for-mac)**
+  - Product Hunt · AI · 2026-11-30 13:27 UTC · by Dan Vega
+  - The Mac recorder that knows what you did Discussion | Link
+- **[Xiaomi-Lens-0](https://www.producthunt.com/products/xiaomi-lens-0)**
+  - Product Hunt · AI · 2026-11-30 13:23 UTC · by Rohan Chaubey
+  - A 4B open model that points to objects at pixel level Discussion | Link
 - **[Parallel AI for Google Ads](https://www.producthunt.com/products/parallel-4)**
   - Product Hunt · AI · 2026-11-30 02:55 UTC · by Gregory Charles
   - Stop burning ad spend. Audit, build & run campaigns safely Discussion | Link
@@ -348,6 +339,42 @@
   - TapTap 制造 · 官方精选 AI 游戏 · `#taptap` `#ai-game`
   - TapTap 官方精选的、用 TapTap 制造（AI 做游戏工具）做出的游戏，网页可直接试玩。
 
+### B站 AI 创造公开赛
+
+- **[耗时7天，我用K3.1攻克了3D游戏开发最深的无人区【B站AI创造公开赛】](https://www.bilibili.com/video/BV1kHxx65EUJ)**
+  - B站 AI 创造公开赛精选 · 2026-11-01 13:11 UTC · `#bilibili` `#ai-contest`
+  - B站 AI 创造公开赛官方活动页精选作品。
+- **[我把这届互联网的“大水理论”做成了游戏【B站AI创造公开赛】](https://www.bilibili.com/video/BV11zx46DE9W)**
+  - B站 AI 创造公开赛精选 · 2026-11-01 09:08 UTC · `#bilibili` `#ai-contest`
+  - B站 AI 创造公开赛官方活动页精选作品。
+
+### Hugging Face Spaces
+
+- **[Kandinsky ImageSR 2.0 (kandinskylab/Kandinsky-ImageSR-2.0-Demo)](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo)**
+  - Hugging Face Trending Spaces · 2026-11-30 22:04 UTC · by kandinskylab · 183 likes · `#gradio` `#ml-intern`
+  - One-step image enhancement and super-resolution
+- **[Granite Docling V2 Playground (ibm-granite/granite-docling-v2-playground)](https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground)**
+  - Hugging Face Trending Spaces · 2026-11-30 17:26 UTC · by ibm-granite · 45 likes · `#gradio`
+  - Drop a page, get DocLang
+- **[Harness Leaderboard (joelniklaus/harness-leaderboard)](https://huggingface.co/spaces/joelniklaus/harness-leaderboard)**
+  - Hugging Face Trending Spaces · 2026-11-30 17:02 UTC · by joelniklaus · 592 likes · `#docker`
+  - Which coding-agent harness should you use for your model?
+- **[Qwen 2.1 Turbo | Fast MOSS | Relight | Camera | Face Swap (amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)](https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)**
+  - Hugging Face Trending Spaces · 2026-11-30 08:50 UTC · by amisima · 190 likes · `#gradio` `#image-to-image` `#image-editing` `#outpainting`
+  - Fast, cheap MOSS Edit + Qwen Turbo, Relight, Face Swap
+- **[Krea 2 Turbo Revamped: Image Editor (waitinghere/Krea2T-Revamped)](https://huggingface.co/spaces/waitinghere/Krea2T-Revamped)**
+  - Hugging Face Trending Spaces · 2026-11-27 05:42 UTC · by waitinghere · 251 likes · `#gradio`
+  - Edit one image from a prompt. Keep the look consistent.
+- **[Qwen-Image-2.1-Studio (xyzanonimous5/Qwen-Image-2.1-Studio)](https://huggingface.co/spaces/xyzanonimous5/Qwen-Image-2.1-Studio)**
+  - Hugging Face Trending Spaces · 2026-11-26 05:13 UTC · by xyzanonimous5 · 115 likes · `#gradio`
+  - Edit, swap & batch-generate images with Qwen-Image 2.1
+- **[Scaling swarms to thousands of agents (HuggingFaceSwarms/scaling-swarms)](https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms)**
+  - Hugging Face Trending Spaces · 2026-11-25 15:28 UTC · by HuggingFaceSwarms · 62 likes · `#docker`
+  - A field report from building PyBot
+- **[Looped transformers: thinking twice with the same weights (dlouapre/looped-transformers)](https://huggingface.co/spaces/dlouapre/looped-transformers)**
+  - Hugging Face Trending Spaces · 2026-11-25 13:01 UTC · by dlouapre · 108 likes · `#docker` `#research-article-template`
+  - How looped transformers work, tested on tiny models
+
 ## 4. 核心工具更新与 Changelog
 
 ### Claude Code
@@ -358,8 +385,8 @@
 
 ### OpenAI Codex
 
-- **[rust-v0.174.0-alpha.14](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.14)**
-  - OpenAI Codex CLI Releases · 2026-12-01 06:01 UTC · by imac-oai
+- **[0.174.0-alpha.14](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.14)**
+  - OpenAI Codex CLI Releases · 2026-12-01 08:12 UTC · by github-actions[bot]
   - Release 0.174.0-alpha.14
 - **[0.174.0-alpha.13](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.13)**
   - OpenAI Codex CLI Releases · 2026-12-01 05:46 UTC · by github-actions[bot]
@@ -409,6 +436,66 @@
 
 ## 5. X 动态 (Tier 2)
 
+### @steipete
+
+- **[@steipete: amazing to see the rate of progress with AI.](https://x.com/steipete/status/2127664702310539565)**
+  - X (twitterapi_io) · 2026-12-01 07:22 UTC · 18,639 views · 154 likes / 8 RTs / 35 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - amazing to see the rate of progress with AI. | [引用 @0xjohnny] Big progress with GTA VI on macOS thanks to Gemini/Neon. Forgot the damn controls & kept bumping into stuff, but it’s actually playable now at ~30 fps on a native Metal backend via Wine/translation, (not a native port). Still some…
+- **[@steipete: The most impressive part if this story is that it all was done with GPT Instant.](https://x.com/steipete/status/2127619116639162653)**
+  - X (twitterapi_io) · 2026-12-01 04:21 UTC · 8,683 views · 29 likes / 2 RTs / 12 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - The most impressive part if this story is that it all was done with GPT Instant. | [引用 @ShakeelHashim] This @stvnhsieh piece is one of my favorite things we've published on Transformer — read it here: https://t.co/5qB5HmLvYD
+- **[@steipete: I did this for 18 months. Eventually realized ~everyone’s building the same thing and whatever’s ha…](https://x.com/steipete/status/2127601591977164996)**
+  - X (twitterapi_io) · 2026-12-01 03:12 UTC · 73,538 views · 1,147 likes / 27 RTs / 294 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - I did this for 18 months. Eventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time. Been fun tho. | [引用 @gabriel1] agents destroy my sleep last thing i do every day is spending 1h making sure my agents will do the right stuff and first hour of waking i'll wake up excited to poke around in results
+- **[@steipete: Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW an…](https://x.com/steipete/status/2127518604203864384)**
+  - X (twitterapi_io) · 2026-11-30 21:42 UTC · 356,168 views · 4,927 likes / 95 RTs / 239 bookmarks · `#x` `#twitterapi_io`
+  - Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.
+
+### @AlchainHust
+
+- **[@AlchainHust: 哈，没想到我做的女娲skill已经被用在了正经的学术科研工作中，感到相当荣幸。 这是一篇中科院植物研究所发在《Nucleic Acids Research》上的论文！ https://t.co/Pf…](https://x.com/AlchainHust/status/2127675579629813775)**
+  - X (twitterapi_io) · 2026-12-01 08:06 UTC · 232 views · 3 likes / 1 RTs / 0 bookmarks · `#x` `#twitterapi_io` `#media`
+  - 哈，没想到我做的女娲skill已经被用在了正经的学术科研工作中，感到相当荣幸。 这是一篇中科院植物研究所发在《Nucleic Acids Research》上的论文！ https://t.co/PfMTD0qgm7 | 媒体: https://pbs.twimg.com/media/HYcFPA6a4AAX5u8.jpg | https://t.co/PfMTD0qgm7 | https://x.com/AlchainHust/status/2127675579629813775/photo/1
+
+### @berryxia
+
+- **[@berryxia: SeedAudio 1.5 音频模型真的尼玛太强了，马上字节要音视频模型一统江湖了！ 没对手了~~💪🏻](https://x.com/berryxia/status/2127670820747293106)**
+  - X (twitterapi_io) · 2026-12-01 07:47 UTC · 276 views · 0 likes / 0 RTs / 0 bookmarks · `#x` `#twitterapi_io`
+  - SeedAudio 1.5 音频模型真的尼玛太强了，马上字节要音视频模型一统江湖了！ 没对手了~~💪🏻
+- **[@berryxia: 终于有人干这个SVG了！还直接开源SVG的项目！ 刚刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带…](https://x.com/berryxia/status/2127613975907213638)**
+  - X (twitterapi_io) · 2026-12-01 04:01 UTC · 334 views · 1 likes / 0 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 终于有人干这个SVG了！还直接开源SVG的项目！ 刚刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带独立图层、可编辑的 SVG 矢量图，开发者可以直接本地跑或集成进工程流水线，不用再依赖传统像素级描点工具或调大参数闭源模型。 模型已同步开源到 GitHub 和 Hugging Face（原帖未附具体仓库路径与命令行参数，可直接检索 ERNIE Unlimited SVG 获取权重与推理脚本）。 工具的几个核心能力： - 先理解再逐笔重绘：不同于传统矢量化工具逐像素硬描（pixel by pixel），它会先识别画面里的物体、轮廓、颜色和元素间的空间关系，区分前景与背景、推理遮挡关系，再按合理图层顺序一笔一画写成结构干净的 SVG。 - 完整图层与精确坐标：生成的 SVG 带有精确空间坐标、图形分组和独立图层（separate layers），每个元素都能单独选中修改，还支持重新渲染做像素级验证。 - 吃得下复杂工业级图纸：不止能转简单的 Logo、Icon 和人像物体，还能直接处理复杂版面 PDF、CAD 图纸、建筑蓝图（architectural blueprints）和户型平面图（floor plans）。 具体能力上，核心突破在输入与解码两端的效率优化：输入侧能把 2048×2048 的高分辨率图像压缩成仅 1024 个视觉 Token，同时保留小字、细线和精确坐标细节； 解码侧采用 MoE 架构，每个 Token 解码仅激活约 0.5B 参数，能实时生成超过 10,000 个 Token 的复杂 SVG 代码。 这是百度继文心 Unlimited OCR 系列之后在视觉理解方向的又一次开源。 以前要把复杂图像转成结构化 SVG，要么用传统描边工具生成一堆没法改的碎路径，要么只能靠 GPT-6.2 Astra、Claude Fable 5.2 这类前沿巨型模型，现在 0.5B 激活参数就能在本地跑通，对前端与设计工具开发者、文档/CAD 解析流水线以及多模态 Agent 开发者非常友好。 | [引用 @Baidu_Inc] ERNIE Unlimited SVG is out today, and it's open source! Rather than tracing pixel by pixel, it studies an image first, identifying objects, outlines, colors and how each element relates to the rest. It then recreates the image stroke by… | 媒体: https://video.twimg.com/amplify_video/2127613833854533632/vid/avc1/1920x1080/2IqjJPhnV3Rz69m8.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127613833854533632/img/gTWIbK3KbJz77otK.jpg | https://t.co/UyQulIaD3z
+- **[@berryxia: GPT 诚不欺我！！@OpenAI https://t.co/uGLvORGPSn](https://x.com/berryxia/status/2127411157388657029)**
+  - X (twitterapi_io) · 2026-11-30 14:35 UTC · 7,920 views · 8 likes / 0 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#media`
+  - GPT 诚不欺我！！@OpenAI https://t.co/uGLvORGPSn | 媒体: https://pbs.twimg.com/media/HYYVKnwaIAAbO-b.jpg | https://t.co/uGLvORGPSn | https://x.com/berryxia/status/2127411157388657029/photo/1
+
+### @Khazix0918
+
+- **[@Khazix0918: 讲道理，这种还是有说法的... 应用包体积降了50%到了8M，安装包从6M缩小了50%到了2.6M，启动速度找到了一个了BUG快了93倍只需要22毫秒了... 然后再继续一句我最爱用的大杀器： “举…](https://x.com/Khazix0918/status/2127636586569588762)**
+  - X (twitterapi_io) · 2026-12-01 05:31 UTC · 4,880 views · 26 likes / 0 RTs / 27 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 讲道理，这种还是有说法的... 应用包体积降了50%到了8M，安装包从6M缩小了50%到了2.6M，启动速度找到了一个了BUG快了93倍只需要22毫秒了... 然后再继续一句我最爱用的大杀器： “举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方” https://t.co/zfO276YHpz | [引用 @Khazix0918] 很好用的“神经病式Prompt”... 就像土豆姐说的，要有想象力...🤣🤣🤣 https://t.co/opt3J8enlE | 媒体: https://pbs.twimg.com/media/HYbg87xbEAAVFdg.png | https://t.co/zfO276YHpz | https://x.com/Khazix0918/status/2127636586569588762/photo/1
+- **[@Khazix0918: 很好用的“神经病式Prompt”... 就像土豆姐说的，要有想象力...🤣🤣🤣 https://t.co/opt3J8enlE](https://x.com/Khazix0918/status/2127599413153730643)**
+  - X (twitterapi_io) · 2026-12-01 03:03 UTC · 13,122 views · 77 likes / 0 RTs / 40 bookmarks · `#x` `#twitterapi_io` `#media`
+  - 很好用的“神经病式Prompt”... 就像土豆姐说的，要有想象力...🤣🤣🤣 https://t.co/opt3J8enlE | 媒体: https://pbs.twimg.com/media/HYbAE6DbIAAwRkp.jpg | https://t.co/opt3J8enlE | https://x.com/Khazix0918/status/2127599413153730643/photo/1
+- **[@Khazix0918: 琢磨Agent调度层的交互很久，世面上的主流产品都调研了一圈，最后还是觉得，预设好职位，然后这种直接@的方式，是最符合普通人使用的直觉的，而且Agent互相调度起来也很简单，人类回看也很易于理解..…](https://x.com/Khazix0918/status/2127583175929123025)**
+  - X (twitterapi_io) · 2026-12-01 01:58 UTC · 38,369 views · 268 likes / 15 RTs / 183 bookmarks · `#x` `#twitterapi_io` `#media`
+  - 琢磨Agent调度层的交互很久，世面上的主流产品都调研了一圈，最后还是觉得，预设好职位，然后这种直接@的方式，是最符合普通人使用的直觉的，而且Agent互相调度起来也很简单，人类回看也很易于理解... 自己尝试用了2、3天了，基本已经不再打开那几家的桌面端APP了... https://t.co/U3CSVhmPrv | 媒体: https://pbs.twimg.com/media/HYaotofbMAA3Xjo.jpg | https://t.co/U3CSVhmPrv | https://x.com/Khazix0918/status/2127583175929123025/photo/1
+
+### @xiaohu
+
+- **[@xiaohu: 这个有点牛P 收录了 54 款可以生成 NSFW 图像与视频的 AI 工具 而且有演示… 18🈲 https://t.co/tQml5ZHXGu](https://x.com/xiaohu/status/2127658891966398537)**
+  - X (twitterapi_io) · 2026-12-01 06:59 UTC · 1,630 views · 11 likes / 1 RTs / 22 bookmarks · `#x` `#twitterapi_io`
+  - 这个有点牛P 收录了 54 款可以生成 NSFW 图像与视频的 AI 工具 而且有演示… 18🈲 https://t.co/tQml5ZHXGu
+- **[@xiaohu: 百度文心多模态团队发布一个专门的 SVG 模型： 文心Unlimited SVG 它能把一张图，不管是照片、截图还是图纸，一笔一笔的重新画成 SVG... 一个非常惊艳的案例：把一张黄昏下的央视总部…](https://x.com/xiaohu/status/2127640519992037853)**
+  - X (twitterapi_io) · 2026-12-01 05:46 UTC · 3,988 views · 24 likes / 2 RTs / 17 bookmarks · `#x` `#twitterapi_io` `#media`
+  - 百度文心多模态团队发布一个专门的 SVG 模型： 文心Unlimited SVG 它能把一张图，不管是照片、截图还是图纸，一笔一笔的重新画成 SVG... 一个非常惊艳的案例：把一张黄昏下的央视总部大楼照片，完全还原成矢量代码⬇️ 它只需要 0.5B（5亿）激活参数的极小计算量，就能做到顶尖大模型才能完成的复杂图像还原... 为什么非要用代码（SVG）来表达画面？ 过去让 AI 模型理解图片，就像教一个小朋友看图说话：给它看一张照片，让它用大白话写一段总结，比如“黄昏下有一座造型奇特的现代摩天大楼，旁边有路灯和树木”。 文字会丢失细节： 文字只能大概说出“有什么”，却很难精准描述形状的弧度、精确的坐标、字体样式或色彩渐变，写完后也无法直接对比还原。 而且AI 很容易学会“偷懒”和“糊弄”。因为文字是模糊的，大楼到底倾斜了多少度、玻璃幕墙上有多少个三角形网格、路灯的光晕有多大，用文字根本说不清楚，也没法拿去和原图做像素级的核对 SVG 是自带“透视眼”的图纸： SVG 本质上是一串能直接渲染成高清画面的代码。把图片转成 SVG，就像给 AI 装上了一个结构化的“大脑空间”，画面里的每一根线条、每一个色块都有精确的坐标，甚至能分清图层的前后遮挡关系。而且这串代码能否精准还原原图，渲染出来一目了然，极易验证。 这意味着可以将GPT-6.2 Astra / Fable 5.2 级视觉感知能力，被无限SVG将其下放至0.5B开源小模型... | 媒体: https://video.twimg.com/amplify_video/2127581790126977024/vid/avc1/1482x716/knUDzKiS8OFnHZtZ.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127581790126977024/img/95prYjpG2_ZM1-tm.jpg | https://t.co/fvv4gqnC6S
+- **[@xiaohu: 字节跳动发布 Seed Audio 1.5： 能给没声音的视频配对白、音效和音乐 单次最长生成 6 分钟 它能看懂画面，再配出对应的画面的对白、音效和音乐。 另外几项升级： 更长：单次生成从约 2…](https://x.com/xiaohu/status/2127431043032707225)**
+  - X (twitterapi_io) · 2026-11-30 15:54 UTC · 18,795 views · 172 likes / 25 RTs / 165 bookmarks · `#x` `#twitterapi_io` `#media`
+  - 字节跳动发布 Seed Audio 1.5： 能给没声音的视频配对白、音效和音乐 单次最长生成 6 分钟 它能看懂画面，再配出对应的画面的对白、音效和音乐。 另外几项升级： 更长：单次生成从约 2 分钟加到 6 分钟 更多角色：最多同时用 6 段声音参考，多人戏里每个角色各给一段录音定音色 能分轨：人声、音乐、音效可以各出一条轨，人声还能按角色拆开 能翻配（把视频里的对白翻译成另一种语言，再配上音） 翻配译文往往比原话长或短，硬塞进去要么抢拍要么空着；换了语言，原来那个人的声音、语气、笑声也跟着没了。 1.5 专门针对 30 多个语种的视频翻译配音做了优化： 先理解视频里这段话在目标语言里整体该怎么说，按语境调整表达方式 再看原视频里每段话从哪开始、到哪结束，照着这个区间调整译文的句长和停顿 同时尽量还原说话人的音色、情绪、呼吸和笑声这些「副语言」细节，最后沿用原视频的时间线输出翻配音频。 | 媒体: https://video.twimg.com/amplify_video/2127430163663396864/vid/avc1/1920x1080/845QFK4fx8KedkWL.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127430163663396864/img/-I2fBv8KDsnMg1bI.jpg | https://t.co/koh7uP95To
+- **[@xiaohu: 这个模型原来是阶跃 🫡](https://x.com/xiaohu/status/2127412913841517038)**
+  - X (twitterapi_io) · 2026-11-30 14:42 UTC · 7,047 views · 11 likes / 0 RTs / 7 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - 这个模型原来是阶跃 🫡 | [引用 @StepFun_ai] HungerG, step into the light. Step 5 is coming. https://t.co/vJLJhNl3lv
+
 ### @dotey
 
 - **[@dotey: 如果你们有 Antigravity 产品的问题，可以在 X 上找团队的人反馈。 https://t.co/Y44RJAHYdT 这里是完整的成员名单](https://x.com/dotey/status/2127662297233400187)**
@@ -450,45 +537,6 @@
 - **[@dotey: 为了伤敌 1000 不惜自损 800：Anthropic 主动把下一代旗舰模型的预训练硬生生推迟了至少 6 周（从 11 月延到明年 1 月），把上百名来自预训练、强化学习和推理团队的核心研发骨干和…](https://x.com/dotey/status/2127478248405696984)**
   - X (twitterapi_io) · 2026-11-30 19:01 UTC · 48,547 views · 106 likes / 17 RTs / 79 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
   - 为了伤敌 1000 不惜自损 800：Anthropic 主动把下一代旗舰模型的预训练硬生生推迟了至少 6 周（从 11 月延到明年 1 月），把上百名来自预训练、强化学习和推理团队的核心研发骨干和主管无限期调岗去做安全！ Dario 的核心观点很明确：AI 正在全面超越人类，一刀切喊停不现实，但再蒙眼狂奔一定会翻车。 1. 自己先行示范：除了推迟新模型训练、调走百名主力，他们还干了四件事： 一是试行 “14 天冷静期”，新模型训出来头两周，严禁用来研发下一代更强的 AI； 二是用自家最强模型扫描内部系统，一口气揪出并修复了 1.8 万多个安全漏洞，还用 Claude 加速重写内部软件以替换第三方依赖； 三是建了防窃密的高隔离算力集群保护模型权重； 四是因为安全拦截器还不够完美，宁可推迟商业新模型的发布。 2. 呼吁政府监管：Dario 认为绝对不能相信科技巨头的“自觉”，就像航空和制药业一样，哪怕 9 家守规矩，只要 1 家不守规矩全社会都得买单。他设计了一套前沿 AI 立法框架，包含五项环环相扣的核心原则： 一是全周期风险评估，覆盖商业发布及内部训练与部署，强制披露重大事故； 二是强制审计与叫停权，由政府或授权机构对生化、网安、失控风险及模型权重防盗进行红队测试，有权按程序叫停高危训练与发布； 三是“银行式”派驻监管，向大模型公司派驻拥有员工级权限的独立嵌入式评估员，打破信任黑箱； 四是防范“完全递归自我改进”（RSI）的冷却期，设立 60—90 天的强制等待期作为核反应堆式的“控制棒”，严禁新模型立即投入下一代能力研发，确保人类始终在环； 五是能力与安全挂钩的控速机制，模型一旦触及特定能力阈值，若安全与安保未同步达标，将被直接禁止训练或部署。 3. 既要安全又要打赢竞争： 针对外界对监管的常见顾虑： 第一，这套严管只针对最顶尖的寡头，绝不折腾中小创业公司，且合规不免除出事后的法律赔偿； 第二，针对中美 AI 竞争，他主张“用外部封锁换内部缓冲”，对外通过严格限制芯片与半导体设备出口（呼吁国会通过相关法案）、封堵数据中心远程访问、严防模型权重被盗与蒸馏攻击来拉大民主国家的领先身位，再将赢得的“战略缓冲垫”部分转化为国内从容、安全研发的时间窗口。 https://t.co/ENRJYzuF3z | [引用 @DarioAmodei] In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive… | 媒体: https://video.twimg.com/amplify_video/2127455218363445248/vid/avc1/1920x1080/CRmib05oYtmB5N0b.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127455218363445248/img/-tCWdKdRHzodlBAd.jpg | https://t.co/ENRJYzuF3z
-
-### @xiaohu
-
-- **[@xiaohu: 这个有点牛P 收录了 54 款可以生成 NSFW 图像与视频的 AI 工具 而且有演示… 18🈲 https://t.co/tQml5ZHXGu](https://x.com/xiaohu/status/2127658891966398537)**
-  - X (twitterapi_io) · 2026-12-01 06:59 UTC · 1,630 views · 11 likes / 1 RTs / 22 bookmarks · `#x` `#twitterapi_io`
-  - 这个有点牛P 收录了 54 款可以生成 NSFW 图像与视频的 AI 工具 而且有演示… 18🈲 https://t.co/tQml5ZHXGu
-- **[@xiaohu: 百度文心多模态团队发布一个专门的 SVG 模型： 文心Unlimited SVG 它能把一张图，不管是照片、截图还是图纸，一笔一笔的重新画成 SVG... 一个非常惊艳的案例：把一张黄昏下的央视总部…](https://x.com/xiaohu/status/2127640519992037853)**
-  - X (twitterapi_io) · 2026-12-01 05:46 UTC · 3,988 views · 24 likes / 2 RTs / 17 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 百度文心多模态团队发布一个专门的 SVG 模型： 文心Unlimited SVG 它能把一张图，不管是照片、截图还是图纸，一笔一笔的重新画成 SVG... 一个非常惊艳的案例：把一张黄昏下的央视总部大楼照片，完全还原成矢量代码⬇️ 它只需要 0.5B（5亿）激活参数的极小计算量，就能做到顶尖大模型才能完成的复杂图像还原... 为什么非要用代码（SVG）来表达画面？ 过去让 AI 模型理解图片，就像教一个小朋友看图说话：给它看一张照片，让它用大白话写一段总结，比如“黄昏下有一座造型奇特的现代摩天大楼，旁边有路灯和树木”。 文字会丢失细节： 文字只能大概说出“有什么”，却很难精准描述形状的弧度、精确的坐标、字体样式或色彩渐变，写完后也无法直接对比还原。 而且AI 很容易学会“偷懒”和“糊弄”。因为文字是模糊的，大楼到底倾斜了多少度、玻璃幕墙上有多少个三角形网格、路灯的光晕有多大，用文字根本说不清楚，也没法拿去和原图做像素级的核对 SVG 是自带“透视眼”的图纸： SVG 本质上是一串能直接渲染成高清画面的代码。把图片转成 SVG，就像给 AI 装上了一个结构化的“大脑空间”，画面里的每一根线条、每一个色块都有精确的坐标，甚至能分清图层的前后遮挡关系。而且这串代码能否精准还原原图，渲染出来一目了然，极易验证。 这意味着可以将GPT-6.2 Astra / Fable 5.2 级视觉感知能力，被无限SVG将其下放至0.5B开源小模型... | 媒体: https://video.twimg.com/amplify_video/2127581790126977024/vid/avc1/1482x716/knUDzKiS8OFnHZtZ.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127581790126977024/img/95prYjpG2_ZM1-tm.jpg | https://t.co/fvv4gqnC6S
-- **[@xiaohu: 字节跳动发布 Seed Audio 1.5： 能给没声音的视频配对白、音效和音乐 单次最长生成 6 分钟 它能看懂画面，再配出对应的画面的对白、音效和音乐。 另外几项升级： 更长：单次生成从约 2…](https://x.com/xiaohu/status/2127431043032707225)**
-  - X (twitterapi_io) · 2026-11-30 15:54 UTC · 18,795 views · 172 likes / 25 RTs / 165 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 字节跳动发布 Seed Audio 1.5： 能给没声音的视频配对白、音效和音乐 单次最长生成 6 分钟 它能看懂画面，再配出对应的画面的对白、音效和音乐。 另外几项升级： 更长：单次生成从约 2 分钟加到 6 分钟 更多角色：最多同时用 6 段声音参考，多人戏里每个角色各给一段录音定音色 能分轨：人声、音乐、音效可以各出一条轨，人声还能按角色拆开 能翻配（把视频里的对白翻译成另一种语言，再配上音） 翻配译文往往比原话长或短，硬塞进去要么抢拍要么空着；换了语言，原来那个人的声音、语气、笑声也跟着没了。 1.5 专门针对 30 多个语种的视频翻译配音做了优化： 先理解视频里这段话在目标语言里整体该怎么说，按语境调整表达方式 再看原视频里每段话从哪开始、到哪结束，照着这个区间调整译文的句长和停顿 同时尽量还原说话人的音色、情绪、呼吸和笑声这些「副语言」细节，最后沿用原视频的时间线输出翻配音频。 | 媒体: https://video.twimg.com/amplify_video/2127430163663396864/vid/avc1/1920x1080/845QFK4fx8KedkWL.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127430163663396864/img/-I2fBv8KDsnMg1bI.jpg | https://t.co/koh7uP95To
-- **[@xiaohu: 这个模型原来是阶跃 🫡](https://x.com/xiaohu/status/2127412913841517038)**
-  - X (twitterapi_io) · 2026-11-30 14:42 UTC · 7,047 views · 11 likes / 0 RTs / 7 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - 这个模型原来是阶跃 🫡 | [引用 @StepFun_ai] HungerG, step into the light. Step 5 is coming. https://t.co/vJLJhNl3lv
-
-### @steipete
-
-- **[@steipete: The most impressive part if this story is that it all was done with GPT Instant.](https://x.com/steipete/status/2127619116639162653)**
-  - X (twitterapi_io) · 2026-12-01 04:21 UTC · 8,683 views · 29 likes / 2 RTs / 12 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - The most impressive part if this story is that it all was done with GPT Instant. | [引用 @ShakeelHashim] This @stvnhsieh piece is one of my favorite things we've published on Transformer — read it here: https://t.co/5qB5HmLvYD
-- **[@steipete: I did this for 18 months. Eventually realized ~everyone’s building the same thing and whatever’s ha…](https://x.com/steipete/status/2127601591977164996)**
-  - X (twitterapi_io) · 2026-12-01 03:12 UTC · 73,538 views · 1,147 likes / 27 RTs / 294 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - I did this for 18 months. Eventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time. Been fun tho. | [引用 @gabriel1] agents destroy my sleep last thing i do every day is spending 1h making sure my agents will do the right stuff and first hour of waking i'll wake up excited to poke around in results
-- **[@steipete: Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW an…](https://x.com/steipete/status/2127518604203864384)**
-  - X (twitterapi_io) · 2026-11-30 21:42 UTC · 356,168 views · 4,927 likes / 95 RTs / 239 bookmarks · `#x` `#twitterapi_io`
-  - Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.
-
-### @Khazix0918
-
-- **[@Khazix0918: 讲道理，这种还是有说法的... 应用包体积降了50%到了8M，安装包从6M缩小了50%到了2.6M，启动速度找到了一个了BUG快了93倍只需要22毫秒了... 然后再继续一句我最爱用的大杀器： “举…](https://x.com/Khazix0918/status/2127636586569588762)**
-  - X (twitterapi_io) · 2026-12-01 05:31 UTC · 4,880 views · 26 likes / 0 RTs / 27 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - 讲道理，这种还是有说法的... 应用包体积降了50%到了8M，安装包从6M缩小了50%到了2.6M，启动速度找到了一个了BUG快了93倍只需要22毫秒了... 然后再继续一句我最爱用的大杀器： “举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方” https://t.co/zfO276YHpz | [引用 @Khazix0918] 很好用的“神经病式Prompt”... 就像土豆姐说的，要有想象力...🤣🤣🤣 https://t.co/opt3J8enlE | 媒体: https://pbs.twimg.com/media/HYbg87xbEAAVFdg.png | https://t.co/zfO276YHpz | https://x.com/Khazix0918/status/2127636586569588762/photo/1
-- **[@Khazix0918: 很好用的“神经病式Prompt”... 就像土豆姐说的，要有想象力...🤣🤣🤣 https://t.co/opt3J8enlE](https://x.com/Khazix0918/status/2127599413153730643)**
-  - X (twitterapi_io) · 2026-12-01 03:03 UTC · 13,122 views · 77 likes / 0 RTs / 40 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 很好用的“神经病式Prompt”... 就像土豆姐说的，要有想象力...🤣🤣🤣 https://t.co/opt3J8enlE | 媒体: https://pbs.twimg.com/media/HYbAE6DbIAAwRkp.jpg | https://t.co/opt3J8enlE | https://x.com/Khazix0918/status/2127599413153730643/photo/1
-- **[@Khazix0918: 琢磨Agent调度层的交互很久，世面上的主流产品都调研了一圈，最后还是觉得，预设好职位，然后这种直接@的方式，是最符合普通人使用的直觉的，而且Agent互相调度起来也很简单，人类回看也很易于理解..…](https://x.com/Khazix0918/status/2127583175929123025)**
-  - X (twitterapi_io) · 2026-12-01 01:58 UTC · 38,369 views · 268 likes / 15 RTs / 183 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 琢磨Agent调度层的交互很久，世面上的主流产品都调研了一圈，最后还是觉得，预设好职位，然后这种直接@的方式，是最符合普通人使用的直觉的，而且Agent互相调度起来也很简单，人类回看也很易于理解... 自己尝试用了2、3天了，基本已经不再打开那几家的桌面端APP了... https://t.co/U3CSVhmPrv | 媒体: https://pbs.twimg.com/media/HYaotofbMAA3Xjo.jpg | https://t.co/U3CSVhmPrv | https://x.com/Khazix0918/status/2127583175929123025/photo/1
 
 ### @kevin_t_ngo
 
@@ -556,15 +604,6 @@
   - X (twitterapi_io) · 2026-11-30 14:16 UTC · 1,684 views · 7 likes / 0 RTs / 0 bookmarks · `#x` `#twitterapi_io` `#media`
   - Chat GPT送给我的四周年礼盒。 给我眼眶整湿润了🥲 https://t.co/OPjb9NYzJR | 媒体: https://video.twimg.com/amplify_video/2127405878039203840/vid/avc1/1180x2556/UyahOGrzJOucBLGQ.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127405878039203840/img/3owm9uUg3ZVTvwdU.jpg | https://t.co/OPjb9NYzJR
 
-### @berryxia
-
-- **[@berryxia: 终于有人干这个SVG了！还直接开源SVG的项目！ 刚刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带…](https://x.com/berryxia/status/2127613975907213638)**
-  - X (twitterapi_io) · 2026-12-01 04:01 UTC · 334 views · 1 likes / 0 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - 终于有人干这个SVG了！还直接开源SVG的项目！ 刚刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带独立图层、可编辑的 SVG 矢量图，开发者可以直接本地跑或集成进工程流水线，不用再依赖传统像素级描点工具或调大参数闭源模型。 模型已同步开源到 GitHub 和 Hugging Face（原帖未附具体仓库路径与命令行参数，可直接检索 ERNIE Unlimited SVG 获取权重与推理脚本）。 工具的几个核心能力： - 先理解再逐笔重绘：不同于传统矢量化工具逐像素硬描（pixel by pixel），它会先识别画面里的物体、轮廓、颜色和元素间的空间关系，区分前景与背景、推理遮挡关系，再按合理图层顺序一笔一画写成结构干净的 SVG。 - 完整图层与精确坐标：生成的 SVG 带有精确空间坐标、图形分组和独立图层（separate layers），每个元素都能单独选中修改，还支持重新渲染做像素级验证。 - 吃得下复杂工业级图纸：不止能转简单的 Logo、Icon 和人像物体，还能直接处理复杂版面 PDF、CAD 图纸、建筑蓝图（architectural blueprints）和户型平面图（floor plans）。 具体能力上，核心突破在输入与解码两端的效率优化：输入侧能把 2048×2048 的高分辨率图像压缩成仅 1024 个视觉 Token，同时保留小字、细线和精确坐标细节； 解码侧采用 MoE 架构，每个 Token 解码仅激活约 0.5B 参数，能实时生成超过 10,000 个 Token 的复杂 SVG 代码。 这是百度继文心 Unlimited OCR 系列之后在视觉理解方向的又一次开源。 以前要把复杂图像转成结构化 SVG，要么用传统描边工具生成一堆没法改的碎路径，要么只能靠 GPT-6.2 Astra、Claude Fable 5.2 这类前沿巨型模型，现在 0.5B 激活参数就能在本地跑通，对前端与设计工具开发者、文档/CAD 解析流水线以及多模态 Agent 开发者非常友好。 | [引用 @Baidu_Inc] ERNIE Unlimited SVG is out today, and it's open source! Rather than tracing pixel by pixel, it studies an image first, identifying objects, outlines, colors and how each element relates to the rest. It then recreates the image stroke by… | 媒体: https://video.twimg.com/amplify_video/2127613833854533632/vid/avc1/1920x1080/2IqjJPhnV3Rz69m8.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127613833854533632/img/gTWIbK3KbJz77otK.jpg | https://t.co/UyQulIaD3z
-- **[@berryxia: GPT 诚不欺我！！@OpenAI https://t.co/uGLvORGPSn](https://x.com/berryxia/status/2127411157388657029)**
-  - X (twitterapi_io) · 2026-11-30 14:35 UTC · 7,920 views · 8 likes / 0 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#media`
-  - GPT 诚不欺我！！@OpenAI https://t.co/uGLvORGPSn | 媒体: https://pbs.twimg.com/media/HYYVKnwaIAAbO-b.jpg | https://t.co/uGLvORGPSn | https://x.com/berryxia/status/2127411157388657029/photo/1
-
 ### @shao__meng
 
 - **[@shao__meng: TRAE 不是已经并入豆包团队了吗？ 居然还能看到 TRAE 发新产品：字节跳动旗下 AI 个人开发助理“TRAE 宝”2.0 版本发布（在 IT 之家看到的报道）： https://t.co/Am…](https://x.com/shao__meng/status/2127625929522581996)**
@@ -609,13 +648,13 @@
 ### Practitioner
 
 - **[The biggest launch in gaming history has one major flaw...](https://www.youtube.com/watch?v=Me_NU5PI8Vk)**
-  - Fireship (YouTube) · 2026-11-30 20:34 UTC · by Fireship · 709,009 views
+  - Fireship (YouTube) · 2026-11-30 20:34 UTC · by Fireship · 753,269 views
   - Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/ GTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in. Want more Fireship?
 
 ### Podcast
 
 - **[Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](https://www.youtube.com/watch?v=wxGF8K5Yk-0)**
-  - Latent Space (YouTube) · 2026-11-30 20:42 UTC · by Latent Space · 2,015 views
+  - Latent Space (YouTube) · 2026-11-30 20:42 UTC · by Latent Space · 2,142 views
   - A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Google Research scientist Viren Jain how his team maps neurons and synapses, then puts those maps to work.
 
 ## 7. 开源与技术社区
@@ -626,10 +665,13 @@
   - GitHub Emerging AI / MCP / Skills · 2026-11-30 17:14 UTC · by uplandmiller · ★ 509 · Python · `#claude` `#claude-code-cli-studio` `#cli` `#code`
   - Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio Edition, Claude Code Cli
 - **[itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet)**
-  - GitHub Emerging AI / MCP / Skills · 2026-11-28 03:22 UTC · by itsthecsguy · ★ 269 · Rust · `#ai-agents` `#claude-code` `#cli` `#codex`
+  - GitHub Emerging AI / MCP / Skills · 2026-11-28 03:22 UTC · by itsthecsguy · ★ 272 · Rust · `#ai-agents` `#claude-code` `#cli` `#codex`
   - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
+- **[sherwinvishesh/clara](https://github.com/sherwinvishesh/clara)**
+  - GitHub Emerging AI / MCP / Skills · 2026-11-26 23:46 UTC · by sherwinvishesh · ★ 225 · TypeScript · `#agile` `#ai-agents` `#claude-code` `#cli`
+  - Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
 - **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)**
-  - GitHub Emerging AI / MCP / Skills · 2026-11-26 17:53 UTC · by gary23w · ★ 3,393 · Python · `#ccpa` `#cli` `#data-brokers` `#data-deletion`
+  - GitHub Emerging AI / MCP / Skills · 2026-11-26 17:53 UTC · by gary23w · ★ 3,398 · Python · `#ccpa` `#cli` `#data-brokers` `#data-deletion`
   - f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
 ### Hacker News 热议
@@ -637,27 +679,27 @@
 - **[Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)](https://cirg.org/statements/1/?dedupe)**
   - Hacker News Front Page · 2026-11-30 22:55 UTC · by nwcs · 416 pts / 253 comments · [HN 讨论](https://news.ycombinator.com/item?id=50707834) · `#story` `#author_nwcs` `#story_50707834` `#front_page`
 - **[Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/)**
-  - Hacker News Front Page · 2026-11-30 22:55 UTC · by nwcs · 545 pts / 291 comments · [HN 讨论](https://news.ycombinator.com/item?id=50707834) · `#story` `#author_nwcs` `#story_50707834` `#front_page`
+  - Hacker News Front Page · 2026-11-30 22:55 UTC · by nwcs · 586 pts / 305 comments · [HN 讨论](https://news.ycombinator.com/item?id=50707834) · `#story` `#author_nwcs` `#story_50707834` `#front_page`
 - **[Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/)**
-  - Hacker News Front Page · 2026-11-30 22:27 UTC · by solyin · 133 pts / 50 comments · [HN 讨论](https://news.ycombinator.com/item?id=50707490) · `#story` `#author_solyin` `#story_50707490` `#front_page`
+  - Hacker News Front Page · 2026-11-30 22:27 UTC · by solyin · 147 pts / 55 comments · [HN 讨论](https://news.ycombinator.com/item?id=50707490) · `#story` `#author_solyin` `#story_50707490` `#front_page`
 - **[CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/)**
-  - Hacker News Front Page · 2026-11-30 19:48 UTC · by Vxtzq · 417 pts / 154 comments · [HN 讨论](https://news.ycombinator.com/item?id=50705136) · `#story` `#author_Vxtzq` `#story_50705136` `#front_page`
+  - Hacker News Front Page · 2026-11-30 19:48 UTC · by Vxtzq · 426 pts / 162 comments · [HN 讨论](https://news.ycombinator.com/item?id=50705136) · `#story` `#author_Vxtzq` `#story_50705136` `#front_page`
 - **[People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future/)**
-  - Hacker News Front Page · 2026-11-30 18:49 UTC · by j4mie · 215 pts / 336 comments · [HN 讨论](https://news.ycombinator.com/item?id=50704063) · `#story` `#author_j4mie` `#story_50704063` `#front_page`
+  - Hacker News Front Page · 2026-11-30 18:49 UTC · by j4mie · 229 pts / 352 comments · [HN 讨论](https://news.ycombinator.com/item?id=50704063) · `#story` `#author_j4mie` `#story_50704063` `#front_page`
 - **[DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/)**
-  - Hacker News Front Page · 2026-11-30 18:11 UTC · by ersinesen · 211 pts / 174 comments · [HN 讨论](https://news.ycombinator.com/item?id=50703563) · `#story` `#author_ersinesen` `#story_50703563` `#front_page`
+  - Hacker News Front Page · 2026-11-30 18:11 UTC · by ersinesen · 214 pts / 178 comments · [HN 讨论](https://news.ycombinator.com/item?id=50703563) · `#story` `#author_ersinesen` `#story_50703563` `#front_page`
 - **[A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)**
-  - Hacker News Front Page · 2026-11-30 16:45 UTC · by mariuz · 254 pts / 41 comments · [HN 讨论](https://news.ycombinator.com/item?id=50702171) · `#story` `#author_mariuz` `#story_50702171` `#front_page`
+  - Hacker News Front Page · 2026-11-30 16:45 UTC · by mariuz · 264 pts / 45 comments · [HN 讨论](https://news.ycombinator.com/item?id=50702171) · `#story` `#author_mariuz` `#story_50702171` `#front_page`
 - **[US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)**
-  - Hacker News Front Page · 2026-11-30 15:52 UTC · by lumpa · 155 pts / 65 comments · [HN 讨论](https://news.ycombinator.com/item?id=50701430) · `#story` `#author_lumpa` `#story_50701430` `#front_page`
+  - Hacker News Front Page · 2026-11-30 15:52 UTC · by lumpa · 156 pts / 65 comments · [HN 讨论](https://news.ycombinator.com/item?id=50701430) · `#story` `#author_lumpa` `#story_50701430` `#front_page`
 - **[We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)**
-  - Hacker News Front Page · 2026-11-30 13:35 UTC · by denysvitali · 463 pts / 914 comments · [HN 讨论](https://news.ycombinator.com/item?id=50699609) · `#story` `#author_denysvitali` `#story_50699609` `#front_page`
+  - Hacker News Front Page · 2026-11-30 13:35 UTC · by denysvitali · 481 pts / 948 comments · [HN 讨论](https://news.ycombinator.com/item?id=50699609) · `#story` `#author_denysvitali` `#story_50699609` `#front_page`
   - https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model...
 
 ### Show HN 新项目
 
 - **[Show HN: Symphony – sandboxed coding agents you manage like tickets](https://symphony.stavros.io)**
-  - Show HN (AI Projects) · 2026-11-30 13:12 UTC · by stavros · 42 pts / 14 comments · [HN 讨论](https://news.ycombinator.com/item?id=50699367) · `#story` `#author_stavros` `#story_50699367` `#show_hn`
+  - Show HN (AI Projects) · 2026-11-30 13:12 UTC · by stavros · 42 pts / 15 comments · [HN 讨论](https://news.ycombinator.com/item?id=50699367) · `#story` `#author_stavros` `#story_50699367` `#show_hn`
 - **[Show HN: Web app to practice piano from a MIDI file](https://piano.alexitc.com)**
   - Show HN (AI Projects) · 2026-11-30 12:49 UTC · by AlexITC · 43 pts / 17 comments · [HN 讨论](https://news.ycombinator.com/item?id=50699112) · `#story` `#author_AlexITC` `#story_50699112` `#show_hn`
   - While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features. I wanted to build one of these for a long time but never had the time, I tried AI to see how far I can go and I'm very happy with the result. This works by selecting a MIDI file as input…
@@ -666,35 +708,35 @@
 
 | 来源 | 分区 | 状态 | 抓取 | 过滤后 | 新增 | 耗时(ms) | 备注 |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Claude Code Releases | tools | ok | 10 | 1 | 1 | 206 | - |
-| OpenAI Codex CLI Releases | tools | ok | 10 | 6 | 6 | 97 | - |
-| Google Gemini CLI Releases | tools | ok | 10 | 2 | 2 | 157 | - |
-| MCP Spec Releases | tools | ok | 9 | 0 | 0 | 360 | - |
-| MCP Python SDK Releases | tools | ok | 10 | 0 | 0 | 669 | - |
-| MCP TypeScript SDK Releases | tools | ok | 10 | 0 | 0 | 546 | - |
-| Google Antigravity Blog | tools | ok | 36 | 2 | 0 | 198 | - |
-| Gemini API Release Notes | tools | ok | 137 | 0 | 0 | 410 | - |
-| Claude Platform Release Notes | tools | ok | 152 | 1 | 1 | 407 | - |
-| OpenAI Developers Changelog | tools | ok | 168 | 0 | 0 | 257 | - |
-| Google Developers Blog | tools | ok | 20 | 5 | 2 | 249 | - |
-| Andrej Karpathy (YouTube) | youtube | ok | 15 | 0 | 0 | 233 | - |
-| AI Jason (YouTube) | youtube | ok | 15 | 0 | 0 | 211 | - |
-| IndyDevDan (YouTube) | youtube | ok | 15 | 1 | 0 | 333 | - |
-| Fireship (YouTube) | youtube | ok | 15 | 3 | 1 | 70 | - |
-| AI Explained (YouTube) | youtube | ok | 15 | 0 | 0 | 255 | - |
-| Google for Developers (YouTube) | youtube | ok | 15 | 1 | 0 | 278 | - |
-| Latent Space (YouTube) | youtube | ok | 15 | 5 | 1 | 74 | - |
-| Dwarkesh Patel (YouTube) | youtube | ok | 15 | 2 | 0 | 223 | - |
-| No Priors (YouTube) | youtube | ok | 15 | 0 | 0 | 204 | - |
+| Claude Code Releases | tools | ok | 10 | 1 | 1 | 288 | - |
+| OpenAI Codex CLI Releases | tools | ok | 10 | 6 | 6 | 149 | - |
+| Google Gemini CLI Releases | tools | ok | 10 | 2 | 2 | 658 | - |
+| MCP Spec Releases | tools | ok | 9 | 0 | 0 | 141 | - |
+| MCP Python SDK Releases | tools | ok | 10 | 0 | 0 | 822 | - |
+| MCP TypeScript SDK Releases | tools | ok | 10 | 0 | 0 | 1131 | - |
+| Google Antigravity Blog | tools | ok | 36 | 2 | 0 | 38 | - |
+| Gemini API Release Notes | tools | ok | 137 | 0 | 0 | 291 | - |
+| Claude Platform Release Notes | tools | ok | 152 | 1 | 1 | 465 | - |
+| OpenAI Developers Changelog | tools | ok | 168 | 0 | 0 | 303 | - |
+| Google Developers Blog | tools | ok | 20 | 5 | 2 | 141 | - |
+| Andrej Karpathy (YouTube) | youtube | ok | 15 | 0 | 0 | 315 | - |
+| AI Jason (YouTube) | youtube | ok | 15 | 0 | 0 | 261 | - |
+| IndyDevDan (YouTube) | youtube | ok | 15 | 1 | 0 | 330 | - |
+| Fireship (YouTube) | youtube | ok | 15 | 3 | 1 | 161 | - |
+| AI Explained (YouTube) | youtube | ok | 15 | 0 | 0 | 39 | - |
+| Google for Developers (YouTube) | youtube | ok | 15 | 1 | 0 | 288 | - |
+| Latent Space (YouTube) | youtube | ok | 15 | 5 | 1 | 104 | - |
+| Dwarkesh Patel (YouTube) | youtube | ok | 15 | 2 | 0 | 273 | - |
+| No Priors (YouTube) | youtube | ok | 15 | 0 | 0 | 443 | - |
 | B 站关注 | bilibili | disabled | 0 | 0 | 0 | 0 | - |
-| Hugging Face Trending Spaces | showcase | ok | 30 | 12 | 12 | 107 | - |
-| Product Hunt · AI | showcase | ok | 50 | 7 | 7 | 133 | - |
-| TapTap 制造 · 官方精选 AI 游戏 | showcase | ok | 21 | 21 | 21 | 938 | - |
-| TapTap 制造更新日志 | tools | ok | 108 | 3 | 1 | 1150 | - |
-| B站 AI 创造公开赛精选 | showcase | ok | 0 | 0 | 0 | 21966 | - |
-| GitHub Trending (Daily) | community | ok | 16 | 13 | 0 | 4956 | - |
-| GitHub Emerging AI / MCP / Skills | community | ok | 15 | 12 | 3 | 707 | 已过滤可疑仓库: thakordipak8347/antigravity-skills-engine (212 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed)); demir02dz/claude-code-cli (211 stars but 0 forks (likely star-farmed)) |
-| Hacker News Front Page | community | ok | 8 | 8 | 9 | 460 | - |
-| Show HN (AI Projects) | community | ok | 18 | 2 | 2 | 1699 | - |
-| X (twitterapi.io) | x | ok | 6 | 5 | 51 | 2121 | 已过滤 1 条闲聊 / 纯链接 / 低互动推文 |
-| X 官方号点名 | official_picks | ok | 480 | 0 | 49 | 50480 | 社区作品 0 条，官方动态 0 条 |
+| Hugging Face Trending Spaces | showcase | warn | 0 | 0 | 8 | 30204 | HTTPError: HTTP Error 429: Too Many Requests |
+| Product Hunt · AI | showcase | ok | 50 | 10 | 17 | 104 | - |
+| TapTap 制造 · 官方精选 AI 游戏 | showcase | ok | 21 | 21 | 21 | 1067 | - |
+| TapTap 制造更新日志 | tools | ok | 107 | 3 | 1 | 1307 | - |
+| B站 AI 创造公开赛精选 | showcase | ok | 10 | 2 | 2 | 29371 | - |
+| GitHub Trending (Daily) | community | ok | 16 | 13 | 0 | 4873 | - |
+| GitHub Emerging AI / MCP / Skills | community | ok | 15 | 13 | 4 | 780 | 已过滤可疑仓库: thakordipak8347/antigravity-skills-engine (212 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed)) |
+| Hacker News Front Page | community | ok | 8 | 8 | 9 | 212 | - |
+| Show HN (AI Projects) | community | ok | 18 | 2 | 2 | 276 | - |
+| X (twitterapi.io) | x | ok | 4 | 3 | 54 | 2341 | 已过滤 1 条闲聊 / 纯链接 / 低互动推文 |
+| X 官方号点名 | official_picks | ok | 478 | 0 | 49 | 41712 | 社区作品 0 条，官方动态 0 条 |

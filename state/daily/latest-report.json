@@ -1,15 +1,15 @@
 {
   "run_date": "2026-12-01",
-  "generated_at": "2026-12-01T07:23:05.112508+00:00",
+  "generated_at": "2026-12-01T08:17:43.255200+00:00",
   "totals": {
     "sources": 32,
-    "ok": 31,
-    "warn": 0,
+    "ok": 30,
+    "warn": 1,
     "error": 0,
     "disabled": 1,
-    "fetched_count": 1459,
-    "filtered_count": 112,
-    "new_count": 169
+    "fetched_count": 1434,
+    "filtered_count": 104,
+    "new_count": 181
   },
   "results": [
     {
@@ -20,7 +20,7 @@
       "fetched_count": 10,
       "filtered_count": 1,
       "new_count": 1,
-      "elapsed_ms": 206,
+      "elapsed_ms": 288,
       "error": "",
       "note": ""
     },
@@ -32,7 +32,7 @@
       "fetched_count": 10,
       "filtered_count": 6,
       "new_count": 6,
-      "elapsed_ms": 97,
+      "elapsed_ms": 149,
       "error": "",
       "note": ""
     },
@@ -44,7 +44,7 @@
       "fetched_count": 10,
       "filtered_count": 2,
       "new_count": 2,
-      "elapsed_ms": 157,
+      "elapsed_ms": 658,
       "error": "",
       "note": ""
     },
@@ -56,7 +56,7 @@
       "fetched_count": 9,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 360,
+      "elapsed_ms": 141,
       "error": "",
       "note": ""
     },
@@ -68,7 +68,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 669,
+      "elapsed_ms": 822,
       "error": "",
       "note": ""
     },
@@ -80,7 +80,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 546,
+      "elapsed_ms": 1131,
       "error": "",
       "note": ""
     },
@@ -92,7 +92,7 @@
       "fetched_count": 36,
       "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 198,
+      "elapsed_ms": 38,
       "error": "",
       "note": ""
     },
@@ -104,7 +104,7 @@
       "fetched_count": 137,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 410,
+      "elapsed_ms": 291,
       "error": "",
       "note": ""
     },
@@ -116,7 +116,7 @@
       "fetched_count": 152,
       "filtered_count": 1,
       "new_count": 1,
-      "elapsed_ms": 407,
+      "elapsed_ms": 465,
       "error": "",
       "note": ""
     },
@@ -128,7 +128,7 @@
       "fetched_count": 168,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 257,
+      "elapsed_ms": 303,
       "error": "",
       "note": ""
     },
@@ -140,7 +140,7 @@
       "fetched_count": 20,
       "filtered_count": 5,
       "new_count": 2,
-      "elapsed_ms": 249,
+      "elapsed_ms": 141,
       "error": "",
       "note": ""
     },
@@ -152,7 +152,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 233,
+      "elapsed_ms": 315,
       "error": "",
       "note": ""
     },
@@ -164,7 +164,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 211,
+      "elapsed_ms": 261,
       "error": "",
       "note": ""
     },
@@ -176,7 +176,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 333,
+      "elapsed_ms": 330,
       "error": "",
       "note": ""
     },
@@ -188,7 +188,7 @@
       "fetched_count": 15,
       "filtered_count": 3,
       "new_count": 1,
-      "elapsed_ms": 70,
+      "elapsed_ms": 161,
       "error": "",
       "note": ""
     },
@@ -200,7 +200,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 255,
+      "elapsed_ms": 39,
       "error": "",
       "note": ""
     },
@@ -212,7 +212,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 278,
+      "elapsed_ms": 288,
       "error": "",
       "note": ""
     },
@@ -224,7 +224,7 @@
       "fetched_count": 15,
       "filtered_count": 5,
       "new_count": 1,
-      "elapsed_ms": 74,
+      "elapsed_ms": 104,
       "error": "",
       "note": ""
     },
@@ -236,7 +236,7 @@
       "fetched_count": 15,
       "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 223,
+      "elapsed_ms": 273,
       "error": "",
       "note": ""
     },
@@ -248,7 +248,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 204,
+      "elapsed_ms": 443,
       "error": "",
       "note": ""
     },
@@ -268,12 +268,12 @@
       "source_id": "hf_trending_spaces",
       "source_name": "Hugging Face Trending Spaces",
       "section": "showcase",
-      "status": "ok",
-      "fetched_count": 30,
-      "filtered_count": 12,
-      "new_count": 12,
-      "elapsed_ms": 107,
-      "error": "",
+      "status": "warn",
+      "fetched_count": 0,
+      "filtered_count": 0,
+      "new_count": 8,
+      "elapsed_ms": 30204,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "note": ""
     },
     {
@@ -282,9 +282,9 @@
       "section": "showcase",
       "status": "ok",
       "fetched_count": 50,
-      "filtered_count": 7,
-      "new_count": 7,
-      "elapsed_ms": 133,
+      "filtered_count": 10,
+      "new_count": 17,
+      "elapsed_ms": 104,
       "error": "",
       "note": ""
     },
@@ -296,7 +296,7 @@
       "fetched_count": 21,
       "filtered_count": 21,
       "new_count": 21,
-      "elapsed_ms": 938,
+      "elapsed_ms": 1067,
       "error": "",
       "note": ""
     },
@@ -305,10 +305,10 @@
       "source_name": "TapTap 制造更新日志",
       "section": "tools",
       "status": "ok",
-      "fetched_count": 108,
+      "fetched_count": 107,
       "filtered_count": 3,
       "new_count": 1,
-      "elapsed_ms": 1150,
+      "elapsed_ms": 1307,
       "error": "",
       "note": ""
     },
@@ -317,10 +317,10 @@
       "source_name": "B站 AI 创造公开赛精选",
       "section": "showcase",
       "status": "ok",
-      "fetched_count": 0,
-      "filtered_count": 0,
-      "new_count": 0,
-      "elapsed_ms": 21966,
+      "fetched_count": 10,
+      "filtered_count": 2,
+      "new_count": 2,
+      "elapsed_ms": 29371,
       "error": "",
       "note": ""
     },
@@ -332,7 +332,7 @@
       "fetched_count": 16,
       "filtered_count": 13,
       "new_count": 0,
-      "elapsed_ms": 4956,
+      "elapsed_ms": 4873,
       "error": "",
       "note": ""
     },
@@ -342,11 +342,11 @@
       "section": "community",
       "status": "ok",
       "fetched_count": 15,
-      "filtered_count": 12,
-      "new_count": 3,
-      "elapsed_ms": 707,
+      "filtered_count": 13,
+      "new_count": 4,
+      "elapsed_ms": 780,
       "error": "",
-      "note": "已过滤可疑仓库: thakordipak8347/antigravity-skills-engine (212 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed)); demir02dz/claude-code-cli (211 stars but 0 forks (likely star-farmed))"
+      "note": "已过滤可疑仓库: thakordipak8347/antigravity-skills-engine (212 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed))"
     },
     {
       "source_id": "hacker_news_front",
@@ -356,7 +356,7 @@
       "fetched_count": 8,
       "filtered_count": 8,
       "new_count": 9,
-      "elapsed_ms": 460,
+      "elapsed_ms": 212,
       "error": "",
       "note": ""
     },
@@ -368,7 +368,7 @@
       "fetched_count": 18,
       "filtered_count": 2,
       "new_count": 2,
-      "elapsed_ms": 1699,
+      "elapsed_ms": 276,
       "error": "",
       "note": ""
     },
@@ -377,10 +377,10 @@
       "source_name": "X (twitterapi.io)",
       "section": "x",
       "status": "ok",
-      "fetched_count": 6,
-      "filtered_count": 5,
-      "new_count": 51,
-      "elapsed_ms": 2121,
+      "fetched_count": 4,
+      "filtered_count": 3,
+      "new_count": 54,
+      "elapsed_ms": 2341,
       "error": "",
       "note": "已过滤 1 条闲聊 / 纯链接 / 低互动推文"
     },
@@ -389,10 +389,10 @@
       "source_name": "X 官方号点名",
       "section": "official_picks",
       "status": "ok",
-      "fetched_count": 480,
+      "fetched_count": 478,
       "filtered_count": 0,
       "new_count": 49,
-      "elapsed_ms": 50480,
+      "elapsed_ms": 41712,
       "error": "",
       "note": "社区作品 0 条，官方动态 0 条"
     }
