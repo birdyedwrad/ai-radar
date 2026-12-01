@@ -52,11 +52,30 @@ gcloud iam service-accounts describe "$SA" >/dev/null 2>&1 \
   || gcloud iam service-accounts create "$SA_NAME" --display-name "AI Radar daily runner"
 for s in radar-gh-token radar-llm-key radar-x-key radar-x-list; do
   gcloud secrets describe "$s" >/dev/null 2>&1 || continue
-  gcloud secrets add-iam-policy-binding "$s" --member "serviceAccount:${SA}" \
-    --role roles/secretmanager.secretAccessor --condition=None >/dev/null
+  for try in 1 2 3 4 5 6; do   # 新建的运行账号要几十秒才在各服务里生效
+    gcloud secrets add-iam-policy-binding "$s" --member "serviceAccount:${SA}" \
+      --role roles/secretmanager.secretAccessor --condition=None >/dev/null 2>&1 && break
+    [[ $try == 6 ]] && { echo "授权 $s 失败"; exit 1; }
+    echo "运行账号还没生效，10 秒后重试（$try）"; sleep 10
+  done
 done
 
-deploy_job
+step "给 Cloud Build 默认账号补上构建权限（新项目默认缺）"
+BUILD_SA="$(gcloud builds get-default-service-account --format='value(serviceAccountEmail)' 2>/dev/null \
+  | sed 's#.*/##')"
+if [[ -n "$BUILD_SA" ]]; then
+  for role in roles/cloudbuild.builds.builder roles/serviceusage.serviceUsageConsumer; do
+    gcloud projects add-iam-policy-binding "$PROJECT" --member "serviceAccount:${BUILD_SA}" \
+      --role "$role" --condition=None >/dev/null
+  done
+  echo "已授权 ${BUILD_SA}（新权限可能要 1–2 分钟生效）"
+fi
+
+for try in 1 2 3; do
+  deploy_job && break
+  [[ $try == 3 ]] && exit 1
+  echo "部署失败，可能是权限还没生效，60 秒后重试（$try）"; sleep 60
+done
 
 step "允许运行账号触发这个 Job"
 gcloud run jobs add-iam-policy-binding "$JOB" --region "$REGION" \

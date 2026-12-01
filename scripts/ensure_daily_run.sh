@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Mac 兜底：检查 GitHub Actions 今天（北京时间）有没有成功或正在运行的 "Daily AI Radar"，
-# 没有就手动触发一次。由 launchd 每天 08:05 调用（Mac 睡眠错过时，醒来后会补跑）。
+# Mac 兜底：检查今天（北京时间）main 上有没有日报提交（主力是 Google Cloud Run，07:17），
+# 也没有成功或正在运行的 GitHub "Daily AI Radar" 备用工作流，就手动触发备用工作流。
+# 由 launchd 每天 08:05 调用（Mac 睡眠错过时，醒来后会补跑）。
 # 用法：./scripts/ensure_daily_run.sh        检查并按需触发
 #       ./scripts/ensure_daily_run.sh --dry  只检查不触发
 set -euo pipefail
@@ -17,6 +18,15 @@ log() { echo "$(date '+%Y-%m-%d %H:%M:%S') $*" | tee -a "${LOG}"; }
 
 # 北京时间今天 00:00 对应的 UTC 时间
 since_utc="$(TZ=Asia/Shanghai date -j -f '%Y-%m-%d %H:%M:%S' "$(TZ=Asia/Shanghai date '+%Y-%m-%d') 00:00:00" '+%s')"
+
+# 主力是 Google Cloud（每天 07:17 的 Cloud Run Job），它跑完会往 main 推一个 "daily update" 提交。
+since_iso="$(date -u -r "${since_utc}" '+%Y-%m-%dT%H:%M:%SZ')"
+cloud_ok="$(gh api "repos/${REPO}/commits?sha=main&since=${since_iso}&per_page=50" \
+  --jq '[.[] | select(.commit.message | startswith("chore(radar): daily update"))] | length' 2>>"${LOG}")" || cloud_ok=0
+if [[ "${cloud_ok}" -gt 0 ]]; then
+  log "今天已有 ${cloud_ok} 个日报提交（Cloud Run 或 GitHub），无需触发"
+  exit 0
+fi
 
 runs_json="$(gh run list --repo "${REPO}" --workflow "${WORKFLOW}" --limit 20 \
   --json createdAt,status,conclusion,event 2>>"${LOG}")" || { log "gh 调用失败（未登录或网络问题），跳过"; exit 1; }
