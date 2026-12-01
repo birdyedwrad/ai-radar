@@ -1,9 +1,11 @@
 name: Daily AI Radar
 
+# 每日定时已搬到 Google Cloud（Cloud Scheduler → Cloud Run Job，见 scripts/gcp_setup.sh）。
+# 这里只保留手动触发，作为备用；Mac 兜底脚本发现当天没更新时会触发它。
+# 想恢复 GitHub 定时：把下面两行取消注释。
 on:
-  schedule:
-    # 每天北京时间 07:17（UTC 23:17，错开整点队列拥堵）
-    - cron: "17 23 * * *"
+  # schedule:
+  #   - cron: "17 23 * * *"
   workflow_dispatch:
 
 permissions:

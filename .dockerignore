@@ -1,0 +1,4 @@
+*
+!Dockerfile
+!requirements.txt
+!scripts/cloud_run_entry.sh

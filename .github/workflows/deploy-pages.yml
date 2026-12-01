@@ -1,0 +1,51 @@
+name: Deploy Pages
+
+# Cloud Run 每天把 state/ 推回 main 后，这里只负责把网站重新生成并发布（不抓取、不调模型）。
+on:
+  push:
+    branches: [main]
+    paths:
+      - "state/**"
+      - "src/ai_radar/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip setuptools wheel
+          pip install -r requirements.txt
+          pip install -e . --no-build-isolation
+
+      - name: Build site
+        run: python -m ai_radar.html_renderer --daily-dir state/daily --rebuild-all --publish-dir site
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
