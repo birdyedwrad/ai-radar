@@ -1,0 +1,692 @@
+{
+ "date": "2026-11-24",
+ "overview": "Claude Ship 上线，Codex 极速优化，深圳 GTA 地图与 AI 游戏应用爆发。",
+ "window_text": "最近 24 小时（截止 2026-11-24 15:32 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "GTA版深圳全城地图",
+   "summary": "耗时三天三夜用AI生成的包含8万栋楼、6万条路的深圳开放世界地图，支持飞行、驾驶及物理碰撞。",
+   "how": "基于OSM实景地图数据，使用Claude Fable 5.2处理逻辑，配合Tripo进行大规模3D建模。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "展示AI在超大规模3D场景构建上的极限能力，适合做硬核技术拆解视频。",
+   "source": "@KinGao476942",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/KinGao476942/status/2123967104601014521"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2125100205553189198"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "获取OSM实景数据",
+    "Claude Fable 5.2编写逻辑",
+    "Tripo批量生成3D模型"
+   ],
+   "platform": "X",
+   "ts": "2026-11-24T05:32:00+00:00",
+   "score": 1089.5625,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "AI短片《CROISSANT HEIST》",
+   "summary": "由INK和GAUTIER Pascal制作的牛角包抢劫主题短片，视觉风格独特。",
+   "how": "全程使用 Runway 生成视频画面。",
+   "endorsement": "@runwayml 转发，未附评论。",
+   "why": "优秀的AI短片案例，可作为B站视频创作或分镜设计的灵感参考。",
+   "source": "@0xInk_",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/0xInk_/status/2125232481448382496"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/runwayml/status/2125237413287190634"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Runway生成视频素材",
+    "后期剪辑合成"
+   ],
+   "platform": "X",
+   "ts": "2026-11-24T14:37:00+00:00",
+   "score": 663.328,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Mac常用软件推荐 Skill",
+   "summary": "通过让Codex读取本机电脑近两个月软件使用频次，自动生成类似年度总结的推荐图，并沉淀为可分享的Skill。",
+   "how": "使用Codex扫描本地系统日志或使用记录，提取高频软件并渲染成网页。",
+   "endorsement": "",
+   "why": "典型的周末小项目，结合个人习惯的数据可视化，非常适合做成实用工具分享。",
+   "source": "@vista8",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/vista8/status/2125215398098579626"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Codex读取本机数据",
+    "分析软件使用频次",
+    "生成可视化网页"
+   ],
+   "platform": "X",
+   "ts": "2026-11-24T13:10:00+00:00",
+   "score": 68.302,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "祖母留言时间线 Web App",
+   "summary": "将大量原始语音信箱导出文件转化为一个自定义网页，方便随时回听祖母的留言。",
+   "how": "利用 Gemini Tasks 交叉比对联系人列表，转录音频内容，并按时间轴排列生成前端页面。",
+   "endorsement": "",
+   "why": "极具人文关怀的AI应用，展示了非技术人员如何用自然语言指令解决复杂的数据整理问题。",
+   "source": "@GeminiApp",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/GeminiApp/status/2124961888421519606"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "导出语音信箱",
+    "Gemini转录音频",
+    "匹配联系人信息",
+    "生成时间线网页"
+   ],
+   "platform": "X",
+   "ts": "2026-11-23T20:22:00+00:00",
+   "score": 822.25,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "剑桥大学阿兰·图灵书房 3D 复原",
+   "summary": "利用历史档案照片，在虚拟空间中交互式重建了图灵1936年的书房，并内置了一台运行中的通用图灵机。",
+   "how": "在 Antigravity 环境中，使用 Gemini 4 Neon 根据参考图像生成高精度的 3D 场景和动态机械结构。",
+   "endorsement": "",
+   "why": "历史场景的数字化复原是极佳的科普视频选题，展示了AI在空间计算和细节还原上的潜力。",
+   "source": "@GoogleDeepMind",
+   "uses": [
+    "3D",
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/GoogleDeepMind/status/2124959312606818597"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "导入历史档案照片",
+    "Antigravity搭建环境",
+    "Gemini 4 Neon生成3D资产"
+   ],
+   "platform": "X",
+   "ts": "2026-11-23T20:12:00+00:00",
+   "score": 2257.152,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "100KB 浏览器 Shader 游戏",
+   "summary": "一个完全基于着色器渲染的游戏，整个文件仅 100KB，可直接在浏览器中流畅运行。",
+   "how": "使用 Gemini 4 Neon 编写底层图形渲染代码，无需外部资源依赖。",
+   "endorsement": "",
+   "why": "极简主义的技术炫技，适合作为独立游戏开发或前端优化的趣味案例。",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2125001629850345678"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "编写着色器代码",
+    "封装为单文件HTML"
+   ],
+   "platform": "X",
+   "ts": "2026-11-23T23:00:00+00:00",
+   "score": 618.557,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "TapTap 制造更新支持 GPT-6.2 Sol",
+   "summary": "平台更新后，开发者可使用 GPT-6.2 Sol 作为自定义供应商，上下文提升至 1M。",
+   "how": "在 TapTap 制造后台直接切换大模型供应商至 GPT-6.2 Sol。",
+   "endorsement": "",
+   "why": "国内主流游戏创作平台的重大更新，降低了接入顶级大模型的门槛。",
+   "source": "TapTap 制造",
+   "uses": [
+    "游戏",
+    "趋势"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://maker.taptap.cn/help/updates#2026-11-24"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "TapTap制造引擎",
+    "配置GPT-6.2 Sol API"
+   ],
+   "platform": "TapTap",
+   "ts": "2026-11-24T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Codex 底层提速 10ms",
+   "summary": "最新 Codex 版本通过跨单元格复用工具目录，使 Code Mode 调用速度提升 10ms。",
+   "how": "升级 Codex 至最新版本即可自动生效。",
+   "endorsement": "",
+   "why": "对于重度依赖 Codex 进行多步推理的用户，微小的延迟降低能显著提升心流体验。",
+   "source": "@charliermarsh",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/charliermarsh/status/2124507314384146925"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-23T17:48:00+00:00",
+   "score": 1219.752,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Subcast 接入 Agent 自动剪辑",
+   "summary": "播客工具 Subcast 提供 MCP 和 CLI，允许任意 Agent 接入以获取摘要并自动剪辑高光片段。",
+   "how": "通过 MCP 协议连接 Subcast，向 Agent 发送指令即可自动处理音视频。",
+   "endorsement": "",
+   "why": "极大简化了长视频/播客的二次创作流程，适合内容创作者建立自动化流水线。",
+   "source": "@vista8",
+   "uses": [
+    "工作流",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2125244592614506880"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-24T15:06:00+00:00",
+   "score": 70.9425,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "开源图表设计 Skill",
+   "summary": "名为 Diagram Design 的开源 Skill 支持 52 种图表类型，可按目标网站配色输出自包含 HTML/SVG。",
+   "how": "安装该 Skill 后，输入 Mermaid/draw.io 代码或自然语言描述，即可生成符合编辑风格的矢量图表。",
+   "endorsement": "",
+   "why": "完美契合视觉设计与文档排版需求，能瞬间提升讲义、博客插图的专业度。",
+   "source": "@shao__meng",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2125030940833632748"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-24T00:57:00+00:00",
+   "score": 75.861,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Ship (beta) 发布",
+   "summary": "Claude Code 推出 /ship 命令，可自动审查 PR、修复失败测试并根据团队策略批准合并。",
+   "how": "更新 Claude Code 并在终端运行 `/ship`；管理员可在 GitHub 仓库级别开启自动审批。",
+   "endorsement": "",
+   "why": "彻底改变代码交付流程，大幅减少等待 Review 的时间，是程序员效率工具的里程碑。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2124959436640858475"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-23T20:13:00+00:00",
+   "score": 28711.352,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 桌面端 UI 重构",
+   "summary": "桌面版侧边栏重新设计，文件、变更、终端等工具以标签页形式并列显示，支持弹出独立窗口。",
+   "how": "更新至 Mac 版最新版即可体验，Windows/Linux 即将跟进。",
+   "endorsement": "",
+   "why": "更合理的空间布局有助于在多任务并行时保持清晰的上下文视野。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2124978802006851961"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-23T21:30:00+00:00",
+   "score": 7842.799,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 增加进度检查清单",
+   "summary": "Agent 运行过程中不再“黑盒”，新增实时追踪每一步执行状态的清单功能。",
+   "how": "在 Antigravity 界面中展开任务详情即可查看实时步骤分解。",
+   "endorsement": "",
+   "why": "解决了长周期任务中用户容易迷失进度的痛点，增强了对 Agent 的信任感。",
+   "source": "@antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2125032843550028030"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-24T01:04:00+00:00",
+   "score": 5776.4255,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini API 原生文件切片控制",
+   "summary": "允许直接向 API 传入 PDF、Office 文档、音视频，并在服务端按需截取特定页码、单元格或时间戳。",
+   "how": "通过 Files API 上传一次，后续请求指定 slice 参数（如 page_text, timestamp）。",
+   "endorsement": "",
+   "why": "大幅节省 Token 消耗并提高检索精度，对构建 RAG 和本地知识库应用至关重要。",
+   "source": "@googledevs",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2124936137739542604"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-23T18:40:00+00:00",
+   "score": 1147.657,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "黎曼猜想证明争议回应",
+   "summary": "Anthropic 数学家 Levent Alpöge 回应此前引发热议的“25万页 Lean 代码证明”事件，承认表述玩笑但坚持证明成立。",
+   "how": "",
+   "endorsement": "",
+   "why": "反映了当前 AI 辅助科研在严谨性与表达自由度之间的冲突，值得科技圈关注。",
+   "source": "@dotey",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2125081053098373590"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-24T04:16:00+00:00",
+   "score": 136.8765,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Agent Coding 应追求质量而非产量",
+   "summary": "Flask 作者 Armin Ronacher 提出，随着模型能力提升，Agent 应帮助人类挑战更高复杂度的软件，而非仅仅扩大代码产出量。",
+   "how": "",
+   "endorsement": "",
+   "why": "为 AI 编程工具的使用提供了更深层次的哲学思考，避免陷入“为了快而快”的陷阱。",
+   "source": "@shao__meng",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2125130872546640298"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-24T07:34:00+00:00",
+   "score": 12.845,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "gutcheck",
+   "summary": "Check your gut against the internet, inside Claude Code Discussion | Link",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Product Hunt",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/gutcheck-2"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "ts": "2026-11-24T09:46:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Imagine (cfahlgren1/imagine)",
+   "summary": "Type anything and watch it paint, on your own GPU",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Hugging Face Spaces",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/cfahlgren1/imagine"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "ts": "2026-11-24T14:55:00+00:00",
+   "score": 29.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.331：新增 Bedrock/GCP/Azure 的 Code Mode 支持；推出 Claude Ship (beta) 自动化 PR 审查与合并；桌面端侧边栏 UI 重构。",
+   "tip": "尝试在下一个 PR 中使用 `/ship` 命令，观察其如何自动处理反馈和失败的 CI 检查。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331"
+    },
+    {
+     "label": "Ship介绍",
+     "url": "https://x.com/ClaudeDevs/status/2124959436640858475"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "最新版本通过工具目录复用机制，使 Code Mode 调用速度提升 10ms。",
+   "tip": "在处理需要频繁调用工具链的复杂脚本时，注意观察响应速度的细微变化。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/charliermarsh/status/2124507314384146925"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "新增 Progress checklists 功能，实时展示 Agent 的执行步骤。",
+   "tip": "在执行长时间运行的自动化任务时，展开检查清单以便随时介入或确认方向。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2125032843550028030"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "生态扩展：Subcast 等第三方工具开始提供 MCP 接口，允许 Agent 直接控制媒体处理。",
+   "tip": "探索如何将常用的生产力工具（如笔记、剪辑软件）通过 MCP 接入你的 Agent 工作流。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2125244592614506880"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "测试 Claude Ship 自动化工作流",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "更新 Claude Code，在一个非关键项目的 PR 上运行 `/ship`，观察它如何处理代码审查意见。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/ClaudeDevs/status/2124959436640858475"
+    }
+   ]
+  },
+  {
+   "title": "搭建播客/视频自动剪辑流水线",
+   "use": "动画视频",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "研究 Subcast 的 MCP 文档，尝试配置一个 Agent 让它自动从一段长视频中提取高光时刻。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/vista8/status/2125244592614506880"
+    }
+   ]
+  },
+  {
+   "title": "制作个人软件使用热力图",
+   "use": "小工具",
+   "direction": "内容选题",
+   "time": "一个周末",
+   "first_step": "参考 @vista8 的思路，让 Codex 扫描你本机的应用使用记录，生成一张可视化的“我的数字生活”海报。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/vista8/status/2125215398098579626"
+    }
+   ]
+  },
+  {
+   "title": "优化 B 站视频包装 Skill",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "查看 @op7418 提到的视频剪辑和包装 Skill 思路，尝试用 Prompt 优化自己现有的字幕或转场生成流程。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/op7418/status/2125240569391886799"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Claude Fable 5.2 + Tripo 肝出深圳全城地图",
+   "Runway 制作《CROISSANT HEIST》短片获官方转发",
+   "TapTap 制造支持 GPT-6.2 Sol 自定义供应商"
+  ],
+  "tips": [
+   "Codex 工具目录复用提速 10ms",
+   "Subcast MCP/CLI 接入任意 Agent 自动剪辑播客高光",
+   "开源 Skill「Diagram Design」一键生成 52 种图表"
+  ],
+  "agents": [
+   "Claude Code：桌面端侧边栏重构，推出 Claude Ship 自动化 PR",
+   "Codex：底层性能优化，Code Mode 调用提速",
+   "Antigravity：新增实时进度检查清单功能"
+  ]
+ },
+ "routes": [
+  "OSM实景数据 → Claude Fable 5.2写逻辑 → Tripo批量生成3D资产",
+  "本地扫描软件使用频次 → Codex读取分析 → 沉淀为Skill和网站",
+  "导出Voicemail音频 → Gemini Tasks转录并交叉比对联系人 → 生成时间线Web App"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": []
+}

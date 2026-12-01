@@ -28,7 +28,7 @@ def fetch(source: SourceConfig, config: AppConfig) -> list[RadarItem]:
     )
     raw_query = str(
         extra_cfg.get("query")
-        or f"(mcp OR \"claude code\" OR \"agent skill\" OR \"coding agent\") created:>{since_date} stars:>=50"
+        or f"mcp OR \"claude code\" OR \"agent skill\" OR \"coding agent\" created:>{since_date} stars:>=50"
     )
     query = raw_query.replace("{since_date}", since_date)
 

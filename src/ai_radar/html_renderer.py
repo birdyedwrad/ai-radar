@@ -435,6 +435,7 @@ _RAW_ITEM_LINE_RE = re.compile(r"^- \*\*\[(.*)\]\((https?://[^\s)]+)\)\*\*\s*$")
 _RAW_MEDIA_TAIL_RE = re.compile(r"\s*\|\s*媒体:\s*.*$")
 _RAW_CAT_ORDER: tuple[tuple[str, str], ...] = (
     ("official", "官方点名"),
+    ("showcase", "作品与应用"),
     ("x", "X 社区"),
     ("bilibili", "B 站"),
     ("github", "GitHub"),
@@ -450,6 +451,8 @@ def _classify_raw_category(h2_title: str, h3_title: str) -> tuple[str, str]:
     h3_low = h3_title.lower()
     if "官方" in h2_title:
         return "official", "官方点名"
+    if "可以直接试" in h2_title:
+        return "showcase", "作品与应用"
     if "B 站" in h2_title:
         return "bilibili", "B 站"
     if "x 动态" in h2_low or h3_title.startswith("@"):
@@ -1040,6 +1043,7 @@ def render_briefing_html(
     raw_section_title: str = "全量原始情报速览",
     media: dict[str, str] | None = None,
     theme: str = "minimal",
+    backfill_href: str | None = None,
 ) -> str:
     """Render a BriefingDocument to a single-file HTML page (default: Minimalism theme)."""
     if theme == "minimal":
@@ -1056,6 +1060,7 @@ def render_briefing_html(
             page_title_prefix=page_title_prefix,
             brand_label=brand_label.split("·")[0].strip() or "AI RADAR",
             raw_title=None if raw_section_title == "全量原始情报速览" else raw_section_title,
+            backfill_href=backfill_href,
         )
     raw_list = raw_items or []
     nav_links = [
@@ -1480,6 +1485,75 @@ def _discover_archive_docs(daily_dir: Path) -> list[BriefingDocument]:
     return [docs_by_date[d] for d in sorted(docs_by_date.keys(), reverse=True)]
 
 
+def _load_radar_for_date(daily_dir: Path, date_str: str):
+    """Structured (use-case) briefing for a date, or None for older Markdown-only days."""
+    from ai_radar.radar_schema import RadarDoc
+
+    path = daily_dir / f"{date_str}-radar.json"
+    if not path.exists():
+        return None
+    try:
+        return RadarDoc.from_dict(json.loads(path.read_text(encoding="utf-8")))
+    except (OSError, json.JSONDecodeError, TypeError):
+        return None
+
+
+def _latest_backfill(daily_dir: Path) -> Path | None:
+    """Most recent month backfill folder next to the daily folder (state/backfill/YYYY-MM)."""
+    root = daily_dir.parent / "backfill"
+    months = sorted(p for p in root.glob("????-??") if (p / "index.html").exists()) if root.is_dir() else []
+    return months[-1] if months else None
+
+
+def _render_day(
+    doc: BriefingDocument,
+    daily_dir: Path,
+    *,
+    prev_date: str | None,
+    archive_href: str = "index.html",
+    research_href: str | None = None,
+    backfill_href: str | None = None,
+) -> str:
+    """Render one day: use-case page when a structured briefing exists, else the Markdown page."""
+    radar = _load_radar_for_date(daily_dir, doc.date)
+    raw_items = _load_raw_items_for_date(daily_dir, doc.date)
+    media = _load_media_for_date(daily_dir, doc.date)
+    if radar is not None:
+        from ai_radar.html_radar import render_radar_page
+        from ai_radar.radar_schema import load_taxonomy
+
+        profile = Path(__file__).resolve().parents[2] / "config" / "profile.yaml"
+        return render_radar_page(
+            radar,
+            taxonomy=load_taxonomy(profile),
+            media=media,
+            raw_items=raw_items,
+            prev_date=prev_date,
+            archive_href=archive_href,
+            research_href=research_href,
+            backfill_href=backfill_href,
+        )
+    return render_briefing_html(
+        doc,
+        prev_date=prev_date,
+        archive_href=archive_href,
+        raw_items=raw_items,
+        research_href=research_href,
+        media=media,
+        backfill_href=backfill_href,
+    )
+
+
+def _archive_entry(doc: BriefingDocument, daily_dir: Path) -> dict[str, Any]:
+    radar = _load_radar_for_date(daily_dir, doc.date)
+    return {
+        "date": doc.date,
+        "curated_count": len(radar.entries) if radar else doc.curated_count,
+        "overview": (radar.overview if radar else doc.overview),
+        "has_raw": (daily_dir / f"{doc.date}-raw.md").exists(),
+    }
+
+
 def _load_media_for_date(daily_dir: Path, date_str: str) -> dict[str, str]:
     path = daily_dir / f"{date_str}-media.json"
     if not path.exists():
@@ -1545,12 +1619,9 @@ def build_daily_html(
 
     dated_html_path = target_dir / f"{doc.date}-briefing.html"
     latest_html_path = target_dir / "latest-briefing.html"
-    rendered_html = render_briefing_html(
-        doc,
-        prev_date=_prev_date_for(doc.date),
-        raw_items=_load_raw_items_for_date(target_dir, doc.date),
-        media=_load_media_for_date(target_dir, doc.date),
-    )
+    bf = _latest_backfill(target_dir)
+    bf_href = f"../backfill/{bf.name}/index.html" if bf else None
+    rendered_html = _render_day(doc, target_dir, prev_date=_prev_date_for(doc.date), backfill_href=bf_href)
     _atomic_write_text(dated_html_path, rendered_html)
     _atomic_write_text(latest_html_path, rendered_html)
 
@@ -1564,23 +1635,10 @@ def build_daily_html(
                     arch_json,
                     json.dumps(arch_doc.to_dict(), ensure_ascii=False, indent=2) + "\n",
                 )
-            arch_html = render_briefing_html(
-                arch_doc,
-                prev_date=_prev_date_for(arch_doc.date),
-                raw_items=_load_raw_items_for_date(target_dir, arch_doc.date),
-                media=_load_media_for_date(target_dir, arch_doc.date),
-            )
+            arch_html = _render_day(arch_doc, target_dir, prev_date=_prev_date_for(arch_doc.date), backfill_href=bf_href)
             _atomic_write_text(target_dir / f"{arch_doc.date}-briefing.html", arch_html)
 
-    archive_entries = [
-        {
-            "date": d.date,
-            "curated_count": d.curated_count,
-            "overview": d.overview,
-            "has_raw": (target_dir / f"{d.date}-raw.md").exists(),
-        }
-        for d in archive_docs
-    ]
+    archive_entries = [_archive_entry(d, target_dir) for d in archive_docs]
     index_html_path = target_dir / "index.html"
     _atomic_write_text(index_html_path, render_archive_index_html(archive_entries))
 
@@ -1751,15 +1809,18 @@ def publish_pages_site(
             return None
         return all_dates[idx + 1] if idx + 1 < len(all_dates) else None
 
-    archive_entries = [
-        {
-            "date": d.date,
-            "curated_count": d.curated_count,
-            "overview": d.overview,
-            "has_raw": (src_dir / f"{d.date}-raw.md").exists(),
-        }
-        for d in archive_docs
-    ]
+    # Month backfills (state/backfill/YYYY-MM) are published as-is under site/backfill/YYYY-MM/.
+    backfill_href = None
+    bf = _latest_backfill(src_dir)
+    if bf is not None:
+        for f in bf.rglob("*"):
+            if f.is_file() and f.suffix in (".html", ".md") :
+                dest = out_dir / "backfill" / bf.name / f.relative_to(bf)
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(f, dest)
+        backfill_href = f"backfill/{bf.name}/index.html"
+
+    archive_entries = [_archive_entry(d, src_dir) for d in archive_docs]
 
     archive_path = out_dir / "archive.html"
     _atomic_write_text(
@@ -1777,13 +1838,13 @@ def publish_pages_site(
         return index_path, archive_path
 
     for idx, arch_doc in enumerate(archive_docs):
-        rendered_html = render_briefing_html(
+        rendered_html = _render_day(
             arch_doc,
+            src_dir,
             prev_date=_prev_date_for(arch_doc.date),
             archive_href="archive.html",
-            raw_items=_load_raw_items_for_date(src_dir, arch_doc.date),
             research_href=research_href,
-            media=_load_media_for_date(src_dir, arch_doc.date),
+            backfill_href=backfill_href,
         )
         _atomic_write_text(out_dir / f"{arch_doc.date}-briefing.html", rendered_html)
         if idx == 0:

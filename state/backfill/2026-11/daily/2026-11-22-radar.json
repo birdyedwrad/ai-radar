@@ -1,0 +1,621 @@
+{
+ "date": "2026-11-22",
+ "overview": "Kling 4.0 与 GPT-6.2 Astra 在视频和 3D 游戏生成上表现惊艳，Antigravity 支持自定义快捷键。",
+ "window_text": "最近 24 小时（截止 2026-12-01 04:13 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "GPT-6.2 单文件生成 3D 海洋生存游戏",
+   "summary": "用 GPT-6.2 Astra 制作了包含风暴、巨浪和利维坦攻击的完整海洋生存游戏，所有效果都在游戏内实时发生。",
+   "how": "使用 Blender 制作 3D 资产和模拟，导入 Three.js，最后由 GPT-6.2 Astra 整合为一个自包含的单 HTML 文件。",
+   "endorsement": "@OpenAIDevs（官方精选）：GPT-6.2 for 3D games:",
+   "why": "展示了 AI 独立构建复杂 3D 网页游戏的极限能力",
+   "source": "@TokenGremlin",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/TokenGremlin/status/2123973599488798865"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2124944234310730004"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Blender 做 3D 资产",
+    "Three.js 搭场景",
+    "GPT-6.2 Astra 写逻辑"
+   ],
+   "platform": "X",
+   "ts": "2026-11-21T16:14:00+00:00",
+   "score": 250.8975,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Kling 4.0 打造 4K HDR 奇幻短片《Eight Nights》",
+   "summary": "利用 Kling 4.0 制作的 4K 10-bit HDR 动画短片，保留了极致的雪花细节和光影层次。",
+   "how": "在 Midjourney 中构建每个世界，用 Kling Image 4.0 放大到 8K，然后直接在 Kling 4.0 中以 4K HDR 格式将 8K 帧动画化。",
+   "endorsement": "@Kling_ai（引用点评）：A fantastical journey through Eight Nights. ✨ Made with #Kling4 in 4K 10-bit HDR.",
+   "why": "提供了高质量 AI 视频生成的完整工作流参考",
+   "source": "@kraqvoid",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kraqvoid/status/2124091352875192636"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/Kling_ai/status/2124381685835813268"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Midjourney 建世界",
+    "Kling Image 4.0 放大至 8K",
+    "Kling 4.0 生成 4K HDR 动画"
+   ],
+   "platform": "X",
+   "ts": "2026-11-22T05:57:00+00:00",
+   "score": 21.474,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Claude 纯代码生成《黑客帝国》哨兵机器人",
+   "summary": "要求 Claude 仅使用代码构建《黑客帝国》中的哨兵机器人，并通过工具链完成场景和声音搭建。",
+   "how": "AnyMachine 将参考艺术转化为构建机器的 Python 脚本，AnyScene 构建周围世界，使用 ElevenLabs v4 进行旁白。",
+   "endorsement": "",
+   "why": "探索了 LLM 直接通过代码生成复杂 3D 模型的可能性",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2124530856442331264"
+    }
+   ],
+   "top": true,
+   "category": "其他",
+   "pipeline": [
+    "Claude 写代码",
+    "AnyMachine 转 Python 脚本建模",
+    "AnyScene 搭环境",
+    "ElevenLabs 配音"
+   ],
+   "platform": "X",
+   "ts": "2026-11-22T15:50:00+00:00",
+   "score": 385.466,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "AI 音乐录影带《Claude on the Rocks》",
+   "summary": "入围伦敦 AI 电影节决赛的音乐录影带，所有镜头均由 AI 生成。",
+   "how": "使用 @claudeai 编写提示词，配合 @Kling_ai 生成所有视频镜头。",
+   "endorsement": "@Kling_ai（引用点评）：Weekend vibes, Kling on the rocks 🥃",
+   "why": "展示了 AI 在专业级音乐视频制作中的应用",
+   "source": "@PixeliaPictures",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Kling",
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/PixeliaPictures/status/2124253341874360672"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/Kling_ai/status/2124377200619393520"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Claude 写提示词",
+    "Kling 生成视频画面",
+    "音乐合成"
+   ],
+   "platform": "X",
+   "ts": "2026-11-22T05:39:00+00:00",
+   "score": 9.1475,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Astra 6.2 根据参考图生成 3D 海洋模拟",
+   "summary": "Astra 6.2 仅凭一张参考图就生成了包含浮力球体的逼真 3D 海洋模拟。",
+   "how": "输入参考图，Astra 6.2 自动生成包含 ThreeJS 的单 HTML 文件，并同步生成了环境音效。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "体现了多模态大模型从图像到可交互 3D 场景的跨越",
+   "source": "@mark_k",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/mark_k/status/2123853068844589169"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2124174816869523528"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Astra 6.2 生成 HTML",
+    "ThreeJS 渲染",
+    "Astra 生成音效"
+   ],
+   "platform": "X",
+   "ts": "2026-11-21T16:15:00+00:00",
+   "score": 493.1845,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Perplexity 生成 330 万年人类科技史光锥网站",
+   "summary": "用户要求 Perplexity 构建一个跨越 330 万年的 3D 科技史网站，以光锥形式展示时空。",
+   "how": "Perplexity 自动抓取并关联了 4800+ 条来源记录，生成了具有时空倒流感的交互式网站。",
+   "endorsement": "",
+   "why": "适合用于 B 站科普视频的视觉素材或选题灵感",
+   "source": "@xiaohu",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xiaohu/status/2124480676716233030"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Perplexity 收集数据",
+    "前端可视化展示"
+   ],
+   "platform": "X",
+   "ts": "2026-11-22T12:30:00+00:00",
+   "score": 435.999,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "OpenAI 硬件黑客松：提醒喝水的桌面小猫",
+   "summary": "结合了硬件传感器的桌面宠物，能检测坐姿并在需要时喵喵叫提醒你喝水和伸展。",
+   "how": "在 OpenAI 硬件黑客松上用硬件和 AI 结合开发，具备姿态检测和屏幕时间监控功能。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "软硬件结合的创意小项目，适合作为周末动手实验",
+   "source": "@emilylai",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/emilylai/status/2123990258538750434"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2124173232106504265"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "硬件传感器",
+    "AI 语音交互"
+   ],
+   "platform": "X",
+   "ts": "2026-11-21T16:08:00+00:00",
+   "score": 94.126,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Antigravity 支持自定义快捷键",
+   "summary": "Google Antigravity 现在允许用户完全自定义键盘快捷键，以匹配个人的肌肉记忆。",
+   "how": "进入设置界面或在 CLI 中输入 `/keybindings` 即可重新绑定任何命令。",
+   "endorsement": "",
+   "why": "提升日常使用 AI 编程工具的效率和舒适度",
+   "source": "@antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2124201177344582136"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-21T18:00:00+00:00",
+   "score": 1891.21,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Gemini 4 高思考模式 (xhigh) 实测对比",
+   "summary": "测试发现 Gemini 4 Hydrogen 在 'xhigh' 思考模式下，输出质量和 token 消耗均远超 'high' 模式。",
+   "how": "在调用 API 时将 thinking effort 设置为 xhigh，虽然成本增加约 6 倍，但能处理更复杂的逻辑。",
+   "endorsement": "",
+   "why": "了解如何榨取最新模型的最大潜力",
+   "source": "@simonw",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/simonw/status/2124217876777464269"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-21T19:06:00+00:00",
+   "score": 480.6245,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "微信小游戏实操赚钱教程",
+   "summary": "分享了一套完整的微信小游戏从注册、开发到上架发布的教程，指出可使用 Workbuddy 替代 Claude Code。",
+   "how": "按照教程步骤，利用 Workbuddy 等 AI 工具辅助完成小游戏的核心玩法开发和上架流程。",
+   "endorsement": "",
+   "why": "提供了一个明确的 AI 变现和小项目开发路径",
+   "source": "@liyue_ai",
+   "uses": [
+    "游戏",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2124510093794587083"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-22T14:27:00+00:00",
+   "score": 126.1505,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "ChatGPT/Codex 桌面端重大更新",
+   "summary": "昨日更新的 ChatGPT/Codex 桌面端带来了巨大的性能提升和更简洁的视觉设计，Plus 用户新增 ChatGPT Space。",
+   "how": "更新桌面端应用即可体验新 UI 和性能优化。",
+   "endorsement": "",
+   "why": "核心生产力工具的底层体验升级",
+   "source": "@thsottiaux",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/thsottiaux/status/2124322968499282388"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-22T02:03:00+00:00",
+   "score": 4666.3015,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Hugging Face 推出全新默认首页信息流",
+   "summary": "HF 首页改版，热门模型发布将以专属卡片的形式直接推送到登录用户的首页。",
+   "how": "登录 Hugging Face 即可查看新的 Home feed。",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "改变获取最新开源模型资讯的方式",
+   "source": "@victormustar",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/victormustar/status/2123810794928476364"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-21T16:39:00+00:00",
+   "score": 94.9275,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 调度层产品的用户体验困境",
+   "summary": "作者认为目前市面上的 Agent 调度产品过于极客、繁琐且认知成本高，决定自己基于各家 CLI 手搓一个注重 UX 的调度层产品。",
+   "how": "通过 ACP 协议统一不同 CLI 的任务状态显示。",
+   "endorsement": "",
+   "why": "反映了当前 AI 工具链在集成和易用性上的痛点",
+   "source": "@Khazix0918",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Khazix0918/status/2124402284541194348"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-22T07:19:00+00:00",
+   "score": 908.832,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Anthropic 数学家与 Claude 共同证明黎曼猜想",
+   "summary": "Anthropic 研究人员宣布与 Claude 合作证明了黎曼猜想，提交了 1700 万行 Lean 代码，机器检查全部通过。",
+   "how": "利用 AI 辅助数学定理的形式化证明。",
+   "endorsement": "",
+   "why": "AI 在基础科学研究领域取得突破性进展的标志",
+   "source": "@dotey",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2124282462343967111"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-21T23:23:00+00:00",
+   "score": 295.8445,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "snibl",
+   "summary": "Save highlighted text from any app, then ask AI about it Discussion | Link",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Product Hunt",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/snibl"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "ts": "2026-11-22T12:50:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "From Language Models to Agent Swarms (lewtun/from-llms-to-sw",
+   "summary": "Slides for \"From Language Models to Agent Swarms\"",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Hugging Face Spaces",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/lewtun/from-llms-to-swarms"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "ts": "2026-11-22T12:59:00+00:00",
+   "score": 42.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Antigravity",
+   "change": "支持自定义键盘快捷键",
+   "tip": "在 CLI 中输入 /keybindings 即可重新绑定命令，匹配你的肌肉记忆。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2124201177344582136"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "桌面端迎来巨大性能提升和更简洁的视觉设计",
+   "tip": "关注 Plus 用户新增的 ChatGPT Space 功能。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/thsottiaux/status/2124322968499282388"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.71.0-nightly.20261122 版本",
+   "tip": "查看完整 Changelog 了解夜间版的具体修复与新特性。",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261122.geecccfcd5"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "尝试用 AI 生成一个单文件 3D 互动 Demo",
+   "use": "游戏",
+   "direction": "做小工具 / Skill",
+   "time": "一个周末",
+   "first_step": "准备几张简单的 3D 资产图片，让 GPT-6.2 Astra 或 Claude 结合 Three.js 写一个单 HTML 文件的物理模拟场景。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/TokenGremlin/status/2123973599488798865"
+    }
+   ]
+  },
+  {
+   "title": "优化你的 AI 编程工具快捷键",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Antigravity，输入 /keybindings，把常用的终端或编辑器快捷键映射过去，减少认知负担。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/antigravity/status/2124201177344582136"
+    }
+   ]
+  },
+  {
+   "title": "研究 AI 短剧的分镜与抽卡技巧",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "搜索并试用“漫剧老李 AIGC 创作全流程 Skill”，看看它是如何优化分镜和提高视频生成成功率的。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/vista8/status/2124527741613830190"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "GPT-6.2 Astra 单文件生成带物理模拟的 3D 海洋生存游戏",
+   "Kling 4.0 制作 4K HDR 动画短片《Eight Nights》获官方点赞",
+   "Claude 结合 AnyMachine 纯代码生成《黑客帝国》哨兵机器人"
+  ],
+  "tips": [
+   "Antigravity 可通过 /keybindings 自定义快捷键匹配肌肉记忆",
+   "Gemini 4 Hydrogen 开启 xhigh 思考模式能显著提升复杂任务质量",
+   "微信小游戏开发教程发布，支持使用 Workbuddy 替代 Claude Code"
+  ],
+  "agents": [
+   "Antigravity 增加键盘快捷键自定义功能",
+   "Codex/ChatGPT 桌面端更新后性能大幅提升，视觉设计简化",
+   "Gemini CLI 发布 v0.71.0-nightly 版本"
+  ]
+ },
+ "routes": [
+  "Midjourney 建世界 → Kling Image 4.0 放大至 8K → Kling 4.0 生成 4K HDR 动画",
+  "Blender 做 3D 资产 → Three.js 搭建场景 → GPT-6.2 Astra 写逻辑并打包为单 HTML 文件",
+  "参考图 → AnyMachine 转 Python 脚本建模 → AnyScene 搭建环境 → ElevenLabs 配音"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": []
+}

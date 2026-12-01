@@ -25,6 +25,7 @@ _OPTIONAL_PROVIDERS = frozenset({"x_provider", "x_official"})
 _SECTION_PRIORITY: dict[str, int] = {
     "official_picks": 7,
     "official_posts": 6,
+    "showcase": 6,
     "tools": 5,
     "big5": 5,
     "youtube": 4,

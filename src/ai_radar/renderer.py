@@ -14,6 +14,7 @@ from ai_radar.models import RadarItem, SourceRunResult
 _SECTION_LAYOUT: tuple[tuple[str, str, bool], ...] = (
     ("official_picks", "官方点名的社区作品", False),
     ("official_posts", "官方号动态（工具技巧 / 信息差来源）", False),
+    ("showcase", "可以直接试的 AI 作品与应用（HF Spaces / Product Hunt / TapTap / B站）", False),
     ("tools", "核心工具更新与 Changelog", True),
     ("x", "X 动态 (Tier 2)", False),
     ("youtube", "YouTube 精选视频", True),

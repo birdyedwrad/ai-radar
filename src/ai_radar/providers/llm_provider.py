@@ -10,7 +10,10 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
+import urllib.error
+
 from ai_radar.briefing_check import check_briefing
+from ai_radar.radar_schema import attach_meta, backfill_works, check_radar, load_taxonomy, normalize_facets, parse_llm_json, to_markdown
 from ai_radar.config import AppConfig
 from ai_radar.html_renderer import build_daily_html
 from ai_radar.http_client import post_json
@@ -58,7 +61,7 @@ def _trim_section_to_budget(section_text: str, budget: int) -> str:
     return "\n".join(kept)
 
 
-def _prepare_raw_for_llm(raw_content: str, max_chars: int = 42000) -> str:
+def _prepare_raw_for_llm(raw_content: str, max_chars: int = 60000) -> str:
     """Strip status tables/media URLs and budget across sections so no section is starved."""
     body = raw_content.split("\n## 抓取状态汇总", 1)[0].strip()
     parts = re.split(r"(?=^## )", body, flags=re.MULTILINE)
@@ -135,13 +138,18 @@ def maybe_generate_briefing(
                 "role": "user",
                 "content": (
                     f"以下是 {run_date} 的 AI Radar 原始抓取摘要（源文件：{raw_md_path.name}）。"
-                    f"请严格遵循系统提示词中的结构、条数预算和格式规范生成今日中文早报：\n\n"
+                    f"请严格遵循系统提示词，只输出一个 JSON 对象。"
+                    f"提醒：entries 写 16–24 条（work 8–10、tip+update 6–10、opinion 2–4），top 恰好 3 条。"
+                    f"work 要从『官方点名的社区作品』和『可以直接试的 AI 作品与应用』两个板块里挑，"
+                    f"Hugging Face Spaces、Product Hunt、TapTap、B站公开赛只要板块里有内容就各至少选 1 条；"
+                    f"每个出现过更新或技巧的 Agent 工具各一张 agent_cards；"
+                    f"work 要填 category 和 pipeline，并写 summaries 和 routes。\n\n"
                     f"{compact_raw}"
                 ),
             },
         ],
         "temperature": 0.3,
-        "max_tokens": 8192,
+        "max_tokens": 12000,
     }
     if "dashscope" in base_url.lower():
         payload["enable_thinking"] = False
@@ -151,21 +159,54 @@ def maybe_generate_briefing(
         "Content-Type": "application/json",
     }
     timeout = max(180, int(config.http_timeout or 20))
-    response = post_json(endpoint, payload, headers=headers, timeout=timeout)
-    briefing_text = _extract_completion_text(response)
-    briefing_text, check_report = check_briefing(briefing_text, raw_content)
-    if check_report.summary():
-        print(f"[warn] briefing check: {check_report.summary()}", file=sys.stderr)
+    payload["response_format"] = {"type": "json_object"}
+    try:
+        response = post_json(endpoint, payload, headers=headers, timeout=timeout)
+    except urllib.error.HTTPError as exc:
+        if exc.code != 400:
+            raise
+        payload.pop("response_format", None)  # provider without JSON mode: rely on the prompt
+        payload["max_tokens"] = 8192
+        response = post_json(endpoint, payload, headers=headers, timeout=timeout)
+    completion = _extract_completion_text(response)
 
     config.daily_dir.mkdir(parents=True, exist_ok=True)
     dated_path = config.daily_dir / f"{run_date}-briefing.md"
     latest_path = config.daily_dir / "latest-briefing.md"
 
+    try:
+        doc = parse_llm_json(completion, run_date)
+    except (ValueError, json.JSONDecodeError):
+        if completion.lstrip().startswith(("{", "```")):
+            # Truncated or malformed JSON: fail loudly so today's items stay pending for the next run.
+            raise ValueError("LLM returned malformed JSON (possibly truncated by max_tokens)")
+        doc = None
+
+    if doc is not None:
+        normalize_facets(doc, load_taxonomy(config.project_root / "config" / "profile.yaml"))
+        check_radar(doc, raw_content)
+        backfill_works(doc, raw_content)
+        attach_meta(doc, raw_content)
+        if doc.removed or doc.number_warnings:
+            print(f"[warn] briefing check: {doc.check_summary}", file=sys.stderr)
+        _atomic_write_text(
+            config.daily_dir / f"{run_date}-radar.json",
+            json.dumps(doc.to_dict(), ensure_ascii=False, indent=1) + "\n",
+        )
+        briefing_text = to_markdown(doc)
+        check_payload = {"summary": doc.check_summary, "removed_items": doc.removed, "number_warnings": doc.number_warnings}
+    else:
+        # Legacy Markdown briefing (older prompt or a model that ignored JSON mode).
+        briefing_text, check_report = check_briefing(completion, raw_content)
+        if check_report.summary():
+            print(f"[warn] briefing check: {check_report.summary()}", file=sys.stderr)
+        check_payload = check_report.to_dict()
+
     _atomic_write_text(dated_path, briefing_text)
     _atomic_write_text(latest_path, briefing_text)
     _atomic_write_text(
         config.daily_dir / f"{run_date}-briefing-check.json",
-        json.dumps(check_report.to_dict(), ensure_ascii=False, indent=2) + "\n",
+        json.dumps(check_payload, ensure_ascii=False, indent=2) + "\n",
     )
     build_daily_html(dated_path, daily_dir=config.daily_dir)
     return dated_path

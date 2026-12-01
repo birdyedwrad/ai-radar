@@ -1,0 +1,695 @@
+{
+ "date": "2026-11-19",
+ "overview": "Google 发布 Gemini 4 Neon 与 Genie 4，社区涌现大量结合 Tripo 和 Fable 的 3D/游戏作品。",
+ "window_text": "最近 24 小时（截止 2026-11-19 15:51 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "用 GPT-6.2 纯代码搭建 3D 童话小镇",
+   "summary": "仅凭一张参考图，使用 GPT-6.2 纯代码生成了包含 8 栋房子、水车和动态黑猫的 3D 童话小镇。",
+   "how": "将参考图喂给 GPT-6.2，要求纯代码输出 3D 场景，实现复杂的细节互动。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "适合做视觉设计或短片背景，无需传统建模软件。",
+   "source": "@HaileyAILabs",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/HaileyAILabs/status/2123240665794687370"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2123414082229289306"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "一张参考图输入",
+    "GPT-6.2 纯代码生成",
+    "Three.js 渲染"
+   ],
+   "platform": "X",
+   "ts": "2026-11-19T13:52:00+00:00",
+   "score": 723.921,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "4小时用 AI 搭建虚幻引擎 FPS 关卡",
+   "summary": "作者利用 GPT-6.2 Astra 配合 UE5.9 MCP，在不到 5 小时内完成了一个 FPS 游戏 Temple of the Canopy。",
+   "how": "使用 Blender 和 Threejs 准备素材，通过 Tripo 生成道具，最后用 GPT-6.2 和自定义 Skill 驱动 UE5.9 搭建关卡。",
+   "endorsement": "@OpenAIDevs（回复）：@givros so impressive!",
+   "why": "展示了 AI 辅助大型游戏引擎开发的极速工作流。",
+   "source": "@givros",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/givros/status/2123306526878437857"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2123413960367952319"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Blender 基础模型",
+    "Tripo 生成道具",
+    "Unreal Engine 5.9 组装",
+    "GPT-6.2 Astra 编写逻辑"
+   ],
+   "platform": "X",
+   "ts": "2026-11-19T13:51:00+00:00",
+   "score": 505.5565,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "零 VR 经验一天做出 Vision Pro 传送门",
+   "summary": "作者在客厅里做了一个“Vice Room City”传送门，结合了 GTA 风格与空间计算。",
+   "how": "使用 Marble 构建 3D 世界，Tripo 生成场景道具，Fable 5.2 负责传送门逻辑和物理效果。",
+   "endorsement": "@tripoai（回复）：@tommy_duval_ Bringing those Vice City vibes straight into the living room. Great use of Tripo for the props to build out this scene.",
+   "why": "极具创意的空间交互案例，适合 B 站科技区选题。",
+   "source": "@tommy_duval_",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/tommy_duval_/status/2123335867385455058"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2123350435859951626"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Vision Pro 空间计算",
+    "Marble 3D 世界",
+    "Tripo 生成道具",
+    "Fable 5.2 物理与传送门"
+   ],
+   "platform": "X",
+   "ts": "2026-11-19T09:39:00+00:00",
+   "score": 4766.6275,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "浏览器可玩的暗黑奇幻 Boss 战 Demo",
+   "summary": "一个完全由 Claude Fable 5.2 生成的类魂系 Boss 战游戏，可直接在浏览器中游玩。",
+   "how": "通过自然语言描述战斗机制，让 Fable 5.2 生成完整的 HTML5 Canvas 游戏代码。",
+   "endorsement": "@tripoai（回复）：@kevin_t_ngo Love seeing how Tripo fits into this workflow. Getting a playable boss fight running in the browser with Fable 5.2 is wild. Great work!",
+   "why": "验证了 AI 独立生成复杂游戏逻辑的能力。",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2120238844754923874"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2123349177065472411"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Claude Fable 5.2 编写逻辑",
+    "浏览器直接运行"
+   ],
+   "platform": "X",
+   "ts": "2026-11-19T09:34:00+00:00",
+   "score": 2088.585,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Qwen4-Max 生成杭州西湖 3D 城市场景",
+   "summary": "开发者利用 Qwen4-Max 构建了包含树木、车辆、NPC 和轮渡的杭州西湖核心区 3D 场景。",
+   "how": "导入 700 多行项目规范，让 Qwen4-Max 自动生成 Three.js 代码并实现复杂的昼夜光影交互。",
+   "endorsement": "@Alibaba_Qwen（回复）：@rionaifantasy Thanks for the amazing deep dive! Now it's your turn to build something magic with Qwen4-Max. ✨",
+   "why": "国产大模型在复杂 3D 场景生成上的实测标杆。",
+   "source": "@rionaifantasy",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/rionaifantasy/status/2122713268636782610"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/Alibaba_Qwen/status/2123330028654227717"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Qwen4-Max 读取数据",
+    "Three.js 构建场景",
+    "添加昼夜交互逻辑"
+   ],
+   "platform": "X",
+   "ts": "2026-11-19T08:18:00+00:00",
+   "score": 95.5935,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "浏览器里的活体 3D 海洋生物",
+   "summary": "这不是视频，而是一个在浏览器中实时游动的 3D 海洋生物，全程由 Claude Fable 5.2 驱动。",
+   "how": "提供一个 Tripo 生成的 GLB 模型，让 Claude 自动完成设计、骨骼绑定、动画制作及海洋环境搭建。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "展示了 AI 自动化处理 3D 资产全流程的可能性。",
+   "source": "@thebuggeddev",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/thebuggeddev/status/2123021723188744248"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2123276663282864563"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Tripo 生成 GLB 模型",
+    "Claude Fable 5.2 绑定骨骼与动画",
+    "WebGL 渲染海洋"
+   ],
+   "platform": "X",
+   "ts": "2026-11-19T04:46:00+00:00",
+   "score": 89.455,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "从太空看欧洲野火蔓延",
+   "summary": "推出 TerraByte News，用户可免费观看地中海地区野火的卫星实时画面。",
+   "how": "整合卫星数据与 AI 分析，提供无需注册的可视化新闻体验。",
+   "endorsement": "@claudeai 引用点评，未附评论。",
+   "why": "数据可视化的优秀范例，适合科普类内容创作。",
+   "source": "@TerraByteAI",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/TerraByteAI/status/2080002956628259092"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/claudeai/status/2123431919098483052"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "卫星图像接入",
+    "TerraByte News 平台展示"
+   ],
+   "platform": "X",
+   "ts": "2026-11-19T15:03:00+00:00",
+   "score": 32.451499999999996,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "基于 WebGPU 的 Reverb-TTS 语音克隆",
+   "summary": "允许用户在 GPU 上通过 WebGPU 技术直接运行 Reverb-TTS 进行语音克隆。",
+   "how": "利用 WebGPU 的高性能图形接口，在浏览器端实现低延迟的 TTS 推理。",
+   "endorsement": "",
+   "why": "为网页端配音和音频处理提供了新的技术方案。",
+   "source": "software-mansion/Reverb-TTS-runntime",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/software-mansion/Reverb-TTS-runntime"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "WebGPU 加速",
+    "Reverb-TTS 语音克隆"
+   ],
+   "platform": "Hugging Face",
+   "ts": "2026-11-19T11:41:00+00:00",
+   "score": 44.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "MiniMax H3 Ref2VA 视频生成器",
+   "summary": "支持通过 Prompt 和最多 12 张参考图生成无限制的视频内容。",
+   "how": "集成 MiniMax H3 模型，优化了多图参考下的视频连贯性。",
+   "endorsement": "",
+   "why": "适合需要高度定制化视频素材的创作者。",
+   "source": "waitinghere/MINIMAX-H3-Ref2VA-Revamped",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/waitinghere/MINIMAX-H3-Ref2VA-Revamped"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Uncensored 视频生成",
+    "Prompt 引导",
+    "12 个参考图控制"
+   ],
+   "platform": "Hugging Face",
+   "ts": "2026-11-18T21:15:00+00:00",
+   "score": 123.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini 4 Neon 正式发布",
+   "summary": "介于 Carbon 和 Hydrogen 之间，主打快速端到端任务完成，编程 Agent 榜第一。",
+   "how": "已接入 Google AI Studio、Android Studio 和 Antigravity。",
+   "endorsement": "",
+   "why": "性价比极高的新旗舰模型，适合替代部分 Opus 任务。",
+   "source": "@GoogleDeepMind",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleDeepMind/status/2123167884411077030"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-18T21:34:00+00:00",
+   "score": 16096.443,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Genie 4 上线 Project Genie",
+   "summary": "支持原生音频、实时编辑和交互式虚拟世界创建。",
+   "how": "通过文本或 16:9 参考图生成可操控的 24fps 视频流。",
+   "endorsement": "",
+   "why": "为游戏原型设计和视频分镜提供了强大的生成工具。",
+   "source": "@GoogleDeepMind",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleDeepMind/status/2123117733709586849"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-18T18:14:00+00:00",
+   "score": 2684.339,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "OpenAI Responses API 后台模式省钱技巧",
+   "summary": "设置 completion_window 为 2h 或 8h，可降低 30%-40% 的 Token 成本。",
+   "how": "在非即时响应的工作流中使用 background mode，并利用 continuation ID 提高队列优先级。",
+   "endorsement": "",
+   "why": "能显著降低大规模 AI 应用的运营成本。",
+   "source": "@OpenAIDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2123188195202617408"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-18T22:54:00+00:00",
+   "score": 3093.5595,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.328 更新",
+   "summary": "新增自动模式（Auto Mode）和 MCP Tool Hooks 的 onFailure 阻断功能。",
+   "how": "在 Bedrock、Cloud 等平台启用自动模式；配置 Hook 以拦截失败的命令执行。",
+   "endorsement": "",
+   "why": "提升了 AI 编程工具的自动化程度和安全性。",
+   "source": "GitHub Releases",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "ts": "2026-11-19T01:14:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Antigravity 并行 Swarm Agents 用法",
+   "summary": "利用 Gemini 4 Neon 的低成本优势，在 Antigravity 中运行并行代理群。",
+   "how": "通过 /swarm 指令启动多个 Neon 代理协同处理复杂任务，如重建历史场景。",
+   "endorsement": "",
+   "why": "探索多智能体协作的新范式。",
+   "source": "@googledevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2123176877967966652"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-18T22:09:00+00:00",
+   "score": 24.397,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "三大厂模型性格对比",
+   "summary": "总结 Google 沟通舒服但粗心，Claude 审美极佳但不给用，GPT 严谨但难沟通。",
+   "how": "根据实际使用体验对主流模型的优缺点进行画像。",
+   "endorsement": "",
+   "why": "帮助读者快速了解不同模型的性格特征。",
+   "source": "@Khazix0918",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Gemini",
+    "Claude",
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Khazix0918/status/2123286419158536474"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-19T05:25:00+00:00",
+   "score": 1605.5925,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "关于 AI 味的批评是一种洁癖",
+   "summary": "认为文字主要功能是达意、动人、在场，不应过度苛责 AI 的逻辑严谨文风。",
+   "how": "从语言学角度解构大众对 AI 生成内容的偏见。",
+   "endorsement": "",
+   "why": "为 AI 辅助写作提供了理论支撑。",
+   "source": "@AxtonLiu",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/AxtonLiu/status/2123294276029182272"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-19T05:56:00+00:00",
+   "score": 22.642,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "MAI Cyber 2 Flash",
+   "summary": "Microsoft’s low-cost security AI with a 1M-token context Discussion | Link",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Product Hunt",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/mai-image-2-3"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "ts": "2026-11-18T16:19:00+00:00",
+   "score": 0.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.328 版本增加 Auto Mode 和 MCP Hook 阻断功能。",
+   "tip": "尝试在云端平台开启自动模式，减少手动确认步骤。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "全面接入 Gemini 4 Neon，支持并行 Swarm Agents。",
+   "tip": "使用 /swarm 指令让多个 Neon 代理协同处理复杂编码任务。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2123176067380711725"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "默认权限配置文件现已禁用网络访问。",
+   "tip": "若需下载包，请在 permission profile 中显式允许注册表域名。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2123129477047718171"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Claude Code 增加了 mcp_tool hooks 的 onFailure 选项。",
+   "tip": "配置 hook 以便在工具调用失败时自动阻断后续流程。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "尝试用 Tripo + Fable 5.2 做一个浏览器小游戏",
+   "use": "游戏",
+   "direction": "做小工具 / Skill",
+   "time": "半天",
+   "first_step": "打开 @kevin_t_ngo 的作品链接，复制其提示词结构，先用 Tripo 生成一个简单的 3D 角色模型。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/kevin_t_ngo/status/2120238844754923874"
+    }
+   ]
+  },
+  {
+   "title": "测试 Gemini 4 Neon 的动效还原能力",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "登录 Antigravity，上传一段复杂的 UI 动效录屏，让 Neon 尝试用 CSS/JS 复现。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/op7418/status/2123269503736070603"
+    }
+   ]
+  },
+  {
+   "title": "优化 OpenAI API 调用成本",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "检查你的异步任务代码，将 completion_window 设置为 8h 以享受 40% 折扣。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/OpenAIDevs/status/2123188195202617408"
+    }
+   ]
+  },
+  {
+   "title": "体验 Genie 4 交互式世界生成",
+   "use": "3D",
+   "direction": "内容选题",
+   "time": "一个周末",
+   "first_step": "如果你有 Google AI Ultra 订阅，进入 Project Genie，尝试用一句话生成一个下雪的场景并录制视频。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/GoogleDeepMind/status/2123117733709586849"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "多个作品采用 Tripo 生成资产 + Fable/GPT 写代码的工作流",
+   "GPT-6.2 Astra 在纯代码搭建 3D 场景和游戏开发中表现惊艳",
+   "Qwen4-Max 成功构建包含昼夜交互的杭州西湖 3D 城市"
+  ],
+  "tips": [
+   "OpenAI Responses API 新增后台模式，可节省最高 40% Token 成本",
+   "Claude Code v2.1.328 引入自动模式和 MCP Hook 阻断机制",
+   "Antigravity 支持并行 Swarm Agents 处理复杂任务"
+  ],
+  "agents": [
+   "Gemini 4 Neon 接入 Antigravity，编程 Agent 榜第一",
+   "Codex 默认禁用网络访问，需配置权限 Profile",
+   "agy-fast 插件可大幅降低 Antigravity 的 Token 消耗"
+  ]
+ },
+ "routes": [
+  "Tripo 生成 3D 资产 → Claude Fable 5.2 / GPT-6.2 编写逻辑与动画 → Three.js / Unreal Engine 渲染",
+  "参考图提取特征 → Qwen4-Max 生成 Three.js 场景代码 → 添加昼夜交互与物理引擎"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": []
+}

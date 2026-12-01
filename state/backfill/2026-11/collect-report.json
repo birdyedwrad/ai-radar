@@ -1,0 +1,249 @@
+{
+ "month": "2026-11",
+ "x_spend_usd": 0.474,
+ "items": 2568,
+ "days": {
+  "2026-11-01": 30,
+  "2026-11-02": 55,
+  "2026-11-03": 62,
+  "2026-11-04": 80,
+  "2026-11-05": 74,
+  "2026-11-06": 63,
+  "2026-11-07": 72,
+  "2026-11-08": 44,
+  "2026-11-09": 41,
+  "2026-11-10": 133,
+  "2026-11-11": 128,
+  "2026-11-12": 83,
+  "2026-11-13": 101,
+  "2026-11-14": 65,
+  "2026-11-15": 31,
+  "2026-11-16": 68,
+  "2026-11-17": 82,
+  "2026-11-18": 116,
+  "2026-11-19": 122,
+  "2026-11-20": 135,
+  "2026-11-21": 73,
+  "2026-11-22": 42,
+  "2026-11-23": 49,
+  "2026-11-24": 135,
+  "2026-11-25": 147,
+  "2026-11-26": 153,
+  "2026-11-27": 103,
+  "2026-11-28": 94,
+  "2026-11-29": 45,
+  "2026-11-30": 141
+ },
+ "sources": [
+  {
+   "id": "codex_cli_releases",
+   "status": "ok",
+   "count": 5,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "mcp_spec_releases",
+   "status": "ok",
+   "count": 0,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "mcp_ts_sdk_releases",
+   "status": "ok",
+   "count": 0,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "gemini_cli_releases",
+   "status": "ok",
+   "count": 8,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "google_antigravity_blog",
+   "status": "ok",
+   "count": 9,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "mcp_python_sdk_releases",
+   "status": "ok",
+   "count": 0,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "claude_code_releases",
+   "status": "ok",
+   "count": 9,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "google_developers_blog",
+   "status": "ok",
+   "count": 20,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "gemini_api_changelog",
+   "status": "ok",
+   "count": 10,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "yt_indydevdan",
+   "status": "ok",
+   "count": 5,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "openai_dev_changelog",
+   "status": "ok",
+   "count": 7,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "yt_andrej_karpathy",
+   "status": "ok",
+   "count": 0,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "yt_fireship",
+   "status": "ok",
+   "count": 11,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "yt_ai_explained",
+   "status": "ok",
+   "count": 3,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "yt_google_for_developers",
+   "status": "ok",
+   "count": 6,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "yt_dwarkesh_patel",
+   "status": "ok",
+   "count": 5,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "yt_ai_jason",
+   "status": "ok",
+   "count": 0,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "taptap_maker_showcase",
+   "status": "ok",
+   "count": 21,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "taptap_maker_updates",
+   "status": "ok",
+   "count": 14,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "yt_latent_space",
+   "status": "ok",
+   "count": 14,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "product_hunt_ai",
+   "status": "ok",
+   "count": 49,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "yt_no_priors",
+   "status": "ok",
+   "count": 3,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "claude_platform_changelog",
+   "status": "ok",
+   "count": 12,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "bilibili_ai_contest",
+   "status": "ok",
+   "count": 3,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "hn_month_top",
+   "status": "ok",
+   "count": 170,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "hn_month_show",
+   "status": "ok",
+   "count": 64,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "github_month",
+   "status": "ok",
+   "count": 40,
+   "error": "",
+   "note": "已过滤可疑仓库: Moth34342/openjk-star-wars-jedi-engine (885 stars but 0 forks (likely star-farmed)); Zero-978/open-source-rts-game-engine (878 stars but 0 forks (likely star-farmed)); Dusk4906/heroes3-open-source-game-engine (871 stars but 0 forks (likely star-farmed)); fujc683/ai-video-api-gateway (433 stars but 0 forks (likely star-farmed)); minarandjelovic42-web/zbrush-maxon-one (214 stars but 0 forks (likely star-farmed)); ShortWolfEast/maxon-redshift-2026 (187 stars but 0 forks (likely star-farmed)); shiz81463/vertical-drama-director-skills (186 stars but 0 forks (likely star-farmed)); sidorov67/haiper-ai-pro (183 stars but 0 forks (likely star-farmed)); payne-mohan/cryengine-5 (182 stars but 0 forks (likely star-farmed)); liangwesley/pika-labs-2-1 (181 stars but 0 forks (likely star-farmed))"
+  },
+  {
+   "id": "hf_month",
+   "status": "ok",
+   "count": 41,
+   "error": "",
+   "note": ""
+  },
+  {
+   "id": "x_official",
+   "status": "ok",
+   "count": 1308,
+   "error": "",
+   "note": "社区作品 680 条，官方动态 628 条"
+  },
+  {
+   "id": "x_monthly",
+   "status": "ok",
+   "count": 731,
+   "error": "",
+   "note": "已过滤 300 条闲聊"
+  }
+ ]
+}

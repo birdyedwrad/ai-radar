@@ -1,0 +1,529 @@
+{
+ "date": "2026-11-13",
+ "overview": "Gemini 4 Hydrogen 发布，Claude Meetings 上线，Tripo Agentic Canvas 可用。",
+ "window_text": "最近 24 小时（截止 2026-11-13 15:51 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "Fable 5.2 结合 Tripo 和 Blender MCP 制作动画角色",
+   "summary": "使用 Fable 5.2 遵循迪士尼 12 条动画原则，结合 Tripo 和 Blender MCP 生成了召唤骷髅的死灵法师动画。",
+   "how": "通过 Fable 5.2 进行动作设计，调用 Tripo 生成 3D 资产，最后利用 Blender MCP 在引擎内完成绑定与渲染。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "完美契合读者对 AI 动画、3D 建模及 Agent 工作流的兴趣。",
+   "source": "@luccacerf",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Claude",
+    "Tripo"
+   ],
+   "agents": [
+    "Blender MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/luccacerf/status/2121009941930705224"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Fable 5.2 规划动作",
+    "Tripo 生成模型",
+    "Blender MCP 渲染"
+   ],
+   "platform": "X",
+   "ts": "2026-11-12T23:53:00+00:00",
+   "score": 289.7765,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Antigravity 快速生成可飞行的 Three.js 未来城市",
+   "summary": "作者使用 Antigravity 里的 Gemini 4 Hydrogen High 模型，仅通过一次追问就生成了包含程序化建筑、下雨和飞行交通的 3D 城市场景。",
+   "how": "在 Antigravity 中向 Gemini 4 Hydrogen 提出需求，模型直接输出完整的 Three.js 代码并在浏览器中渲染出可交互的 3D 世界。",
+   "endorsement": "@googledevs（官方精选）：Futuristic and flyable Three.js city",
+   "why": "展示了轻量级模型在快速原型设计和 3D 视觉呈现上的强大能力。",
+   "source": "@kimmonismus",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kimmonismus/status/2120940617169826037"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/googledevs/status/2121292589941030991"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Gemini 4 Hydrogen 写代码",
+    "Three.js 搭场景"
+   ],
+   "platform": "X",
+   "ts": "2026-11-12T21:43:00+00:00",
+   "score": 721.0395,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "ChatCut 结合 Grok Bot 实现爆款视频一键复刻",
+   "summary": "将 ChatCut 与 Grok Bot 结合，实现了完全自动化的视频剪辑、爆款复刻、添加 MG 动画以及多风格版本生成。",
+   "how": "通过下达任务指令，让 ChatCut 自动解析原视频结构并提取素材，结合 Grok Bot 的分析能力，一键生成 1:1 还原或不同风格的带货/短视频。",
+   "endorsement": "",
+   "why": "极大提升 B 站内容创作效率，适合批量产出短片和讲解视频。",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/liyue_ai/status/2121205054476787945"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "ChatCut 自动剪辑",
+    "Grok Bot 辅助分析"
+   ],
+   "platform": "X",
+   "ts": "2026-11-13T11:34:00+00:00",
+   "score": 294.1495,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Claude Fable 5.2 纯 JavaScript 逐帧绘制动画",
+   "summary": "作者展示了完全由 Claude Fable 5.2 编写的 JavaScript 代码生成的逐帧动画，甚至包括一个 80 年代风格的音乐视频。",
+   "how": "利用 Python 和 Blender 作为辅助，核心动画逻辑和视觉效果全部由 Claude Fable 5.2 生成的 JavaScript 代码实时计算和绘制。",
+   "endorsement": "",
+   "why": "为网页动效和代码视频提供了全新的灵感，无需传统动画软件即可实现复杂视觉。",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2121261917016903748"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "Claude Fable 5.2 绘图"
+   ],
+   "platform": "X",
+   "ts": "2026-11-13T15:20:00+00:00",
+   "score": 323.299,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "虚幻引擎 5.9 预览版深度集成 AI 助手与 Tripo",
+   "summary": "UE 5.9 预览版引入了 Unreal Assistant，支持在编辑器内直接调用 Claude Code/Codex，并通过 Unreal MCP 连接更多引擎功能。",
+   "how": "使用 Unreal Canvas 从场景中直接生成图像、视频和 3D 网格，底层由 Tripo 3.1 提供强大的网格化处理能力。",
+   "endorsement": "@tripoai（回复）：Thrilled to see Tripo 3.1 powering the meshing in Epic's Canvas demo!",
+   "why": "游戏开发和 3D 场景搭建的工作流正在被 AI 彻底重塑，值得密切关注。",
+   "source": "@Stefan_3D_AI",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/Stefan_3D_AI/status/2119852539080511601"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2121105400103878963"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Unreal Engine 5.9",
+    "Tripo 3.1",
+    "Unreal MCP"
+   ],
+   "platform": "X",
+   "ts": "2026-11-13T04:58:00+00:00",
+   "score": 1310.5235,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Hugging Face 开源视觉感知模型 Open Vision Banana",
+   "summary": "一个可以直接试用的 Hugging Face Space，专注于生成式视觉感知，能够进行图像分割、深度估计和法线生成。",
+   "how": "直接在 HF Spaces 界面上传图片，模型会输出对应的分割掩码、深度图和法线图。",
+   "endorsement": "",
+   "why": "可作为视觉设计、3D 扫描或图像处理小工具的底层能力。",
+   "source": "hugging-apps/open-vision-banana",
+   "uses": [
+    "小工具",
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/hugging-apps/open-vision-banana"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Open Vision Banana"
+   ],
+   "platform": "Hugging Face",
+   "ts": "2026-11-13T11:10:00+00:00",
+   "score": 38.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code 新增 /doctor prompt-audit 命令",
+   "summary": "提醒用户运行该命令以检查 CLAUDE.md 和自定义命令中是否存在“为老模型写的过期提示词”，避免拖慢新模型性能。",
+   "how": "在终端输入 `/doctor prompt-audit`，系统会自动扫描并列出失效的规则和过时的约束条件。",
+   "endorsement": "",
+   "why": "直接优化读者的日常 AI 编程工作流，提升响应质量。",
+   "source": "@berryxia",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/berryxia/status/2121235974336520383"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-13T13:37:00+00:00",
+   "score": 130.2685,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Anthropic 推出 Claude Meetings 与自托管 Agent",
+   "summary": "Claude 现在可以作为可见参与者加入 Google Meet 会议，实时构建文档和白板；同时开放了企业级自托管 Managed Agents 私有测试。",
+   "how": "在 Team/Enterprise 计划中将 Claude 邀请至视频会议，它会自动记录笔记、提取行动项并生成协作产物。",
+   "endorsement": "",
+   "why": "大幅改变团队协作和内容整理方式，适合需要频繁开会讨论剧本或设计的创作者。",
+   "source": "@claudeai / @ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/claudeai/status/2120973994191094179"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-12T20:16:00+00:00",
+   "score": 86663.696,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Tripo Studio 正式上线 Agentic Canvas",
+   "summary": "用户只需描述需求，AI Agent 就会自动规划、连接并运行整个 3D 资产创建工作流，无需手动切换工具。",
+   "how": "在 Tripo Studio 中使用自然语言对话，Agent 会自动拆解任务并调用相应的 3D 生成和处理节点。",
+   "endorsement": "",
+   "why": "降低了 3D 资产生产的门槛，非常适合独立开发者或小团队快速出图。",
+   "source": "@tripoai",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2121256785369571547"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-13T15:00:00+00:00",
+   "score": 261.7525,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "DeepSeek V4.1-Flash API 开放内置工具调用",
+   "summary": "DeepSeek App 的核心能力（如网络搜索、文件处理、语音识别等）现已全面开放给 API 开发者，支持服务端上下文组装。",
+   "how": "在调用 Messages 或 Responses API 时传入特定参数，即可启用 Web Search、OCR、ASR 等内置工具。",
+   "endorsement": "",
+   "why": "为开发小工具和自动化脚本提供了极低成本的完整解决方案。",
+   "source": "@deepseek_ai",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "DeepSeek"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/deepseek_ai/status/2121247896918253875"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-13T14:24:00+00:00",
+   "score": 13143.173,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "软件工程师的角色转变：从写代码到管理 AI",
+   "summary": "随着模型能力的提升，纯技术栈的价值缩水，开发者越来越像管理 AI 的产品经理，提示词工程比严谨的技术方案更有效。",
+   "how": "",
+   "endorsement": "",
+   "why": "帮助读者调整心态，将精力更多地放在产品逻辑和创意表达上。",
+   "source": "@dotey",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2120961974519398535"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-12T19:28:00+00:00",
+   "score": 2274.757,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@mervenoyann: today, llama.cpp releases v1  llama.cpp team c",
+   "summary": "today, llama.cpp releases v1 llama.cpp team commits to keep covering every platform and every model, while keeping the platform robust and lean for everyone tha",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/mervenoyann/status/2121247873832468796"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-13T14:42:00+00:00",
+   "score": 420.4075,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@ggerganov: llama.cpp v1.0.0 is now available https://t.co/t",
+   "summary": "llama.cpp v1.0.0 is now available https://t.co/twQwJkH8kE 官方点名: @huggingface（转发） · 官方原帖",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/ggerganov/status/2121246103312212124"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-13T14:33:00+00:00",
+   "score": 4866.979,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.323 推出实验性 Code Mode，允许 Claude 编写 JavaScript 来调用其工具；新增 /doctor prompt-audit 命令用于审计过期提示词。",
+   "tip": "立即运行 `/doctor prompt-audit` 清理你的 CLAUDE.md，移除针对旧模型的冗余限制。",
+   "links": [
+    {
+     "label": "GitHub Release",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "正式接入 Gemini 4 Hydrogen，大幅提升日常编码和 Agent 工作流的速度与效率。",
+   "tip": "尝试用一句话 Prompt 让 Antigravity 生成复杂的 Three.js 交互场景。",
+   "links": [
+    {
+     "label": "官方动态",
+     "url": "https://x.com/antigravity/status/2120944334023389476"
+    }
+   ]
+  },
+  {
+   "agent": "Tripo Agentic Canvas",
+   "change": "全新上线，支持通过自然语言对话自动规划并执行 3D 资产生产管线。",
+   "tip": "在 Tripo Studio 中尝试用文字描述一个完整的 3D 场景，观察 Agent 如何自动拆解步骤。",
+   "links": [
+    {
+     "label": "官方动态",
+     "url": "https://x.com/tripoai/status/2121256785369571547"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "清理 Claude Code 提示词库",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开终端，运行 `claude /doctor prompt-audit`，根据报告修改你的全局和项目级 CLAUDE.md 文件。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/berryxia/status/2121235974336520383"
+    }
+   ]
+  },
+  {
+   "title": "体验 Tripo Agentic Canvas 做 3D 资产",
+   "use": "3D",
+   "direction": "了解趋势",
+   "time": "半天",
+   "first_step": "访问 Tripo Studio，进入 Agentic Canvas，输入一段关于“赛博朋克风格街道”的描述，看它如何自动生成 3D 布局。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/tripoai/status/2121256785369571547"
+    }
+   ]
+  },
+  {
+   "title": "用 ChatCut 复刻一个爆款短视频",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "一个周末",
+   "first_step": "找一个你喜欢的 B 站短视频链接，导入 ChatCut，尝试让它自动提取脚本并生成带有 MG 动画的复刻版本。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/liyue_ai/status/2121205054476787945"
+    }
+   ]
+  },
+  {
+   "title": "测试 DeepSeek API 的内置搜索能力",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "注册 DeepSeek API Key，编写一个简单的 Python 脚本，调用 V4.1-Flash 接口并开启 `web_search` 参数，做一个自动抓取行业快讯的小工具。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/deepseek_ai/status/2121247896918253875"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Fable 5.2 + Tripo + Blender MCP 生成动画角色",
+   "Antigravity 用 Gemini 4 Hydrogen 搭建可飞行 Three.js 城市",
+   "ChatCut 结合 Grok Bot 实现全自动视频剪辑与复刻"
+  ],
+  "tips": [
+   "Claude Code 新增 /doctor prompt-audit 检查过期提示词",
+   "DeepSeek V4.1-Flash API 支持内置搜索、文件处理等工具",
+   "Runway 接入 Seedance 2.5 Flash 降低视频生成成本"
+  ],
+  "agents": [
+   "Claude Code v2.1.323 推出实验性 Code Mode",
+   "Anthropic 开启 Self-hosted Claude Managed Agents 私有测试",
+   "Tripo Studio 正式上线 Agentic Canvas 自动化工作流"
+  ]
+ },
+ "routes": [
+  "Fable 5.2 规划动作 → Tripo 生成 3D 资产 → Blender MCP 执行渲染",
+  "Gemini 4 Hydrogen 编写逻辑 → Three.js 构建场景 → Antigravity 部署交互"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": []
+}

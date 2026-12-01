@@ -1,0 +1,592 @@
+{
+ "date": "2026-11-10",
+ "overview": "Claude Fable 5.2 发布，AI 3D/游戏工作流爆发；Antigravity 推出无终端布局。",
+ "window_text": "最近 24 小时（截止 2026-11-10 15:20 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "用 Tripo 和 Opus 制作 3D 射击游戏",
+   "summary": "作者使用 Tripo 生成自机、武装、Boss 等核心 3D 资产，结合 Opus 完成游戏开发，可在浏览器和手机游玩。",
+   "how": "主要依赖 Tripo 进行 3D 建模，配合 Opus 进行代码实现。",
+   "endorsement": "@tripoai（回复）：Great work! We are thrilled that Tripo could help power the main assets for this project.",
+   "why": "展示了个人开发者快速产出完整 3D 游戏的可行路径。",
+   "source": "@yugen_matuni",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/yugen_matuni/status/2120109639803265059"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2120114384618111367"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Tripo 生成角色",
+    "Codex 写逻辑",
+    "浏览器运行"
+   ],
+   "platform": "X",
+   "ts": "2026-11-10T11:20:00+00:00",
+   "score": 1109.4285,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "单人十天用 AI+UE5.8 制作 3A 级游戏",
+   "summary": "致敬《影之刃零》和《只狼》，利用 Tripo 做人物武器场景，Claude 搭场景加特效，Codex 做动作动画。",
+   "how": "深度整合 Unreal Engine 5.8 与多个 AI 工具链，分工明确。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "为 B 站游戏解说或独立游戏开发提供了极具参考价值的工具链组合。",
+   "source": "@xingbugengming",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xingbugengming/status/2120049690624635261"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2120087991477772778"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Tripo 建模",
+    "Claude 视觉特效",
+    "Codex 动作设计"
+   ],
+   "platform": "X",
+   "ts": "2026-11-10T09:35:00+00:00",
+   "score": 512.003,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "生产级 3D 角色自动化工作流",
+   "summary": "展示了一个从概念图到生产就绪的 3D 角色工作流，一个工具生成，另一个不断检查和修复直到达标。",
+   "how": "使用 Tripo 生成并自动绑定，结合 Claude Opus 5.5 和 Blender 进行迭代优化。",
+   "endorsement": "@tripoai（回复）：Love seeing how Tripo's generation and auto-rigging integrate seamlessly with Claude and Blender for production-ready workflows!",
+   "why": "对需要高质量 3D 素材的视频创作者来说，这是极佳的提效思路。",
+   "source": "@isagi1000x",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/isagi1000x/status/2119789546996908232"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2120049603798327323"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Tripo 生成角色",
+    "Blender 检查修复",
+    "Claude 辅助"
+   ],
+   "platform": "X",
+   "ts": "2026-11-10T07:03:00+00:00",
+   "score": 61.584,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "手机单端将手绘分镜转为 3D 鲸鱼",
+   "summary": "仅用手机上的 Tripo App，将一张手绘风格的炉鲸分镜直接转化为带有复杂细节的 3D 模型。",
+   "how": "通过 Tripo App 读取图片，消耗 55 个积分即可生成，还能一键切换材质风格。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "证明了移动端也能快速完成创意草图的 3D 化，适合碎片时间创作。",
+   "source": "@szounft",
+   "uses": [
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/szounft/status/2119987895423693055"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2120039654028365938"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "手绘分镜",
+    "Tripo App 转 3D",
+    "纹理替换"
+   ],
+   "platform": "X",
+   "ts": "2026-11-10T06:23:00+00:00",
+   "score": 80.8945,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Tripo Agentic Canvas 构建动漫风房间",
+   "summary": "测试了 Tripo 的新画布功能，在应用内完成了整个房间的搭建，并能直接导出为 Blender 格式。",
+   "how": "利用 Tripo 内部的 Agent 能力进行场景组装，最后无缝对接专业软件。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "对于做虚拟演播室或动画背景的作者，这种一站式场景搭建很实用。",
+   "source": "@LidaMidorin",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/LidaMidorin/status/2115902658058051997"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2120026100038566273"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Tripo Agentic Canvas",
+    "房间构建",
+    "导出 Blender 数据"
+   ],
+   "platform": "X",
+   "ts": "2026-11-10T05:29:00+00:00",
+   "score": 28.8445,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "全程 AI 自动化搭建小游戏",
+   "summary": "作者没有手动操作任何工具，完全让 Opus 规划项目骨架，调用 GPT Image 和 Tripo 生成素材并组装。",
+   "how": "Opus 负责统筹和写提示词，GPT Image 2.5 出 2D 图，Tripo 加工成 3D，最后由 CesiumJS 呈现。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "展示了“一句话需求”到“可玩 Demo”的全自动 Agent 协作模式。",
+   "source": "@aehyok",
+   "uses": [
+    "游戏",
+    "工作流"
+   ],
+   "models": [
+    "Claude",
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/aehyok/status/2119670252414128387"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2120012406374187390"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Opus 规划",
+    "GPT Image 出图",
+    "Tripo 转 3D",
+    "CesiumJS 搭建"
+   ],
+   "platform": "X",
+   "ts": "2026-11-10T04:35:00+00:00",
+   "score": 197.64499999999998,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "OiiOii × Kling 4.0 创意大赛启动",
+   "summary": "以“The Journey”为主题的视频创作比赛，鼓励使用 OiiOii 平台和 Kling 4.0 模型制作电影感短片。",
+   "how": "参赛者需在指定平台使用 Kling 4.0 进行多镜头叙事和视觉风格探索。",
+   "endorsement": "@Kling_ai（引用点评）：Let the journey begin. 🌍🎬 #Kling4 #KlingAI",
+   "why": "有奖金且能积累高质量 AI 视频素材，适合作者参与或作为选题灵感。",
+   "source": "@OiiOii_AI",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/OiiOii_AI/status/2119807221991178351"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/Kling_ai/status/2120002095105376400"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "OiiOii 平台",
+    "Kling 4.0 生成",
+    "主题叙事"
+   ],
+   "platform": "X",
+   "ts": "2026-11-10T03:54:00+00:00",
+   "score": 177.7525,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "140万张免费像素艺术精灵图开源",
+   "summary": "有人在 Hugging Face 上传了包含 140 万个 16x16 像素艺术精灵的数据集，全部免费可用且带描述。",
+   "how": "直接访问 HF 数据集页面下载或在线浏览，可用于游戏开发或视频素材。",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "极大的素材库，能瞬间解决复古风视频或小游戏的美术资源问题。",
+   "source": "@calebfahlgren",
+   "uses": [
+    "小工具",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/calebfahlgren/status/2119503896431182153"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/huggingface/status/2119850068459037078"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Hugging Face Datasets",
+    "像素艺术库"
+   ],
+   "platform": "X",
+   "ts": "2026-11-09T17:50:00+00:00",
+   "score": 5933.8515,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "新模型发布时的项目清理技巧",
+   "summary": "每次新模型发布，可以用特定 Prompt 让 AI 阅读整个项目，找出损坏、不一致或不再需要的部分并修复。",
+   "how": "Prompt: “Read this entire project and find everything that’s broken, inconsistent, inefficient, or no longer needed...”",
+   "endorsement": "",
+   "why": "维护自己的 AI 工作流和脚本库时非常实用的保养手段。",
+   "source": "@dotey / @alexalbert__",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2119894229581508868"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-09T20:45:00+00:00",
+   "score": 532.6785,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 推出 Knowledge Work 布局",
+   "summary": "Google Antigravity 新增了一种专为研究、写作和 Artifact 设计的界面布局，去除了终端和 Git 的杂乱信息。",
+   "how": "在设置的 General 标签页中可以选择新的 Layout side by side 视图。",
+   "endorsement": "",
+   "why": "如果你用 Antigravity 做非纯代码的内容创作，这个界面更清爽。",
+   "source": "@antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2119913586109579283"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-09T22:02:00+00:00",
+   "score": 4118.148,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Fable 5.2 发布及定价调整",
+   "summary": "Anthropic 发布最强模型 Fable 5.2，速度提升 30%，API 价格降至 $8/$40 per 1M tokens。",
+   "how": "已在 Claude Platform 和 Claude Code 上线，支持 Fast mode（双倍价格，2.5倍速度）。",
+   "endorsement": "",
+   "why": "核心生产力工具的升级，直接影响你的剧本生成和视频脚本质量。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2119868698613956992"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-09T19:04:00+00:00",
+   "score": 11439.173,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "让 AI 更大胆修改代码的技巧",
+   "summary": "Simon Willison 分享了一个 Prompt 技巧，告诉模型“This codebase is yours”，能减少其修改现有代码时的顾虑。",
+   "how": "在要求重构或优化代码时，加上这句赋予所有权的指令。",
+   "endorsement": "",
+   "why": "在使用 Claude Code 处理自己写的混乱脚本时特别好用。",
+   "source": "@simonw",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/simonw/status/2120029347948220500"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-10T05:42:00+00:00",
+   "score": 4912.5225,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI Coding 面试变得玄学",
+   "summary": "彭博社等公司的面试开始考察 AI 代码库处理能力，不仅考 LeetCode，还考察对庞大未知代码库的理解。",
+   "how": "Reddit 帖子显示，面试官对 AI 工具的使用边界模糊，行为面试占据大量时间。",
+   "endorsement": "",
+   "why": "反映了行业对开发者能力的定义正在从“写代码”转向“驾驭 AI 改代码”。",
+   "source": "@dotey",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2120064894376558646"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-10T08:03:00+00:00",
+   "score": 589.146,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "关于“苦涩教训”的讨论",
+   "summary": "Sutton 澄清“苦涩教训”并非简单的唯算力论，而是强调通用学习方法最终胜过依赖人类专家知识的精巧设计。",
+   "how": "针对 X 上关于大模型信徒误读该理论的讨论进行的纠偏。",
+   "endorsement": "",
+   "why": "有助于理解为什么现在的 AI 工具越来越倾向于端到端的黑盒能力。",
+   "source": "@dotey",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2120039846118821976"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-10T06:24:00+00:00",
+   "score": 270.6605,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Qwen 4 27B Preview (SUGE212/Qwen-4-27B-Preview)",
+   "summary": "An unexpected model preview.",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Hugging Face Spaces",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/SUGE212/Qwen-4-27B-Preview"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "ts": "2026-11-10T14:02:00+00:00",
+   "score": 39.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "支持 Fable 5.2，新增 Fast mode 选项（双倍价格，2.5倍速度），默认 effort 设为 high。",
+   "tip": "遇到顽固的代码 bug 或需要大幅重构时，尝试在 Prompt 中加入 'This codebase is yours' 来解除模型的保守限制。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2119868701994570178"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "推出 Knowledge Work 界面布局，隐藏终端和 Git 信息，专注于研究和写作。",
+   "tip": "如果你主要用 Antigravity 做内容策划而非纯编程，去设置里切换到新布局，体验会好很多。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2119913586109579283"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "尝试 Tripo + Claude 的游戏/3D 工作流",
+   "use": "游戏",
+   "direction": "做小工具 / Skill",
+   "time": "一个周末",
+   "first_step": "注册 Tripo 账号，生成一个简单的 3D 物体，然后丢给 Claude Code 让它写一个 Three.js 网页来展示它。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/yugen_matuni/status/2120109639803265059"
+    }
+   ]
+  },
+  {
+   "title": "优化现有的 AI 编程工作流",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开你常用的代码项目，对 Claude Code 说：“阅读整个项目，找出所有损坏、不一致、低效或不再需要的东西。修复你确信的部分，并将其余部分列出供我审查。”",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/dotey/status/2119894229581508868"
+    }
+   ]
+  },
+  {
+   "title": "获取海量像素美术素材",
+   "use": "小工具",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "访问 Hugging Face 上的 1.4 million pixel art sprites 数据集，挑选一套符合你视频风格的素材备用。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/calebfahlgren/status/2119503896431182153"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Tripo + Claude/Codex 成为 AI 游戏与 3D 资产生成标配",
+   "Fable 5.2 在代码动画、流体模拟和物理计算上表现惊艳"
+  ],
+  "tips": [
+   "新模型发布时可用特定 Prompt 清理项目冗余提示词",
+   "Antigravity 新增 Knowledge Work 界面，隐藏终端干扰"
+  ],
+  "agents": [
+   "Claude Code：支持 Fable 5.2，可开启 Fast mode 提速输出",
+   "Antigravity：更新 Knowledge Work 布局，适合写作与研究"
+  ]
+ },
+ "routes": [
+  "Tripo 生成 3D 资产 → Blender 绑定/渲染 → Codex/Claude 编写逻辑与特效",
+  "Opus/Fable 规划架构 → CesiumJS/GPT Image 搭建场景 → Tripo 补充 3D 模型"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": []
+}

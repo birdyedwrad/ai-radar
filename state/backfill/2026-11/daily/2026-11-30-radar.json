@@ -1,0 +1,549 @@
+{
+ "date": "2026-11-30",
+ "overview": "Tripo 与 Codex/Blender MCP 联动工作流发布，NotebookLM API/MCP 上线。",
+ "window_text": "最近 24 小时（截止 2026-12-01 04:13 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "全代码生成的赛博朋克驾驶游戏",
+   "summary": "车辆和城市完全由代码生成，仅角色使用 Tripo 3D 生成，跑了 3 天完成。",
+   "how": "使用 Astra 6.2 配合三个 skills 进行开发，角色模型通过 Tripo 3D 生成。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "AI 辅助独立游戏开发的完整技术栈展示",
+   "source": "@MengTo",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/MengTo/status/2126904192682033293"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2127267769267974480"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Astra 6.2 写代码",
+    "Tripo 3D 生成角色",
+    "three.js 搭场景"
+   ],
+   "platform": "X",
+   "ts": "2026-11-30T05:05:00+00:00",
+   "score": 1629.2545,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "ModRetro 上的迷你复古桌面系统",
+   "summary": "在实体卡带上运行 1984 Mac 风格的微型桌面，含计算器和记事本。",
+   "how": "使用 GPT-6.2 Astra 在 Codex 中构建 Chromatic OS。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "AI 编程结合实体硬件的极客小项目",
+   "source": "@shaunralston",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/shaunralston/status/2127206245895696437"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2127405355957403866"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "GPT-6.2 Astra",
+    "Codex 构建"
+   ],
+   "platform": "X",
+   "ts": "2026-11-30T14:12:00+00:00",
+   "score": 878.684,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "一键生成完整 Blender 场景的工作流",
+   "summary": "一张图和一句提示词，自动生成 8 个带贴图的 3D 资产并组装成场景。",
+   "how": "Codex 负责编排，调用 Tripo Studio MCP 生成资产，再用 Blender MCP 组装和多视角检查。",
+   "endorsement": "",
+   "why": "直接提升 3D 场景搭建效率的 Agent 工作流",
+   "source": "@tripoai",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex",
+    "MCP",
+    "Blender MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/tripoai/status/2127417373447831842"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "单张参考图",
+    "Tripo Studio MCP",
+    "Blender MCP",
+    "Codex 编排"
+   ],
+   "platform": "X",
+   "ts": "2026-11-30T15:00:00+00:00",
+   "score": 35.8125,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "基于 Seedance 2.5 的流畅动画短片",
+   "summary": "受 antrofrog 启发制作的动画，展示了最新的视频生成能力。",
+   "how": "通过 fal workflows 调用 Seedance 2.5 模型生成。",
+   "endorsement": "",
+   "why": "了解当前顶级视频模型的生成上限",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Seedance"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2127324316278878552"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Seedance 2.5",
+    "fal workflows"
+   ],
+   "platform": "X",
+   "ts": "2026-11-30T08:50:00+00:00",
+   "score": 123.787,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "TapTap 制造：键落之时",
+   "summary": "TapTap 官方精选的 AI 生成游戏，网页端可直接试玩。",
+   "how": "使用 TapTap 制造平台生成。",
+   "endorsement": "",
+   "why": "国内最易上手的 AI 游戏创作平台案例",
+   "source": "TapTap 制造",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.taptap.cn/app/913365"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [],
+   "platform": "TapTap",
+   "ts": "2026-11-30T15:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "TapTap 制造：越跳越有钱",
+   "summary": "TapTap 官方精选的休闲 AI 游戏，验证了快速出 Demo 的能力。",
+   "how": "使用 TapTap 制造平台生成。",
+   "endorsement": "",
+   "why": "适合寻找轻量级互动内容的灵感",
+   "source": "TapTap 制造",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.taptap.cn/app/876002"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [],
+   "platform": "TapTap",
+   "ts": "2026-11-30T15:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "GitHub PR/Issue 的 AI 自动化处理流程",
+   "summary": "总结了一套让 AI 评估、对比方案并决定合并或重写的 4 步 Prompt 流程。",
+   "how": "先分析 Issue 价值，再让 AI 给出自己的方案，最后对比 PR 质量决定 A/B/C 三种处理方式。",
+   "endorsement": "",
+   "why": "开源维护者或独立开发者必备的效率技巧",
+   "source": "@dotey",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2127192584267395428"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-30T00:06:00+00:00",
+   "score": 152.042,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google NotebookLM 正式开放 API 与 MCP",
+   "summary": "知识库终于能作为“外挂大脑”接入 Claude Code、Cursor 等 AI 助手。",
+   "how": "通过新开放的接口，Agent 可以自动批量喂入文档，并在开发环境中直接检索背景知识。",
+   "endorsement": "",
+   "why": "打通个人知识库与日常开发环境的壁垒",
+   "source": "@xiaohu",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "MCP",
+    "Claude Code",
+    "Cursor"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2127244721009590355"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-30T03:33:00+00:00",
+   "score": 877.91,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Anthropic 开源 sentry-autofix 错误自动修复",
+   "summary": "Sentry 出现新报错时，Agent 会自动读取堆栈、复现问题并提交最小修复 PR。",
+   "how": "利用 Managed Agents 会话，通过 Sentry MCP 服务读取数据并挂载仓库进行修复。",
+   "endorsement": "",
+   "why": "极具实用价值的自动化运维/调试工作流",
+   "source": "@shao__meng",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2127252019870367805"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-30T04:02:00+00:00",
+   "score": 30.345,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 推出 /gmail 插件与机器人工作台",
+   "summary": "可在 Antigravity 内直接处理邮件；同时推出针对 Gemini 4 Hydrogen 的 Robotics 插件。",
+   "how": "输入 /gmail 即可分类未读邮件并起草回复，需显式批准发送。",
+   "endorsement": "",
+   "why": "将日常沟通整合进 AI IDE 的新思路",
+   "source": "@antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2127085180875685897"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-29T17:00:00+00:00",
+   "score": 2788.666,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 技能易被替代，品味才是护城河",
+   "summary": "很多 AI 技巧只是在给不成熟的模型打补丁，模型升级后就会失效，但审美不会。",
+   "how": "",
+   "endorsement": "",
+   "why": "对内容创作者核心竞争力的深刻洞察",
+   "source": "@dotey",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2127279709046141327"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-30T05:53:00+00:00",
+   "score": 127.4295,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "长程 Agent 仍面临状态一致性与上下文腐烂难题",
+   "summary": "a16z 合伙人指出，通用长程 Agent 离投产还远，主要卡在跨系统状态同步和上下文管理。",
+   "how": "",
+   "endorsement": "",
+   "why": "了解当前 Agent 技术的真实瓶颈",
+   "source": "@shao__meng",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2127185914489397308"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-29T23:40:00+00:00",
+   "score": 16.8935,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Parallel AI for Google Ads",
+   "summary": "Stop burning ad spend. Audit, build & run campaigns safely Discussion | Link",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Product Hunt",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/parallel-4"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "ts": "2026-11-30T02:55:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@balakhonoff: 1/ I spent the whole weekend experimenting wit",
+   "summary": "1/ I spent the whole weekend experimenting with GPT-6.2 Astra and the @LeRobotHF SO-101 robot arm. Honestly, I’m impressed by how precise its movements can be w",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/balakhonoff/status/2127153043569254471"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-30T15:28:00+00:00",
+   "score": 150.0175,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Codex",
+   "change": "深度集成多模态与 MCP 生态，可作为中枢编排其他工具。",
+   "tip": "尝试让 Codex 串联 Tripo Studio MCP 和 Blender MCP 完成复杂的 3D 资产流水线。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2127417373447831842"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "插件市场扩展，新增 /gmail 邮件处理和 Robotics 机器人开发支持。",
+   "tip": "安装歸藏设计插件或乔木 UI 学习插件，将设计资源和灵感库直接接入侧边栏。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/op7418/status/2127274510093336732"
+    }
+   ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "可通过 MCP 协议连接外部知识库（如 NotebookLM）和监控工具（如 Sentry）。",
+   "tip": "配置 NotebookLM MCP，让 Claude Code 在写代码时自动引用你的个人文档背景。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2127244721009590355"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "测试 Tripo + Blender MCP 的 3D 场景生成工作流",
+   "use": "3D",
+   "direction": "改进工作流",
+   "time": "半天",
+   "first_step": "打开 @tripoai 的原帖链接，查看具体的 setup 和 prompt，准备一张参考图尝试跑通流程。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/tripoai/status/2127417373447831842"
+    }
+   ]
+  },
+  {
+   "title": "将个人知识库接入 Claude Code / Cursor",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "阅读 xiaohu 关于 NotebookLM API/MCP 的推文，获取配置提示词，将其添加到你的 AI IDE 设置中。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/xiaohu/status/2127244721009590355"
+    }
+   ]
+  },
+  {
+   "title": "优化 GitHub PR 审查流程",
+   "use": "工作流",
+   "direction": "做小工具 / Skill",
+   "time": "30 分钟",
+   "first_step": "复制 dotey 分享的 4 步 Prompt 模板，下次遇到开源项目的 PR 时丢给 AI 让它按步骤评估。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/dotey/status/2127192584267395428"
+    }
+   ]
+  },
+  {
+   "title": "体验 TapTap 制造的 AI 游戏生成能力",
+   "use": "游戏",
+   "direction": "内容选题",
+   "time": "一个周末",
+   "first_step": "访问 TapTap 制造页面，挑选《键落之时》或《越跳越有钱》试玩，思考能否用类似逻辑做一个 B 站互动视频的小 Demo。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://www.taptap.cn/app/913365"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "MengTo 用 Tripo + three.js + Astra 6.2 做赛博朋克驾驶游戏",
+   "shaunralston 用 Codex + GPT-6.2 Astra 做复古 Mac 风格 OS",
+   "TapTap 制造精选多款 AI 小游戏可直接网页试玩"
+  ],
+  "tips": [
+   "NotebookLM 正式推出 API 和 MCP，可接入 Claude Code/Cursor",
+   "dotey 分享处理 GitHub PR/Issue 的 4 步 AI 提示词流程",
+   "Antigravity 插件系统支持自定义 Skill 看板（如歸藏设计插件）"
+  ],
+  "agents": [
+   "Codex 编排 Tripo Studio MCP 生成资产并用 Blender MCP 组装场景",
+   "Claude Code 结合 Sentry MCP 实现报错自动复现与修复 (sentry-autofix)",
+   "Antigravity 新增 /gmail 插件处理邮件，并推出 Robotics 插件"
+  ]
+ },
+ "routes": [
+  "参考图 → Tripo Studio MCP 生成 3D 资产 → Blender MCP 组装场景 → Codex 调度",
+  "GPT-6.2 Astra → Codex 编写逻辑 → 硬件设备运行 (如 ModRetro 卡带)"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": []
+}

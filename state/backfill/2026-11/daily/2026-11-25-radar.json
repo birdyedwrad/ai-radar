@@ -1,0 +1,672 @@
+{
+ "date": "2026-11-25",
+ "overview": "Claude Fable 5.2 官方精选大量代码生成动画与物理模拟作品；Antigravity 全面支持 MCP Apps。",
+ "window_text": "最近 24 小时（截止 2026-12-01 04:13 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "Fable 5.2 纯代码生成计算机图形学历史动画",
+   "summary": "使用 Claude Fable 5.2 通过编写代码生成了计算机图形学发展史的动画。",
+   "how": "提示词要求 Fable 5.2 编写代码来绘制并动画化计算机图形学的历史演变过程。",
+   "endorsement": "@claudeai（官方精选）：The history of computer graphics, animated.",
+   "why": "适合做技术科普或B站讲解视频的视觉素材灵感",
+   "source": "@aollivier82 / X",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/aollivier82/status/2120260208245043663"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/claudeai/status/2125616063341908204"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Fable 5.2 生成代码",
+    "Python 脚本驱动",
+    "Blender 渲染"
+   ],
+   "platform": "X",
+   "ts": "2026-11-25T15:42:00+00:00",
+   "score": 3535.949,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Fable 5.2 成功用代码模拟复杂折纸过程",
+   "summary": "展示 Fable 5.2 能够处理之前无法完成的复杂几何折叠逻辑，用代码一步步模拟折纸。",
+   "how": "利用 Fable 5.2 强大的空间推理能力，直接生成折纸的几何变换代码。",
+   "endorsement": "@claudeai（官方精选）：Origami, folded step by step in code.",
+   "why": "验证大模型在复杂空间几何推理上的最新上限",
+   "source": "@ryoma_nakajima / X",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/ryoma_nakajima/status/2120052388434473233"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/claudeai/status/2125616070652555573"
+    }
+   ],
+   "top": true,
+   "category": "其他",
+   "pipeline": [
+    "Fable 5.2 生成代码",
+    "逐步折叠模拟"
+   ],
+   "platform": "X",
+   "ts": "2026-11-25T15:42:00+00:00",
+   "score": 2132.0455,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Fable 5.2 设计并模拟火星车岩石悬挂系统",
+   "summary": "让 Fable 5.2 设计类似 NASA 火星车的摇臂转向架悬挂系统，并在异星地形上模拟行驶。",
+   "how": "输入物理约束条件，让模型生成车辆结构代码并接入物理引擎进行越野模拟。",
+   "endorsement": "@claudeai（官方精选）：A Mars-style rover you can drive across terrain from other worlds.",
+   "why": "硬核物理模拟玩法，可作为游戏开发或科普内容的案例",
+   "source": "@DilumSanjaya / X",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/DilumSanjaya/status/2120561077385867663"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/claudeai/status/2125616067959480777"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Fable 5.2 设计悬挂系统",
+    "物理引擎模拟地形"
+   ],
+   "platform": "X",
+   "ts": "2026-11-25T15:42:00+00:00",
+   "score": 885.923,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "结合 Tripo 与 Marble 打造 Vision Pro 魔法世界",
+   "summary": "作者用 Marble 搭建基础场景，用 Tripo 生成道具转为高斯泼溅，并用 Kimi 编写 Vision Pro 交互。",
+   "how": "使用 @tripoai 生成 3D 道具，导入 The World Labs 的 Marble 平台，最后用 Kimi K3.1 Pro 编写空间计算交互代码。",
+   "endorsement": "@tripoai（回复）：Tripo props meet Marble magic. ✨",
+   "why": "多工具串联的 3D 空间交互工作流，极具实操参考价值",
+   "source": "@xbh_artist / X",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xbh_artist/status/2125236973342453938"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2125443685370446099"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Marble 搭建场景",
+    "Tripo 生成道具",
+    "Kimi K3.1 Pro 写交互"
+   ],
+   "platform": "X",
+   "ts": "2026-11-25T04:11:00+00:00",
+   "score": 210.5925,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Fable 5.2 结合多 AI 工具在 Blender 中生成动画",
+   "summary": "展示了如何用 Fable 5.2 编写 Python 脚本控制 Blender，并结合多个 AI 模型完成角色和场景制作。",
+   "how": "使用 AnyMachine + AnyScene 框架，GPT Image 2.6 提供参考，Meshy 7.1 生成角色，PATINA 处理材质，最后由 Fable 5.2 输出 Blender Python 动画脚本。",
+   "endorsement": "",
+   "why": "完美的 AI 动画自动化工作流拆解，适合 B 站教程选题",
+   "source": "@kevin_t_ngo / X",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [
+    "Claude",
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2125382762861580571"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "GPT Image 2.6 参考",
+    "Meshy 7.1 建模",
+    "PATINA 贴图",
+    "Fable 5.2 写 Blender 脚本"
+   ],
+   "platform": "X",
+   "ts": "2026-11-25T00:15:00+00:00",
+   "score": 250.109,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "神秘模型 HungerG 一次成型 Three.js 3D 网页",
+   "summary": "在 OpenCode Go 和 Qoder 上免费使用的代号 HungerG 模型，能一次性生成高质量的 Three.js 交互式 3D 网页。",
+   "how": "输入包含“Three.js”、“《时间的尽头》主题”、“极致审美与光影”等详细提示词，模型直接输出完整可运行的 3D 网页代码。",
+   "endorsement": "",
+   "why": "低成本获取高质量 3D 网页代码，适合快速搭建个人主页或 Demo",
+   "source": "@xiaohu / X",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xiaohu/status/2125265049115836748"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "HungerG 模型",
+    "Three.js 渲染"
+   ],
+   "platform": "X",
+   "ts": "2026-11-24T16:27:00+00:00",
+   "score": 77.083,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Seedream 5.5 + Kling 4.0 打造毛绒定格风动画",
+   "summary": "使用 Seedream 5.5 生成静态图像，再用 Kling 4.0 转化为具有理想毛绒质感的定格风格动画。",
+   "how": "先用文生图模型确定吉祥物形象与质感，再喂给视频模型生成微动效。",
+   "endorsement": "@Kling_ai 转发，未附评论。",
+   "why": "高度契合读者的“毛绒定格概念动画”创作需求",
+   "source": "@OoChihiroOO / X",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Seedance",
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/OoChihiroOO/status/2125360478964887724"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/Kling_ai/status/2125477111289040985"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "Seedream 5.5 生成图像",
+    "Kling 4.0 生成视频"
+   ],
+   "platform": "X",
+   "ts": "2026-11-25T06:30:00+00:00",
+   "score": 23.0235,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Tripo H3.5 Preview 发布：主打高保真与可打印性",
+   "summary": "Tripo 推出 H3.5 预览版，大幅提升了对参考图像的还原度，几何细节更规整，且直接适配 3D 打印和游戏资产管线。",
+   "how": "上传参考图，模型生成具备清晰边界和干净拓扑的 3D 网格，内置检查可打印性功能。",
+   "endorsement": "",
+   "why": "AI 生成 3D 资产质量跃升，直接利好游戏开发和实体周边制作",
+   "source": "@tripoai / X",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/tripoai/status/2125605442772517083"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Tripo H3.5 Preview 生成"
+   ],
+   "platform": "X",
+   "ts": "2026-11-25T15:00:00+00:00",
+   "score": 892.352,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Kandinsky ImageSR 2.0：单步图像超分与增强",
+   "summary": "一个开源的单步图像增强和超分辨率模型，能在极短时间内提升图像画质。",
+   "how": "直接在 HF Spaces 体验，上传低清图片即可一键放大并修复细节。",
+   "endorsement": "",
+   "why": "做海报或视频素材时，可用于老图修复或局部高清化",
+   "source": "kandinskylab / Hugging Face Spaces",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Kandinsky ImageSR 2.0 处理"
+   ],
+   "platform": "Hugging Face",
+   "ts": "2026-11-25T12:32:00+00:00",
+   "score": 182.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Artifacts 现可直接安装为桌面应用",
+   "summary": "用户可以将 Claude 生成的网页或小工具（Artifacts）一键打包成 Mac 和 Windows 的独立桌面应用。",
+   "how": "在 Claude Desktop 中点击“Install as app”，无需签名或配置 API Key，应用会复用你的 Claude 账号额度和已连接的 MCP 连接器。",
+   "endorsement": "",
+   "why": "极大降低了将 AI 原型转化为日常生产力工具的门槛",
+   "source": "@ClaudeDevs / X",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2125315491522650299"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-24T19:47:00+00:00",
+   "score": 77746.47,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "MCP 迎来重大更新：Skills over MCP 与 Tasks",
+   "summary": "Anthropic 为 MCP 协议增加了两项核心能力，解决了工具说明与技能版本不一致的问题，并支持异步长耗时任务。",
+   "how": "服务器现在可以随工具一起发布 Skills（操作指南），避免版本脱节；Tasks 功能允许服务器在后台运行长时间操作，Agent 无需阻塞等待。",
+   "endorsement": "",
+   "why": "构建复杂 Agent 工作流时必须了解的新协议特性",
+   "source": "@ClaudeDevs / X",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "MCP",
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2125289797199511594"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-24T18:05:00+00:00",
+   "score": 1406.299,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Antigravity 全面支持 MCP Apps 及多款插件",
+   "summary": "Google Antigravity 现已原生支持 MCP Apps，开发者可在聊天界面内直接调用交互式图表、沙盒和实时看板。",
+   "how": "安装 Vercel、Datadog、CodeRabbit 等官方插件后，即可在 Antigravity 对话中直接查看部署状态、监控图表和代码审查结果。",
+   "endorsement": "",
+   "why": "一站式开发体验，减少在不同 SaaS 平台间切换的成本",
+   "source": "@antigravity / X",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2125315892695216483"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-24T19:49:00+00:00",
+   "score": 5085.494,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Antigravity 新增 WebMCP 技能，免改前端实现 Agent 就绪",
+   "summary": "通过 Modern Web Guidance 技能，可以直接为现有的 HTML 表单添加声明式 WebMCP 工具。",
+   "how": "无需重写前端代码，只需注入特定标签，即可让 AI Agent 结构化地读取和操作网页表单，对人类用户体验无影响。",
+   "endorsement": "",
+   "why": "让普通网页瞬间具备被 AI 操控的能力，适合做自动化测试或数据采集",
+   "source": "@antigravity / X",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2125378937156944146"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-25T00:00:00+00:00",
+   "score": 2700.84,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code PR 跟进工作流最佳实践",
+   "summary": "官方发布了关于如何使用 Claude Ship 自动处理 Pull Request 后续修改工作的实用指南。",
+   "how": "将 PR 的反馈和修改指令交给 Claude Ship，保持开发者心流不被打断。",
+   "endorsement": "",
+   "why": "提升团队协作效率，减少机械性的代码修改时间",
+   "source": "@ClaudeDevs / X",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2125365668463993091"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-24T23:07:00+00:00",
+   "score": 3258.3795,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Code to Video 与 Video to Code 的双向工作流",
+   "summary": "博主提出了一种基于视频模型和 LLM 的双向创作流：用视频参考生成动效网页，或用 LLM 生成动作视频作为参考。",
+   "how": "结合 Google Neon、LibTV MCP 和 MAGI-2 视频模型，实现视觉表现力极强的网页动效生成。",
+   "endorsement": "",
+   "why": "打破传统 UI 设计流程，用视频思维做网页动效",
+   "source": "@op7418 / X",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/op7418/status/2125531570622828617"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-25T10:06:00+00:00",
+   "score": 451.8185,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "LangChain 内部“知识工厂”架构解析",
+   "summary": "介绍 LangChain 如何通过分离“干活 Agent”和“馆长 Agent”来解决企业内部知识库维护混乱的问题。",
+   "how": "干活的 Agent 负责报错和提工单，后台的馆长 Agent 定期根据工单修改和优化知识库规则。",
+   "endorsement": "",
+   "why": "为企业级 AI 应用落地提供了优秀的架构思路",
+   "source": "@xiaohu / X",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2125482662278390081"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-25T06:52:00+00:00",
+   "score": 120.6055,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Superrelay",
+   "summary": "One inbox for every app you ship, never priced per ticket Discussion | Link",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Product Hunt",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/superrelay"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "ts": "2026-11-25T09:36:00+00:00",
+   "score": 0.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.332 发布，支持从 MCP 服务器加载技能（显示为 server:skill），并新增 PreSkillShellCommand 钩子事件用于拦截危险命令。",
+   "tip": "尝试使用新发布的“Install as app”功能，将你常用的 Claude Artifacts 变成独立的桌面快捷方式。",
+   "links": [
+    {
+     "label": "GitHub Release",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "全面支持 MCP Apps，允许在聊天窗口内嵌交互式图表、沙盒和第三方服务面板（如 Vercel, Datadog）。",
+   "tip": "利用 Modern Web Guidance 技能，为现有项目快速添加 WebMCP 支持，使其能被其他 Agent 识别和操作。",
+   "links": [
+    {
+     "label": "官方博客",
+     "url": "https://antigravity.google/blog/mcp-apps-in-antigravity"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "发布 0.174.0-alpha.5 版本。",
+   "tip": "",
+   "links": [
+    {
+     "label": "GitHub Release",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "把常用的 Claude 网页小工具装进电脑桌面",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "10 分钟",
+   "first_step": "打开 Claude Desktop，找到你之前生成过的实用 Artifact（如计算器、格式转换器），点击“Install as app”。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/ClaudeDevs/status/2125315491522650299"
+    }
+   ]
+  },
+  {
+   "title": "复刻 Fable 5.2 的 Blender 动画自动化流程",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "准备一张角色参考图，使用 Meshy 生成 3D 模型，然后让 Claude Fable 5.2 编写一段 Python 脚本，在 Blender 中导入该模型并执行简单的旋转和打光动画。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/kevin_t_ngo/status/2125382762861580571"
+    }
+   ]
+  },
+  {
+   "title": "测试 Tripo H3.5 的游戏资产生成能力",
+   "use": "3D",
+   "direction": "做小工具 / Skill",
+   "time": "30 分钟",
+   "first_step": "访问 Tripo Studio，上传一张清晰的道具线稿或照片，使用 H3.5 Preview 生成 3D 模型，并测试其“检查可打印性”功能是否准确。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/tripoai/status/2125605442772517083"
+    }
+   ]
+  },
+  {
+   "title": "探索 Code to Video 的网页动效新玩法",
+   "use": "动画视频",
+   "direction": "了解趋势",
+   "time": "一个周末",
+   "first_step": "阅读 op7418 的推文，思考如何先用视频模型生成一段流畅的人物动作视频，再将其作为关键帧参考，指导 AI 编写复杂的 CSS/SVG 动画代码。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/op7418/status/2125531570622828617"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Fable 5.2 官方精选：代码生成折纸、火星车模拟、图形史动画等",
+   "Tripo H3.5 Preview 发布，主打高保真参考图还原与可打印性",
+   "Kandinsky ImageSR 2.0 上线 HF Spaces，单步图像增强"
+  ],
+  "tips": [
+   "Claude Artifacts 现可直接一键安装为 Mac/Windows 桌面应用",
+   "MCP 推出 Skills over MCP 和 Tasks，解决版本同步与长耗时任务问题",
+   "Antigravity 新增 WebMCP 工具，无需重写前端即可让网页对 Agent 友好"
+  ],
+  "agents": [
+   "Claude Code v2.1.332 支持从 MCP 服务器加载技能",
+   "Antigravity 全面支持 MCP Apps，集成 Vercel/Datadog 插件",
+   "Codex 发布 0.174.0-alpha.5 测试版"
+  ]
+ },
+ "routes": [
+  "Fable 5.2 → Python 脚本 → Blender 渲染动画",
+  "视频模型参考 (MAGI-2) → LibTV MCP → Gemini Neon 生成动效网页",
+  "Tripo 生成 3D 资产 → Kimi K3.1 Pro 编写 Vision Pro 交互逻辑"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": []
+}

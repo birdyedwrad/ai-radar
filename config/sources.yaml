@@ -374,6 +374,71 @@ sources:
         - { uid: "25078231", name: "太阳鸽鸽棒", topic: 3D }
 
   # ----------------------------------------------------------------------------
+  # 2c. Showcases: AI-made things you can try (works wall material)
+  # ----------------------------------------------------------------------------
+  - id: hf_trending_spaces
+    name: "Hugging Face Trending Spaces"
+    type: showcase
+    url: "https://huggingface.co/spaces"
+    section: showcase
+    group: "Hugging Face Spaces"
+    enabled: true
+    optional: true
+    window_hours: 336
+    min_points: 30
+    max_items: 12
+    extra: { kind: hf_spaces, limit: 30 }
+
+  - id: product_hunt_ai
+    name: "Product Hunt · AI"
+    type: rss
+    url: "https://www.producthunt.com/feed?category=artificial-intelligence"
+    section: showcase
+    group: "Product Hunt"
+    enabled: true
+    optional: true
+    window_hours: 48
+    max_items: 10
+
+  - id: taptap_maker_showcase
+    name: "TapTap 制造 · 官方精选 AI 游戏"
+    type: showcase
+    url: "https://maker.taptap.cn/"
+    section: showcase
+    group: "TapTap 制造"
+    enabled: true
+    optional: true
+    # No dates in the feed: the database's first-seen check reports each game once.
+    max_items: 21
+    extra: { kind: taptap_maker, mode: showcase }
+
+  - id: taptap_maker_updates
+    name: "TapTap 制造更新日志"
+    type: showcase
+    url: "https://maker.taptap.cn/"
+    section: tools
+    group: "TapTap 制造"
+    enabled: true
+    optional: true
+    window_hours: 168
+    require_date: true
+    max_items: 3
+    extra: { kind: taptap_maker, mode: updates }
+
+  - id: bilibili_ai_contest
+    name: "B站 AI 创造公开赛精选"
+    type: showcase
+    url: "https://www.bilibili.com/blackboard/era/dPixAU5V79DDaMIX.html"
+    section: showcase
+    group: "B站 AI 创造公开赛"
+    # Static page on www.bilibili.com; may be blocked from datacenter IPs like the API was.
+    enabled: true
+    optional: true
+    window_hours: 720
+    max_items: 10
+    extra: { kind: bilibili_contest, max_videos: 10 }
+
+  # ----------------------------------------------------------------------------
   # 3. GitHub Open-Source Tools, Emerging Skills & Hacker News Engineering
   # ----------------------------------------------------------------------------
   - id: github_trending
@@ -401,7 +466,8 @@ sources:
     min_points: 50
     max_items: 15
     extra:
-      query: "(mcp OR \"claude code\" OR \"agent skill\" OR \"coding agent\" OR antigravity) created:>{since_date} stars:>=50"
+      # No parentheses: GitHub search returns 0 results for "(a OR b) qualifier" queries.
+      query: "mcp OR \"claude code\" OR \"agent skill\" OR \"coding agent\" OR antigravity created:>{since_date} stars:>=50"
       lookback_days: 7
       min_stars: 50
       # Owners to always drop (add any account found pushing fake / malware repos).
@@ -446,6 +512,13 @@ x_official:
     - sama
     - DarioAmodei
     - kevinweil
+    - _mohansolo       # Antigravity lead
+    - ClementDelangue  # Hugging Face CEO
+    - julien_c         # Hugging Face CTO
+    - lvwerra          # Hugging Face staff
+    - ben_burtenshaw   # Hugging Face staff
+    - NVIDIAAI
+    - NewsFromGoogle
   accounts:
     # Google
     - { handle: googledevs, org: Google }
@@ -462,3 +535,20 @@ x_official:
     # Creative tools (3D / video)
     - { handle: tripoai, org: Tripo }
     - { handle: huggingface, org: Hugging Face }
+    # Chinese model labs
+    - { handle: Alibaba_Qwen, org: Qwen }
+    - { handle: deepseek_ai, org: DeepSeek }
+    - { handle: Kimi_Moonshot, org: Kimi }
+    - { handle: Zai_org, org: Zhipu }
+    - { handle: MiniMax_AI, org: MiniMax }
+    - { handle: Hailuo_AI, org: MiniMax }
+    - { handle: TencentHunyuan, org: Tencent }
+    # Video / animation / 3D
+    - { handle: Kling_ai, org: Kling }
+    - { handle: runwayml, org: Runway }
+    - { handle: LumaLabsAI, org: Luma }
+    # Others
+    - { handle: AIatMeta, org: Meta }
+    # Tool leads: their retweets of community work count as official picks
+    - { handle: thsottiaux, org: OpenAI }
+    - { handle: bcherny, org: Anthropic }

@@ -1,0 +1,728 @@
+{
+ "date": "2026-11-03",
+ "overview": "Claude Code 推出消息线程大幅提速，OpenAI 发布 Pando Git 后端解决 AI 代码量瓶颈。",
+ "window_text": "最近 24 小时（截止 2026-11-03 15:48 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "无需手柄的 AI 手势控制游戏套件",
+   "summary": "开源了通过摄像头手势控制的 AI 游戏制作套件，展示了 15 个已完成的 Demo。",
+   "how": "结合 Claude Code、Tripo AI、three.js 和 fal 实现从代码到 3D 资产的自动化流程。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "适合 B 站互动视频或小游戏开发，技术栈完整且开源。",
+   "source": "@MeticulAi / @tripoai",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/MeticulAi/status/2117474458671689995"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2117557744630993170"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Claude Code 写逻辑",
+    "Tripo 生成 3D",
+    "three.js 搭场景",
+    "fal 处理图像"
+   ],
+   "platform": "X",
+   "ts": "2026-11-03T10:01:00+00:00",
+   "score": 1218.992,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude API 推出消息线程功能",
+   "summary": "Messages API 进入公开测试，服务器端缓存对话历史，减少重复传输。",
+   "how": "在请求中添加 thread 参数和 beta header，仅发送新消息和上一条 ID。",
+   "endorsement": "",
+   "why": "显著降低长对话成本与延迟，优化 Agent 工作流体验。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2117332449382510884"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-02T19:06:00+00:00",
+   "score": 8812.49,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI 自研 Git 后端 Pando",
+   "summary": "为应对 AI 生成的海量代码提交，OpenAI 开发了新的 Git 服务器后端 Pando。",
+   "how": "保留 Git 客户端兼容性，优化 packfile 分发与并行推送，降低延迟。",
+   "endorsement": "",
+   "why": "了解前沿实验室如何解决 Agent 规模化带来的基础设施瓶颈。",
+   "source": "@OpenAIDevs",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2117408792346509663"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-03T00:09:00+00:00",
+   "score": 7725.64,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Gemini 4 Argon 现代化老旧科学代码",
+   "summary": "官方博客展示如何使用 Gemini 4 Argon 重构 40 年前的 Fortran 科学计算代码。",
+   "how": "利用 Antigravity 平台进行代码翻译与本地化演示。",
+   "endorsement": "",
+   "why": "展示大模型在处理遗留代码和特定领域语言上的最新能力。",
+   "source": "@antigravity",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://antigravity.google/blog/modernizing-40-year-old-scientific-code-with-gemini-4-argon"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "ts": "2026-11-03T08:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "FineDNA：教 LLM 理解 DNA 的数据集",
+   "summary": "发布了包含 300B+ tokens 的基因组序列数据集，用于训练生物信息学模型。",
+   "how": "基于 Qwen3-14B 进行微调，混合 DNA 序列与文本论文。",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "垂直领域高质量数据集案例，启发多模态或专业领域微调思路。",
+   "source": "@LoubnaBenAllal1 / @huggingface",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/LoubnaBenAllal1/status/2116785229159673914"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/huggingface/status/2117641827889410141"
+    }
+   ],
+   "top": true,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-03T15:35:00+00:00",
+   "score": 359.4515,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Tripo 三体宇宙 3D 战舰挑战赛",
+   "summary": "Tripo 发起《三体》主题 3D 战舰生成挑战，提供官方提示词模板。",
+   "how": "使用 Tripo 官方工具生成符合设定的 3D 模型。",
+   "endorsement": "",
+   "why": "IP 联动活动，适合寻找视觉素材灵感或参与社区创作。",
+   "source": "@tripoai",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/tripoai/status/2117632895900659855"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-03T15:00:00+00:00",
+   "score": 28.0725,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "cinecode：用代码生成短片",
+   "summary": "一个让 AI 编码代理编写脚本、构建帧并合成 MP4 短片的开源项目。",
+   "how": "Agent 自动完成从剧本到视频渲染的全流程。",
+   "endorsement": "",
+   "why": "高度契合“一人成剧”的内容生产趋势，可尝试自动化视频生成。",
+   "source": "sarpstar/cinecode (GitHub)",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/sarpstar/cinecode"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "ts": "2026-11-03T10:08:00+00:00",
+   "score": 164.35000000000002,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "sand3d：专为 LLM 设计的 Python 3D 建模库",
+   "summary": "允许 LLM 通过 Python 代码直接进行 3D 建模的工具库。",
+   "how": "结合 Blender 等软件，通过代码接口控制 3D 对象。",
+   "endorsement": "",
+   "why": "为 AI 辅助 3D 创作提供了新的编程接口可能性。",
+   "source": "Sandflow-ai/sand3d (GitHub)",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Sandflow-ai/sand3d"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [],
+   "platform": "GitHub",
+   "ts": "2026-11-03T08:23:00+00:00",
+   "score": 121.35000000000001,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "kubai-icons：统一风格的动画图标生成 Skill",
+   "summary": "一个 Agent Skill，能生成风格一致的 React/Vue/SVG 动画图标。",
+   "how": "作为插件集成到 Claude Code 或 Codex 中调用。",
+   "endorsement": "",
+   "why": "提升 UI 设计效率，保持视觉一致性，适合前端快速原型。",
+   "source": "kubai087/kubai-icons (GitHub)",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/kubai087/kubai-icons"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "ts": "2026-11-03T09:52:00+00:00",
+   "score": 78.5,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "agent-autoloop：后台自动接活的命令行 Agent",
+   "summary": "让 CLI Agent 在后台自主执行任务，仅在遇到决策点时通知用户。",
+   "how": "TypeScript 编写，支持 Claude Code 等工具。",
+   "endorsement": "",
+   "why": "优化人机协作模式，减少等待时间，适合长时间运行的任务。",
+   "source": "KKKKhazix/agent-autoloop (GitHub)",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/KKKKhazix/agent-autoloop"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "ts": "2026-11-03T08:02:00+00:00",
+   "score": 346.70000000000005,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "电子书双语对照转换工具",
+   "summary": "开源工具可将 EPUB 电子书转换为双语对照版本，支持自定义词库。",
+   "how": "配置不同大模型 API 实现翻译，支持推送到 Kindle/KOReader。",
+   "endorsement": "",
+   "why": "实用的小工具，适合阅读外文资料或制作学习材料。",
+   "source": "@vista8",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2117443194229231622"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-03T02:26:00+00:00",
+   "score": 119.7815,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "DeepSeek Harness 设计插件 dsh-guizang-design",
+   "summary": "整合了藏师傅的设计 Skill，内置作品库，支持一键复用 PPT/网页设计。",
+   "how": "在 DSH 环境中调用，统一 Design Token。",
+   "endorsement": "",
+   "why": "中文语境下的高质量设计工作流参考，适合内容创作者。",
+   "source": "@op7418",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "DeepSeek"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/op7418/status/2117436999250649439"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-03T02:01:00+00:00",
+   "score": 231.859,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "GPT-6 Astra 直接修改 Qwen 权重",
+   "summary": "MIT 研究称 GPT-6 Astra 能在不训练的情况下直接修改 Qwen 权重以提升数学能力。",
+   "how": "在权重空间中进行编程操作。",
+   "endorsement": "",
+   "why": "极具争议的技术突破，可能改变模型微调范式，值得深入关注。",
+   "source": "@dotey / HN",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "GPT",
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2117408133773705525"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50341174"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-03T00:06:00+00:00",
+   "score": 331.0495,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Codex 疑似静默开启数据训练",
+   "summary": "用户反映 OpenAI Codex 在未明确告知的情况下重新启用了聊天数据用于模型训练。",
+   "how": "涉及隐私设置变更。",
+   "endorsement": "",
+   "why": "提醒开发者注意 AI 工具的隐私政策变动，保护 IP。",
+   "source": "Hacker News",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50352757"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "ts": "2026-11-03T14:53:00+00:00",
+   "score": 1608.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "P-Image-OSS：基于 MiniMax-H3 的图像编辑 Space",
+   "summary": "Hugging Face 上热门的文本转图像及图像编辑演示空间。",
+   "how": "使用 MiniMax-H3 模型。",
+   "endorsement": "",
+   "why": "可直接试用的最新图像模型效果，适合评估视觉生成质量。",
+   "source": "PrunaAI/P-Image-OSS (HF Spaces)",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/PrunaAI/P-Image-OSS"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "ts": "2026-11-03T15:16:00+00:00",
+   "score": 228.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "AI 短剧《持械入宋》制作揭秘",
+   "summary": "介绍了一人主导全流程、使用 Seedance 2.5 制作高热度 AI 短剧的经验。",
+   "how": "建立资产中台保证角色一致性，非抽卡式分工。",
+   "endorsement": "",
+   "why": "极具参考价值的内容生产方法论，适合 B 站长视频创作者。",
+   "source": "@vista8",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [
+    "Seedance"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2117508130431283416"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-03T06:44:00+00:00",
+   "score": 270.749,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "CCD 风格人像摄影提示词分享",
+   "summary": "分享了生成明亮清透 CCD 卡片机风格写实人像的详细提示词结构。",
+   "how": "强调自然光、直闪、颗粒感等细节描述。",
+   "endorsement": "",
+   "why": "可直接复用的视觉风格 Prompt，适用于海报或封面图生成。",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2117594463845429349"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-03T12:27:00+00:00",
+   "score": 486.958,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "HackerTV：将 HN 推荐视频做成 24/7 频道",
+   "summary": "基于 HackerNews 数据，将热门 YouTube 视频按主题分类为电视频道。",
+   "how": "抓取 HN 评论中的 YouTube 链接进行聚合。",
+   "endorsement": "",
+   "why": "有趣的信息聚合方式，可作为获取行业灵感的背景音源。",
+   "source": "hackertv.org (Show HN)",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://hackertv.org"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50346755"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "网站",
+   "ts": "2026-11-03T01:18:00+00:00",
+   "score": 1473.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Subvocal：无声说话的智能眼镜",
+   "summary": "通过捕捉喉部肌肉运动，让用户在不发出声音的情况下输入文字。",
+   "how": "硬件结合 AI 解码技术。",
+   "endorsement": "",
+   "why": "新型交互硬件趋势，可能影响未来的语音输入场景。",
+   "source": "The Subvocal Company (Show HN)",
+   "uses": [
+    "趋势",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50340088"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "HN",
+   "ts": "2026-11-02T17:16:00+00:00",
+   "score": 2547.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Kling 4.0 创作者实战反馈",
+   "summary": "可灵官方收集了八位创作者使用 Kling 4.0 的真实工作流体验。",
+   "how": "展示其在时尚品牌广告片中的应用。",
+   "endorsement": "",
+   "why": "了解国产视频模型在商业落地中的实际表现与局限。",
+   "source": "@Kling_ai",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Kling_ai/status/2117540047809602044"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-03T08:51:00+00:00",
+   "score": 70.8455,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "集成消息线程 (Message Threads)，长对话首字延迟降低约 35%，数据传输量大幅减少。",
+   "tip": "在 API 请求中添加 thread 参数和 beta header 以启用服务端缓存。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2117332449382510884"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "发布 Mission Report，重点展示 Gemini 4 Argon 在代码现代化和本地化方面的能力。",
+   "tip": "尝试使用其提供的 Vanilla JS Animation 和 Fortran Translation 示例。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2117376966059786330"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "被用户举报疑似静默重新启用聊天数据用于模型训练。",
+   "tip": "检查账户隐私设置，确保数据共享选项符合预期。",
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50352757"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "测试 Claude API 消息线程功能",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "查阅 Claude Platform 文档，在现有的长对话 Agent 请求中尝试添加 thread 参数。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/ClaudeDevs/status/2117332449382510884"
+    }
+   ]
+  },
+  {
+   "title": "探索 AI 手势控制游戏开发",
+   "use": "游戏",
+   "direction": "做小工具 / Skill",
+   "time": "半天",
+   "first_step": "克隆 MeticulAi 的开源仓库，运行 Demo 并尝试替换其中的 Tripo 生成资产。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/MeticulAi/status/2117474458671689995"
+    }
+   ]
+  },
+  {
+   "title": "试用 cinecode 自动生成短片",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "一个周末",
+   "first_step": "在 GitHub 下载 sarpstar/cinecode，配置好环境后输入一个简单的故事大纲，观察其生成的视频效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/sarpstar/cinecode"
+    }
+   ]
+  },
+  {
+   "title": "调研 GPT-6 权重修改争议",
+   "use": "趋势",
+   "direction": "了解趋势",
+   "time": "30 分钟",
+   "first_step": "阅读 MIT CSAIL 关于 Astra 修改 Qwen 权重的原始博客及 HN 上的反驳观点。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://news.ycombinator.com/item?id=50341174"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "MeticulAi 用 Claude Code + Tripo 做手势控制游戏",
+   "Tripo 官方工具化角色生成平台并开启三体战舰挑战",
+   "GitHub 涌现 cinecode (代码写短片) 与 sand3d (LLM 建模)"
+  ],
+  "tips": [
+   "Claude API 新增 message threads 缓存对话，首字延迟降 35%",
+   "OpenAI 自研 Pando Git 后端，push 延迟降低约 80%",
+   "GPT-6 Astra 直接修改 Qwen 权重提升数学能力引发热议"
+  ],
+  "agents": [
+   "Claude Code: 集成消息线程优化长上下文性能",
+   "Antigravity: 展示 Gemini 4 Argon 现代化老旧科学代码",
+   "Codex: 被曝静默重新启用聊天数据用于模型训练"
+  ]
+ },
+ "routes": [
+  "Claude Code 编写逻辑 → Tripo 生成 3D 资产 → three.js 渲染场景 → 摄像头手势交互",
+  "AI Agent 自动接活 (agent-autoloop) → 调用设计 Skill (dsh-guizang-design) → 输出视频/网页"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": []
+}

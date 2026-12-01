@@ -3,7 +3,7 @@ from __future__ import annotations
 from ai_radar.config import AppConfig
 from ai_radar.models import RadarItem, SourceConfig
 
-from . import aihot, bilibili, changelog_page, github_search, hackernews, html_light, rss
+from . import aihot, bilibili, changelog_page, github_search, hackernews, html_light, rss, showcase
 
 
 def fetch_source(source: SourceConfig, config: AppConfig) -> list[RadarItem]:
@@ -19,6 +19,8 @@ def fetch_source(source: SourceConfig, config: AppConfig) -> list[RadarItem]:
         return github_search.fetch(source, config)
     if source_type == "bilibili":
         return bilibili.fetch(source, config)
+    if source_type == "showcase":
+        return showcase.fetch(source, config)
     if source_type == "changelog_page":
         return changelog_page.fetch(source, config)
     if source_type == "html_light":

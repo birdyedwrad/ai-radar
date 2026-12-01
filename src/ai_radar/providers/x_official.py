@@ -119,20 +119,72 @@ def _engagement(tweet: dict[str, Any]) -> dict[str, int]:
     return out
 
 
-def _fetch_user_tweets(handle: str, api_key: str, timeout: int) -> list[dict[str, Any]]:
-    params = urlencode({"userName": handle, "includeReplies": "true"})
+class XBudget:
+    """Rough twitterapi.io spend tracker: $0.15 per 1,000 tweets, a call costs at least one tweet."""
+
+    PER_TWEET = 0.00015
+
+    def __init__(self, limit_usd: float | None = None) -> None:
+        self.limit = limit_usd
+        self.spent = 0.0
+
+    def charge(self, tweets: int) -> None:
+        self.spent += max(1, tweets) * self.PER_TWEET
+
+    @property
+    def exhausted(self) -> bool:
+        return self.limit is not None and self.spent >= self.limit
+
+
+def _fetch_user_page(
+    handle: str, api_key: str, timeout: int, cursor: str | None = None
+) -> tuple[list[dict[str, Any]], str | None]:
+    query: dict[str, str] = {"userName": handle, "includeReplies": "true"}
+    if cursor:
+        query["cursor"] = cursor
     payload = fetch_json(
-        f"{_USER_TWEETS_URL}?{params}",
+        f"{_USER_TWEETS_URL}?{urlencode(query)}",
         headers={"X-API-Key": api_key, "Accept": "application/json"},
         timeout=timeout,
     )
     if not isinstance(payload, dict):
-        return []
+        return [], None
     if str(payload.get("status") or "success").lower() not in ("success", "ok"):
         raise RuntimeError(str(payload.get("msg") or payload.get("message") or "twitterapi.io error"))
     data = payload.get("data")
     tweets = data.get("tweets") if isinstance(data, dict) else payload.get("tweets")
-    return [t for t in (tweets or []) if isinstance(t, dict)]
+    nxt = payload.get("next_cursor") if payload.get("has_next_page") else None
+    return [t for t in (tweets or []) if isinstance(t, dict)], (str(nxt) if nxt else None)
+
+
+def _fetch_user_tweets(
+    handle: str,
+    api_key: str,
+    timeout: int,
+    *,
+    since_ts: int = 0,
+    max_pages: int = 1,
+    budget: XBudget | None = None,
+) -> list[dict[str, Any]]:
+    """Newest-first timeline pages until tweets get older than since_ts (or max_pages / budget)."""
+    out: list[dict[str, Any]] = []
+    cursor: str | None = None
+    for page in range(max(1, max_pages)):
+        if budget is not None and budget.exhausted:
+            break
+        if page:
+            time.sleep(0.3)
+        tweets, cursor = _fetch_user_page(handle, api_key, timeout, cursor)
+        if budget is not None:
+            budget.charge(len(tweets))
+        out.extend(tweets)
+        oldest = min(
+            (int(d.timestamp()) for d in (parse_datetime(t.get("createdAt")) for t in tweets) if d),
+            default=0,
+        )
+        if not tweets or not cursor or (since_ts and oldest and oldest < since_ts):
+            break
+    return out
 
 
 def _hydrate_tweets(ids: list[str], api_key: str, timeout: int) -> dict[str, dict[str, Any]]:
@@ -256,8 +308,19 @@ def fetch_official_items(
     config: AppConfig,
     storage: RadarStorage,
     now_utc: datetime | None = None,
+    *,
+    since_utc: datetime | None = None,
+    until_utc: datetime | None = None,
+    max_pages: int = 1,
+    budget: XBudget | None = None,
+    use_cursor_state: bool = True,
+    max_tco_resolves: int = _MAX_TCO_RESOLVES,
 ) -> tuple[list[RadarItem], SourceRunResult]:
-    """Fetch official accounts and build community-pick + official-post items."""
+    """Fetch official accounts and build community-pick + official-post items.
+
+    Daily mode (defaults): one page per account, skipping tweets already processed.
+    Backfill mode: pass since/until, max_pages and a budget, and use_cursor_state=False.
+    """
     result = SourceRunResult(
         source_id="x_official",
         source_name="X 官方号点名",
@@ -275,7 +338,10 @@ def fetch_official_items(
 
     started = time.perf_counter()
     now = now_utc or datetime.now(timezone.utc)
-    default_since = int((now - timedelta(hours=config.x_official_lookback_hours)).timestamp())
+    default_since = int(
+        (since_utc or (now - timedelta(hours=config.x_official_lookback_hours))).timestamp()
+    )
+    until_ts = int(until_utc.timestamp()) if until_utc else 0
     official_set = {str(a["handle"]).lstrip("@").lower() for a in accounts}
     org_by_handle = {str(a["handle"]).lstrip("@").lower(): str(a.get("org") or "") for a in accounts}
     org_prefixes = {
@@ -294,15 +360,20 @@ def fetch_official_items(
     posts: list[RadarItem] = []
     errors: list[str] = []
     fetched = 0
-    budget = [_MAX_TCO_RESOLVES]
+    tco_budget = [max_tco_resolves]
 
     for account in accounts:
         handle = str(account["handle"]).lstrip("@")
         state_key = _STATE_KEY.format(handle=handle.lower())
-        saved = storage.get_state(state_key)
+        saved = storage.get_state(state_key) if use_cursor_state else None
         since = max(int(saved), default_since) if saved and saved.isdigit() else default_since
+        if budget is not None and budget.exhausted:
+            errors.append(f"@{handle}: skipped (X budget reached)")
+            continue
         try:
-            tweets = _fetch_user_tweets(handle, api_key, config.http_timeout)
+            tweets = _fetch_user_tweets(
+                handle, api_key, config.http_timeout, since_ts=since, max_pages=max_pages, budget=budget
+            )
         except Exception as exc:
             errors.append(f"@{handle}: {type(exc).__name__}: {exc}")
             continue
@@ -314,8 +385,10 @@ def fetch_official_items(
             created = parse_datetime(tw.get("createdAt"))
             if created is None or int(created.timestamp()) <= since:
                 continue
+            if until_ts and int(created.timestamp()) >= until_ts:
+                continue
             max_ts = max(max_ts, int(created.timestamp()))
-            endorsements, plain = classify_official_tweet(tw, handle, is_not_community, resolve_budget=budget)
+            endorsements, plain = classify_official_tweet(tw, handle, is_not_community, resolve_budget=tco_budget)
             official_url = str(tw.get("url") or f"https://x.com/{handle}/status/{_extract_tweet_id(tw)}")
 
             if endorsements:
@@ -364,13 +437,15 @@ def fetch_official_items(
                         extra={"tweet_id": _extract_tweet_id(tw), **_engagement(tw)},
                     )
                 )
-        if max_ts > since:
+        if use_cursor_state and max_ts > since:
             storage.set_state(state_key, str(max_ts))
 
     # Hydrate community tweets we only know by id (replies, t.co picks).
     missing = [tid for tid, entry in picks.items() if entry["tweet"] is None]
     if missing:
         hydrated = _hydrate_tweets(missing, api_key, config.http_timeout)
+        if budget is not None:
+            budget.charge(len(hydrated))
         for tid, tw in hydrated.items():
             if tid in picks:
                 picks[tid]["tweet"] = tw

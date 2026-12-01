@@ -27,3 +27,36 @@ action_directions:   # "我能怎么用"可以落在这几类
 reading:
   minutes: 15   # 每天和 aihot.news 一起读约 30 分钟，本早报占一半
   note: 不和 aihot 去重，重复的读者会自己跳过
+
+# ---------------------------------------------------------------------------
+# 网页分类体系：早报里每条内容都会打上「用途 / 模型 / Agent」三类标签。
+# key 是网页上显示的名字；aliases 用来把模型写出的各种叫法归到同一个筛选项（不区分大小写，子串匹配）。
+# 改这里就能改网页的页签和筛选项。
+# ---------------------------------------------------------------------------
+taxonomy:
+  uses:            # 顶部「我想做」页签，按顺序显示
+    - { key: 游戏, label: AI 游戏 }
+    - { key: 动画视频, label: AI 动画 / 视频 }
+    - { key: 3D, label: 3D / 建模 }
+    - { key: 小工具, label: 小工具 / Skill }
+    - { key: 工作流, label: 工作流技巧 }
+    - { key: 趋势, label: 趋势观点 }
+  models:
+    Claude: [claude, opus, sonnet, haiku, fable]
+    Gemini: [gemini, neon, carbon, hydrogen, genie, veo, nano banana]
+    GPT: [gpt, openai, chatgpt, sora, astra, sol]
+    Qwen: [qwen, 千问, 通义]
+    DeepSeek: [deepseek]
+    Seedance: [seedance, 即梦, 豆包, seed]
+    Kling: [kling, 可灵]
+    Tripo: [tripo]
+    Hunyuan: [hunyuan, 混元]
+  agents:
+    Claude Code: [claude code]
+    Codex: [codex]
+    Antigravity: [antigravity]
+    Cursor: [cursor]
+    Gemini CLI: [gemini cli]
+    Blender MCP: [blender mcp, mcp-for-blender, blendermcp]
+    MCP: [mcp]
+    ComfyUI: [comfyui]

@@ -326,6 +326,7 @@ def render_minimal_page(
     page_title_prefix: str = "AI Radar 每日情报",
     brand_label: str = "AI RADAR",
     raw_title: str | None = None,
+    backfill_href: str | None = None,
 ) -> str:
     media = media or {}
     raw_list = raw_items or []
@@ -339,6 +340,8 @@ def render_minimal_page(
     nav.append(f'<a href="{_esc(archive_href)}">往期</a>')
     if research_href:
         nav.append(f'<a href="{_esc(research_href)}">30 天调研</a>')
+    if backfill_href:
+        nav.append(f'<a href="{_esc(backfill_href)}">{_esc(backfill_href.split("/")[-2][5:].lstrip("0"))} 月回溯</a>')
     nav.append('<a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot ↗</a>')
 
     # Topic filter chips (only topics that occur today)

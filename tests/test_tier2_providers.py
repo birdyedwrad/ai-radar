@@ -371,7 +371,7 @@ class TestLLMProvider(unittest.TestCase):
                 maybe_generate_briefing(cfg, raw_md, "2026-11-30")
 
         self.assertFalse(captured["payload"]["enable_thinking"])
-        self.assertEqual(captured["payload"]["max_tokens"], 8192)
+        self.assertEqual(captured["payload"]["max_tokens"], 12000)
         self.assertGreaterEqual(int(captured["timeout"]), 180)
 
 

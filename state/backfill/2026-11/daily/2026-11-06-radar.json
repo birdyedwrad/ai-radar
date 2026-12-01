@@ -1,0 +1,631 @@
+{
+ "date": "2026-11-06",
+ "overview": "Antigravity 推出云端远程 Agent，社区涌现大量 Tripo + Codex 的 3D 游戏与工具作品。",
+ "window_text": "最近 24 小时（截止 2026-11-06 15:38 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "用 Codex 和 Tripo 制作 GPT 风格宝马 M5 游戏",
+   "summary": "开发者使用 GPT-6、Tripo API 和 Three.js 结合 Codex 快速构建了一个宝马 M5 赛车游戏。",
+   "how": "调用 Tripo API 生成车辆 3D 模型，导入 Three.js 搭建游戏场景，使用 Codex 辅助编写游戏交互逻辑。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "展示了 AI 编程工具结合 3D API 快速做游戏的完整链路。",
+   "source": "@k2sbhai / @tripoai",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "GPT",
+    "Tripo"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/k2sbhai/status/2118263558647718222"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2118546573923856589"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Tripo API 生成 3D 资产",
+    "Three.js 搭建场景",
+    "Codex 编写逻辑"
+   ],
+   "platform": "X",
+   "ts": "2026-11-06T03:30:00+00:00",
+   "score": 59.689,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "GPT Image 2.6 将狗 GIF 变成视频游戏",
+   "summary": "利用 GPT Image 2.6 强大的图像理解与生成能力，直接将一张狗的 GIF 动图转化为了一个可玩的视频游戏。",
+   "how": "在 Higgsfield 平台上使用 GPT Image 2.6 对输入素材进行转换和扩展。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "多模态模型直接跨界生成互动内容的典型应用。",
+   "source": "@higgsfield_ai / @OpenAIDevs",
+   "uses": [
+    "动画视频",
+    "游戏"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/higgsfield_ai/status/2118148587745882180"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2118689004002611506"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "GPT Image 2.6 处理图像",
+    "Higgsfield 生成视频游戏"
+   ],
+   "platform": "X",
+   "ts": "2026-11-06T12:56:00+00:00",
+   "score": 307.8905,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "纸板+投影仪+摄像头打造桌面街机",
+   "summary": "作者利用简单的物理设备（白板纸、投影仪、摄像头）和软件，做出了一个类似《打鸭子》的实体桌面射击游戏。",
+   "how": "使用 Codex 编写核心逻辑，通过摄像头实时追踪激光笔位置，麦克风识别点击声触发射击判定。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "低成本硬件结合 AI 编程创造趣味互动的绝佳灵感。",
+   "source": "@alexbiemann / @OpenAIDevs",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/alexbiemann/status/2118118546291261647"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2118688689752801600"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Codex 编写追踪逻辑",
+    "Webcam 捕捉激光",
+    "投影仪映射画面"
+   ],
+   "platform": "X",
+   "ts": "2026-11-06T12:55:00+00:00",
+   "score": 52.8335,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 Codex 为 Vision Pro 开发空间雕刻工具",
+   "summary": "开发者使用 Codex 为 Apple Vision Pro 构建了一款用于个人创意实验的空间雕刻工具。",
+   "how": "通过自然语言指令让 Codex 生成适配 Vision Pro 的 3D 雕刻交互代码。",
+   "endorsement": "@OpenAIDevs（回复：@matt_spendlove just… wow 👏；转发）。",
+   "why": "展示了 AI 辅助开发复杂空间计算应用的潜力。",
+   "source": "@matt_spendlove / @OpenAIDevs",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/matt_spendlove/status/2117208946343645679"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2118410118219919369"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Codex 编写底层代码",
+    "Apple Vision Pro 空间计算"
+   ],
+   "platform": "X",
+   "ts": "2026-11-05T18:27:00+00:00",
+   "score": 138.9735,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "CAD 结合 Astra 打造整洁视觉设计",
+   "summary": "作者分享了将 CAD 设计与 Astra 结合，使最终呈现效果更加整洁有序的工作流。",
+   "how": "先进行基础的 CAD 建模，随后引入 Astra 进行视觉上的优化和整理。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "传统 CAD 与现代 AI 渲染工具结合的视觉优化思路。",
+   "source": "@natalieyeo / @OpenAIDevs",
+   "uses": [
+    "3D",
+    "趋势"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/natalieyeo/status/2118161188806660136"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2118386295529783753"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "CAD 基础建模",
+    "Astra 渲染与整理"
+   ],
+   "platform": "X",
+   "ts": "2026-11-05T16:53:00+00:00",
+   "score": 206.644,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "TapTap 制造上线 Free 模型",
+   "summary": "TapTap 制造新增「Free」模型，专门用于处理调整数值、安装工具等确定性简单任务。",
+   "how": "Maker 会根据可用算力自动选择该模型以降低成本，所有开发者每日享有一定免费额度。",
+   "endorsement": "",
+   "why": "降低日常简单修改任务的 Token 消耗成本。",
+   "source": "TapTap 制造更新日志",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://maker.taptap.cn/help/updates#2026-11-06"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "TapTap",
+   "ts": "2026-11-06T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "逆向分析 Agent 产品功能的技巧",
+   "summary": "通过让 Agent 解释它刚刚执行的操作（如安装 Skill），可以反推其内部实现逻辑和可用工具。",
+   "how": "在对话中触发某功能后，询问 Agent“为什么你可以做到这个？如果我想在我的项目中也添加这样的功能该怎么做？”让其输出技术方案。",
+   "endorsement": "",
+   "why": "帮助读者快速摸清各类 AI 工具的隐藏能力和实现原理。",
+   "source": "@dotey",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2118431419424714878"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-05T19:53:00+00:00",
+   "score": 282.0585,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 推出云端 Remote Agents",
+   "summary": "Antigravity 开始灰度测试远程 Agent 功能，任务将在独立的云端虚拟机中运行。",
+   "how": "用户发起任务后可离开电脑，通过手机解除权限阻塞，回来后直接查看通过的测试和干净的 PR。",
+   "endorsement": "",
+   "why": "彻底解放本地算力，实现异步挂机式 AI 编程体验。",
+   "source": "@antigravity",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2118530564428833010"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-06T02:27:00+00:00",
+   "score": 5319.0945,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 支持跨平台数据联动",
+   "summary": "现在可以在单个项目中同时连接 GitHub 仓库和 Google Drive 文件夹。",
+   "how": "允许在同一对话中对代码和文档进行读写操作，且 Web 端和 App 端的进度与插件状态无缝同步。",
+   "endorsement": "",
+   "why": "打通了代码库与知识库的壁垒，提升上下文连贯性。",
+   "source": "@antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2118530670465102172"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-06T02:27:00+00:00",
+   "score": 285.877,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini Omni 1.2 Flash 发布",
+   "summary": "Gemini Omni 1.2 Flash 现已在 AI Studio 和 Gemini API 中提供，面向所有 Google AI 订阅者推送。",
+   "how": "速度更快且成本降低 30%，支持更长的视频片段生成、多轮对话式视频编辑以及更自然的语音控制。",
+   "endorsement": "",
+   "why": "视频生成模型的成本下降和功能增强直接影响创作预算。",
+   "source": "@GoogleAIStudio / @GeminiApp",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleAIStudio/status/2118390015382454491"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50392118"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-05T17:08:00+00:00",
+   "score": 2323.8025,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Luma MCP 接入主流大模型",
+   "summary": "Luma 推出了 MCP (Model Context Protocol) 集成，将其预设工作流带入 Claude 和 ChatGPT。",
+   "how": "用户可以直接在对话框中调用 Luma 的能力完成从产品图到多角度场景生成的全流程。",
+   "endorsement": "",
+   "why": "MCP 正在成为连接各类垂直 AI 工具的标准协议。",
+   "source": "@LumaLabsAI",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/LumaLabsAI/status/2118372770547487117"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-05T16:00:00+00:00",
+   "score": 54.5615,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "开源 MoE 训练终极手册发布",
+   "summary": "Hugging Face 团队投入约 80 万 GPU 小时，公开了一份详尽的混合专家（MoE）模型训练工程指南。",
+   "how": "包含 7 万词、55 个交互图示和可运行代码，解答了专家数量、通信瓶颈、路由负载均衡等核心问题。",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "了解当前顶级开源模型的底层架构演进方向。",
+   "source": "@Thom_Wolf / @shao__meng",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Thom_Wolf/status/2118432475730882627"
+    },
+    {
+     "label": "中文解读",
+     "url": "https://x.com/shao__meng/status/2118680242797883876"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-06T10:13:00+00:00",
+   "score": 4699.539,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 生成图片量呈爆炸式增长",
+   "summary": "OpenAI 高管透露，目前每周通过 ChatGPT 和 API 生成的图片已超过 40 亿张，日均超 5 亿张。",
+   "how": "相比 8 周前的每周 30 亿张，增速惊人，反映了多模态能力的普及。",
+   "endorsement": "",
+   "why": "直观感受当前 AI 图像生成的市场体量与热度。",
+   "source": "@thsottiaux",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/thsottiaux/status/2118469621011677521"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-05T22:24:00+00:00",
+   "score": 4391.6795,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@yb2698: Harness adapters training is now live! We are train",
+   "summary": "Harness adapters training is now live! We are training LoRA adapters on LFM2.5 / LFM3 from @liquidai and the recent Twil-9B model from @thewebAI using RL to mak",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/yb2698/status/2118708539610857960"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-06T14:43:00+00:00",
+   "score": 443.89549999999997,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@aerdna_c: This started with something I noticed at home ove",
+   "summary": "This started with something I noticed at home over the summer: the air wasn’t moving through the house the way I’d hoped. It made me wonder whether I could turn",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/aerdna_c/status/2118393203715953093"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-06T13:16:00+00:00",
+   "score": 108.57900000000001,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@Layton_Gott: went down to visit Tibo in the basement and fo",
+   "summary": "went down to visit Tibo in the basement and found this lol https://t.co/p54kEq8KTj 官方点名: @thsottiaux（回复） · 官方原话: @Layton_Gott Basement is full of wonders · 官方原帖",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/Layton_Gott/status/2118566452878004595"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "ts": "2026-11-06T04:53:00+00:00",
+   "score": 989.2284999999999,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Antigravity",
+   "change": "推出 Remote Agents（云端独立虚拟机运行任务）及跨平台（GitHub+Drive）联动功能。",
+   "tip": "尝试将耗时的重构或测试任务丢给 Remote Agent，手机端审批权限即可。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2118530564428833010"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "无版本更新，但被广泛用于驱动 3D 游戏和空间计算工具的开发。",
+   "tip": "结合 Tripo API 或 Three.js，用 Codex 快速搭建带物理反馈的网页小游戏原型。",
+   "links": [
+    {
+     "label": "案例",
+     "url": "https://x.com/k2sbhai/status/2118263558647718222"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Luma Labs 正式推出 Luma MCP，支持在 Claude 和 ChatGPT 中调用。",
+   "tip": "如果你在做视频内容，可以尝试配置 Luma MCP 直接在对话里跑分镜生成工作流。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/LumaLabsAI/status/2118372770547487117"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "测试 Antigravity 云端异步编程",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Antigravity，找一个需要跑很久单元测试的代码库，尝试将其任务分配给 Remote Agent 并在手机上观察进度。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/antigravity/status/2118530564428833010"
+    }
+   ]
+  },
+  {
+   "title": "用 Codex + Tripo 做一个周末小游戏",
+   "use": "游戏",
+   "direction": "做小工具 / Skill",
+   "time": "一个周末",
+   "first_step": "复制 @k2sbhai 的思路，先用 Tripo 生成一个简单的 3D 物体，然后让 Codex 写一段 Three.js 代码让它能在网页里受键盘控制移动。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/k2sbhai/status/2118263558647718222"
+    }
+   ]
+  },
+  {
+   "title": "B站视频选题：低成本 AI 实体互动装置",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "参考桌面街机的玩法，策划一期“如何用纸板、投影仪和 AI 摄像头追踪做一个实体小游戏”的视频脚本。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/alexbiemann/status/2118118546291261647"
+    }
+   ]
+  },
+  {
+   "title": "白嫖 TapTap 制造免费算力",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "10 分钟",
+   "first_step": "登录 TapTap 制造，在处理简单的改数值、装依赖等任务时，主动切换到新上线的「Free」模型以节省高级模型额度。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://maker.taptap.cn/help/updates#2026-11-06"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Codex 结合 Tripo API 快速生成 3D 赛车游戏场景",
+   "GPT Image 2.6 将静态 GIF 转化为可玩视频游戏",
+   "利用 AI 在 Apple Vision Pro 上构建空间雕刻工具"
+  ],
+  "tips": [
+   "TapTap 制造上线 Free 模型，适合简单确定性任务",
+   "通过让 Agent 解释自身行为来逆向分析其 Skill 安装机制",
+   "网易有道推出免费不限额语音输入法「叭哥说」"
+  ],
+  "agents": [
+   "Antigravity 支持 GitHub 与 Google Drive 跨平台读写",
+   "Antigravity 推出独立云虚拟机运行的 Remote Agents",
+   "Luma MCP 接入 Claude 和 ChatGPT 实现预设工作流"
+  ]
+ },
+ "routes": [
+  "Tripo API 生成 3D 资产 → Three.js 搭建场景 → Codex 编写逻辑",
+  "GPT Image 2.6 图像转视频/游戏 → Higgsfield 平台部署",
+  "CAD 建模 → Astra 渲染优化 → OpenAI 生态展示"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": []
+}
