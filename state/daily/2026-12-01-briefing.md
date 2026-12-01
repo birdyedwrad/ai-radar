@@ -1,117 +1,126 @@
-**早报日期：2026-12-01｜最近 48 小时（截止 2026-12-01 08:16 UTC）｜今日总览：文心开源 0.5B 转 SVG 模型，Codex 编排 Tripo+Blender 搭 3D 场景，Claude Code 新增 REVIEW.md 支持**
+**早报日期：2026-12-01｜最近 48 小时（截止 2026-12-01 08:20 UTC）｜今日总览：Codex 串联 Tripo/Blender 出 3D 场景，文心推极轻量 SVG 模型，Claude Code 扩团队协作**
 
 ## 作品墙
 
-- **[@kaggle · 游戏] Kaggle 单提示词零代码库 3D 赛车游戏盲测**
-  - **内容**：Kaggle 发起挑战，要求前沿大模型仅靠单条提示词、不使用任何渲染库或蜂群调度，直接构建 3D 赛车游戏，玩家可同屏试玩对比车辆物理与漂移手感。
-  - **怎么做的**：单提示词零样本生成，不使用渲染库。
-  - **官方怎么说**：@OfficialLoganK（回复）：这真的很好玩。
-  - **为什么推给你**：可试玩的 AI 3D 游戏对比，适合游戏开发与视频选题。
+- **[@kaggle · 游戏] Kaggle 发起单提示词 3D 赛车游戏盲测对战**
+  - **内容**：Kaggle 要求前沿模型在不使用渲染库的情况下，仅凭单条提示词零样本生成 3D 赛车游戏，重点考察车辆物理手感和漂移反馈。
+  - **怎么做的**：单条提示词零样本生成，不依赖外部渲染库。
+  - **官方怎么说**：@OfficialLoganK（回复）：@kaggle 这其实挺好玩的
+  - **为什么推给你**：直接提供 AI 游戏对比素材与可玩案例
   - [作品](https://x.com/kaggle/status/2127524801614954666) [官方原帖](https://x.com/OfficialLoganK/status/2127553947368099957)
-- **[B站 AI 创造公开赛 · 游戏 · 3D] 耗时 7 天用 K3.1 攻克 3D 游戏开发无人区**
-  - **内容**：B 站 AI 创造公开赛官方活动页精选作品，记录创作者耗时 7 天使用 K3.1 攻克 3D 游戏开发难点的过程。
-  - **怎么做的**：使用 K3.1 开发 3D 游戏。
-  - **为什么推给你**：B 站公开赛精选，贴合你的游戏与视频创作方向。
-  - [作品](https://www.bilibili.com/video/BV1kHxx65EUJ)
-- **[TapTap 制造 · 游戏] 《键落之时》（TapTap 制造官方精选 AI 游戏）**
-  - **内容**：TapTap 官方精选的 AI 生成游戏，通过 TapTap 制造工具制作，支持网页端直接试玩。
-  - **怎么做的**：使用 TapTap 制造生成。
-  - **为什么推给你**：网页直接可玩，适合体验 AI 小游戏玩法。
-  - [作品](https://www.taptap.cn/app/913365)
-- **[kandinskylab/Kandinsky-ImageSR-2.0-Demo · 动画视频 · 小工具] Kandinsky ImageSR 2.0 一键图像超分**
-  - **内容**：Hugging Face 热门 Space，提供一步式图像增强与超分辨率处理，目前已获 183 个赞。
-  - **怎么做的**：基于 Gradio 部署的一步式超分模型。
-  - **为什么推给你**：视觉设计与动画素材的实用画质增强工具。
-  - [作品](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo)
-- **[amisima/Qwen-2.1-Turbo · 动画视频 · 小工具 · Qwen] Qwen 2.1 Turbo 多功能图像编辑与打光**
-  - **内容**：Hugging Face 热门 Space，结合 MOSS Edit 与 Qwen Turbo，支持快速低成本的换脸、扩图、重新打光与细节增强。
-  - **怎么做的**：Gradio 应用，集成 MOSS Edit 与 Qwen 2.1 Turbo。
-  - **为什么推给你**：一站式修图与打光，适合视觉设计与动画前期。
-  - [作品](https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)
-- **[Product Hunt · 工作流 · 小工具] Inba：让多个 AI 助手共享上下文的群聊**
-  - **内容**：Product Hunt 新上架的 AI 产品，提供一个群聊环境，让用户的多个 AI Agent 共享对话上下文。
-  - **为什么推给你**：多 Agent 协同交互的新思路，适合日常工作流。
+- **[Product Hunt / Akan Illari · 小工具 · 动画视频] Aulopolis 2.0：用 AI 将想法变成交互式网页演示**
+  - **内容**：在 Product Hunt 发布的 AI 演示文稿工具，支持将文字创意直接转化为带有交互效果的网页幻灯片。
+  - **为什么推给你**：适合视觉设计与讲解类视频的动态演示
+  - [作品](https://www.producthunt.com/products/aulopolis-slides)
+- **[Product Hunt / Jaison Jayaraj · 小工具 · 工作流] Inba：让多个 AI 助手在同一个群聊里共享上下文**
+  - **内容**：一款面向多智能体协作的产品，让多个 AI Agent 在群聊界面中同步上下文并协同完成任务。
+  - **为什么推给你**：契合多角色剧本创作与 Agent 调度需求
   - [作品](https://www.producthunt.com/products/inba)
-- **[Product Hunt · 小工具 · 工作流] Browser Layer：专为 AI 准备的终端浏览器**
-  - **内容**：Product Hunt 新上架工具，为 AI Agent 打造的终端浏览器。
-  - **为什么推给你**：Agent 自动化浏览网页的新工具。
-  - [作品](https://www.producthunt.com/products/browser-layer)
-- **[@matth_lapeyre · 趋势] Microduck 开源桌面机器人开启量产**
-  - **内容**：开发者宣布 Microduck 机器人已启动量产，目前每 3 分钟生产一台，目标在 2027 年 Q2 达到每分钟一台，获 Hugging Face 官方转发。
-  - **怎么做的**：与 Seeed Studio 团队合作生产。
-  - **官方怎么说**：@huggingface 转发，未附评论。
-  - **为什么推给你**：Hugging Face 官方转发的开源机器人量产动态。
-  - [作品](https://x.com/matth_lapeyre/status/2127341872548897070) [官方原帖](https://x.com/huggingface/status/2127442021682184419)
+- **[TapTap 制造 · 游戏] 《键落之时》：TapTap 制造官方精选 AI 网页游戏**
+  - **内容**：TapTap 官方精选的 AI 创作游戏，使用 TapTap 制造工具生成，支持浏览器直接试玩。
+  - **怎么做的**：使用 TapTap 制造（AI 做游戏工具）制作。
+  - **为什么推给你**：直接体验国内平台 AI 游戏生成效果
+  - [作品](https://www.taptap.cn/app/913365)
+- **[TapTap 制造 · 游戏] 《灵异直播间》：TapTap 制造精选模拟题材 AI 游戏**
+  - **内容**：TapTap 制造官方精选列表中的模拟题材游戏，全程由 AI 工具辅助完成并支持网页端直接体验。
+  - **怎么做的**：使用 TapTap 制造制作。
+  - **为什么推给你**：直播间题材与内容创作高度契合
+  - [作品](https://www.taptap.cn/app/880097)
+- **[Hugging Face Spaces / waitinghere · 动画视频 · 小工具] Krea 2 Turbo Revamped：保持画风一致的 AI 改图器**
+  - **内容**：Hugging Face 热门在线应用（251 赞），支持通过提示词编辑单张图像并保持原有视觉风格的一致性。
+  - **怎么做的**：基于 Gradio 搭建的在线图像编辑空间。
+  - **为什么推给你**：直接服务于视觉设计与分镜一致性的日常需求
+  - [作品](https://huggingface.co/spaces/waitinghere/Krea2T-Revamped)
+- **[Hugging Face Spaces / amisima · 动画视频 · 小工具 · Qwen] Qwen 2.1 Turbo 图像工作站：打光、换脸与扩图合一**
+  - **内容**：集成了 MOSS Edit 与 Qwen 2.1 Turbo 的多功能图像编辑空间（190 赞），支持重打光、视角调整、换脸与细节增强。
+  - **怎么做的**：基于 Gradio 集成 Qwen 2.1 Turbo 与 MOSS Edit。
+  - **为什么推给你**：实用且免费的视觉素材后处理在线工具
+  - [作品](https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)
+- **[Show HN / AlexITC · 小工具] Show HN：用 AI 做的 MIDI 钢琴跟练网页应用**
+  - **内容**：作者为解决市面钢琴练习软件曲库受限和收费订阅问题，借助 AI 开发的免费网页端 MIDI 实时反馈练习工具。
+  - **怎么做的**：借助 AI 辅助编写 Web 应用。
+  - **为什么推给你**：展示个人用 AI 解决具体生活痛点的开发范例
+  - [作品](https://piano.alexitc.com) [HN讨论](https://news.ycombinator.com/item?id=50699112)
 
 ## 技巧
 
-- **[@tripoai · 3D · 工作流 · Tripo · Codex · Blender MCP · MCP] Codex 编排 Tripo 与 Blender MCP 一键搭 3D 场景**
-  - **内容**：Tripo 官方放出完整工作流教程：由 Codex 负责统筹，调用 Tripo Studio MCP 生成 8 个带贴图的 3D 资产，再通过 Blender MCP 完成场景组装与多视角检查。
-  - **怎么做的**：Codex 编排 Tripo Studio MCP 生成资产，再用 Blender MCP 组装与检查。
-  - **为什么推给你**：直接命中 3D 建模与 Blender 自动化核心需求。
+- **[@tripoai · 3D · 工作流 · Tripo · Codex · Blender MCP · MCP] Codex 联动 Tripo 与 Blender MCP：单图生成完整 3D 场景**
+  - **内容**：Tripo 官方放出完整工作流教程：由 Codex 统筹调度，调用 Tripo Studio MCP 生成带贴图的 3D 资产，再通过 Blender MCP 完成场景组装与多视角检查。
+  - **怎么做的**：使用 Codex 编排 Tripo Studio MCP 与 Blender MCP，配合单张参考图和提示词。
+  - **为什么推给你**：完美契合 3D 建模与 Blender 自动化兴趣
   - [原文](https://x.com/tripoai/status/2127417373447831842)
-- **[@berryxia / @xiaohu · 动画视频 · 工作流] 百度开源 0.5B 文心 Unlimited SVG：照片转可编辑矢量图**
-  - **内容**：百度文心多模态团队开源 ERNIE Unlimited SVG，仅需约 0.5B 激活参数即可在本地将复杂图像重绘为带独立图层、可编辑的 SVG 矢量图。
-  - **怎么做的**：先理解图像语义，再逐笔重绘为 SVG 代码。
-  - **为什么推给你**：直接服务于 SVG 动画与视觉设计工作流。
-  - [原文](https://x.com/xiaohu/status/2127640519992037853)
-- **[@dotey · 工作流 · Antigravity · Claude Code] Google 改写 Antigravity 条款：允许被 Claude Code 调用**
-  - **内容**：Google 更新 Antigravity 服务条款第 6 条，明确允许其他 AI 编程工具调用原版 Antigravity 作为子智能体，也允许无界面模式跑脚本，但仍禁止提取登录凭据到第三方软件。
-  - **为什么推给你**：消除多 Agent 混用时的封号顾虑，实用信息差。
-  - [原文](https://x.com/dotey/status/2127614521762074895)
-- **[@Khazix0918 · 工作流 · 小工具] 用「举一反三极限优化」提示词让 AI 深挖代码性能**
-  - **内容**：博主分享实测有效的提示词技巧：在 AI 优化完包体积和启动速度后，继续要求其从本质出发举一反三遍历项目，成功将包体积再降 50% 并修复耗时 Bug。
-  - **怎么做的**：追问提示词：「举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方」。
-  - **为什么推给你**：零门槛可直接复制的 AI 编程优化提示词。
+- **[@Khazix0918 · 工作流 · 小工具] “举一反三极限优化”提示词：安装包体积减半、启动快 93 倍**
+  - **内容**：博主分享实战技巧：在优化应用体积和启动速度时，追加“举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方”，成功将应用包体积降至 8M，启动速度提升 93 倍。
+  - **怎么做的**：使用特定追问提示词让编程 Agent 全局遍历项目进行性能与体积优化。
+  - **为什么推给你**：可直接复用的高性价比 AI 编程提示词技巧
   - [原文](https://x.com/Khazix0918/status/2127636586569588762)
+- **[@LumaLabsAI · 动画视频 · 工作流] Luma 上线 Brand Kit 与角色库：一句话保持多镜头角色一致**
+  - **内容**：Luma 推出 Brand Kit 与 Character Library 功能，支持在单条提示词中调用预设角色与装备，确保生成视频的多个镜头保持高度一致。
+  - **怎么做的**：在 Luma 中预设 Brand Kit 与角色库后用单行提示词调用。
+  - **为什么推给你**：解决 AI 视频创作中角色跨镜头一致性的痛点
+  - [原文](https://x.com/LumaLabsAI/status/2127404728443109398)
 
 ## 更新
 
-- **[Claude Code / @ClaudeDevs · 工作流 · Claude · Claude Code] Claude Code v2.1.333 支持 REVIEW.md 与安全扫描 Action**
-  - **内容**：Claude Code 发布 v2.1.333，/code-review 新增对默认分支根目录 REVIEW.md 的支持，并允许停止工作流中的单个 Agent；同时 Claude Security 插件现可作为 GitHub Action 运行。
-  - **为什么推给你**：主力编程工具 Claude Code 的核心工作流更新。
-  - [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) [GitHub Action](https://x.com/ClaudeDevs/status/2127487260300079139)
-- **[@OpenAIDevs · 工作流 · 小工具 · Codex] Codex Cloud 新增内置浏览器、桌面预览与 SSH 连接**
-  - **内容**：Codex Cloud 迎来重大更新：支持内置浏览器与桌面环境来构建和测试功能，提供私有预览链接、SSH 连入虚拟机，以及 iOS 端创建和编辑环境。
-  - **为什么推给你**：主力工具 Codex 的云端体验大幅提升。
-  - [原文](https://x.com/OpenAIDevs/status/2127535412822659537)
-- **[@xiaohu · 动画视频 · Seedance] 字节 Seed Audio 1.5 发布：6 分钟视频配音与 30 语种翻配**
-  - **内容**：字节跳动发布 Seed Audio 1.5，单次最长生成 6 分钟音频，支持最多 6 段声音参考、人声/音乐/音效分轨输出，并针对 30 多个语种的视频翻译配音做了专项优化。
-  - **为什么推给你**：视频配音与音效生成的强力新工具。
+- **[@xiaohu · 动画视频 · 工作流] 百度文心发布 0.5B 极轻量 SVG 模型：将照片精准还原为矢量代码**
+  - **内容**：百度文心多模态团队发布专门的矢量图形模型 Unlimited SVG，仅需 0.5B 激活参数即可将复杂照片（如黄昏下的央视大楼）精准还原为 SVG 代码。
+  - **为什么推给你**：直接命中 SVG 动画与视觉设计核心工作流
+  - [原文](https://x.com/xiaohu/status/2127640519992037853)
+- **[@xiaohu · 动画视频 · Seedance] 字节发布 Seed Audio 1.5：支持 6 分钟视频配音与多角色分轨**
+  - **内容**：字节跳动发布 Seed Audio 1.5，单次生成时长从 2 分钟提升至 6 分钟，支持最多 6 段声音参考定音色、人声/音乐/音效分轨输出，并针对 30 多种语言优化了视频翻配。
+  - **为什么推给你**：极大提升 B 站短片与动画视频的配音及后期效率
   - [原文](https://x.com/xiaohu/status/2127431043032707225)
-- **[@TencentHunyuan / @LumaLabsAI · 3D · 动画视频 · Hunyuan] 腾讯混元发布 Hy3D 3.6 与 Luma 上线 Brand Kit**
-  - **内容**：腾讯混元发布 Hy3D 3.6，主打更干净的高模几何与 PBR 材质；Luma Labs 上线 Brand Kit 和角色库，用一句话即可在多个镜头中保持同一登山者、装备与场景的一致性。
-  - **为什么推给你**：3D 建模与 AI 视频角色一致性的重要更新。
-  - [Hy3D 3.6](https://x.com/TencentHunyuan/status/2127381848011731395) [Luma Brand Kit](https://x.com/LumaLabsAI/status/2127404728443109398)
+- **[Claude Code / @ClaudeDevs · 工作流 · Claude · Claude Code] Claude Code v2.1.333 发布，团队协作 Projects 功能扩大测试**
+  - **内容**：Claude Code 发布 v2.1.333，为 /code-review 增加仓库根目录 REVIEW.md 规范支持，并允许单独停止工作流中的某个运行中智能体；同时向 Team 和 Enterprise 开放 Projects 并行协作公测。
+  - **为什么推给你**：主力编程工具的核心功能与协作能力更新
+  - [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
+- **[@OpenAIDevs · 工作流 · 小工具 · Codex] OpenAI Codex Cloud 上线云端浏览器与桌面环境，支持私密预览**
+  - **内容**：OpenAI 为 Codex Cloud 推出多项更新：支持在云端环境中使用浏览器和桌面端构建、测试功能及复现 Bug，用户可通过私密预览链接直接体验应用，也支持 SSH 连接。
+  - **怎么做的**：在网页或桌面端选择 Work in → Cloud → Default environment 即可开启。
+  - **为什么推给你**：大幅降低云端开发与网页预览的门槛
+  - [原文](https://x.com/OpenAIDevs/status/2127535412822659537)
+- **[@dotey · 工作流 · Antigravity · Claude Code] Google 放宽 Antigravity 条款：允许被 Claude Code 当子智能体调用**
+  - **内容**：Google 更新 Antigravity 服务条款第 6 条，明确允许被其他 AI 编程工具作为子智能体调用、使用第三方套壳界面或无界面命令行脚本，但仍禁止跨软件复用登录凭据；违规仅停用 Antigravity 且不影响主账号。
+  - **为什么推给你**：直接关系到日常多 Agent 工具组合使用的合规性
+  - [原文](https://x.com/dotey/status/2127614521762074895)
+- **[@TencentHunyuan / @Kling_ai · 3D · 动画视频 · Hunyuan · Kling] 混元 Hy3D 3.6 与可灵 Kling 4.0 相继更新，聚焦高精建模与 4K HDR**
+  - **内容**：腾讯发布原生 3D 模型 Hy3D 3.6，主打更干净的高模几何结构与 PBR 材质；可灵展示 Kling 4.0 在 4K 和 10-bit HDR 下的视频生成效果。
+  - **为什么推给你**：3D 建模与 AI 视频生成核心模型的重要画质升级
+  - [原文](https://x.com/TencentHunyuan/status/2127381848011731395)
 
 ## 观点
 
-- **[@dotey · 趋势] 牛津 2026 年度词「slopaganda」：AI 批量制造的情绪宣传**
-  - **内容**：牛津大学出版社公布 2026 年度词为 slopaganda（由 slop 和 propaganda 合成），指代用生成式 AI 批量制作并在社交媒体传播的低质量情绪宣传内容。
-  - **为什么推给你**：内容创作领域的风向标，提醒避开同质化 AI 垃圾内容。
+- **[@dotey · 趋势] 牛津 2026 年度词出炉：slopaganda（AI 情绪垃圾宣传）**
+  - **内容**：牛津大学出版社公布 2026 年度词为 slopaganda（由 slop 与 propaganda 拼成），指代用生成式 AI 批量生产并在社交媒体广泛传播的低质量情绪化宣传内容。
+  - **为什么推给你**：极佳的 B 站文化观察与科普视频选题切入点
   - [原文](https://x.com/dotey/status/2127577199528354261)
-- **[@dotey · 趋势 · 工作流] 个人 Agent（PA）的未来三要素：Harness、工具与个人数据**
-  - **内容**：宝玉分享对个人 Agent（PA）产品机会的思考：未来理想的 AI 助理需要 Harness（含模型）、工具与个人数据（含记忆）三要素，目前模型与 Harness 已较成熟，核心机会在工具与数据打通。
-  - **为什么推给你**：梳理个人工作流与 Agent 演进方向的清晰框架。
-  - [原文](https://x.com/dotey/status/2127649137634021661)
+- **[@Khazix0918 · 工作流 · 趋势] 多 Agent 调度交互观察：预设职位 + @ 呼出最符合直觉**
+  - **内容**：博主调研主流 Agent 调度产品后认为，预先设定好职位角色并采用直接 @ 的方式进行交互，最符合普通人直觉，也最方便人类回看和理解协作过程。
+  - **为什么推给你**：为日常多 AI 协同工作流提供轻量化交互思路
+  - [原文](https://x.com/Khazix0918/status/2127583175929123025)
+- **[@dotey / @steipete · 趋势 · Cursor] Cursor 更名为 Grok Build 并重写，引发社区对品牌定位的讨论**
+  - **内容**：Cursor 正式更名为 Grok Build 并宣称从头重写后速度提升 3-10 倍；开发者 @steipete 认为 Grok 品牌偏低护栏风格，与严肃企业开发工具的定位有些冲突。
+  - **为什么推给你**：主流 AI 编程工具的重大更名与社区反馈
+  - [原文](https://x.com/dotey/status/2127487396484690007)
 
 ## Agent 工具动态
 
-- **Claude Code**：v2.1.333 新增 /code-review 对 REVIEW.md 的支持，并开放 Claude Security GitHub Action 与 Team/Enterprise 版 Projects 并行任务。；技巧：在仓库根目录放一个 REVIEW.md 写明你的代码规范，本地执行 /code-review 时会自动遵循。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
-- **Codex**：Codex CLI 发布 0.174.0-alpha.14；Codex Cloud 新增内置浏览器、桌面预览链接、SSH 连入及 iOS 端环境管理。；技巧：在网页或桌面端选 Work in -> Cloud -> Default environment，无需本地配置即可直接看网页预览。 [原文](https://x.com/OpenAIDevs/status/2127535412822659537)
-- **Antigravity**：Google 更新服务条款第 6 条，允许被 Claude Code 等工具作为子智能体调用，违规仅停 Antigravity 且可申诉，不影响 Google 账号。；技巧：关注团队成员名单与重置动态，遇到问题可在 X 上直接联系团队成员。 [原文](https://x.com/dotey/status/2127614521762074895)
-- **Gemini CLI**：发布 v0.73.0-nightly，修复 Windows cmd.exe 下 IDE CLI 命令路径引号问题并规范化钩子命令名称。 [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1)
-- **MCP**：Tripo Studio MCP 上线，可与 Blender MCP 配合，由 Codex 编排实现单图生成 8 个 3D 资产并自动组装场景。；技巧：照着 Tripo 官方教程配置 Tripo Studio MCP + Blender MCP，用一句话测试 3D 场景自动搭建。 [原文](https://x.com/tripoai/status/2127417373447831842)
+- **Claude Code**：v2.1.333：/code-review 支持仓库根目录 REVIEW.md，支持单独停止工作流中的某个智能体；Teams/Enterprise 开放 Projects 并行协作公测。；技巧：在项目根目录建好 REVIEW.md 写明你的代码/设计规范，之后跑 /code-review 就会自动按你的标准审查。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
+- **Codex**：CLI 更新至 0.174.0-alpha.14；Codex Cloud 新增云端浏览器与桌面环境，支持私密预览链接、SSH 直连及复用环境配置。；技巧：在桌面端用 Codex Cloud 时勾选“Save for future chats”，下次新建任务可直接复用环境。 [原文](https://x.com/OpenAIDevs/status/2127535412822659537)
+- **Antigravity**：Google 修改服务条款第 6 条，允许被 Claude Code 等工具作为子智能体调用或无界面脚本运行。；技巧：放心在 Claude Code 等主控工具里把 Antigravity 当作子智能体来调用，但不要跨软件导出登录凭据。 [原文](https://x.com/dotey/status/2127614521762074895)
+- **Cursor**：正式更名为 Grok Build，官方称已从头重写，速度提升 3–10 倍且内存占用更低。 [原文](https://x.com/dotey/status/2127487396484690007)
+- **Gemini CLI**：发布 v0.73.0-nightly.20261201.g60f8082b1，近期修复了 Windows 下 IDE CLI 命令路径引号与 hook 命令名规范化问题。 [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1)
+- **Blender MCP**：Tripo 官方放出 Codex + Tripo Studio MCP + Blender MCP 联动教程，实现单图生成 8 个资产并自动组装检查。；技巧：按照 Tripo 官方教程配置好两个 MCP，用一张参考图测试自动搭景流程。 [原文](https://x.com/tripoai/status/2127417373447831842)
 
 ## 我能怎么用
 
-1. **用「文心 Unlimited SVG」测试把参考图转成可编辑 SVG 图层**（改进工作流；30 分钟）
-   - **第一步**：在 GitHub 或 Hugging Face 搜索 ERNIE Unlimited SVG，找一张你常用的海报或角色草图跑一次转换，看导出的 SVG 图层是否方便放进 motion-studio 做动画。
-2. **按 Tripo 官方教程跑通 Codex + Tripo MCP + Blender MCP 3D 场景流**（改进工作流；半天）
-   - **第一步**：打开 Tripo 官方推文里的教程链接，把 Tripo Studio MCP 和 Blender MCP 配好，用一张概念图让 Codex 自动生成并组装一个简单 3D 场景。
-3. **拍一期 B 站视频：实测 Kaggle 单提示词 3D 赛车游戏盲测**（内容选题；半天）
-   - **第一步**：打开 Kaggle 盲测页面，录屏试玩几组不同大模型生成的 3D 赛车游戏，对比物理手感和穿模情况，整理成「AI 零引擎写 3D 游戏到底行不行」的评测开头。
-4. **在常用项目里加上 REVIEW.md，顺便用「举一反三」提示词做一次瘦身**（改进工作流；30 分钟）
-   - **第一步**：对 Claude Code 说：「帮我在项目根目录建一个 REVIEW.md 规范文件，然后举一反三，从本质出发遍历项目里可以极限优化和节省的地方。」
+1. **用百度 Unlimited SVG 与 Krea 2 升级视觉与动画素材流**（改进工作流；30 分钟）
+   - **第一步**：打开 Hugging Face 上的 Krea 2 Turbo Revamped 空间，上传一张分镜图测试局部修改并保持画风一致。
+2. **跑通 Codex + Tripo Studio MCP + Blender MCP 自动搭景**（改进工作流；半天）
+   - **第一步**：打开 Tripo 官方推文里的完整教程链接，按步骤配置好 Tripo Studio MCP 和 Blender MCP，用 1 张参考图跑一次生成。
+3. **策划一期《牛津年度词 slopaganda 与 AI 赛车游戏横评》B 站视频**（内容选题；半天）
+   - **第一步**：在 Kaggle 的 3D 赛车游戏盲测推文和 TapTap 制造精选《键落之时》里各录一段实机试玩画面作为开头素材。
+4. **给常用项目加上极限优化提示词与 REVIEW.md 规范**（改进工作流；30 分钟）
+   - **第一步**：对 Claude Code 说：“举一反三，继续从本质出发，遍历当前项目里可以极限优化和节省体积的地方，并帮我生成一份 REVIEW.md。”
 
 > 自动核验：出处与数字均能在原始素材中找到

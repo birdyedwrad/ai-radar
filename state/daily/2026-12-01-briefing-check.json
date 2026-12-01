@@ -4,9 +4,9 @@
   "number_warnings": [],
   "model": "gemini-4-hydrogen",
   "usage": {
-    "prompt_tokens": 27320,
-    "completion_tokens": 7255,
-    "total_tokens": 34784,
-    "est_usd": 0.097
+    "prompt_tokens": 27241,
+    "completion_tokens": 7702,
+    "total_tokens": 34943,
+    "est_usd": 0.0986
   }
 }

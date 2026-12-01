@@ -1,6 +1,6 @@
 # AI Radar 每日原始情报 (2026-12-01)
 
-- 生成时间: `2026-12-01 08:16:28 UTC`
+- 生成时间: `2026-12-01 08:20:52 UTC`
 - 时间窗口: 最近 `48` 小时
 - 收录条目: `181` 条
 
@@ -230,9 +230,15 @@
 - **[Besydr](https://www.producthunt.com/products/besydr)**
   - Product Hunt · AI · 2026-12-01 01:59 UTC · by Don Karter
   - A self-learning supervisor for coding agents Discussion | Link
+- **[Aulopolis 2.0](https://www.producthunt.com/products/aulopolis-slides)**
+  - Product Hunt · AI · 2026-12-01 01:42 UTC · by Akan Illari
+  - Turn ideas into interactive web presentations with AI Discussion | Link
 - **[Inba](https://www.producthunt.com/products/inba)**
   - Product Hunt · AI · 2026-11-30 22:58 UTC · by Jaison Jayaraj
   - A group chat where your AI agents share context Discussion | Link
+- **[Tally](https://www.producthunt.com/products/tally-15)**
+  - Product Hunt · AI · 2026-11-30 20:58 UTC · by James Potash
+  - Your expenses, tracked by AI Discussion | Link
 - **[Tably](https://www.producthunt.com/products/tably-5)**
   - Product Hunt · AI · 2026-11-30 19:38 UTC · by G Andrew Wilson
   - A new way to type: autocomplete that knows your work Discussion | Link
@@ -339,15 +345,6 @@
   - TapTap 制造 · 官方精选 AI 游戏 · `#taptap` `#ai-game`
   - TapTap 官方精选的、用 TapTap 制造（AI 做游戏工具）做出的游戏，网页可直接试玩。
 
-### B站 AI 创造公开赛
-
-- **[耗时7天，我用K3.1攻克了3D游戏开发最深的无人区【B站AI创造公开赛】](https://www.bilibili.com/video/BV1kHxx65EUJ)**
-  - B站 AI 创造公开赛精选 · 2026-11-01 13:11 UTC · `#bilibili` `#ai-contest`
-  - B站 AI 创造公开赛官方活动页精选作品。
-- **[我把这届互联网的“大水理论”做成了游戏【B站AI创造公开赛】](https://www.bilibili.com/video/BV11zx46DE9W)**
-  - B站 AI 创造公开赛精选 · 2026-11-01 09:08 UTC · `#bilibili` `#ai-contest`
-  - B站 AI 创造公开赛官方活动页精选作品。
-
 ### Hugging Face Spaces
 
 - **[Kandinsky ImageSR 2.0 (kandinskylab/Kandinsky-ImageSR-2.0-Demo)](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo)**
@@ -386,7 +383,7 @@
 ### OpenAI Codex
 
 - **[0.174.0-alpha.14](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.14)**
-  - OpenAI Codex CLI Releases · 2026-12-01 08:12 UTC · by github-actions[bot]
+  - OpenAI Codex CLI Releases · 2026-12-01 08:14 UTC · by github-actions[bot]
   - Release 0.174.0-alpha.14
 - **[0.174.0-alpha.13](https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.13)**
   - OpenAI Codex CLI Releases · 2026-12-01 05:46 UTC · by github-actions[bot]
@@ -450,24 +447,6 @@
 - **[@steipete: Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW an…](https://x.com/steipete/status/2127518604203864384)**
   - X (twitterapi_io) · 2026-11-30 21:42 UTC · 356,168 views · 4,927 likes / 95 RTs / 239 bookmarks · `#x` `#twitterapi_io`
   - Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.
-
-### @AlchainHust
-
-- **[@AlchainHust: 哈，没想到我做的女娲skill已经被用在了正经的学术科研工作中，感到相当荣幸。 这是一篇中科院植物研究所发在《Nucleic Acids Research》上的论文！ https://t.co/Pf…](https://x.com/AlchainHust/status/2127675579629813775)**
-  - X (twitterapi_io) · 2026-12-01 08:06 UTC · 232 views · 3 likes / 1 RTs / 0 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 哈，没想到我做的女娲skill已经被用在了正经的学术科研工作中，感到相当荣幸。 这是一篇中科院植物研究所发在《Nucleic Acids Research》上的论文！ https://t.co/PfMTD0qgm7 | 媒体: https://pbs.twimg.com/media/HYcFPA6a4AAX5u8.jpg | https://t.co/PfMTD0qgm7 | https://x.com/AlchainHust/status/2127675579629813775/photo/1
-
-### @berryxia
-
-- **[@berryxia: SeedAudio 1.5 音频模型真的尼玛太强了，马上字节要音视频模型一统江湖了！ 没对手了~~💪🏻](https://x.com/berryxia/status/2127670820747293106)**
-  - X (twitterapi_io) · 2026-12-01 07:47 UTC · 276 views · 0 likes / 0 RTs / 0 bookmarks · `#x` `#twitterapi_io`
-  - SeedAudio 1.5 音频模型真的尼玛太强了，马上字节要音视频模型一统江湖了！ 没对手了~~💪🏻
-- **[@berryxia: 终于有人干这个SVG了！还直接开源SVG的项目！ 刚刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带…](https://x.com/berryxia/status/2127613975907213638)**
-  - X (twitterapi_io) · 2026-12-01 04:01 UTC · 334 views · 1 likes / 0 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - 终于有人干这个SVG了！还直接开源SVG的项目！ 刚刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带独立图层、可编辑的 SVG 矢量图，开发者可以直接本地跑或集成进工程流水线，不用再依赖传统像素级描点工具或调大参数闭源模型。 模型已同步开源到 GitHub 和 Hugging Face（原帖未附具体仓库路径与命令行参数，可直接检索 ERNIE Unlimited SVG 获取权重与推理脚本）。 工具的几个核心能力： - 先理解再逐笔重绘：不同于传统矢量化工具逐像素硬描（pixel by pixel），它会先识别画面里的物体、轮廓、颜色和元素间的空间关系，区分前景与背景、推理遮挡关系，再按合理图层顺序一笔一画写成结构干净的 SVG。 - 完整图层与精确坐标：生成的 SVG 带有精确空间坐标、图形分组和独立图层（separate layers），每个元素都能单独选中修改，还支持重新渲染做像素级验证。 - 吃得下复杂工业级图纸：不止能转简单的 Logo、Icon 和人像物体，还能直接处理复杂版面 PDF、CAD 图纸、建筑蓝图（architectural blueprints）和户型平面图（floor plans）。 具体能力上，核心突破在输入与解码两端的效率优化：输入侧能把 2048×2048 的高分辨率图像压缩成仅 1024 个视觉 Token，同时保留小字、细线和精确坐标细节； 解码侧采用 MoE 架构，每个 Token 解码仅激活约 0.5B 参数，能实时生成超过 10,000 个 Token 的复杂 SVG 代码。 这是百度继文心 Unlimited OCR 系列之后在视觉理解方向的又一次开源。 以前要把复杂图像转成结构化 SVG，要么用传统描边工具生成一堆没法改的碎路径，要么只能靠 GPT-6.2 Astra、Claude Fable 5.2 这类前沿巨型模型，现在 0.5B 激活参数就能在本地跑通，对前端与设计工具开发者、文档/CAD 解析流水线以及多模态 Agent 开发者非常友好。 | [引用 @Baidu_Inc] ERNIE Unlimited SVG is out today, and it's open source! Rather than tracing pixel by pixel, it studies an image first, identifying objects, outlines, colors and how each element relates to the rest. It then recreates the image stroke by… | 媒体: https://video.twimg.com/amplify_video/2127613833854533632/vid/avc1/1920x1080/2IqjJPhnV3Rz69m8.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127613833854533632/img/gTWIbK3KbJz77otK.jpg | https://t.co/UyQulIaD3z
-- **[@berryxia: GPT 诚不欺我！！@OpenAI https://t.co/uGLvORGPSn](https://x.com/berryxia/status/2127411157388657029)**
-  - X (twitterapi_io) · 2026-11-30 14:35 UTC · 7,920 views · 8 likes / 0 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#media`
-  - GPT 诚不欺我！！@OpenAI https://t.co/uGLvORGPSn | 媒体: https://pbs.twimg.com/media/HYYVKnwaIAAbO-b.jpg | https://t.co/uGLvORGPSn | https://x.com/berryxia/status/2127411157388657029/photo/1
 
 ### @Khazix0918
 
@@ -604,6 +583,18 @@
   - X (twitterapi_io) · 2026-11-30 14:16 UTC · 1,684 views · 7 likes / 0 RTs / 0 bookmarks · `#x` `#twitterapi_io` `#media`
   - Chat GPT送给我的四周年礼盒。 给我眼眶整湿润了🥲 https://t.co/OPjb9NYzJR | 媒体: https://video.twimg.com/amplify_video/2127405878039203840/vid/avc1/1180x2556/UyahOGrzJOucBLGQ.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127405878039203840/img/3owm9uUg3ZVTvwdU.jpg | https://t.co/OPjb9NYzJR
 
+### @berryxia
+
+- **[@berryxia: SeedAudio 1.5 音频模型真的尼玛太强了，马上字节要音视频模型一统江湖了！ 没对手了~~💪🏻](https://x.com/berryxia/status/2127670820747293106)**
+  - X (twitterapi_io) · 2026-12-01 07:47 UTC · 276 views · 0 likes / 0 RTs / 0 bookmarks · `#x` `#twitterapi_io`
+  - SeedAudio 1.5 音频模型真的尼玛太强了，马上字节要音视频模型一统江湖了！ 没对手了~~💪🏻
+- **[@berryxia: 终于有人干这个SVG了！还直接开源SVG的项目！ 刚刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带…](https://x.com/berryxia/status/2127613975907213638)**
+  - X (twitterapi_io) · 2026-12-01 04:01 UTC · 334 views · 1 likes / 0 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 终于有人干这个SVG了！还直接开源SVG的项目！ 刚刚刷到百度开源了 ERNIE Unlimited SVG（文心 Unlimited SVG），只用约 0.5B 激活参数就能在本地把复杂图像转成带独立图层、可编辑的 SVG 矢量图，开发者可以直接本地跑或集成进工程流水线，不用再依赖传统像素级描点工具或调大参数闭源模型。 模型已同步开源到 GitHub 和 Hugging Face（原帖未附具体仓库路径与命令行参数，可直接检索 ERNIE Unlimited SVG 获取权重与推理脚本）。 工具的几个核心能力： - 先理解再逐笔重绘：不同于传统矢量化工具逐像素硬描（pixel by pixel），它会先识别画面里的物体、轮廓、颜色和元素间的空间关系，区分前景与背景、推理遮挡关系，再按合理图层顺序一笔一画写成结构干净的 SVG。 - 完整图层与精确坐标：生成的 SVG 带有精确空间坐标、图形分组和独立图层（separate layers），每个元素都能单独选中修改，还支持重新渲染做像素级验证。 - 吃得下复杂工业级图纸：不止能转简单的 Logo、Icon 和人像物体，还能直接处理复杂版面 PDF、CAD 图纸、建筑蓝图（architectural blueprints）和户型平面图（floor plans）。 具体能力上，核心突破在输入与解码两端的效率优化：输入侧能把 2048×2048 的高分辨率图像压缩成仅 1024 个视觉 Token，同时保留小字、细线和精确坐标细节； 解码侧采用 MoE 架构，每个 Token 解码仅激活约 0.5B 参数，能实时生成超过 10,000 个 Token 的复杂 SVG 代码。 这是百度继文心 Unlimited OCR 系列之后在视觉理解方向的又一次开源。 以前要把复杂图像转成结构化 SVG，要么用传统描边工具生成一堆没法改的碎路径，要么只能靠 GPT-6.2 Astra、Claude Fable 5.2 这类前沿巨型模型，现在 0.5B 激活参数就能在本地跑通，对前端与设计工具开发者、文档/CAD 解析流水线以及多模态 Agent 开发者非常友好。 | [引用 @Baidu_Inc] ERNIE Unlimited SVG is out today, and it's open source! Rather than tracing pixel by pixel, it studies an image first, identifying objects, outlines, colors and how each element relates to the rest. It then recreates the image stroke by… | 媒体: https://video.twimg.com/amplify_video/2127613833854533632/vid/avc1/1920x1080/2IqjJPhnV3Rz69m8.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127613833854533632/img/gTWIbK3KbJz77otK.jpg | https://t.co/UyQulIaD3z
+- **[@berryxia: GPT 诚不欺我！！@OpenAI https://t.co/uGLvORGPSn](https://x.com/berryxia/status/2127411157388657029)**
+  - X (twitterapi_io) · 2026-11-30 14:35 UTC · 7,920 views · 8 likes / 0 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#media`
+  - GPT 诚不欺我！！@OpenAI https://t.co/uGLvORGPSn | 媒体: https://pbs.twimg.com/media/HYYVKnwaIAAbO-b.jpg | https://t.co/uGLvORGPSn | https://x.com/berryxia/status/2127411157388657029/photo/1
+
 ### @shao__meng
 
 - **[@shao__meng: TRAE 不是已经并入豆包团队了吗？ 居然还能看到 TRAE 发新产品：字节跳动旗下 AI 个人开发助理“TRAE 宝”2.0 版本发布（在 IT 之家看到的报道）： https://t.co/Am…](https://x.com/shao__meng/status/2127625929522581996)**
@@ -643,18 +634,24 @@
   - X (twitterapi_io) · 2026-12-01 05:43 UTC · 2,641 views · 11 likes / 0 RTs / 10 bookmarks · `#x` `#twitterapi_io` `#media`
   - 我对 Seed Audio 1.5 的评价是：最懂视频的声音模型 半年之前，Seed Audio 1.0 横空出世，这是人类第一次将声音赋予智能，当时我对它的评价是「声音模型的 Seedance 时刻」。 这个模型可以根据你的想象，生成一切你所需要的声音，包括角色对白、情绪演绎、空间环境声、动作音效与背景配乐。 但声音看不见摸不着，要用好这个模型，需要学会一套描述声音的语言，所以真正能用起来的人并不太多。 直到昨天 Seed Audio 1.5 发布，它竟然增加了视频参考功能，能直接输入视频来修改视频的声音。 我用自己的声音和一个游戏预告片一起做了一个游戏解说视频，大家可以初步感受一下这个声音模型的超强能力。 有了视频作为参考，声音模型的应用场景一下就被打开了。可以用来做视频翻译内容出海、也可以用来做广告翻译电商出海，还可以为现在火爆的 HTML 视频配上影视级的声音解说，播客、小说、广播剧也都不在话下。 | 媒体: https://video.twimg.com/amplify_video/2127639634503176192/vid/avc1/1280x720/B6yPJbk1uTKhUViD.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2127639634503176192/img/Jgbssq_-K28JEoSo.jpg | https://t.co/a7i3BdbnXE
 
+### @AlchainHust
+
+- **[@AlchainHust: 哈，没想到我做的女娲skill已经被用在了正经的学术科研工作中，感到相当荣幸。 这是一篇中科院植物研究所发在《Nucleic Acids Research》上的论文！ https://t.co/Pf…](https://x.com/AlchainHust/status/2127675579629813775)**
+  - X (twitterapi_io) · 2026-12-01 08:06 UTC · 232 views · 3 likes / 1 RTs / 0 bookmarks · `#x` `#twitterapi_io` `#media`
+  - 哈，没想到我做的女娲skill已经被用在了正经的学术科研工作中，感到相当荣幸。 这是一篇中科院植物研究所发在《Nucleic Acids Research》上的论文！ https://t.co/PfMTD0qgm7 | 媒体: https://pbs.twimg.com/media/HYcFPA6a4AAX5u8.jpg | https://t.co/PfMTD0qgm7 | https://x.com/AlchainHust/status/2127675579629813775/photo/1
+
 ## 6. YouTube 精选视频
 
 ### Practitioner
 
 - **[The biggest launch in gaming history has one major flaw...](https://www.youtube.com/watch?v=Me_NU5PI8Vk)**
-  - Fireship (YouTube) · 2026-11-30 20:34 UTC · by Fireship · 753,269 views
+  - Fireship (YouTube) · 2026-11-30 20:34 UTC · by Fireship · 759,360 views
   - Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/ GTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in. Want more Fireship?
 
 ### Podcast
 
 - **[Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](https://www.youtube.com/watch?v=wxGF8K5Yk-0)**
-  - Latent Space (YouTube) · 2026-11-30 20:42 UTC · by Latent Space · 2,142 views
+  - Latent Space (YouTube) · 2026-11-30 20:42 UTC · by Latent Space · 2,178 views
   - A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Google Research scientist Viren Jain how his team maps neurons and synapses, then puts those maps to work.
 
 ## 7. 开源与技术社区
@@ -668,7 +665,7 @@
   - GitHub Emerging AI / MCP / Skills · 2026-11-28 03:22 UTC · by itsthecsguy · ★ 272 · Rust · `#ai-agents` `#claude-code` `#cli` `#codex`
   - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
 - **[sherwinvishesh/clara](https://github.com/sherwinvishesh/clara)**
-  - GitHub Emerging AI / MCP / Skills · 2026-11-26 23:46 UTC · by sherwinvishesh · ★ 225 · TypeScript · `#agile` `#ai-agents` `#claude-code` `#cli`
+  - GitHub Emerging AI / MCP / Skills · 2026-11-26 23:46 UTC · by sherwinvishesh · ★ 229 · TypeScript · `#agile` `#ai-agents` `#claude-code` `#cli`
   - Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
 - **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)**
   - GitHub Emerging AI / MCP / Skills · 2026-11-26 17:53 UTC · by gary23w · ★ 3,398 · Python · `#ccpa` `#cli` `#data-brokers` `#data-deletion`
@@ -701,42 +698,42 @@
 - **[Show HN: Symphony – sandboxed coding agents you manage like tickets](https://symphony.stavros.io)**
   - Show HN (AI Projects) · 2026-11-30 13:12 UTC · by stavros · 42 pts / 15 comments · [HN 讨论](https://news.ycombinator.com/item?id=50699367) · `#story` `#author_stavros` `#story_50699367` `#show_hn`
 - **[Show HN: Web app to practice piano from a MIDI file](https://piano.alexitc.com)**
-  - Show HN (AI Projects) · 2026-11-30 12:49 UTC · by AlexITC · 43 pts / 17 comments · [HN 讨论](https://news.ycombinator.com/item?id=50699112) · `#story` `#author_AlexITC` `#story_50699112` `#show_hn`
+  - Show HN (AI Projects) · 2026-11-30 12:49 UTC · by AlexITC · 43 pts / 18 comments · [HN 讨论](https://news.ycombinator.com/item?id=50699112) · `#story` `#author_AlexITC` `#story_50699112` `#show_hn`
   - While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features. I wanted to build one of these for a long time but never had the time, I tried AI to see how far I can go and I'm very happy with the result. This works by selecting a MIDI file as input…
 
 ## 抓取状态汇总
 
 | 来源 | 分区 | 状态 | 抓取 | 过滤后 | 新增 | 耗时(ms) | 备注 |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Claude Code Releases | tools | ok | 10 | 1 | 1 | 288 | - |
-| OpenAI Codex CLI Releases | tools | ok | 10 | 6 | 6 | 149 | - |
-| Google Gemini CLI Releases | tools | ok | 10 | 2 | 2 | 658 | - |
-| MCP Spec Releases | tools | ok | 9 | 0 | 0 | 141 | - |
-| MCP Python SDK Releases | tools | ok | 10 | 0 | 0 | 822 | - |
-| MCP TypeScript SDK Releases | tools | ok | 10 | 0 | 0 | 1131 | - |
-| Google Antigravity Blog | tools | ok | 36 | 2 | 0 | 38 | - |
-| Gemini API Release Notes | tools | ok | 137 | 0 | 0 | 291 | - |
-| Claude Platform Release Notes | tools | ok | 152 | 1 | 1 | 465 | - |
-| OpenAI Developers Changelog | tools | ok | 168 | 0 | 0 | 303 | - |
-| Google Developers Blog | tools | ok | 20 | 5 | 2 | 141 | - |
-| Andrej Karpathy (YouTube) | youtube | ok | 15 | 0 | 0 | 315 | - |
-| AI Jason (YouTube) | youtube | ok | 15 | 0 | 0 | 261 | - |
-| IndyDevDan (YouTube) | youtube | ok | 15 | 1 | 0 | 330 | - |
-| Fireship (YouTube) | youtube | ok | 15 | 3 | 1 | 161 | - |
-| AI Explained (YouTube) | youtube | ok | 15 | 0 | 0 | 39 | - |
-| Google for Developers (YouTube) | youtube | ok | 15 | 1 | 0 | 288 | - |
-| Latent Space (YouTube) | youtube | ok | 15 | 5 | 1 | 104 | - |
-| Dwarkesh Patel (YouTube) | youtube | ok | 15 | 2 | 0 | 273 | - |
-| No Priors (YouTube) | youtube | ok | 15 | 0 | 0 | 443 | - |
+| Claude Code Releases | tools | ok | 10 | 1 | 1 | 252 | - |
+| OpenAI Codex CLI Releases | tools | ok | 10 | 6 | 6 | 136 | - |
+| Google Gemini CLI Releases | tools | ok | 10 | 2 | 2 | 601 | - |
+| MCP Spec Releases | tools | ok | 9 | 0 | 0 | 130 | - |
+| MCP Python SDK Releases | tools | ok | 10 | 0 | 0 | 673 | - |
+| MCP TypeScript SDK Releases | tools | ok | 10 | 0 | 0 | 439 | - |
+| Google Antigravity Blog | tools | ok | 36 | 2 | 0 | 90 | - |
+| Gemini API Release Notes | tools | ok | 137 | 0 | 0 | 268 | - |
+| Claude Platform Release Notes | tools | ok | 152 | 1 | 1 | 469 | - |
+| OpenAI Developers Changelog | tools | ok | 168 | 0 | 0 | 315 | - |
+| Google Developers Blog | tools | ok | 20 | 5 | 2 | 148 | - |
+| Andrej Karpathy (YouTube) | youtube | ok | 15 | 0 | 0 | 226 | - |
+| AI Jason (YouTube) | youtube | ok | 15 | 0 | 0 | 512 | - |
+| IndyDevDan (YouTube) | youtube | ok | 15 | 1 | 0 | 728 | - |
+| Fireship (YouTube) | youtube | ok | 15 | 3 | 1 | 294 | - |
+| AI Explained (YouTube) | youtube | ok | 15 | 0 | 0 | 336 | - |
+| Google for Developers (YouTube) | youtube | ok | 15 | 1 | 0 | 378 | - |
+| Latent Space (YouTube) | youtube | ok | 15 | 5 | 1 | 375 | - |
+| Dwarkesh Patel (YouTube) | youtube | ok | 15 | 2 | 0 | 38 | - |
+| No Priors (YouTube) | youtube | ok | 15 | 0 | 0 | 607 | - |
 | B 站关注 | bilibili | disabled | 0 | 0 | 0 | 0 | - |
-| Hugging Face Trending Spaces | showcase | warn | 0 | 0 | 8 | 30204 | HTTPError: HTTP Error 429: Too Many Requests |
-| Product Hunt · AI | showcase | ok | 50 | 10 | 17 | 104 | - |
-| TapTap 制造 · 官方精选 AI 游戏 | showcase | ok | 21 | 21 | 21 | 1067 | - |
-| TapTap 制造更新日志 | tools | ok | 107 | 3 | 1 | 1307 | - |
-| B站 AI 创造公开赛精选 | showcase | ok | 10 | 2 | 2 | 29371 | - |
-| GitHub Trending (Daily) | community | ok | 16 | 13 | 0 | 4873 | - |
-| GitHub Emerging AI / MCP / Skills | community | ok | 15 | 13 | 4 | 780 | 已过滤可疑仓库: thakordipak8347/antigravity-skills-engine (212 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed)) |
-| Hacker News Front Page | community | ok | 8 | 8 | 9 | 212 | - |
-| Show HN (AI Projects) | community | ok | 18 | 2 | 2 | 276 | - |
-| X (twitterapi.io) | x | ok | 4 | 3 | 54 | 2341 | 已过滤 1 条闲聊 / 纯链接 / 低互动推文 |
-| X 官方号点名 | official_picks | ok | 478 | 0 | 49 | 41712 | 社区作品 0 条，官方动态 0 条 |
+| Hugging Face Trending Spaces | showcase | warn | 0 | 0 | 8 | 30266 | HTTPError: HTTP Error 429: Too Many Requests |
+| Product Hunt · AI | showcase | ok | 50 | 10 | 19 | 96 | - |
+| TapTap 制造 · 官方精选 AI 游戏 | showcase | ok | 21 | 21 | 21 | 1024 | - |
+| TapTap 制造更新日志 | tools | ok | 107 | 3 | 1 | 1236 | - |
+| B站 AI 创造公开赛精选 | showcase | ok | 0 | 0 | 0 | 21949 | - |
+| GitHub Trending (Daily) | community | ok | 16 | 13 | 0 | 5088 | - |
+| GitHub Emerging AI / MCP / Skills | community | ok | 15 | 13 | 4 | 816 | 已过滤可疑仓库: thakordipak8347/antigravity-skills-engine (212 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed)) |
+| Hacker News Front Page | community | ok | 8 | 8 | 9 | 326 | - |
+| Show HN (AI Projects) | community | ok | 18 | 2 | 2 | 361 | - |
+| X (twitterapi.io) | x | ok | 0 | 54 | 54 | 973 | - |
+| X 官方号点名 | official_picks | ok | 480 | 0 | 49 | 44810 | 社区作品 0 条，官方动态 0 条 |

@@ -1,14 +1,14 @@
 {
   "run_date": "2026-12-01",
-  "generated_at": "2026-12-01T08:17:43.255200+00:00",
+  "generated_at": "2026-12-01T08:22:09.264731+00:00",
   "totals": {
     "sources": 32,
     "ok": 30,
     "warn": 1,
     "error": 0,
     "disabled": 1,
-    "fetched_count": 1434,
-    "filtered_count": 104,
+    "fetched_count": 1422,
+    "filtered_count": 153,
     "new_count": 181
   },
   "results": [
@@ -20,7 +20,7 @@
       "fetched_count": 10,
       "filtered_count": 1,
       "new_count": 1,
-      "elapsed_ms": 288,
+      "elapsed_ms": 252,
       "error": "",
       "note": ""
     },
@@ -32,7 +32,7 @@
       "fetched_count": 10,
       "filtered_count": 6,
       "new_count": 6,
-      "elapsed_ms": 149,
+      "elapsed_ms": 136,
       "error": "",
       "note": ""
     },
@@ -44,7 +44,7 @@
       "fetched_count": 10,
       "filtered_count": 2,
       "new_count": 2,
-      "elapsed_ms": 658,
+      "elapsed_ms": 601,
       "error": "",
       "note": ""
     },
@@ -56,7 +56,7 @@
       "fetched_count": 9,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 141,
+      "elapsed_ms": 130,
       "error": "",
       "note": ""
     },
@@ -68,7 +68,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 822,
+      "elapsed_ms": 673,
       "error": "",
       "note": ""
     },
@@ -80,7 +80,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 1131,
+      "elapsed_ms": 439,
       "error": "",
       "note": ""
     },
@@ -92,7 +92,7 @@
       "fetched_count": 36,
       "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 38,
+      "elapsed_ms": 90,
       "error": "",
       "note": ""
     },
@@ -104,7 +104,7 @@
       "fetched_count": 137,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 291,
+      "elapsed_ms": 268,
       "error": "",
       "note": ""
     },
@@ -116,7 +116,7 @@
       "fetched_count": 152,
       "filtered_count": 1,
       "new_count": 1,
-      "elapsed_ms": 465,
+      "elapsed_ms": 469,
       "error": "",
       "note": ""
     },
@@ -128,7 +128,7 @@
       "fetched_count": 168,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 303,
+      "elapsed_ms": 315,
       "error": "",
       "note": ""
     },
@@ -140,7 +140,7 @@
       "fetched_count": 20,
       "filtered_count": 5,
       "new_count": 2,
-      "elapsed_ms": 141,
+      "elapsed_ms": 148,
       "error": "",
       "note": ""
     },
@@ -152,7 +152,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 315,
+      "elapsed_ms": 226,
       "error": "",
       "note": ""
     },
@@ -164,7 +164,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 261,
+      "elapsed_ms": 512,
       "error": "",
       "note": ""
     },
@@ -176,7 +176,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 330,
+      "elapsed_ms": 728,
       "error": "",
       "note": ""
     },
@@ -188,7 +188,7 @@
       "fetched_count": 15,
       "filtered_count": 3,
       "new_count": 1,
-      "elapsed_ms": 161,
+      "elapsed_ms": 294,
       "error": "",
       "note": ""
     },
@@ -200,7 +200,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 39,
+      "elapsed_ms": 336,
       "error": "",
       "note": ""
     },
@@ -212,7 +212,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 288,
+      "elapsed_ms": 378,
       "error": "",
       "note": ""
     },
@@ -224,7 +224,7 @@
       "fetched_count": 15,
       "filtered_count": 5,
       "new_count": 1,
-      "elapsed_ms": 104,
+      "elapsed_ms": 375,
       "error": "",
       "note": ""
     },
@@ -236,7 +236,7 @@
       "fetched_count": 15,
       "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 273,
+      "elapsed_ms": 38,
       "error": "",
       "note": ""
     },
@@ -248,7 +248,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 443,
+      "elapsed_ms": 607,
       "error": "",
       "note": ""
     },
@@ -272,7 +272,7 @@
       "fetched_count": 0,
       "filtered_count": 0,
       "new_count": 8,
-      "elapsed_ms": 30204,
+      "elapsed_ms": 30266,
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "note": ""
     },
@@ -283,8 +283,8 @@
       "status": "ok",
       "fetched_count": 50,
       "filtered_count": 10,
-      "new_count": 17,
-      "elapsed_ms": 104,
+      "new_count": 19,
+      "elapsed_ms": 96,
       "error": "",
       "note": ""
     },
@@ -296,7 +296,7 @@
       "fetched_count": 21,
       "filtered_count": 21,
       "new_count": 21,
-      "elapsed_ms": 1067,
+      "elapsed_ms": 1024,
       "error": "",
       "note": ""
     },
@@ -308,7 +308,7 @@
       "fetched_count": 107,
       "filtered_count": 3,
       "new_count": 1,
-      "elapsed_ms": 1307,
+      "elapsed_ms": 1236,
       "error": "",
       "note": ""
     },
@@ -317,10 +317,10 @@
       "source_name": "B站 AI 创造公开赛精选",
       "section": "showcase",
       "status": "ok",
-      "fetched_count": 10,
-      "filtered_count": 2,
-      "new_count": 2,
-      "elapsed_ms": 29371,
+      "fetched_count": 0,
+      "filtered_count": 0,
+      "new_count": 0,
+      "elapsed_ms": 21949,
       "error": "",
       "note": ""
     },
@@ -332,7 +332,7 @@
       "fetched_count": 16,
       "filtered_count": 13,
       "new_count": 0,
-      "elapsed_ms": 4873,
+      "elapsed_ms": 5088,
       "error": "",
       "note": ""
     },
@@ -344,7 +344,7 @@
       "fetched_count": 15,
       "filtered_count": 13,
       "new_count": 4,
-      "elapsed_ms": 780,
+      "elapsed_ms": 816,
       "error": "",
       "note": "已过滤可疑仓库: thakordipak8347/antigravity-skills-engine (212 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed))"
     },
@@ -356,7 +356,7 @@
       "fetched_count": 8,
       "filtered_count": 8,
       "new_count": 9,
-      "elapsed_ms": 212,
+      "elapsed_ms": 326,
       "error": "",
       "note": ""
     },
@@ -368,7 +368,7 @@
       "fetched_count": 18,
       "filtered_count": 2,
       "new_count": 2,
-      "elapsed_ms": 276,
+      "elapsed_ms": 361,
       "error": "",
       "note": ""
     },
@@ -377,22 +377,22 @@
       "source_name": "X (twitterapi.io)",
       "section": "x",
       "status": "ok",
-      "fetched_count": 4,
-      "filtered_count": 3,
+      "fetched_count": 0,
+      "filtered_count": 54,
       "new_count": 54,
-      "elapsed_ms": 2341,
+      "elapsed_ms": 973,
       "error": "",
-      "note": "已过滤 1 条闲聊 / 纯链接 / 低互动推文"
+      "note": ""
     },
     {
       "source_id": "x_official",
       "source_name": "X 官方号点名",
       "section": "official_picks",
       "status": "ok",
-      "fetched_count": 478,
+      "fetched_count": 480,
       "filtered_count": 0,
       "new_count": 49,
-      "elapsed_ms": 41712,
+      "elapsed_ms": 44810,
       "error": "",
       "note": "社区作品 0 条，官方动态 0 条"
     }

@@ -1,12 +1,12 @@
 {
   "date": "2026-12-01",
   "window_text": "最近 48 小时",
-  "overview": "文心开源 0.5B 转 SVG 模型，Codex 编排 Tripo+Blender 搭 3D 场景，Claude Code 新增 REVIEW.md 支持",
+  "overview": "Codex 串联 Tripo/Blender 出 3D 场景，文心推极轻量 SVG 模型，Claude Code 扩团队协作",
   "sections": [],
   "source_count": 30,
-  "raw_item_count": 104,
+  "raw_item_count": 153,
   "curated_count": 0,
   "reading_minutes": 3,
-  "generated_at": "2026-12-01 08:18 UTC",
+  "generated_at": "2026-12-01 08:22 UTC",
   "check_note": "出处与数字均能在原始素材中找到"
 }
