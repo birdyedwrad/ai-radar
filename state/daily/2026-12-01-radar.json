@@ -1,16 +1,100 @@
 {
  "date": "2026-12-01",
- "overview": "Codex Cloud 迎来大更新，文心发布超小参数 SVG 模型，TapTap AI 游戏井喷。",
- "window_text": "最近 48 小时（截止 2026-12-01 06:38 UTC）",
+ "overview": "Tripo 与 Blender 打通 3D 自动化，Cursor 更名 Grok Build，Claude Code 上线团队项目与安全审查。",
+ "window_text": "最近 48 小时（截止 2026-12-01 07:21 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "《键落之时》等 TapTap 官方精选 AI 游戏",
-   "summary": "TapTap 制造平台精选了一批由用户利用其 AI 引擎生成的游戏，涵盖解谜、模拟经营等多种类型。",
-   "how": "",
+   "title": "单张参考图一键生成完整 Blender 3D 场景",
+   "summary": "Tripo 官方演示了用 Codex 串联 Tripo Studio MCP 和 Blender MCP，仅凭一张参考图和一条提示词，生成 8 个带贴图 3D 资产并完成组装与多视角检查。",
+   "how": "Codex 编排 Tripo Studio MCP 生成资产，Blender MCP 负责组装与多视角检查。",
+   "endorsement": "@tripoai（官方精选）：仅需一张参考图和一条提示词，即可生成八个带贴图的 3D 资产并组装成完整的 Blender 场景。",
+   "why": "直接契合 3D 建模与 Blender 自动化需求，省去大量摆景时间。",
+   "source": "@tripoai",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [
+    "Codex",
+    "Blender MCP",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/tripoai/status/2127417373447831842"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2127417374047641950"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Codex 调度",
+    "Tripo Studio MCP 生成 3D 资产",
+    "Blender MCP 组装场景"
+   ],
+   "platform": "X",
+   "plain": "给 AI 一张图和一句话，它就能自动做出八个带贴图的 3D 物体并摆好场景。",
+   "relevance": "做 B 站 3D 动画或定格短片前，能极快搭出基础场景。",
+   "level": "进阶",
+   "ts": "2026-11-30T15:00:00+00:00",
+   "score": 37.8775,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "一天做出无游戏引擎的浏览器像素银河城游戏",
+   "summary": "创作者使用 Fable 5.2 和 fal MCP 在一天内做出了一款像素风银河恶魔城游戏，完全在浏览器中运行，不依赖游戏引擎、外部库或精灵图。",
+   "how": "使用 Fable 5.2 配合 fal MCP，全部画面通过程序化实时原生像素渲染。",
    "endorsement": "",
-   "why": "直接体验 AI 生成游戏的边界和趣味性",
-   "source": "TapTap 制造",
+   "why": "展示了一个周末内用 AI 做出可玩网页游戏的极简技术路线。",
+   "source": "@kevin_t_ngo / @xikhar",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2127446377525637433"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Fable 5.2 编写逻辑",
+    "fal MCP 生成素材",
+    "浏览器原生像素渲染"
+   ],
+   "platform": "X",
+   "plain": "不用任何游戏引擎，纯靠 AI 一天做出能在网页里直接玩的像素闯关游戏。",
+   "relevance": "想做小游戏选题或独立小项目时，这套极简路线很值得参考。",
+   "level": "进阶",
+   "ts": "2026-11-30T16:55:00+00:00",
+   "score": 184.1825,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Kaggle 举办大模型单提示词 3D 赛车游戏盲测",
+   "summary": "Kaggle 发起挑战，让前沿大模型在不使用渲染库的情况下，仅凭一条提示词从零生成 3D 赛车游戏，并开放两两同台试玩盲测。",
+   "how": "单提示词零样本生成，玩家重点评测车辆物理、漂移手感与画面。",
+   "endorsement": "@OfficialLoganK（回复）：这真的挺好玩的。",
+   "why": "现成的 AI 游戏对比素材，适合用来做视频演示与评测。",
+   "source": "@kaggle",
    "uses": [
     "游戏"
    ],
@@ -19,33 +103,67 @@
    "links": [
     {
      "label": "作品",
-     "url": "https://www.taptap.cn/app/913365"
+     "url": "https://x.com/kaggle/status/2127524801614954666"
     },
     {
-     "label": "作品",
-     "url": "https://www.taptap.cn/app/876002"
+     "label": "官方原帖",
+     "url": "https://x.com/OfficialLoganK/status/2127553947368099957"
     }
    ],
-   "top": true,
+   "top": false,
    "category": "游戏",
    "pipeline": [],
-   "platform": "TapTap",
-   "plain": "用 AI 工具快速做出来的小游戏，可以直接在网页上玩。",
-   "relevance": "适合找灵感，看看别人怎么用 AI 做轻量级互动内容。",
+   "platform": "X",
+   "plain": "让不同 AI 仅凭一句话做出 3D 赛车游戏，玩家直接上手试玩并投票。",
+   "relevance": "能直观对比各家模型做 3D 游戏的真实手感，适合做 B 站测评选题。",
    "level": "入门",
-   "ts": "",
-   "score": 0.0,
+   "ts": "2026-12-01T00:02:00+00:00",
+   "score": 38.3755,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Kandinsky ImageSR 2.0 在线演示",
-   "summary": "基于 Kandinsky 模型的单步图像增强与超分辨率工具，能显著提升图片细节。",
+   "title": "Qwen 2.1 Turbo 图像编辑与换脸多合一空间",
+   "summary": "Hugging Face Spaces 上的热门工具，集成 MOSS Edit 与 Qwen 2.1 Turbo，支持快速改图、重新打光、扩图、细节增强与换脸。",
    "how": "",
    "endorsement": "",
-   "why": "实用的视觉素材修复工具",
-   "source": "kandinskylab / Hugging Face Spaces",
+   "why": "开箱即用的视觉修图工具，适合日常海报与封面制作。",
+   "source": "amisima (HF Spaces)",
    "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "plain": "一个网页工具，能用文字改图、打光、扩图和换脸，速度很快。",
+   "relevance": "做视频封面或海报修图时，可以直接打开网页免费试效果。",
+   "level": "入门",
+   "ts": "2026-11-30T08:50:00+00:00",
+   "score": 190.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Kandinsky ImageSR 2.0 一键图像超分增强",
+   "summary": "Kandinsky 团队发布的图像超分辨率与增强演示空间，支持单步完成图像清晰度提升。",
+   "how": "",
+   "endorsement": "",
+   "why": "实用的视觉后期工具，提升素材分辨率。",
+   "source": "kandinskylab (HF Spaces)",
+   "uses": [
+    "动画视频",
     "小工具"
    ],
    "models": [],
@@ -56,25 +174,25 @@
      "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
     }
    ],
-   "top": true,
+   "top": false,
    "category": "工具应用",
    "pipeline": [],
    "platform": "Hugging Face",
-   "plain": "上传模糊图片，一键变清晰的高分辨率版本。",
-   "relevance": "处理视频素材或海报时，提升低清图片质量。",
+   "plain": "把模糊图片一步变清晰放大，打开网页就能直接用。",
+   "relevance": "AI 生成的素材分辨率不够时，可以用来一键拉高画质。",
    "level": "入门",
    "ts": "2026-11-30T22:04:00+00:00",
-   "score": 182.0,
+   "score": 183.0,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Subcast：AI 驱动的播客客户端",
-   "summary": "支持订阅任意播客/Youtube，具备双语字幕、AI 章节生成、金句提炼及跨播客问答功能。",
+   "title": "Dekho UI Models：桌面端本地图标识别模型",
+   "summary": "Product Hunt 上线的开源/本地化 UI 模型，专为桌面端智能体设计，用于在本地设备上识别各类软件图标。",
    "how": "",
    "endorsement": "",
-   "why": "高效的信息摄入与设计素材来源",
-   "source": "@vista8",
+   "why": "桌面端自动化助手的基础视觉组件。",
+   "source": "Shikhar Srivastava (Product Hunt)",
    "uses": [
     "小工具",
     "工作流"
@@ -83,28 +201,131 @@
    "agents": [],
    "links": [
     {
-     "label": "原文",
-     "url": "https://x.com/vista8/status/2127638336714191006"
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/dekho-ui-models"
     }
    ],
    "top": false,
-   "category": "其他",
+   "category": "工具应用",
    "pipeline": [],
-   "platform": "X",
-   "plain": "一个能自动总结播客、提取金句并生成海报的听书软件。",
-   "relevance": "辅助你从大量音频内容中快速获取灵感和素材。",
-   "level": "入门",
-   "ts": "2026-12-01T05:38:00+00:00",
-   "score": 11.8865,
+   "platform": "Product Hunt",
+   "plain": "专门在电脑本地识别屏幕图标的小模型，帮 AI 看懂软件界面。",
+   "relevance": "了解即可，适合关注电脑自动操作方向的技术动态。",
+   "level": "开发者",
+   "ts": "2026-11-29T21:50:00+00:00",
+   "score": 0.0,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "Codex Cloud 重大更新：支持 SSH 与浏览器测试",
-   "summary": "Codex Cloud 新增 SSH 接入、OIDC 短期凭证、Tailscale TCP 隧道，以及内置浏览器用于构建和复现 Bug。",
-   "how": "在 Plus/Pro/Business 计划中，打开新任务选择 Work in -> Cloud -> Default environment。",
+   "kind": "work",
+   "title": "《键落之时》：TapTap 制造官方精选 AI 游戏",
+   "summary": "TapTap 制造官方精选的 AI 生成游戏之一，玩家无需下载，在网页端即可直接体验游玩。",
+   "how": "使用 TapTap 制造（AI 做游戏工具）制作。",
    "endorsement": "",
-   "why": "极大扩展了 AI 编程助手的实际落地能力",
+   "why": "直观体验国内 AI 游戏制作工具的成品效果。",
+   "source": "TapTap 制造",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.taptap.cn/app/913365"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [],
+   "platform": "TapTap",
+   "plain": "用 AI 工具做出来的精选小游戏，点开网页就能直接玩。",
+   "relevance": "想看国内平台用 AI 做出的游戏成品到什么水平，可以直接试玩。",
+   "level": "入门",
+   "ts": "",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 AI 做出带实时反馈的 MIDI 钢琴练习网页",
+   "summary": "开发者因不满现有练琴软件订阅贵、曲库少，用 AI 辅助开发了一个支持读取 MIDI 文件并提供实时反馈的网页练琴应用。",
+   "how": "",
+   "endorsement": "",
+   "why": "典型的“用 AI 解决个人具体需求”的周末小项目案例。",
+   "source": "AlexITC (Show HN)",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://piano.alexitc.com"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50699112"
+    }
+   ],
+   "top": false,
+   "category": "音乐",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "连接电钢琴就能跟着乐谱练习的网页工具，不用买订阅软件。",
+   "relevance": "个人痛点用 AI 自己写个小工具解决，是很好的小项目参考。",
+   "level": "入门",
+   "ts": "2026-11-30T12:49:00+00:00",
+   "score": 129.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.333 发布，团队并行项目与安全插件上线",
+   "summary": "Claude Code v2.1.333 新增对仓库根目录 REVIEW.md 的支持，并允许单独停止工作流中的某个运行中智能体；同时向 Team 和 Enterprise 开放 Projects 并行协作公测，并推出 Claude Security GitHub Action。",
+   "how": "",
+   "endorsement": "",
+   "why": "核心主力工具的重要功能更新，提升多任务协作与代码审查效率。",
+   "source": "@ClaudeDevs / Claude Code",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2127508383783903626"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Claude 编程工具现在能按项目团队规范自动审代码，还能拆成多条线并行干活。",
+   "relevance": "用 Claude Code 写复杂项目时，能更好控制规范和并发任务。",
+   "level": "开发者",
+   "ts": "2026-11-30T22:30:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex Cloud 新增浏览器、桌面端测试与 SSH 连接",
+   "summary": "Codex Cloud 迎来多项更新：支持在云端使用浏览器和桌面环境构建、测试功能或复现 Bug，支持生成私有预览链接、SSH 直连虚拟机、Tailscale 联网以及 GitLab 仓库。",
+   "how": "",
+   "endorsement": "",
+   "why": "云端开发环境大幅完善，适合减少本地配置负担。",
    "source": "@OpenAIDevs",
    "uses": [
     "工作流"
@@ -116,266 +337,63 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/OpenAIDevs/status/2127535424994415031"
+     "url": "https://x.com/OpenAIDevs/status/2127535412822659537"
     }
    ],
-   "top": true,
+   "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "plain": "OpenAI 的云端编程助手现在能像本地电脑一样操作浏览器和连接服务器。",
-   "relevance": "你可以让 AI 帮你自动化测试网页效果，或直接部署后端服务。",
+   "plain": "OpenAI 的云端编程助手现在能自己开浏览器点网页测功能，还能远程连进去看。",
+   "relevance": "做网页或小工具时，可以让它在云端自己跑测试看效果。",
    "level": "开发者",
    "ts": "2026-11-30T22:49:00+00:00",
-   "score": 144.8705,
+   "score": 1956.3795,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Claude Code v2.1.333：支持 REVIEW.md",
-   "summary": "/code-review 命令现在会遵循根目录下的 REVIEW.md 文件中的规则进行本地审查。",
-   "how": "在项目根目录创建 REVIEW.md 定义审查规则。",
+   "title": "Google 放宽 Antigravity 条款，允许被外部工具调用",
+   "summary": "Google 修改 Antigravity 服务条款第 6 条，明确允许其他 AI 编程工具将其作为子智能体调用、使用第三方界面套壳或无界面脚本运行；违规仅暂停工具权限且可申诉，不封禁 Google 账号。",
+   "how": "",
    "endorsement": "",
-   "why": "提升代码审查的一致性和效率",
-   "source": "Claude Code Releases",
+   "why": "消除多工具联动时的封号顾虑，明确了合规边界。",
+   "source": "@dotey",
    "uses": [
     "工作流"
    ],
    "models": [],
    "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "GitHub",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "GitHub",
-   "plain": "Claude Code 现在能读取项目里的特定文件来指导代码检查。",
-   "relevance": "规范团队或个人项目的代码审查标准，减少重复沟通。",
-   "level": "开发者",
-   "ts": "2026-11-30T22:30:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Google AI Studio 文档重构：专为 Agent 设计",
-   "summary": "Gemini API 文档全面迁移至 AI Studio，提供 llms.txt 和 Markdown 格式，优化了 Agent 对文档的理解。",
-   "how": "访问 ai.studio 查看新的文档结构。",
-   "endorsement": "",
-   "why": "改善 AI 编程时的上下文理解",
-   "source": "@GoogleAIStudio",
-   "uses": [
-    "工作流"
-   ],
-   "models": [
-    "Gemini"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/GoogleAIStudio/status/2127481942493037009"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "plain": "Google 把 API 文档改成了更适合 AI 阅读的版本，还降低了 Token 消耗。",
-   "relevance": "如果你用 AI 写代码调用 Google API，成功率会变高。",
-   "level": "开发者",
-   "ts": "2026-11-30T19:16:00+00:00",
-   "score": 1673.815,
-   "day": ""
-  },
-  {
-   "kind": "opinion",
-   "title": "百度文心发布 Unlimited SVG 模型",
-   "summary": "文心多模态团队发布了仅 0.5B 激活参数的 SVG 生成模型，能高精度还原复杂图像为矢量代码。",
-   "how": "",
-   "endorsement": "",
-   "why": "小模型解决大问题的典型案例，极具实用价值",
-   "source": "@xiaohu",
-   "uses": [
-    "趋势",
-    "小工具"
-   ],
-   "models": [
-    "Hunyuan"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/xiaohu/status/2127640519992037853"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "plain": "一个小巧的 AI 模型能把照片直接变成可编辑的矢量图代码。",
-   "relevance": "做海报或动画时，能快速将位图素材转化为矢量图形。",
-   "level": "进阶",
-   "ts": "2026-12-01T05:46:00+00:00",
-   "score": 25.994,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "“神经病式”Prompt 技巧：举一反三",
-   "summary": "通过指令“举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方”，引导 AI 进行深度自我审查和优化。",
-   "how": "在对话末尾追加上述 Prompt。",
-   "endorsement": "",
-   "why": "简单有效的提示词工程技巧",
-   "source": "@Khazix0918",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [
+    "Antigravity",
     "Claude Code"
    ],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/Khazix0918/status/2127636586569588762"
+     "url": "https://x.com/dotey/status/2127614521762074895"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "plain": "让 AI 不仅解决当前问题，还要主动寻找项目中其他类似的优化点。",
-   "relevance": "在使用 Claude Code 等工具时，能挖掘出更多性能优化空间。",
+   "plain": "Google 允许你把 Antigravity 当成插件一样，塞进别的 AI 工具里一起干活。",
+   "relevance": "如果你同时用 Claude Code 和 Antigravity，现在可以放心联动了。",
    "level": "进阶",
-   "ts": "2026-12-01T05:31:00+00:00",
-   "score": 28.44,
+   "ts": "2026-12-01T04:03:00+00:00",
+   "score": 61.0655,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Anthropic 推迟旗舰模型训练以专注安全",
-   "summary": "Anthropic 将下一代旗舰模型预训练推迟至少 6 周，调集核心研发人员专注于安全漏洞扫描和内部系统加固。",
+   "title": "Cursor 正式更名为 Grok Build 并从零重写",
+   "summary": "Cursor 正式更名为 Grok Build，官方表示已从零重写整个应用，运行速度提升 3 到 10 倍，内存占用更低。",
    "how": "",
    "endorsement": "",
-   "why": "行业风向标，反映 AI 安全治理的最新动态",
+   "why": "主流 AI 编程工具的重大品牌与架构变动。",
    "source": "@dotey",
    "uses": [
-    "趋势"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/dotey/status/2127478248405696984"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "plain": "为了更安全地开发 AI，Anthropic 决定放慢下一代最强模型的推出速度。",
-   "relevance": "了解头部实验室在安全与速度之间的权衡，影响未来工具的能力上限。",
-   "level": "入门",
-   "ts": "2026-11-30T19:01:00+00:00",
-   "score": 130.2735,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Codex + Tripo + Blender 全自动 3D 场景搭建",
-   "summary": "演示了如何利用 Codex 协调 Tripo Studio MCP 生成纹理化 3D 资产，并通过 Blender MCP 自动完成场景组装和多视角检查。",
-   "how": "使用 Codex 作为主控，调用 Tripo 和 Blender 的 MCP 接口。",
-   "endorsement": "",
-   "why": "极具前瞻性的多 Agent 协作案例",
-   "source": "@tripoai",
-   "uses": [
-    "3D",
-    "工作流"
-   ],
-   "models": [
-    "Tripo"
-   ],
-   "agents": [
-    "Codex",
-    "MCP",
-    "Blender MCP"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/tripoai/status/2127417373447831842"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "参考图输入",
-    "Tripo Studio MCP 生成资产",
-    "Blender MCP 组装场景",
-    "Codex 编排流程"
-   ],
-   "platform": "X",
-   "plain": "给一张图和一句话，AI 自动生成多个 3D 物体并在软件里拼好。",
-   "relevance": "展示了一套完整的 AI 驱动 3D 工作流，可用于快速原型制作。",
-   "level": "开发者",
-   "ts": "2026-11-30T15:00:00+00:00",
-   "score": 37.8775,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "Claude Security 插件支持 GitHub Action",
-   "summary": "Claude Security 插件现已可作为 GitHub Action 运行，能审查 Pull Request、建议修复方案并阻止合并。",
-   "how": "安装插件并配置 GitHub Workflow。",
-   "endorsement": "",
-   "why": "集成到日常开发流程的安全工具",
-   "source": "@ClaudeDevs",
-   "uses": [
-    "工作流"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/ClaudeDevs/status/2127487260300079139"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "plain": "可以在代码提交时自动让 Claude 检查安全漏洞。",
-   "relevance": "自动化保障代码库安全，减少人工审计负担。",
-   "level": "开发者",
-   "ts": "2026-11-30T19:37:00+00:00",
-   "score": 5879.979,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Cursor 正式更名为 Grok Build",
-   "summary": "Cursor 宣布更名为 Grok Build，并从零重写了底层架构，声称速度提升 3-10 倍且内存占用更低。",
-   "how": "",
-   "endorsement": "",
-   "why": "重要工具的更名与性能飞跃",
-   "source": "@dotey",
-   "uses": [
+    "工作流",
     "趋势"
    ],
    "models": [],
@@ -392,20 +410,53 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "plain": "知名代码编辑器 Cursor 改名并底层重写，宣称速度大幅提升。",
-   "relevance": "关注主流 IDE 的变化，可能影响你的开发环境选择。",
+   "plain": "知名 AI 编辑器 Cursor 改名叫 Grok Build 了，官方称速度暴涨且更省内存。",
+   "relevance": "关注工具生态变化即可，重度用户需留意后续品牌与功能动向。",
    "level": "入门",
    "ts": "2026-11-30T19:38:00+00:00",
    "score": 112.084,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "Seed Audio 1.5：视频自动配音与音效",
-   "summary": "字节跳动发布 Seed Audio 1.5，支持单次生成 6 分钟音频，具备多角色音色定制、分轨导出及视频翻译配音能力。",
+   "kind": "update",
+   "title": "Google AI Studio 重建文档体系，全面适配编程智能体",
+   "summary": "Google AI Studio 整合了所有 Gemini API 文档，为每个页面提供 llms.txt 和 .md 格式，支持自动向编程智能体返回 Markdown 以降低 Token 消耗。",
    "how": "",
    "endorsement": "",
-   "why": "强大的音视频同步生成工具",
+   "why": "提升 AI 编程工具读取官方文档的准确率并降低成本。",
+   "source": "@GoogleAIStudio",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleAIStudio/status/2127481942493037009"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 把接口文档改成了纯文本格式，专门方便 AI 工具直接读取，还能省钱。",
+   "relevance": "用 AI 写调用 Gemini 的小工具时，喂给它官方新文档会更准更省。",
+   "level": "开发者",
+   "ts": "2026-11-30T19:16:00+00:00",
+   "score": 1673.815,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "字节跳动发布 Seed Audio 1.5：看懂画面配 6 分钟多轨音画",
+   "summary": "Seed Audio 1.5 单次最长支持 6 分钟视频配音，最多参考 6 段人声音色，支持人声、音乐、音效分轨输出，并针对 30 多种语言的视频翻译配音做了音色与节奏对齐优化。",
+   "how": "",
+   "endorsement": "",
+   "why": "直接服务于 B 站视频与动画创作的后期配音与音效制作。",
    "source": "@xiaohu",
    "uses": [
     "动画视频"
@@ -421,294 +472,239 @@
     }
    ],
    "top": false,
-   "category": "动画视频",
+   "category": "",
    "pipeline": [],
    "platform": "X",
-   "plain": "给无声视频加上对白、音乐和音效，还能翻译配音。",
-   "relevance": "极大简化短视频后期制作流程，无需手动剪辑音频。",
+   "plain": "字节新模型能看懂无声视频，一次性配出最长 6 分钟的台词、音效和背景音乐。",
+   "relevance": "做 B 站短片或动画配音、翻配多语种时，能直接分轨出声。",
    "level": "进阶",
    "ts": "2026-11-30T15:54:00+00:00",
    "score": 181.3975,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "Agent 交互直觉：预设职位 + @提及",
-   "summary": "作者认为预设好 Agent 的职位角色，并通过简单的 @ 方式进行调度，是最符合人类直觉且易于理解的交互模式。",
+   "kind": "update",
+   "title": "百度文心发布 Unlimited SVG：0.5B 参数把照片画成矢量代码",
+   "summary": "百度文心多模态团队推出专门的 SVG 模型 Unlimited SVG，仅需 0.5B 激活参数即可将复杂照片、截图或图纸还原为精准的 SVG 矢量代码。",
    "how": "",
    "endorsement": "",
-   "why": "关于 AI 产品交互设计的深刻洞察",
+   "why": "高度契合读者的 SVG 动画与视觉设计工作流。",
+   "source": "@xiaohu",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2127640519992037853"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一个很小的模型，能把照片或截图一笔一笔重新画成可无限放大的矢量图代码。",
+   "relevance": "做网页设计、海报和 SVG 动画时，能把参考图直接转成可编辑代码。",
+   "level": "进阶",
+   "ts": "2026-12-01T05:46:00+00:00",
+   "score": 25.994,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用“举一反三”极限优化提示词，应用体积缩水一半",
+   "summary": "博主分享了一套极限优化提示词实战效果：应用包体积从 16M 降至 8M，安装包从 6M 缩至 2.6M，并揪出启动 Bug 使启动速度提升 93 倍至 22 毫秒。",
+   "how": "在优化后追问一句：“举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方”。",
+   "endorsement": "",
+   "why": "零门槛可复制的提示词技巧，直接提升 AI 生成项目的质量。",
    "source": "@Khazix0918",
    "uses": [
-    "趋势",
-    "工作流"
+    "工作流",
+    "小工具"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/Khazix0918/status/2127583175929123025"
+     "url": "https://x.com/Khazix0918/status/2127636586569588762"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "plain": "像在公司群里@同事一样指挥不同的 AI 助手干活。",
-   "relevance": "优化多 Agent 协作的用户界面设计思路。",
-   "level": "进阶",
-   "ts": "2026-12-01T01:58:00+00:00",
-   "score": 287.1845,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Hy3D 3.6 发布：原生高质量 3D 模型",
-   "summary": "混元 Hy3D 3.6 发布，专注于专业创作，提供更干净的高多边形几何体、更细的细节和高质量的 PBR 材质。",
-   "how": "",
-   "endorsement": "",
-   "why": "国产 3D 生成模型的重要迭代",
-   "source": "@TencentHunyuan",
-   "uses": [
-    "3D"
-   ],
-   "models": [
-    "Hunyuan"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/TencentHunyuan/status/2127381848011731395"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "plain": "腾讯推出的新 3D 模型，能生成更精细、带材质的高质量 3D 物体。",
-   "relevance": "为游戏开发和视觉设计提供更优质的 3D 资产生成选项。",
-   "level": "进阶",
-   "ts": "2026-11-30T12:38:00+00:00",
-   "score": 1365.1485,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Harness Leaderboard：编码 Agent 框架评测榜",
-   "summary": "针对 Coding-agent harness（如 Claude Code, Codex 等）的性能与适用性排行榜。",
-   "how": "",
-   "endorsement": "",
-   "why": "客观的工具对比数据",
-   "source": "joelniklaus / Hugging Face Spaces",
-   "uses": [
-    "小工具",
-    "趋势"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://huggingface.co/spaces/joelniklaus/harness-leaderboard"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [],
-   "platform": "Hugging Face",
-   "plain": "一个网站，告诉你哪种 AI 编程框架最适合搭配你的模型。",
-   "relevance": "帮助你在众多 AI 编程工具中做出技术选型。",
-   "level": "开发者",
-   "ts": "2026-11-30T17:02:00+00:00",
-   "score": 592.0,
+   "plain": "用一段特定话术逼着 AI 从本质上找浪费，结果把软件体积缩小一半、启动快了 93 倍。",
+   "relevance": "自己用 AI 写完小工具后，可以复制这句话让它帮你瘦身提速。",
+   "level": "入门",
+   "ts": "2026-12-01T05:31:00+00:00",
+   "score": 28.44,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Antigravity 条款放宽：允许作为子智能体",
-   "summary": "Google 修改 Antigravity 服务条款，明确允许第三方工具将其作为子智能体或命令行脚本调用，违规仅暂停该服务不影响账号。",
+   "title": "Ratchet：给 CLAUDE.md 和 SKILL.md 做规则类型检查",
+   "summary": "开源 Rust 工具 Ratchet，能够将 CLAUDE.md、AGENTS.md 和 SKILL.md 中的防护栏规则转化为跨不同编程智能体框架的确定性检查规则。",
    "how": "",
    "endorsement": "",
-   "why": "打破工具壁垒，促进 Agent 互操作",
-   "source": "@dotey",
+   "why": "适合维护多个自定义 Skill 的用户，确保规范生效。",
+   "source": "itsthecsguy/ratchet",
    "uses": [
-    "工作流"
+    "工作流",
+    "小工具"
    ],
    "models": [],
    "agents": [
-    "Antigravity"
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/itsthecsguy/ratchet"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个帮你检查 AI 行为规范文件有没有写错、漏掉的工具。",
+   "relevance": "自己写 Skill 或项目规范文件时，能避免规则互相打架。",
+   "level": "开发者",
+   "ts": "2026-11-28T03:22:00+00:00",
+   "score": 13.450000000000001,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "steipete：Cursor 更名为 Grok Build 是个令人费解的决定",
+   "summary": "开发者 steipete 认为 Grok 品牌在大众心智中偏向低限制、娱乐化甚至二次元形象，将其用在严肃的企业级编程产品 Cursor 上显得格格不入。",
+   "how": "",
+   "endorsement": "",
+   "why": "捕捉行业热点事件的一线开发者舆论。",
+   "source": "@steipete",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "Cursor"
    ],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/dotey/status/2127614521762074895"
+     "url": "https://x.com/steipete/status/2127518604203864384"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "plain": "Google 的 Antigravity 工具现在可以被其他 AI 软件当作后台助手调用。",
-   "relevance": "增加了工具组合的灵活性，不再局限于单一软件生态。",
-   "level": "开发者",
-   "ts": "2026-12-01T04:03:00+00:00",
-   "score": 61.0655,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Voice Isolator：实时语音降噪",
-   "summary": "一个简单的 Gradio 应用，用于从文件或实时流中移除语音背景噪声。",
-   "how": "",
-   "endorsement": "",
-   "why": "即开即用的音频处理神器",
-   "source": "mrfakename / Hugging Face Spaces",
-   "uses": [
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://huggingface.co/spaces/mrfakename/voice-isolator"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [],
-   "platform": "Hugging Face",
-   "plain": "上传录音或直播，自动去除背景噪音，只保留人声。",
-   "relevance": "提升 B 站视频或播客的音频清晰度。",
+   "plain": "知名开发者吐槽 Cursor 改名 Grok Build，认为这个名字太娱乐化，不像正经办公软件。",
+   "relevance": "了解即可，看看开发者圈子对这次改名的真实态度。",
    "level": "入门",
-   "ts": "2026-11-19T00:11:00+00:00",
-   "score": 82.0,
+   "ts": "2026-11-30T21:42:00+00:00",
+   "score": 5105.084,
    "day": ""
   },
   {
-   "kind": "update",
-   "title": "Qwen-Audio-3.1-Live：全双工实时语音模型",
-   "summary": "通义千问发布 Qwen-Audio-3.1-Live，采用交错双流架构，支持自定义后端模型和业务 Agent 系统集成。",
+   "kind": "opinion",
+   "title": "牛津 2026 年度词：slopaganda（AI 情绪宣传垃圾内容）",
+   "summary": "牛津大学出版社公布 2026 年度词为 slopaganda（由 slop 和 propaganda 拼成），定义是用生成式 AI 制作、在社交媒体大范围传播的低质量情绪化宣传内容。",
    "how": "",
    "endorsement": "",
-   "why": "实时语音交互技术的最新进展",
-   "source": "@Alibaba_Qwen",
+   "why": "反映大众对低质 AI 内容的厌倦，适合作为内容创作的选题切入点。",
+   "source": "@dotey",
    "uses": [
     "趋势",
     "动画视频"
    ],
-   "models": [
-    "Qwen"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "plain": "阿里推出的新语音模型，能像真人一样边听边说，支持实时对话。",
-   "relevance": "未来做交互式视频或虚拟主播的技术基础。",
-   "level": "开发者",
-   "ts": "2026-11-30T09:35:00+00:00",
-   "score": 2868.4045,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "Flovia 免费使用 MiniMax 创意 AI",
-   "summary": "Flovia 与 MiniMax 合作，向所有用户免费提供包括电影级视频生成、4K 图像编辑在内的顶级创意 AI 服务。",
-   "how": "",
-   "endorsement": "@MiniMax_AI（回复）：祝贺发布！期待看到创作者在 Flovia 上使用 MiniMax 的作品 🙌",
-   "why": "免费的优质创作资源",
-   "source": "@cruujon",
-   "uses": [
-    "小工具",
-    "动画视频"
-   ],
    "models": [],
    "agents": [],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/cruujon/status/2127490674765517097"
+     "url": "https://x.com/dotey/status/2127577199528354261"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "plain": "一个平台，让你免费用顶级的 AI 生成广告、视频和图片。",
-   "relevance": "低成本获取高质量视觉素材的途径。",
+   "plain": "牛津词典选出今年新词，专门指那些用 AI 批量生成、专挑情绪的低质量宣传内容。",
+   "relevance": "做 B 站内容创作时，这也是个很好的提醒和热点选题角度。",
    "level": "入门",
-   "ts": "2026-11-30T20:06:00+00:00",
-   "score": 31.8365,
+   "ts": "2026-12-01T01:35:00+00:00",
+   "score": 36.4435,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "Parallel AI for Google Ads",
-   "summary": "Stop burning ad spend. Audit, build & run campaigns safely Discussion | Link",
+   "kind": "opinion",
+   "title": "Anthropic 与 OpenAI 罕见同步呼吁：主动放慢前沿模型研发速度",
+   "summary": "Dario Amodei 发表《We Must Pace the Frontier, Part 2》，OpenAI 联名发布《People must remain in control of the future》，Anthropic 甚至将下一代旗舰模型预训练推迟至少 6 周并调走百名骨干去做安全。",
    "how": "",
    "endorsement": "",
-   "why": "",
-   "source": "Product Hunt",
+   "why": "前沿实验室战略转向的信号，影响未来半年模型迭代节奏。",
+   "source": "@dotey / Hacker News",
    "uses": [
-    "小工具"
+    "趋势"
    ],
-   "models": [],
+   "models": [
+    "Claude"
+   ],
    "agents": [],
    "links": [
     {
-     "label": "作品",
-     "url": "https://www.producthunt.com/products/parallel-4"
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2127524628121715013"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50699609"
     }
    ],
    "top": false,
-   "category": "工具应用",
+   "category": "",
    "pipeline": [],
-   "platform": "Product Hunt",
-   "plain": "",
-   "relevance": "",
+   "platform": "X",
+   "plain": "两家巨头同一天发声，表示不能再蒙眼狂奔了，要把一部分主力调去做安全。",
+   "relevance": "了解即可，这意味着接下来几个月新模型的发布节奏可能会放缓。",
    "level": "入门",
-   "ts": "2026-11-30T02:55:00+00:00",
-   "score": 0.0,
+   "ts": "2026-11-30T22:06:00+00:00",
+   "score": 86.428,
    "day": ""
   }
  ],
  "agent_cards": [
   {
-   "agent": "Codex",
-   "change": "v0.174.0-alpha 系列频繁更新；Cloud 版新增 SSH、浏览器控制、OIDC 凭证及 Tailscale 支持。",
-   "tip": "尝试在 Cloud 环境中使用默认设置启动任务，或通过 SSH 连接远程服务器进行调试。",
+   "agent": "Claude Code",
+   "change": "v2.1.333 支持 REVIEW.md 规范审查与单智能体停止；Projects 并行协作与 Security GitHub Action 开启公测。",
+   "tip": "在仓库根目录放一个 REVIEW.md，运行 /code-review 就能按你的规范自动审代码。",
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/OpenAIDevs/status/2127535424994415031"
-    }
-   ]
-  },
-  {
-   "agent": "Claude Code",
-   "change": "v2.1.333 版本增加了对 REVIEW.md 的支持，Projects 功能向 Team/Enterprise 开放 Beta。",
-   "tip": "在项目根目录添加 REVIEW.md 文件，定义代码审查的具体规则，让 /code-review 更精准。",
-   "links": [
-    {
-     "label": "GitHub",
      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
     }
    ]
   },
   {
+   "agent": "Codex",
+   "change": "CLI 更新至 rust-v0.174.0-alpha.14；Codex Cloud 新增浏览器/桌面端测试、SSH 直连与 GitLab 支持。",
+   "tip": "在桌面端选 Work in -> Cloud -> Default environment，不用配本地环境就能直接跑网页预览。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2127535412822659537"
+    }
+   ]
+  },
+  {
    "agent": "Antigravity",
-   "change": "服务条款更新，明确允许被第三方工具作为子智能体调用。",
-   "tip": "可以将 Antigravity 集成到你现有的 Agent 工作流中，作为特定的执行单元。",
+   "change": "修改服务条款，允许被 Claude Code 等外部工具作为子智能体调用；全员额度已重置。",
+   "tip": "如果遇到产品 Bug，可以直接在 X 上联系团队名单里的成员反馈。",
    "links": [
     {
      "label": "原文",
@@ -718,92 +714,120 @@
   },
   {
    "agent": "Cursor",
-   "change": "正式更名为 Grok Build，底层重写，宣称速度提升 3-10 倍。",
-   "tip": "关注新版本发布，评估是否迁移以获得更好的性能。",
+   "change": "正式更名为 Grok Build 并从零重写，官方称速度提升 3–10 倍且内存占用更低。",
+   "tip": "",
    "links": [
     {
      "label": "原文",
      "url": "https://x.com/dotey/status/2127487396484690007"
     }
    ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.73.0-nightly，修复 Windows 下 IDE 命令行路径引号问题；AI Studio 文档全面支持 llms.txt。",
+   "tip": "让 AI 写 Gemini 相关代码时，直接把 AI Studio 的 .md 文档链接喂给它更省 Token。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Tripo Studio MCP 联合 Blender MCP 实现单图一键生成 8 个 3D 资产并完成场景组装。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2127417373837926612"
+    }
+   ]
   }
  ],
  "actions": [
   {
-   "title": "试玩 TapTap AI 游戏寻找选题灵感",
-   "use": "游戏",
-   "direction": "内容选题",
-   "time": "30 分钟",
-   "first_step": "打开链接 https://www.taptap.cn/app/913365 试玩《键落之时》，记录其玩法亮点和 AI 生成的局限性。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://www.taptap.cn/app/913365"
-    }
-   ]
-  },
-  {
-   "title": "配置 Codex Cloud 进行自动化测试",
-   "use": "工作流",
-   "direction": "改进工作流",
-   "time": "半天",
-   "first_step": "登录 OpenAI 账户，进入 Codex Cloud，创建一个新任务并选择 'Default environment'，尝试让它打开一个网页并截图。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/OpenAIDevs/status/2127535424994415031"
-    }
-   ]
-  },
-  {
-   "title": "使用 Kandinsky 修复旧素材",
-   "use": "小工具",
-   "direction": "做小工具 / Skill",
-   "time": "30 分钟",
-   "first_step": "访问 Hugging Face Space，上传一张低清的历史视频帧或海报，测试超分辨率效果。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
-    }
-   ]
-  },
-  {
-   "title": "实践“举一反三”Prompt 优化代码",
+   "title": "用“举一反三”优化提示词给现有项目瘦身",
    "use": "工作流",
    "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "在 Claude Code 中完成一个功能后，输入：“举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方”。",
+   "first_step": "打开你正在做的网页或小工具项目，对 Claude Code 发送：“举一反三，继续从本质出发，遍历项目里可以极限优化和节省的地方”。",
    "links": [
     {
      "label": "基于",
      "url": "https://x.com/Khazix0918/status/2127636586569588762"
     }
    ]
+  },
+  {
+   "title": "跑通 Tripo Studio MCP + Blender MCP 自动搭 3D 场景",
+   "use": "3D",
+   "direction": "改进工作流",
+   "time": "半天",
+   "first_step": "打开 Tripo 官方教程链接，按步骤在 Codex 中配置好 Tripo Studio MCP 和 Blender MCP，找一张概念图测试生成场景。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/tripoai/status/2127417374047641950"
+    }
+   ]
+  },
+  {
+   "title": "拍一期“牛津年度词 slopaganda 与 AI 内容泛滥”的 B 站视频",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "收集几个社交媒体上典型的 AI 情绪化低质视频案例，结合牛津年度词 slopaganda 的定义写一版 3 分钟的中文口播剧本。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/dotey/status/2127577199528354261"
+    }
+   ]
+  },
+  {
+   "title": "试玩 TapTap 制造精选 AI 游戏找灵感",
+   "use": "游戏",
+   "direction": "了解趋势",
+   "time": "30 分钟",
+   "first_step": "在浏览器打开《键落之时》，试玩 10 分钟体验当前 AI 生成游戏的交互与玩法上限。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://www.taptap.cn/app/913365"
+    }
+   ]
   }
  ],
  "summaries": {
   "works": [
-   "TapTap 制造精选多款可直接试玩的 AI 游戏",
-   "Kandinsky ImageSR 2.0 等图像增强工具上线 Hugging Face",
-   "Subcast 播客软件新增跨播客 AI 问答与金句海报功能"
+   "Tripo Studio MCP 联合 Blender MCP 实现单图生成完整 3D 场景",
+   "有人用 Fable 5.2 与 fal MCP 一天做出无引擎浏览器像素游戏",
+   "Hugging Face 上线 Qwen 2.1 图像编辑与 Kandinsky 一键高清化"
   ],
   "tips": [
-   "Claude Code 支持 REVIEW.md 本地代码审查",
-   "Google AI Studio 重构文档以适配 Agent 阅读习惯",
-   "Khazix 分享“举一反三”式极限优化 Prompt 技巧"
+   "Khazix0918 分享极限优化提示词，将应用包体积缩小 50%",
+   "百度文心发布 0.5B 参数模型 Unlimited SVG，可将照片转为矢量代码"
   ],
   "agents": [
-   "Codex Cloud 支持 SSH、浏览器测试及默认环境配置",
-   "Claude Code Projects 向 Team/Enterprise 开放 Beta",
-   "Antigravity 条款放宽，允许被其他工具作为子智能体调用"
+   "Claude Code 发布 v2.1.333，支持 REVIEW.md 与团队并行 Projects",
+   "Codex Cloud 新增浏览器/桌面端测试与 SSH 连接",
+   "Cursor 正式更名为 Grok Build；Antigravity 允许被外部工具调用"
   ]
  },
  "routes": [
-  "Tripo 生成角色 → Codex 编排 MCP → Blender 组装场景",
-  "图片输入 → 文心 Unlimited SVG 模型 → 输出可编辑矢量图"
+  "Tripo Studio MCP 生成 3D 资产 → Blender MCP 组装与多视角检查",
+  "Fable 5.2 写代码 → fal MCP 生成素材 → 浏览器原生像素渲染"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],
- "number_warnings": []
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 26736,
+  "completion_tokens": 7858,
+  "total_tokens": 36515,
+  "est_usd": 0.1134
+ }
 }
