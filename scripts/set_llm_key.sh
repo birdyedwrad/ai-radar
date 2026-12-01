@@ -11,7 +11,6 @@ IFS= read -rs key
 echo
 key="${key//[[:space:]]/}"
 [[ -n "$key" ]] || { echo "没收到内容，什么都没改。"; exit 1; }
-[[ "$key" == AIza* ]] || echo "提醒：Gemini 密钥通常以 AIza 开头，请确认没复制错。"
 
 cp -p .env .env.bak
 KEY="$key" python3 - <<'EOF'
