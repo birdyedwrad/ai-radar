@@ -359,7 +359,8 @@ sources:
     section: bilibili
     group: "B 站关注"
     # Paused 2026-11-30: GitHub Actions IPs get HTTP 412 (risk control); works from a home IP.
-    # Re-enable when running on a self-hosted runner or another non-datacenter machine.
+    # 2026-12-01: Google Cloud Run (us-central1) IPs also get HTTP 412 on all uploaders (probe 0/4).
+    # Re-enable only when running on a home / non-datacenter machine.
     enabled: false
     optional: true
     window_hours: 168
