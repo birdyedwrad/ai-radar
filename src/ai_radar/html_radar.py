@@ -578,8 +578,10 @@ def render_radar_page(
         f"<li>作品 <b>{len(works)}</b></li><li>技巧与信息差 <b>{len(tips)}</b></li>"
         + (f'<li><a href="{_esc(raw_page_href)}">原始 <b>{raw_count if raw_count is not None else len(raw_items)}</b> 条 ›</a></li>'
            if raw_page_href else f"<li>原始 <b>{raw_count if raw_count is not None else len(raw_items)}</b> 条</li>")
-        + f""
-        f"<li>核验 <b>{_esc(doc.check_summary)}</b></li>"
+        + f"<li>核验 <b>{_esc(doc.check_summary)}</b></li>"
+        + (f"<li>模型 <b>{_esc(doc.model)}</b>"
+           + (f" · 约 ${float(doc.usage['est_usd']):.3f}" if isinstance(doc.usage.get("est_usd"), (int, float)) else "")
+           + "</li>" if doc.model else "")
     )
 
     return f"""<!doctype html>

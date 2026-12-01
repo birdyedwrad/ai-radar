@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import io
+import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -373,6 +374,73 @@ class TestLLMProvider(unittest.TestCase):
         self.assertFalse(captured["payload"]["enable_thinking"])
         self.assertEqual(captured["payload"]["max_tokens"], 12000)
         self.assertGreaterEqual(int(captured["timeout"]), 180)
+
+    def _gemini_cfg(self, tmp: str):
+        cfg = _make_config(
+            Path(tmp),
+            llm_provider="openai_compatible",
+            llm_base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
+            llm_api_key="test-key",
+            llm_model="gemini-4-hydrogen",
+        )
+        cfg.daily_dir.mkdir(parents=True, exist_ok=True)
+        raw_md = cfg.daily_dir / "latest-raw.md"
+        raw_md.write_text("# Raw\n- Item", encoding="utf-8")
+        return cfg, raw_md
+
+    def test_gemini_sets_low_reasoning_and_large_output(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg, raw_md = self._gemini_cfg(tmp)
+            captured: dict[str, object] = {}
+
+            def fake_post_json(url: str, payload, headers=None, timeout=90):
+                captured["url"] = url
+                captured["payload"] = dict(payload)
+                captured["timeout"] = timeout
+                return {"choices": [{"message": {"content": "### 1. 核心工具更新\n- **[Test] Hi**"}}],
+                        "usage": {"prompt_tokens": 30000, "completion_tokens": 10000, "total_tokens": 40000}}
+
+            with patch("ai_radar.providers.llm_provider.post_json", side_effect=fake_post_json):
+                maybe_generate_briefing(cfg, raw_md, "2026-11-30")
+            check = json.loads((cfg.daily_dir / "2026-11-30-briefing-check.json").read_text(encoding="utf-8"))
+
+        self.assertEqual(captured["url"], "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions")
+        self.assertEqual(captured["payload"]["reasoning_effort"], "low")
+        self.assertEqual(captured["payload"]["max_tokens"], 24000)
+        self.assertNotIn("enable_thinking", captured["payload"])
+        self.assertGreaterEqual(int(captured["timeout"]), 300)
+        self.assertIn("summary", check)
+
+    def test_gemini_400_retry_drops_optional_fields(self) -> None:
+        import urllib.error
+
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg, raw_md = self._gemini_cfg(tmp)
+            calls: list[dict] = []
+
+            def fake_post_json(url: str, payload, headers=None, timeout=90):
+                calls.append(dict(payload))
+                if len(calls) == 1:
+                    raise urllib.error.HTTPError(url, 400, "bad field", None, None)
+                return {"choices": [{"message": {"content": "### 1. 核心工具更新\n- **[Test] Hi**"}}]}
+
+            with patch("ai_radar.providers.llm_provider.post_json", side_effect=fake_post_json):
+                maybe_generate_briefing(cfg, raw_md, "2026-11-30")
+
+        self.assertEqual(len(calls), 2)
+        self.assertNotIn("reasoning_effort", calls[1])
+        self.assertNotIn("response_format", calls[1])
+        self.assertEqual(calls[1]["max_tokens"], 24000)
+
+    def test_usage_report_estimates_cost(self) -> None:
+        from ai_radar.providers.llm_provider import _usage_report
+
+        rep = _usage_report({"usage": {"prompt_tokens": 30000, "completion_tokens": 8000, "total_tokens": 40000}},
+                            "gemini-4-hydrogen")
+        # thinking gap (2000) billed as output: 0.03*1.5 + 0.01*7.5
+        self.assertAlmostEqual(rep["est_usd"], 0.12, places=4)
+        self.assertEqual(_usage_report({}, "x"), {})
+        self.assertNotIn("est_usd", _usage_report({"usage": {"prompt_tokens": 1, "completion_tokens": 1}}, "qwen3.8-flash"))
 
 
 if __name__ == "__main__":

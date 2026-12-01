@@ -154,22 +154,32 @@ def maybe_generate_briefing(
     }
     if "dashscope" in base_url.lower():
         payload["enable_thinking"] = False
+    if _is_gemini(base_url):
+        # Thinking tokens are billed as output: keep reasoning light, and leave room so JSON is not cut off.
+        payload["max_tokens"] = 24000
+        payload["reasoning_effort"] = os.environ.get("LLM_REASONING_EFFORT", "low").strip() or "low"
 
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
     }
-    timeout = max(180, int(config.http_timeout or 20))
+    timeout = max(300 if _is_gemini(base_url) else 180, int(config.http_timeout or 20))
     payload["response_format"] = {"type": "json_object"}
     try:
         response = post_json(endpoint, payload, headers=headers, timeout=timeout)
     except urllib.error.HTTPError as exc:
         if exc.code != 400:
             raise
-        payload.pop("response_format", None)  # provider without JSON mode: rely on the prompt
-        payload["max_tokens"] = 8192
+        # Provider rejected an optional field (JSON mode / reasoning_effort): retry with the prompt alone.
+        payload.pop("response_format", None)
+        payload.pop("reasoning_effort", None)
+        if not _is_gemini(base_url):
+            payload["max_tokens"] = 8192
         response = post_json(endpoint, payload, headers=headers, timeout=timeout)
     completion = _extract_completion_text(response)
+    usage = _usage_report(response, model)
+    if usage:
+        print(f"[info] LLM usage: {json.dumps(usage, ensure_ascii=False)}", file=sys.stderr)
 
     config.daily_dir.mkdir(parents=True, exist_ok=True)
     dated_path = config.daily_dir / f"{run_date}-briefing.md"
@@ -184,6 +194,8 @@ def maybe_generate_briefing(
         doc = None
 
     if doc is not None:
+        doc.model = model
+        doc.usage = usage
         normalize_facets(doc, load_taxonomy(config.project_root / "config" / "profile.yaml"))
         check_radar(doc, raw_content)
         backfill_works(doc, raw_content)
@@ -195,7 +207,8 @@ def maybe_generate_briefing(
             json.dumps(doc.to_dict(), ensure_ascii=False, indent=1) + "\n",
         )
         briefing_text = to_markdown(doc)
-        check_payload = {"summary": doc.check_summary, "removed_items": doc.removed, "number_warnings": doc.number_warnings}
+        check_payload = {"summary": doc.check_summary, "removed_items": doc.removed, "number_warnings": doc.number_warnings,
+                         "model": model, "usage": usage}
     else:
         # Legacy Markdown briefing (older prompt or a model that ignored JSON mode).
         briefing_text, check_report = check_briefing(completion, raw_content)
@@ -211,6 +224,43 @@ def maybe_generate_briefing(
     )
     build_daily_html(dated_path, daily_dir=config.daily_dir)
     return dated_path
+
+
+def _is_gemini(base_url: str) -> bool:
+    return "generativelanguage.googleapis.com" in base_url.lower()
+
+
+# Paid list prices, USD per 1M tokens (input, output incl. thinking). Used only for a rough cost line.
+# Gemini 3.8 Flash uses the 2027 price (the promo ends 2026-12-31), so the estimate errs high.
+_PRICES_PER_M: dict[str, tuple[float, float]] = {
+    "gemini-4-hydrogen": (1.50, 7.50),
+    "gemini-3.8-flash": (1.50, 7.50),
+    "gemini-3.5-flash-lite": (0.30, 2.50),
+}
+
+
+def _usage_report(response: Any, model: str) -> dict[str, Any]:
+    """Token counts from an OpenAI-style response, plus a rough USD estimate for known models."""
+    usage = response.get("usage") if isinstance(response, dict) else None
+    if not isinstance(usage, dict):
+        return {}
+    try:
+        prompt = int(usage.get("prompt_tokens") or 0)
+        completion = int(usage.get("completion_tokens") or 0)
+    except (TypeError, ValueError):
+        return {}
+    report: dict[str, Any] = {"prompt_tokens": prompt, "completion_tokens": completion}
+    details = usage.get("completion_tokens_details")
+    if isinstance(details, dict) and details.get("reasoning_tokens") is not None:
+        report["reasoning_tokens"] = int(details.get("reasoning_tokens") or 0)
+    total = int(usage.get("total_tokens") or 0)
+    # Some providers leave thinking out of completion_tokens; bill the gap as output.
+    billed_out = max(completion, total - prompt) if total else completion
+    report["total_tokens"] = total or prompt + completion
+    price = _PRICES_PER_M.get(model.strip().lower().removeprefix("models/"))
+    if price:
+        report["est_usd"] = round(prompt / 1e6 * price[0] + billed_out / 1e6 * price[1], 4)
+    return report
 
 
 def _load_profile(profile_path: Path) -> str:

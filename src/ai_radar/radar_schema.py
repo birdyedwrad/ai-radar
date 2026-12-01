@@ -102,6 +102,8 @@ class RadarDoc:
     check_summary: str = ""
     removed: list[str] = field(default_factory=list)
     number_warnings: list[str] = field(default_factory=list)
+    model: str = ""
+    usage: dict[str, Any] = field(default_factory=dict)
 
     def to_dict(self) -> dict[str, Any]:
         return asdict(self)
@@ -136,6 +138,8 @@ class RadarDoc:
             check_summary=str(d.get("check_summary") or ""),
             removed=list(d.get("removed") or []),
             number_warnings=list(d.get("number_warnings") or []),
+            model=str(d.get("model") or ""),
+            usage=dict(d.get("usage") or {}) if isinstance(d.get("usage"), dict) else {},
         )
 
 
