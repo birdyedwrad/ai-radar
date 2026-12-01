@@ -1,15 +1,15 @@
 {
  "date": "2026-11-16",
- "overview": "Qwen4-Max 发布并登顶多项榜单；Epic MegaJam 涌现大量 Tripo + Claude Code 工作流。",
+ "overview": "Qwen4-Max 发布，Tripo Agentic Canvas 成为游戏开发新宠。",
  "window_text": "最近 24 小时（截止 2026-11-16 15:43 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "30分钟用Tripo生成全套游戏资产",
-   "summary": "开发者使用 Tripo Agentic Canvas 从文本提示词生成 12 个纹理化 3D 模型，并在 Blender 中组装成浏览器射击游戏关卡。",
-   "how": "使用 Tripo Agentic Canvas 运行场景概念→资产分解→3D 模型生成的完整链条，导入 Blender 布局。",
+   "title": "30分钟从文本到完整游戏关卡",
+   "summary": "作者使用 Tripo Agentic Canvas 将文本提示转化为场景概念、资产分解和 12 个带纹理的 3D 模型，并在 Blender 中组装成浏览器射击游戏的新关卡。",
+   "how": "使用 Tripo Agentic Canvas 进行场景概念设计、资产分解和 3D 模型生成，然后在 Blender 中布局并导出。",
    "endorsement": "@tripoai 转发，未附评论。",
-   "why": "适合快速原型开发，验证 AI 在游戏资产生产中的效率。",
+   "why": "展示了极高效的 AI 游戏资产生产流程。",
    "source": "@AmirMushich / @tripoai",
    "uses": [
     "游戏",
@@ -30,245 +30,30 @@
    "top": true,
    "category": "游戏",
    "pipeline": [
-    "Tripo Agentic Canvas",
-    "Blender",
-    "Browser Shooter"
+    "文本提示",
+    "Tripo Agentic Canvas 生成资产",
+    "Blender 布局",
+    "浏览器射击游戏"
    ],
    "platform": "X",
+   "plain": "用 AI 工具在 30 分钟内把文字想法变成可玩的游戏关卡。",
+   "relevance": "适合快速验证游戏创意或制作短片背景。",
+   "level": "进阶",
    "ts": "2026-11-16T14:55:00+00:00",
    "score": 178.2405,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Runway合作制作动画短片CLUMSY COWBOY",
-   "summary": "INK Studio 与 Runway 合作，利用 Runway 技术制作了一系列动画短片故事。",
-   "how": "使用 Runway 进行动画生成与制作。",
-   "endorsement": "@runwayml（引用点评）：We’ve partnered with INK Studio to bring a series of animated short stories to life with Runway.",
-   "why": "展示专业工作室如何利用 AI 视频工具进行叙事创作。",
-   "source": "@0xInk_ / @runwayml",
-   "uses": [
-    "动画视频"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/0xInk_/status/2122290864970195267"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/runwayml/status/2122354946255339981"
-    }
-   ],
-   "top": false,
-   "category": "动画视频",
-   "pipeline": [
-    "Runway",
-    "INK STUDIO"
-   ],
-   "platform": "X",
-   "ts": "2026-11-16T15:43:00+00:00",
-   "score": 256.973,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "用Tripo解决数字植物建模不准的问题",
-   "summary": "用户利用 Tripo Agentic Canvas 的节点工作区，针对建筑可视化中对植物形态不准确的需求，生成了更真实的数字植物资产。",
-   "how": "在 Tripo Agentic Canvas 中输入植物需求，通过节点调整生成资产。",
+   "title": "开源游戏角色自动化工厂",
+   "summary": "作者利用 Claude Code 串联 Tripo 和 Blender（通过 MCP），实现了从生成到动画再到严格数值校验的全自动角色工厂，并已开源。",
+   "how": "Claude Code 调度 Tripo 生成模型，通过 MCP 控制 Blender 进行绑定和动画，最后由三个评审 Agent 进行数值校验。",
    "endorsement": "@tripoai 转发，未附评论。",
-   "why": "展示了 AI 3D 工具在特定垂直领域（如 Archviz）的精细化应用。",
-   "source": "@iBrews / @tripoai",
-   "uses": [
-    "3D"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/iBrews/status/2121298229232865463"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2122242038133604600"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [
-    "Tripo Agentic Canvas",
-    "Node-based Workspace"
-   ],
-   "platform": "X",
-   "ts": "2026-11-16T08:15:00+00:00",
-   "score": 209.8155,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "MiniMax H3生成超现实场景",
-   "summary": "用户仅用一个 Prompt 让 MiniMax H3 Image 生成了包含洪水街道、漂浮汽车和直升机的复杂超现实场景。",
-   "how": "使用 MiniMax H3 Image 的单 Prompt 生成能力。",
-   "endorsement": "@Hailuo_AI（引用点评）：When open beta? 🎮",
-   "why": "测试图像生成模型在复杂场景一致性上的表现。",
-   "source": "@socialwithaayan / @Hailuo_AI",
-   "uses": [
-    "动画视频",
-    "趋势"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/socialwithaayan/status/2120481081942270054"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/Hailuo_AI/status/2122232416811266428"
-    }
-   ],
-   "top": false,
-   "category": "动画视频",
-   "pipeline": [
-    "MiniMax H3 Image",
-    "Surrealism"
-   ],
-   "platform": "X",
-   "ts": "2026-11-16T07:36:00+00:00",
-   "score": 183.3975,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Claude辅助开发的农场游戏上架Steam",
-   "summary": "一位有19年经验的开发者使用 Claude Opus 5.5 和 Tripo 在5周内完成了一款农场模拟游戏并上架 Steam，尽管社区对 AI 参与存在争议。",
-   "how": "利用 Claude 处理生产管线，Tripo 生成资产。",
-   "endorsement": "@tripoai（回复）：@hakimieiqbal Automation at its finest. Love how you integrated Tripo into this! 👏",
-   "why": "AI 辅助独立游戏开发全流程的商业化案例。",
-   "source": "@hakimieiqbal / @tripoai",
-   "uses": [
-    "游戏"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/hakimieiqbal/status/2121242111538536900"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2122202903456997782"
-    }
-   ],
-   "top": true,
-   "category": "游戏",
-   "pipeline": [
-    "Claude Opus 5.5",
-    "Tripo",
-    "Steam"
-   ],
-   "platform": "X",
-   "ts": "2026-11-16T05:39:00+00:00",
-   "score": 741.1925,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "2小时用Fable+Tripo做两个游戏",
-   "summary": "开发者使用 Fable 5.2、Tripo 和 Blender 在2小时内构建了两个具有高保真资产的游戏原型。",
-   "how": "组合使用 Fable 5.2 进行逻辑/代码生成，Tripo 生成资产，Blender 整合。",
-   "endorsement": "@tripoai（回复）：@cagyjan1 Awesome work! Looking forward to the tutorial.",
-   "why": "极短时间内的多工具协同开发演示。",
-   "source": "@cagyjan1 / @tripoai",
-   "uses": [
-    "游戏"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/cagyjan1/status/2120789191877664801"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2122199533597937751"
-    }
-   ],
-   "top": false,
-   "category": "游戏",
-   "pipeline": [
-    "Fable 5.2",
-    "Tripo",
-    "Blender"
-   ],
-   "platform": "X",
-   "ts": "2026-11-16T05:26:00+00:00",
-   "score": 181.3885,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "MegaJam游戏主菜单：书本交互设计",
-   "summary": "在 Epic MegaJam 游戏中，作者用6小时在 Blender 中实现了书本掉落打开弹出菜单的特效，使用了多种 AI 工具链。",
-   "how": "通过 Higgsfield MCP 调用 Tripo P2.0 生成资产，结合 GPT Image 2.6 和 Claude Fable 5.2 进行设计与编码。",
-   "endorsement": "@tripoai（回复）：@Stefan_3D_AI Always crushing it, Stefan!",
-   "why": "复杂的 UI/UX 动效如何通过 AI 工具链在短周期内实现。",
-   "source": "@Stefan_3D_AI / @tripoai",
-   "uses": [
-    "游戏",
-    "动画视频"
-   ],
-   "models": [
-    "Claude",
-    "GPT"
-   ],
-   "agents": [
-    "MCP"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/Stefan_3D_AI/status/2121647529750311377"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2122197752243507661"
-    }
-   ],
-   "top": false,
-   "category": "游戏",
-   "pipeline": [
-    "Claude Fable 5.2",
-    "GPT Image 2.6",
-    "Tripo P2.0",
-    "Higgsfield MCP",
-    "Blender"
-   ],
-   "platform": "X",
-   "ts": "2026-11-16T05:19:00+00:00",
-   "score": 317.2825,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "开源游戏角色工厂：Claude+Tripo+Blender",
-   "summary": "开发者构建了一个基于 Claude Code 的游戏角色生成流水线，自动绑定骨骼、动画并检查质量指标，最终输出到 Unity。",
-   "how": "Claude Code 驱动流程，通过 MCP 连接 Tripo 和 Blender，设置数值门槛（如脚部植入深度）由 Critic Agents 审核。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "高度自动化的游戏资产生产管线，开源可复用。",
+   "why": "高度自动化的工作流对内容创作者极具参考价值。",
    "source": "@luccacerf / @tripoai",
    "uses": [
     "游戏",
+    "3D",
     "小工具"
    ],
    "models": [],
@@ -287,7 +72,7 @@
     }
    ],
    "top": true,
-   "category": "工具应用",
+   "category": "游戏",
    "pipeline": [
     "Claude Code",
     "Tripo",
@@ -295,198 +80,57 @@
     "Unity"
    ],
    "platform": "X",
+   "plain": "一个能自动生成、绑定骨骼并检查质量的游戏角色制作流水线。",
+   "relevance": "为独立开发者提供了一套完整的 AI 辅助角色生产方案。",
+   "level": "开发者",
    "ts": "2026-11-16T05:15:00+00:00",
    "score": 183.883,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Epic AI Megajam参赛作品：C++与UE驱动",
-   "summary": "参赛者使用 Fable 5.2 和 Unreal 5.9 Preview 开发游戏，全程由 Claude Code 编写 C++ 和设计笔记，Tripo 负责角色动画。",
-   "how": "Claude Code 处理底层代码与设计文档，Tripo 生成角色资源。",
-   "endorsement": "@tripoai（回复）：@chongdashu Honored to be on character and animation duty for this one! Awesome work, Chong! 👏",
-   "why": "展示 AI 在大型引擎（Unreal）底层开发中的实际参与度。",
-   "source": "@chongdashu / @tripoai",
+   "title": "Runway 合作动画短片《笨拙牛仔》",
+   "summary": "INK Studio 与 Runway 合作制作的动画短片，探索 AI 驱动的叙事动画可能性。",
+   "how": "使用 Runway 进行动画生成与合成。",
+   "endorsement": "@runwayml 引用点评：我们与 INK Studio 合作，用 Runway 让一系列动画故事栩栩如生。",
+   "why": "官方背书的高质量案例，适合作为灵感来源。",
+   "source": "@0xInk_ / @runwayml",
    "uses": [
-    "游戏"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/chongdashu/status/2122150154316988471"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2122196355385004438"
-    }
-   ],
-   "top": false,
-   "category": "游戏",
-   "pipeline": [
-    "Fable 5.2",
-    "Unreal 5.9 Preview",
-    "Claude Code",
-    "Tripo"
-   ],
-   "platform": "X",
-   "ts": "2026-11-16T05:13:00+00:00",
-   "score": 122.3115,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "Agent干活的高维Prompt技巧",
-   "summary": "分享了6条在与 Agent 协作时常用的 Prompt，强调第一性原理、对齐喜好、分析底层需求、推演二阶影响等思维模式。",
-   "how": "例如：“从第一性原理出发，找到最本质原因，修复一下。” “先问一些不清晰的问题，对齐我的喜好，然后再出3版方案。”",
-   "endorsement": "",
-   "why": "提升与 AI 编程助手协作的深度和准确性。",
-   "source": "@Khazix0918",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/Khazix0918/status/2122268349707219333"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-16T09:59:00+00:00",
-   "score": 6561.1785,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Codex修复容量错误",
-   "summary": "OpenAI Codex 团队可能已经修复了长期困扰用户的 'model at capacity' 错误。",
-   "how": "后端优化或扩容。",
-   "endorsement": "",
-   "why": "改善 Codex 用户的稳定性体验。",
-   "source": "@thsottiaux",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [
-    "Codex"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/thsottiaux/status/2122206990101536852"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-16T05:55:00+00:00",
-   "score": 9998.597,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "Next Token Skill：播客切片自动导出",
-   "summary": "新上线的 Next Token Skill 允许用户通过讨论直接让 Agent 导出带有时间轴的播客切片视频，便于分发。",
-   "how": "在对话中确定片段，Agent 根据时间轴数据自动生成视频文件。",
-   "endorsement": "",
-   "why": "简化内容创作者的视频剪辑与分发流程。",
-   "source": "@op7418",
-   "uses": [
-    "工作流",
     "动画视频"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
-     "label": "原文",
-     "url": "https://x.com/op7418/status/2122235004055126511"
+     "label": "作品",
+     "url": "https://x.com/0xInk_/status/2122290864970195267"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/runwayml/status/2122354946255339981"
     }
    ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Runway",
+    "INK Studio"
+   ],
    "platform": "X",
-   "ts": "2026-11-16T07:47:00+00:00",
-   "score": 26.3185,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "TapTap制造更新：会话标记与预览重载",
-   "summary": "TapTap 制造平台更新，支持在会话列表查看进行中对话标记，文档预览增加重载按钮，发布面板感知预约状态。",
-   "how": "平台功能迭代。",
-   "endorsement": "",
-   "why": "优化游戏开发者的项目管理与预览体验。",
-   "source": "TapTap 制造",
-   "uses": [
-    "游戏",
-    "工作流"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://maker.taptap.cn/help/updates#2026-11-16"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "TapTap",
-   "ts": "2026-11-16T00:00:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Claude平台新增文本水印",
-   "summary": "Claude Opus/Sonnet/Haiku 4.x 系列生成的文本在支持平台上将携带 Anthropic 文本水印。",
-   "how": "非默认参数请求时触发水印机制。",
-   "endorsement": "",
-   "why": "了解 AI 生成内容的标识变化，影响合规与溯源。",
-   "source": "Claude Platform",
-   "uses": [
-    "趋势"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://docs.claude.com/en/release-notes/overview#2026-11-16"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "网站",
-   "ts": "2026-11-16T00:00:00+00:00",
-   "score": 0.0,
+   "plain": "Runway 官方合作的动画短片，展示了 AI 在叙事动画中的应用。",
+   "relevance": "了解顶级 AI 视频工具在专业动画制作中的最新实践。",
+   "level": "入门",
+   "ts": "2026-11-16T15:43:00+00:00",
+   "score": 256.973,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "用Codex快速构建DJI Mic录音App",
-   "summary": "用户表示不再寻找替代品，直接用 Codex 和 Astra 通过3-4个 Prompt 为 DJI Mic Mini 开发了录音应用。",
-   "how": "使用 Codex 进行代码生成，Astra 辅助。",
+   "title": "用 Codex 快速搭建 DJI 麦克风录音 App",
+   "summary": "作者需要一款 DJI Mic Mini 的录音应用，直接使用 Codex 配合 OpenAI Astra 模型，通过 3-4 次提示即完成开发。",
+   "how": "使用 Codex 和 OpenAI Astra 模型进行自然语言编程。",
    "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "展示 Codex 在小型硬件配套软件开发中的极速能力。",
+   "why": "体现了 AI 编程工具在个人小工具开发上的极致效率。",
    "source": "@maxthepilgrim / @OpenAIDevs",
    "uses": [
     "小工具"
@@ -508,60 +152,122 @@
     }
    ],
    "top": false,
-   "category": "工具应用",
+   "category": "其他",
    "pipeline": [
     "Codex",
-    "Astra"
+    "OpenAI Astra"
    ],
    "platform": "X",
+   "plain": "用户仅用几个提示词就让 Codex 写出了适配 DJI 麦克风的录音应用。",
+   "relevance": "展示非程序员如何用 AI 快速解决具体硬件适配问题。",
+   "level": "入门",
    "ts": "2026-11-16T15:41:00+00:00",
    "score": 84.2095,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "卧室场景3D资产批量生成",
-   "summary": "用户从简单的卧室想法出发，使用 Tripo Agentic Canvas 批量生成家具、灯光和装饰等 3D 资产，并整合为一个完整场景。",
-   "how": "利用 Tripo 的批量生成功能，细化材质和光照。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "室内设计的 AI 辅助工作流参考。",
-   "source": "@Strength04_X / @tripoai",
+   "kind": "tip",
+   "title": "Codex 修复“模型容量已满”错误",
+   "summary": "Codex 团队似乎已经解决了长期困扰用户的“model at capacity”报错问题。",
+   "how": "等待官方更新推送即可。",
+   "endorsement": "",
+   "why": "直接提升了现有工作流的可靠性。",
+   "source": "@thsottiaux",
    "uses": [
-    "3D"
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/thsottiaux/status/2122206990101536852"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Codex 现在更稳定了，不再频繁出现无法使用的情况。",
+   "relevance": "对于依赖 Codex 进行日常开发的读者是重大利好。",
+   "level": "入门",
+   "ts": "2026-11-16T05:55:00+00:00",
+   "score": 9998.597,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "高效 Agent 协作的 6 条黄金 Prompt",
+   "summary": "博主总结了两个月来使用 Agent 最高频的 6 条 Prompt，涵盖第一性原理分析、需求对齐、二阶影响推演等技巧。",
+   "how": "在与 Agent 交互时，明确要求其“先提问对齐喜好”、“分析底层需求而非表面症状”。",
+   "endorsement": "",
+   "why": "提供了经过实战检验的提示词模板。",
+   "source": "@Khazix0918",
+   "uses": [
+    "工作流"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
-     "label": "作品",
-     "url": "https://x.com/Strength04_X/status/2122194195897299060"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2122342799228211701"
+     "label": "原文",
+     "url": "https://x.com/Khazix0918/status/2122268349707219333"
     }
    ],
    "top": false,
-   "category": "3D",
-   "pipeline": [
-    "Tripo Agentic Canvas",
-    "Batch Generation"
-   ],
+   "category": "",
+   "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-16T14:55:00+00:00",
-   "score": 177.406,
+   "plain": "分享了几句能让 AI 助手干活更靠谱的指令，比如要求它先问清楚再动手。",
+   "relevance": "可直接复用到你的剧本创作或代码调试对话中。",
+   "level": "入门",
+   "ts": "2026-11-16T09:59:00+00:00",
+   "score": 6561.1785,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "代码生成的90年代玩具广告",
-   "summary": "所有视觉元素均由代码生成，使用 Claude Fable 5.2 编写 Python 脚本，并在 Blender 中渲染出 90 年代风格的玩具广告。",
-   "how": "Claude Fable 5.2 -> Python Animation -> Blender Render。",
+   "kind": "update",
+   "title": "TapTap 制造更新：文档预览与状态感知",
+   "summary": "新增会话列表进行中标记，文档预览增加重载按钮及自动重载功能，发布面板支持保持预约状态下更新版本。",
+   "how": "查看官方更新日志。",
    "endorsement": "",
-   "why": "程序化动画与 AI 编码结合的创意案例。",
-   "source": "@kevin_t_ngo",
+   "why": "针对特定平台开发者的实用改进。",
+   "source": "TapTap 制造",
    "uses": [
-    "动画视频"
+    "游戏",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://maker.taptap.cn/help/updates#2026-11-16"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "TapTap",
+   "plain": "TapTap 的游戏开发工具现在能更好地处理文档和预约状态。",
+   "relevance": "如果你在使用 TapTap 制造进行游戏开发，体验会更流畅。",
+   "level": "开发者",
+   "ts": "2026-11-16T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude 平台新增文本水印",
+   "summary": "Claude Opus 4.6/4.5, Sonnet 4.5, Haiku 4.5 生成的文本在支持平台上携带 Anthropic 文本水印。",
+   "how": "查阅 How Claude marks AI-generated content 文档。",
+   "endorsement": "",
+   "why": "涉及内容生成的底层机制变化。",
+   "source": "Claude Platform",
+   "uses": [
+    "趋势"
    ],
    "models": [
     "Claude"
@@ -569,61 +275,29 @@
    "agents": [],
    "links": [
     {
-     "label": "作品",
-     "url": "https://x.com/kevin_t_ngo/status/2122215593382457738"
+     "label": "原文",
+     "url": "https://docs.claude.com/en/release-notes/overview#2026-11-16"
     }
    ],
    "top": false,
-   "category": "动画视频",
-   "pipeline": [
-    "Claude Fable 5.2",
-    "Python",
-    "Blender"
-   ],
-   "platform": "X",
-   "ts": "2026-11-16T06:30:00+00:00",
-   "score": 255.4315,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "开源macOS录音整理软件BeanPod",
-   "summary": "原生 macOS 录音整理软件开源，支持 Anker 录音豆自动下载、本机转文字、生成纪要，以及英语学习模式。",
-   "how": "本地化处理音频，集成转写与学习功能。",
-   "endorsement": "",
-   "why": "实用的个人生产力工具，适合内容创作者整理素材。",
-   "source": "@berryxia",
-   "uses": [
-    "小工具",
-    "工作流"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/berryxia/status/2122262173842042936"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [
-    "macOS Native",
-    "Anker D3200"
-   ],
-   "platform": "X",
-   "ts": "2026-11-16T09:35:00+00:00",
-   "score": 139.5355,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Claude 生成的文本在某些平台上会带上隐形水印。",
+   "relevance": "需注意内容合规性与标识问题。",
+   "level": "开发者",
+   "ts": "2026-11-16T00:00:00+00:00",
+   "score": 0.0,
    "day": ""
   },
   {
    "kind": "opinion",
    "title": "前沿模型好用不等于解题能力跃升",
-   "summary": "Reddit LocalLLaMA 热议观点：模型在工具调用、幻觉减少上进步明显，但在受限条件下的核心解题能力提升有限，更多是系统工程的胜利。",
-   "how": "对比不同模型在黄金数据集上的表现差异。",
+   "summary": "Reddit 热议指出，模型变好用主要源于工具调用和上下文优化，而非核心推理能力的同步跃升；生产环境中换用新模型往往边际效应递减。",
+   "how": "",
    "endorsement": "",
-   "why": "理性看待 AI 能力边界，关注上下文工程而非盲目追新。",
-   "source": "@shao__meng",
+   "why": "提供了对当前 AI 技术现状的冷静思考。",
+   "source": "@shao__meng / Reddit LocalLLaMA",
    "uses": [
     "趋势"
    ],
@@ -639,55 +313,139 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "有观点认为现在的 AI 只是更好用了，但真正解决复杂难题的能力并没有飞跃。",
+   "relevance": "帮助理性看待 AI 能力的边界，避免过度期待。",
+   "level": "入门",
    "ts": "2026-11-16T01:25:00+00:00",
    "score": 6.846,
    "day": ""
   },
   {
-   "kind": "opinion",
-   "title": "不要外包游戏创意给AI",
-   "summary": "前游戏创始人指出，虽然 AI 可以辅助原型开发，但游戏的核心创意过程不应完全外包给 AI，应保持人类的主导性。",
-   "how": "个人项目原型开发经验分享。",
+   "kind": "work",
+   "title": "@Strength04_X: Started with a simple bedroom idea Used @trip",
+   "summary": "Started with a simple bedroom idea Used @tripoai Tripo Agentic Canvas to generate multiple 3D assets in batches From furniture to lighting and decor Refined mat",
+   "how": "",
    "endorsement": "",
-   "why": "平衡 AI 效率与人类创意的关系。",
-   "source": "@trq212",
+   "why": "",
+   "source": "官方点名的社区作品",
    "uses": [
-    "游戏",
-    "趋势"
+    "小工具"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
-     "label": "原文",
-     "url": "https://x.com/trq212/status/2122154124024381828"
+     "label": "作品",
+     "url": "https://x.com/Strength04_X/status/2122194195897299060"
     }
    ],
    "top": false,
-   "category": "",
+   "category": "其他",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-16T02:25:00+00:00",
-   "score": 2193.0875,
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-16T14:55:00+00:00",
+   "score": 177.406,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@brianchew: my heart is super full  super thankful to be a C",
+   "summary": "my heart is super full super thankful to be a Codex Ambassadors regional lead for southeast asia, alongside legends like @dayvough and Thu!! this is genuinely o",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/brianchew/status/2121817545057698132"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-16T13:22:00+00:00",
+   "score": 173.8905,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@UnrealEngine: The Friday streams for MegaJam continue at 3P",
+   "summary": "The Friday streams for MegaJam continue at 3PM ET with our friends, @tripoai! They're here to demo generation of game-ready 3D models from text or images in sec",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/UnrealEngine/status/2121324757048348917"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-16T12:09:00+00:00",
+   "score": 99.655,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@UnrealEngine: Big ideas. New tools. Endless possibilities. ",
+   "summary": "Big ideas. New tools. Endless possibilities. Epic Games’ Senior Director of R&D, Michael Lentine, joined us at our San Francisco MegaJam hub to share how new ga",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/UnrealEngine/status/2122107555162067314"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-16T12:00:00+00:00",
+   "score": 133.2185,
    "day": ""
   }
  ],
  "agent_cards": [
   {
-   "agent": "Claude Code",
-   "change": "无版本更新，但被广泛用于驱动复杂工作流",
-   "tip": "结合 MCP 连接 Tripo 和 Blender，实现从文本到 Unity 游戏的自动化资产生成与质检。",
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/luccacerf/status/2121757576190988341"
-    }
-   ]
-  },
-  {
    "agent": "Codex",
-   "change": "修复了 'model at capacity' 错误",
-   "tip": "可用于快速构建小型实用工具（如硬件配套 App），3-4 个 Prompt 即可成型。",
+   "change": "修复了“model at capacity”错误，稳定性显著提升。",
+   "tip": "尝试用 Codex + Astra 快速构建简单的硬件配套 App。",
    "links": [
     {
      "label": "原文",
@@ -697,36 +455,47 @@
   },
   {
    "agent": "Tripo Agentic Canvas",
-   "change": "推出 Workflow Challenge，鼓励原创 3D 工作流",
-   "tip": "支持批量生成 3D 资产，可通过节点式工作区细化材质和光照，适合游戏场景搭建。",
+   "change": "成为 Epic MegaJam 热门工具，支持从文本到 3D 场景的一站式生成。",
+   "tip": "利用节点式工作区批量生成家具、灯光等资产，直接导入 Blender。",
    "links": [
     {
      "label": "原文",
      "url": "https://x.com/tripoai/status/2122343944944238627"
     }
    ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "被广泛用于驱动复杂的游戏资产自动化流水线。",
+   "tip": "结合 MCP 协议，让 Claude Code 直接控制 Blender 进行建模和绑定。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/luccacerf/status/2121757576190988341"
+    }
+   ]
   }
  ],
  "actions": [
   {
-   "title": "尝试用 Tripo Agentic Canvas 生成一套游戏资产",
+   "title": "试用 Tripo Agentic Canvas 生成一组游戏道具",
    "use": "游戏",
    "direction": "做小工具 / Skill",
    "time": "半天",
-   "first_step": "访问 Tripo Agentic Canvas，输入一个简单场景描述（如“赛博朋克酒吧”），尝试批量生成桌椅、灯光等资产并导出到 Blender。",
+   "first_step": "访问 Tripo 官网，注册账号并进入 Agentic Canvas，输入一段关于“赛博朋克风格桌面摆件”的描述，观察其生成的 3D 资产。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/AmirMushich/status/2122258920915820919"
+     "url": "https://x.com/Strength04_X/status/2122194195897299060"
     }
    ]
   },
   {
-   "title": "优化你的 Agent 提示词策略",
+   "title": "优化你的 Agent 提示词库",
    "use": "工作流",
    "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "复制 Khazix0918 分享的“第一性原理”或“推演二阶影响”Prompt，在下一次使用 Claude Code 或 Codex 时加入对话开头。",
+   "first_step": "复制 @Khazix0918 提到的第 2 条 Prompt：“先问一些不清晰的问题，对齐我的喜好，然后再出3版方案”，并在下次使用 Claude Code 或 Codex 时应用。",
    "links": [
     {
      "label": "基于",
@@ -735,40 +504,40 @@
    ]
   },
   {
-   "title": "体验 Next Token Skill 制作播客切片",
-   "use": "动画视频",
-   "direction": "内容选题",
-   "time": "1 小时",
-   "first_step": "如果你有播客素材，尝试使用 Next Token Skill，让 Agent 识别高光时刻并导出带时间轴的视频切片。",
+   "title": "关注 Qwen4-Max 在长程任务的表现",
+   "use": "趋势",
+   "direction": "了解趋势",
+   "time": "30 分钟",
+   "first_step": "阅读 Vercel 和 OpenRouter 关于 Qwen4-Max 接入的公告，了解其在 3D 建模和办公场景下的成本优势。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/op7418/status/2122235004055126511"
+     "url": "https://x.com/vercel_dev/status/2122162840463376558"
     }
    ]
   }
  ],
  "summaries": {
   "works": [
-   "Epic MegaJam 作品集中展示，多用 Tripo Agentic Canvas 生成 3D 资产",
-   "Claude Fable 5.2 结合 Blender/Python 制作复古玩具广告与游戏场景",
-   "MiniMax H3 Image 单 Prompt 生成超现实场景与产品图"
+   "多个游戏项目使用 Tripo Agentic Canvas 生成 3D 资产",
+   "Claude Opus 5.5 和 Fable 5.2 被用于快速构建完整游戏关卡",
+   "MiniMax H3 Image 仅用单条提示词生成复杂场景"
   ],
   "tips": [
-   "Khazix0918 分享 Agent 干活常用的 6 条高维 Prompt 技巧",
-   "Next Token Skill 上线，支持带时间轴导出播客切片视频",
-   "Codex 修复了 'model at capacity' 报错问题"
+   "Codex 修复了“模型容量已满”的错误",
+   "Agent 工作流中强调第一性原理和多方案对齐",
+   "Next Token Skill 支持播客切片自动导出与分发"
   ],
   "agents": [
-   "Claude Code：结合 MCP 实现从文本到 Unity 游戏的自动化流水线",
-   "Codex：用于快速构建 macOS 录音整理工具及修复容量错误",
-   "Tripo Agentic Canvas：批量生成 3D 资产并集成至 Unreal/Blender"
+   "Codex 稳定性提升，适合快速原型开发",
+   "Claude Code 结合 MCP 实现自动化角色工厂",
+   "Tripo Agentic Canvas 成为 3D 资产生成的核心工具"
   ]
  },
  "routes": [
-  "Prompt → Tripo Agentic Canvas (3D Assets) → Blender/Unreal Engine → Game Level",
-  "Claude Fable 5.2 → Python Scripting → Blender Rendering → Video Output",
-  "Claude Code → MCP (Tripo/Blender) → Critic Agents → Unity Build"
+  "文本提示 → Tripo Agentic Canvas 批量生成 3D 资产 → Blender 整合 → Unity/Unreal 引擎导入",
+  "Claude/Fable 编写逻辑 → Tripo 生成素材 → three.js 渲染网页游戏",
+  "录音设备 → Codex 编写应用 → 本地转写与纪要整理"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

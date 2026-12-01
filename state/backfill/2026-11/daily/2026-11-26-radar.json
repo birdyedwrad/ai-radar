@@ -1,57 +1,59 @@
 {
  "date": "2026-11-26",
- "overview": "Antigravity /swarm 多智能体协作爆火，GPT-6.2 Astra 纯代码生成 3D 场景惊艳。",
- "window_text": "最近 24 小时（截止 2026-11-26 15:55 UTC）",
+ "overview": "GPT-6.2 Astra 纯代码生成逼真场景，Antigravity /swarm 多智能体协作出圈。",
+ "window_text": "最近 24 小时（截止 2026-12-01 04:13 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "用 Antigravity /swarm 快速搭建 3D 浏览器世界",
-   "summary": "通过一个提示词使用 /swarm 功能生成了完整的 3D 浏览器世界，灵感来自 google/three-live。",
-   "how": "在 Antigravity 中使用 /swarm 命令，让多个 Agent 并行处理任务。",
-   "endorsement": "@antigravity（回复）：Can't wait to see what else we can do together!",
-   "why": "适合做视觉设计与网页动效，探索多智能体协作",
-   "source": "@erintwalsh_ / @antigravity",
+   "title": "GPT-6.2 纯代码生成逼真威士忌场景",
+   "summary": "作者要求 GPT-6.2 Astra Ultra 在一个独立的 HTML 文件中生成电影级逼真的威士忌玻璃杯特写，完全通过代码实现，没有使用任何下载的图片或 3D 模型。",
+   "how": "使用 GPT-6.2 Astra Ultra 生成自包含的 HTML 文件，利用代码绘制场景、材质和光影。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "适合用来做 B 站视频的极简开场动画或海报背景。",
+   "source": "@diegocabezas01",
    "uses": [
-    "3D",
-    "小工具"
+    "小工具",
+    "工作流"
    ],
-   "models": [],
-   "agents": [
-    "Antigravity"
+   "models": [
+    "GPT"
    ],
+   "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/erintwalsh_/status/2125635589282087208"
+     "url": "https://x.com/diegocabezas01/status/2125947575605821601"
     },
     {
      "label": "官方原帖",
-     "url": "https://x.com/antigravity/status/2125860135952437554"
+     "url": "https://x.com/OpenAIDevs/status/2125981845288538281"
     }
    ],
    "top": true,
-   "category": "3D",
+   "category": "工具应用",
    "pipeline": [
-    "Antigravity /swarm",
-    "Carbon 调度",
-    "Hydrogen 执行",
-    "three.js 渲染"
+    "GPT-6.2 Astra",
+    "HTML/JS 纯代码生成"
    ],
    "platform": "X",
-   "ts": "2026-11-26T07:52:00+00:00",
-   "score": 392.3145,
+   "plain": "让 AI 只用写代码的方式，在网页里画出一个极其逼真的带冰块的酒杯。",
+   "relevance": "不用找素材建模型，用代码就能做高级视觉展示。",
+   "level": "进阶",
+   "ts": "2026-11-26T15:55:00+00:00",
+   "score": 310.0785,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Gemini 4 蜂群协作生成逼真红蛾动画",
-   "summary": "利用 /swarm 让 Carbon 作为编排者，Hydrogen 作为工人，仅用 45 分钟就做出了逼真的红蛾互动动画。",
-   "how": "在 Antigravity 中调用 /swarm，分配不同模型角色进行并行开发。",
+   "title": "Antigravity /swarm 打造深红飞蛾",
+   "summary": "作者在 Antigravity 中使用 /swarm 功能，让 Carbon 作为总指挥，Hydrogen 作为执行者，共同生成了一个视觉效果惊人的深红飞蛾互动项目。",
+   "how": "在 Antigravity 中调用 /swarm 命令，分配不同角色的 Gemini 模型并行工作。",
    "endorsement": "@googledevs（官方精选）：Interactive Crimson Moth orchestrated with /swarm in @antigravity",
-   "why": "展示 AI 动画生成的新范式，适合短片制作参考",
-   "source": "@thtbee_ / @googledevs",
+   "why": "展示了多 Agent 协作在视觉创意上的潜力。",
+   "source": "@thtbee_",
    "uses": [
-    "动画视频"
+    "小工具",
+    "趋势"
    ],
    "models": [
     "Gemini"
@@ -70,63 +72,28 @@
     }
    ],
    "top": true,
-   "category": "动画视频",
+   "category": "其他",
    "pipeline": [
-    "Antigravity /swarm",
-    "Carbon 编排",
-    "Hydrogen 生成"
+    "Gemini 4 Carbon",
+    "Gemini 4 Hydrogen",
+    "/swarm"
    ],
    "platform": "X",
+   "plain": "用多个 AI 助手一起干活，花 45 分钟做了一个超酷的互动飞蛾网页。",
+   "relevance": "了解怎么用多个 AI 并行处理复杂任务。",
+   "level": "开发者",
    "ts": "2026-11-25T19:19:00+00:00",
    "score": 419.505,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "GPT-6.2 纯代码生成逼真威士忌玻璃杯",
-   "summary": "不依赖任何外部图片或 3D 模型，完全通过代码在单个 HTML 文件中生成电影级逼真的威士忌玻璃杯场景。",
-   "how": "给 GPT-6.2 Astra Ultra 提供详细的光影和材质提示词，让其输出自包含的 HTML 代码。",
+   "title": "Codex 自动写像素游戏 ROM",
+   "summary": "作者对比了 GPT-6 和 GPT-6.2 Astra，发现后者在 Codex 配合 modretro 插件下，能更好地完成像素艺术、动画和游戏逻辑的编写，直接输出可玩的 ROM。",
+   "how": "在 Codex 中使用 modretro 插件，输入相同的提示词让模型生成像素图和游戏逻辑。",
    "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "突破传统 3D 建模流程，适合前端视觉设计",
-   "source": "@diegocabezas01 / @OpenAIDevs",
-   "uses": [
-    "3D",
-    "小工具"
-   ],
-   "models": [
-    "GPT"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/diegocabezas01/status/2125947575605821601"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/OpenAIDevs/status/2125981845288538281"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "GPT-6.2 Astra Ultra",
-    "HTML/JS 代码生成",
-    "WebGL 渲染"
-   ],
-   "platform": "X",
-   "ts": "2026-11-26T15:55:00+00:00",
-   "score": 310.0785,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Codex 搭配 modretro 一键生成像素游戏",
-   "summary": "使用 Codex 和 modretro 插件，让 AI 自己绘制像素精灵、编写游戏逻辑并构建出可直接运行的 ROM。",
-   "how": "在 Codex 中加载 modretro 插件，输入相同的提示词对比 GPT-6 和 6.2 的游戏生成能力。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "AI 游戏开发的捷径，适合快速验证玩法创意",
-   "source": "@reach_vb / @OpenAIDevs",
+   "why": "对想做独立小游戏或复古动画的作者很有启发。",
+   "source": "@reach_vb",
    "uses": [
     "游戏"
    ],
@@ -150,28 +117,143 @@
    "category": "游戏",
    "pipeline": [
     "Codex",
-    "modretro 插件",
-    "像素精灵生成",
-    "ROM 导出"
+    "modretro plugin"
    ],
    "platform": "X",
+   "plain": "给 AI 一个提示词，它自己画像素小人、写代码，最后打包成能玩的游戏卡带。",
+   "relevance": "快速验证小游戏点子，或者做复古风视频素材。",
+   "level": "进阶",
    "ts": "2026-11-25T19:23:00+00:00",
    "score": 190.161,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "用 Yoroll 和 Tripo 快速构建 3D 塔防游戏",
-   "summary": "创作者使用 Yoroll Code 结合 Tripo 生成的 3D 资产，快速搭建了一个名为 Neon Rift 的五波次生存游戏。",
-   "how": "在 Yoroll Code 中调用 API 或导入 Tripo 生成的 3D 模型进行关卡设计。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "了解 AI 游戏资产生成与引擎集成的最新实践",
-   "source": "@YorollAI / @tripoai",
+   "title": "零 3D 基础用 Tripo 做跳舞美少女",
+   "summary": "日本网友分享了自己用 Charakuru 和 Tripo 制作 3D 角色的过程，虽然不会手动建模，但依然做出了效果不错的舞蹈动画。",
+   "how": "使用 Charakuru 平台，结合 Tripo 提供的 3D 资产生成能力。",
+   "endorsement": "@tripoai（回复）：Amazing work!",
+   "why": "门槛极低，适合需要快速产出 3D 人物内容的创作者。",
+   "source": "@Sekai_no_Bonjin",
    "uses": [
-    "游戏",
-    "3D"
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/Sekai_no_Bonjin/status/2108843728945483950"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2125814532027400614"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Charakuru",
+    "Tripo"
+   ],
+   "platform": "X",
+   "plain": "不懂 3D 建模也能用现成工具拼出一个会跳舞的二次元角色。",
+   "relevance": "做虚拟主播或动画短片的高效捷径。",
+   "level": "入门",
+   "ts": "2026-11-26T04:50:00+00:00",
+   "score": 2791.5245,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "浏览器里的 Three.js 视觉短片",
+   "summary": "作者制作了名为 'The Hall' 的视觉体验，全程使用 Three.js 的程序化几何体和网格纹理，不需要 Blender 或 Unity。",
+   "how": "使用 Three.js 进行程序化建模和纹理生成。",
+   "endorsement": "@OpenAIDevs（回复）：nightmare material",
+   "why": "展示了纯前端技术做高质量 3D 的可能性。",
+   "source": "@javpixel_art",
+   "uses": [
+    "3D",
+    "小工具"
    ],
    "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/javpixel_art/status/2124209140700533065"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2125730775870087615"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Three.js",
+    "Procedural Geometry"
+   ],
+   "platform": "X",
+   "plain": "不靠外部软件，直接在浏览器里用代码搭出一个流畅的 3D 空间。",
+   "relevance": "做交互式网页或酷炫的视频背景。",
+   "level": "开发者",
+   "ts": "2026-11-25T23:18:00+00:00",
+   "score": 706.327,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "一张图生成可打印的 3D 手办",
+   "summary": "Tripo 官方演示了如何使用 H3.5 Preview 将单张参考图转化为适合 3D 打印的模型，包括清理悬浮部件和分段填充。",
+   "how": "在 Tripo Studio 中使用 H3.5 Preview 进行图像转 3D 及打印预处理。",
+   "endorsement": "",
+   "why": "打通了数字资产到实体周边的最后一公里。",
+   "source": "@tripoai",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2125967822262239404"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Tripo H3.5 Preview",
+    "3D Print Prep"
+   ],
+   "platform": "X",
+   "plain": "上传一张照片，半小时内就能得到可以拿去 3D 打印机打出来的模型。",
+   "relevance": "实体周边制作的自动化流程参考。",
+   "level": "入门",
+   "ts": "2026-11-26T15:00:00+00:00",
+   "score": 71.4615,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Yoroll 结合 Tripo 做的肉鸽游戏",
+   "summary": "创作者使用 Yoroll Code 构建游戏逻辑，并引入 @tripoai 的 3D 资产，制作了名为 Neon Rift 的五波敌人生存游戏。",
+   "how": "使用 Yoroll Code 编写逻辑，导入 Tripo 生成的 3D 模型。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "展示了不同 AI 工具组合做游戏的思路。",
+   "source": "@YorollAI",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "Tripo"
+   ],
    "agents": [],
    "links": [
     {
@@ -187,57 +269,88 @@
    "category": "游戏",
    "pipeline": [
     "Yoroll Code",
-    "Tripo 生成资产",
-    "游戏引擎组装"
+    "Tripo"
    ],
    "platform": "X",
+   "plain": "用 Yoroll 的代码工具和 Tripo 的 3D 素材，快速拼出一个能玩的闯关游戏。",
+   "relevance": "低代码做游戏的典型案例。",
+   "level": "入门",
    "ts": "2026-11-26T10:37:00+00:00",
    "score": 46.437,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "零 3D 基础用 Charakuru 做出跳舞美少女",
-   "summary": "作者表示没有任何 3D 知识，但通过 Charakuru 工具成功制作了会眨眼和口型同步的 3D 虚拟偶像。",
-   "how": "使用 Charakuru 平台，结合现成的舞蹈动作和音乐生成 3D 角色。",
-   "endorsement": "@tripoai（回复）：Amazing work!",
-   "why": "适合 B 站虚拟主播或短视频内容的低成本制作",
-   "source": "@Sekai_no_Bonjin / @tripoai",
+   "title": "Voice Cursor：动嘴控制电脑",
+   "summary": "Zac Zuo 推出的 Voice Cursor，允许用户通过语音输入来执行复杂的电脑操作。",
+   "how": "安装应用后开启麦克风权限即可使用。",
+   "endorsement": "",
+   "why": "符合未来人机交互的趋势。",
+   "source": "Product Hunt",
    "uses": [
-    "3D",
-    "动画视频"
+    "小工具",
+    "工作流"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
-     "label": "作品",
-     "url": "https://x.com/Sekai_no_Bonjin/status/2108843728945483950"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2125814532027400614"
+     "label": "产品页",
+     "url": "https://www.producthunt.com/products/voice-cursor"
     }
    ],
    "top": false,
-   "category": "其他",
+   "category": "工具应用",
    "pipeline": [
-    "Charakuru",
-    "Tripo 3D 生成",
-    "动作捕捉应用"
+    "Voice Cursor"
    ],
-   "platform": "X",
-   "ts": "2026-11-26T04:50:00+00:00",
-   "score": 2791.5245,
+   "platform": "Product Hunt",
+   "plain": "一款让你直接用语音指挥电脑干活的软件。",
+   "relevance": "解放双手，提高日常操作效率。",
+   "level": "入门",
+   "ts": "2026-11-26T11:18:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "slay：AI 构图指导相机",
+   "summary": "ibrokhim abdivokhidov 开发的 iPhone 应用，利用 AI 实时提供摄影构图建议。",
+   "how": "在 iPhone 上打开 App 进行拍摄。",
+   "endorsement": "",
+   "why": "对内容创作者非常实用的辅助工具。",
+   "source": "Product Hunt",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "产品页",
+     "url": "https://www.producthunt.com/products/slay-3"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "slay app"
+   ],
+   "platform": "Product Hunt",
+   "plain": "拍照时 AI 会在屏幕上告诉你怎么站位、怎么取景最好看。",
+   "relevance": "提升短视频或 Vlog 拍摄质量的小帮手。",
+   "level": "入门",
+   "ts": "2026-11-26T07:23:00+00:00",
+   "score": 0.0,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Antigravity 本月最常用 10 大斜杠命令",
-   "summary": "官方总结了 /plan, /grill-me, /browser, /compact, /goal, /swarm 等核心命令的使用场景。",
-   "how": "在 Antigravity 提示框输入 / 即可调用这些命令来优化工作流。",
+   "title": "Antigravity 11月十大必用指令",
+   "summary": "Google 官方总结了 Antigravity 中最常用的斜杠命令，如 /plan (规划), /grill-me (提问), /browser (测试), /compact (总结) 等。",
+   "how": "在 Antigravity 的提示栏输入对应的 / 命令。",
    "endorsement": "",
-   "why": "提升日常使用 AI 编程工具的效率",
+   "why": "规范工作流，避免盲目对话。",
    "source": "@googledevs",
    "uses": [
     "工作流"
@@ -256,21 +369,117 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "官方整理了最好用的几个快捷命令，比如让 AI 帮你规划步骤或同时干几件事。",
+   "relevance": "直接抄作业，提升编程效率。",
+   "level": "入门",
    "ts": "2026-11-25T22:00:00+00:00",
    "score": 1196.3375,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Antigravity 插件市场正式上线",
-   "summary": "用户可以连接现有工具，安装符合 Agent Plugins Specification 的插件。",
-   "how": "访问官方链接查看并安装所需插件。",
+   "title": "OpenAI 修复计费 Bug 并重置额度",
+   "summary": "OpenAI 承认在 GPT-6.2 发布时错误地给予了折扣，现已修复。Astra 和 Sol 的消耗速度分别增加了 40% 和 25%，同时开启了 Banked reset。",
+   "how": "无需操作，系统自动生效。",
    "endorsement": "",
-   "why": "扩展工具能力，可能接入更多设计或视频类插件",
+   "why": "直接影响日常使用成本。",
+   "source": "@thsottiaux",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/thsottiaux/status/2125784147889393806"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "之前算错钱了，现在修正了，所以扣费会变快，但官方补偿了一次额度刷新。",
+   "relevance": "注意你的 ChatGPT Plus 用量可能不够用了。",
+   "level": "入门",
+   "ts": "2026-11-26T02:50:00+00:00",
+   "score": 23675.9035,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "TapTap 制造引擎更新",
+   "summary": "将待办队列从前端驱动改为服务端驱动，支持关页续发和多端同步；申请 Max/Ultra 时可关联项目。",
+   "how": "关注官方更新日志。",
+   "endorsement": "",
+   "why": "解决了移动端创作的一个痛点。",
+   "source": "TapTap 制造",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "更新日志",
+     "url": "https://maker.taptap.cn/help/updates#2026-11-26"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "TapTap",
+   "plain": "做游戏时关掉网页也不会中断任务，支持多端同步了。",
+   "relevance": "如果你在用 TapTap 做游戏，体验会更稳定。",
+   "level": "入门",
+   "ts": "2026-11-26T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude API 底层迁移至 Rust",
+   "summary": "Anthropic 博客分享了如何将 Claude Messages API 从 Python 迁移到 Rust，并利用 AI Agent 团队协助排查差异。",
+   "how": "阅读工程博客。",
+   "endorsement": "",
+   "why": "展示了 AI 辅助大型重构的能力。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2125628717263372512"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Anthropic 把后台服务换成了更快的语言写的，为了以后更稳更快。",
+   "relevance": "了解大厂工程实践，知道为什么有时候响应快了。",
+   "level": "开发者",
+   "ts": "2026-11-25T16:32:00+00:00",
+   "score": 6334.7435,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 插件市场上线",
+   "summary": "Antigravity 推出了插件市场，支持连接现有工具并安装符合规范的插件。",
+   "how": "访问官方链接查看插件列表。",
+   "endorsement": "",
+   "why": "生态建设的重要一步。",
    "source": "@antigravity",
    "uses": [
-    "工作流",
-    "小工具"
+    "工作流"
    ],
    "models": [],
    "agents": [
@@ -286,104 +495,24 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "你可以像装浏览器插件一样，给这个 AI 编程工具加新功能了。",
+   "relevance": "扩展工具能力的入口。",
+   "level": "入门",
    "ts": "2026-11-25T17:00:00+00:00",
    "score": 2606.9865,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "Cindy 即将集成 Open Artifact 支持多格式创作",
-   "summary": "Cindy 将支持 /artifacts 命令，可创建文档、幻灯片、白板及设计网页，底层基于开源项目 Open Artifact。",
-   "how": "关注 Cindy 更新，使用 /artifacts 命令生成可视化内容。",
-   "endorsement": "",
-   "why": "非常适合用来快速生成演示文稿和设计原型",
-   "source": "@dotey",
-   "uses": [
-    "小工具",
-    "工作流"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/dotey/status/2125813177317196196"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-26T04:45:00+00:00",
-   "score": 184.075,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "Tripo 单图到 3D 打印手办全流程",
-   "summary": "官方发布了从一张参考图到可打印 3D 模型的完整步骤，包括清理悬浮部件、分割填充等。",
-   "how": "使用 Tripo H3.5 Preview 在 Tripo Studio 中操作。",
-   "endorsement": "",
-   "why": "如果想做实体周边或高精度 3D 资产可以参考",
-   "source": "@tripoai",
-   "uses": [
-    "3D"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/tripoai/status/2125967822262239404"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-26T15:00:00+00:00",
-   "score": 71.4615,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "TapTap 制造引擎更新：服务端待办队列",
-   "summary": "对话待办队列改为服务端驱动，支持关闭页面后继续执行和多端同步。",
-   "how": "查看 TapTap 制造更新日志了解详情。",
-   "endorsement": "",
-   "why": "改善 AI 游戏制作工具的稳定性",
-   "source": "TapTap 制造",
-   "uses": [
-    "游戏",
-    "工作流"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://maker.taptap.cn/help/updates#2026-11-26"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "TapTap",
-   "ts": "2026-11-26T00:00:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
    "kind": "opinion",
-   "title": "Opus 5.6 疑似生成震撼 3D PPT",
-   "summary": "网传 Opus 5.6 生成的 PPT 每一页都是完整的 3D 场景，并用无缝动画串联，效果极佳。",
-   "how": "",
+   "title": "Opus 5.6 做出的 3D PPT 惊艳全网",
+   "summary": "博主 op7418 展示了一个据传由 Opus 5.6 生成的 PPT，每一页都是完整的 3D 场景并通过无缝动画串联，单个 HTML 文件高达 5M。",
+   "how": "下载源码研究其实现方式。",
    "endorsement": "",
-   "why": "预示着未来演示文稿和视觉设计的颠覆性变化",
+   "why": "极具视觉冲击力的案例，值得拆解学习。",
    "source": "@op7418",
    "uses": [
     "趋势",
-    "动画视频"
+    "小工具"
    ],
    "models": [
     "Claude"
@@ -399,21 +528,54 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "有人用最新的 Claude 模型做了一个全是 3D 场景的 PPT，像电影一样丝滑。",
+   "relevance": "看看 AI 做演示文稿的新天花板在哪。",
+   "level": "入门",
    "ts": "2026-11-26T02:51:00+00:00",
    "score": 443.577,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "Karpathy 用 Claude 生成真实数据文明地图",
-   "summary": "Karpathy 让 Claude Opus 5.5 下载解析美国人口普查等公开数据，耗时 7 小时写出 4.5 万行代码生成游戏地图。",
-   "how": "",
+   "title": "AI 味清除 Skill 合集",
+   "summary": "博主整理了一系列用于去除 AI 生成内容痕迹的 Skill，包括 ste80-humanizer (改写句式)、simpleenglish (简化表达) 和 ui-design (优化界面)。",
+   "how": "获取并配置这些 Skill。",
    "endorsement": "",
-   "why": "展示了 LLM 处理复杂数据和长周期编码任务的潜力",
+   "why": "解决中文语境下 AI 写作风格僵硬的痛点。",
+   "source": "@oran_ge",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/oran_ge/status/2125789243134124334"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "专门治 AI 说话啰嗦、排版丑的工具包，能让文章看起来更像人写的。",
+   "relevance": "写剧本或文案时去 AI 味的必备神器。",
+   "level": "入门",
+   "ts": "2026-11-26T03:10:00+00:00",
+   "score": 608.3815,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Karpathy 用 Claude 做文明游戏地图",
+   "summary": "Andrej Karpathy 分享了他使用 Claude Opus 5.5 自动下载解析美国人口普查等公开数据，耗时 7 小时生成类似《文明》游戏地图的过程。",
+   "how": "Prompt Claude to download and parse public data sources.",
+   "endorsement": "",
+   "why": "展示了 Agent 处理复杂数据管道的能力。",
    "source": "@karpathy",
    "uses": [
     "趋势",
-    "小工具"
+    "游戏"
    ],
    "models": [
     "Claude"
@@ -431,70 +593,19 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "大神 Karpathy 让 AI 抓取真实数据，花了 7 个小时写了 4 万行代码做一个游戏地图。",
+   "relevance": "感受长周期自主编程任务的极限。",
+   "level": "开发者",
    "ts": "2026-11-26T02:31:00+00:00",
    "score": 30946.619,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Voice Cursor",
-   "summary": "Speak to your computer. It handles the rest Discussion | Link",
-   "how": "",
-   "endorsement": "",
-   "why": "",
-   "source": "Product Hunt",
-   "uses": [
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://www.producthunt.com/products/voice-cursor"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [],
-   "platform": "Product Hunt",
-   "ts": "2026-11-26T11:18:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "@opencode: Hy4 flash is now doing 10T tokens a day Free excl",
-   "summary": "Hy4 flash is now doing 10T tokens a day Free exclusively on OpenCode untill the end of the week https://t.co/AIJ4kClpCQ 官方点名: @TencentHunyuan（引用点评） · 官方原话: 10T ",
-   "how": "",
-   "endorsement": "",
-   "why": "",
-   "source": "官方点名的社区作品",
-   "uses": [
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/opencode/status/2125885121282593220"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-26T15:47:00+00:00",
-   "score": 2145.6445,
    "day": ""
   }
  ],
  "agent_cards": [
   {
    "agent": "Antigravity",
-   "change": "上线插件市场；重置用户额度；官方总结 10 大斜杠命令用法。",
-   "tip": "尝试使用 /swarm 命令让多个 Agent 并行处理复杂的 3D 或动画项目。",
+   "change": "推出插件市场，并发布了 11 月最常用的 10 个斜杠命令指南（如 /plan, /swarm）。",
+   "tip": "尝试使用 /swarm 让多个 Agent 并行处理独立子任务，或使用 /plan 先梳理架构再动手。",
    "links": [
     {
      "label": "原文",
@@ -504,8 +615,8 @@
   },
   {
    "agent": "Codex",
-   "change": "更新至 0.174.0-alpha.7。",
-   "tip": "结合 modretro 插件，可以直接生成像素游戏的精灵图和逻辑代码。",
+   "change": "更新至 0.174.0-alpha 系列版本。",
+   "tip": "结合 modretro 插件，可以让 Codex 直接生成带有像素风格和完整逻辑的可玩游戏 ROM。",
    "links": [
     {
      "label": "GitHub",
@@ -515,36 +626,36 @@
   },
   {
    "agent": "Claude Code",
-   "change": "无版本更新，但在处理大规模数据抓取和长代码生成上表现突出。",
-   "tip": "可用于自动化处理公开数据集以辅助游戏或应用开发。",
+   "change": "无直接版本更新，但 Anthropic 官方博客提到其 API 后端已迁移至 Rust。",
+   "tip": "在处理大量数据源（如 Karpathy 的案例）时，可以尝试让 Claude 长时间运行以完成复杂的数据清洗和代码生成。",
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/karpathy/status/2125779541952246039"
+     "url": "https://x.com/ClaudeDevs/status/2125628717263372512"
     }
    ]
   }
  ],
  "actions": [
   {
-   "title": "测试 Antigravity 的 /swarm 并行工作流",
-   "use": "工作流",
+   "title": "用 Antigravity 的 /swarm 做一个复杂的视觉 Demo",
+   "use": "小工具",
    "direction": "改进工作流",
-   "time": "30 分钟",
-   "first_step": "打开 Antigravity，输入 /swarm 加上一个需要多步执行的简单指令（如生成一个带交互的 SVG 动画），观察其如何拆解任务。",
+   "time": "半天",
+   "first_step": "打开 Antigravity，输入 /swarm 加上你的需求描述，观察多个 Agent 如何分工协作。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/erintwalsh_/status/2125635589282087208"
+     "url": "https://x.com/thtbee_/status/2120958666480513310"
     }
    ]
   },
   {
-   "title": "体验 GPT-6.2 纯代码生成 3D 场景",
-   "use": "3D",
+   "title": "尝试用纯代码生成逼真的 3D 场景",
+   "use": "动画视频",
    "direction": "内容选题",
-   "time": "半天",
-   "first_step": "复制 @diegocabezas01 的提示词思路，让 GPT-6.2 生成一个包含光影效果的简单 HTML 3D 物体，看看能否直接嵌入到你的网页设计中。",
+   "time": "30 分钟",
+   "first_step": "复制 diegocabezas01 的提示词结构，让 GPT-6.2 或 Claude 生成一个只有代码的 HTML 文件，看看能不能做出你想要的镜头感。",
    "links": [
     {
      "label": "基于",
@@ -553,40 +664,40 @@
    ]
   },
   {
-   "title": "研究 Cindy 的 /artifacts 功能",
-   "use": "小工具",
-   "direction": "做小工具 / Skill",
+   "title": "安装 oran_ge 推荐的去 AI 味 Skill",
+   "use": "工作流",
+   "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "如果已安装 Cindy，检查是否有 /artifacts 命令可用，尝试用它生成一个简单的产品落地页或演示幻灯片。",
+   "first_step": "找到 ste80-humanizer 或 simpleenglish 的配置方法，应用到你的剧本初稿润色环节。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/dotey/status/2125813177317196196"
+     "url": "https://x.com/oran_ge/status/2125789243134124334"
     }
    ]
   }
  ],
  "summaries": {
   "works": [
-   "Antigravity /swarm 并行生成 3D 浏览器世界与红蛾动画",
-   "GPT-6.2 Astra 纯代码生成威士忌玻璃杯等逼真 3D 场景",
-   "Codex + modretro 插件一键生成像素风可玩 ROM"
+   "GPT-6.2 Astra 纯代码生成逼真的威士忌和火车窗外场景",
+   "Codex 结合 modretro 插件直接写出像素游戏 ROM",
+   "Antigravity /swarm 功能被官方精选为社区最爱"
   ],
   "tips": [
-   "Antigravity 官方发布本月最常用的 10 个斜杠命令指南",
-   "Open Artifact 集成 Cindy，支持创建文档、幻灯片和白板",
-   "Tripo 推出单图到 3D 打印手办的完整工作流教程"
+   "OpenAI 修复计费 Bug，Astra 额度消耗变快但送了重置",
+   "Google 官方发布 Antigravity 11月最常用斜杠命令指南",
+   "TapNow 梦老师开 AI 视频训练营，送算力且包教包会"
   ],
   "agents": [
-   "Antigravity：重置额度并上线插件市场，/swarm 功能受追捧",
-   "Codex：更新至 alpha.7，配合 modretro 插件做游戏",
-   "Claude Code：被用于处理海量数据生成文明风格地图"
+   "Antigravity：推出插件市场并公布十大核心指令",
+   "Codex：更新至 alpha 版本，能配合插件做复古游戏",
+   "Claude Code：底层 API 从 Python 迁移到 Rust"
   ]
  },
  "routes": [
-  "Antigravity /swarm → Carbon 调度 → Hydrogen 执行 → three.js 渲染",
-  "GPT-6.2 Astra → 纯 HTML/JS 代码生成 → 无外部模型直接运行",
-  "Codex → modretro 插件 → 生成像素精灵与逻辑 → 导出 ROM"
+  "GPT-6.2 Astra → 纯代码生成 HTML/JS → Three.js 渲染逼真光影",
+  "Codex → modretro 插件 → 自动生成像素图与游戏逻辑",
+  "Antigravity → /swarm 并行代理 → Gemini 4 Neon/Hydrogen 协同生成"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

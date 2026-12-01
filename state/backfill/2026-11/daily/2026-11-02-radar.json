@@ -1,92 +1,52 @@
 {
  "date": "2026-11-02",
- "overview": "Tripo 推出 3D Junkyard，Karpathy 发布 HackerTube，Codex 与 Tripo 组合成游戏开发新宠。",
+ "overview": "Karpathy 用 Claude 做 HackerTube，Tripo 与 Codex 成游戏开发新宠。",
  "window_text": "最近 24 小时（截止 2026-11-02 15:51 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "Tripo 推出 3D Junkyard 资产库",
-   "summary": "一个允许用户丢弃、搜索和复用 3D 模型的公共空间，支持通过文字或图像搜索。",
-   "how": "基于 Tripo 技术栈，Claude Code、Codex 和 Cursor 可通过 MCP 协议直接搜索和贡献模型。",
+   "title": "Karpathy 做的 HackerTube",
+   "summary": "嫌 YouTube 推荐太烂，用 Claude 从 20 年 HN 评论里筛出 6454 个高质量视频做了一个新网站。",
+   "how": "使用 Claude Opus 5.5 分析海量历史评论数据提取视频链接。",
    "endorsement": "",
-   "why": "为 AI 工作流提供现成的 3D 素材库，减少重复建模时间。",
-   "source": "@tripoai",
-   "uses": [
-    "3D",
-    "小工具"
-   ],
-   "models": [],
-   "agents": [
-    "Claude Code",
-    "Codex",
-    "Cursor",
-    "MCP"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://t.co/6L0w4ecgBU"
-    }
-   ],
-   "top": true,
-   "category": "3D",
-   "pipeline": [
-    "Tripo 生成模型",
-    "MCP 连接 Agent",
-    "CC BY 4.0 协议共享"
-   ],
-   "platform": "网站",
-   "ts": "",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Karpathy 的 HackerTube 视频站",
-   "summary": "针对 YouTube 推荐算法的不满，利用 Claude 从 20 年 HN 历史中筛选出高质量视频。",
-   "how": "使用 Claude Opus 5.5 处理 4300 万条 HN 评论，最终保留 6454 个反复被推荐的视频。",
-   "endorsement": "",
-   "why": "展示了如何用 LLM 清洗海量非结构化数据来构建垂直内容平台。",
+   "why": "顶级大佬的周末小项目，极具启发性和实用价值。",
    "source": "@karpathy",
    "uses": [
-    "小工具",
+    "工作流",
     "趋势"
    ],
    "models": [
     "Claude"
    ],
-   "agents": [
-    "Claude Code"
-   ],
+   "agents": [],
    "links": [
     {
-     "label": "原文",
+     "label": "作品",
      "url": "https://x.com/karpathy/status/2116957135661945283"
-    },
-    {
-     "label": "HN讨论",
-     "url": "https://news.ycombinator.com/item?id=50333877"
     }
    ],
    "top": true,
-   "category": "其他",
+   "category": "工具应用",
    "pipeline": [
-    "下载 HN 12G 数据",
-    "Claude Opus 5.5 过滤评论",
-    "筛选高推荐视频"
+    "下载 HN 评论数据",
+    "Claude 过滤视频链接",
+    "搭建前端展示"
    ],
    "platform": "X",
+   "plain": "一个专门推荐优质视频的纯净版 YouTube，没有乱七八糟的广告和垃圾推荐。",
+   "relevance": "找 B 站选题时，可以直接看这里精选的高质量科技视频。",
+   "level": "入门",
    "ts": "2026-11-01T18:14:00+00:00",
    "score": 55992.0965,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "AI 驱动的《原神》风格动作游戏 Demo",
-   "summary": "在 24 小时内利用 AI 工具链完成了一个具备完整战斗系统的浏览器端动作游戏原型。",
-   "how": "Claude Code 负责核心逻辑，Opus 5.5 进行空间感知规划，Tripo P2.0/H3.1 生成角色与场景。",
+   "title": "AI 驱动的《原神》风动作游戏 Demo",
+   "summary": "作者参加线下工作坊时，用一条提示词让 AI 自动生成了包含 2D/3D 资产的浏览器端动作游戏。",
+   "how": "Claude Opus 5.5 写代码，Miora Design (GPT Image 2.5) 生成图像，Tripo 生成 3D 模型。",
    "endorsement": "",
-   "why": "验证了“LLM 写逻辑 + AI 生成资产”的快速游戏开发管线。",
+   "why": "完美契合读者对 AI 游戏制作管线的兴趣。",
    "source": "@Nenlyonis",
    "uses": [
     "游戏",
@@ -94,7 +54,8 @@
    ],
    "models": [
     "Claude",
-    "GPT"
+    "GPT",
+    "Tripo"
    ],
    "agents": [
     "Claude Code"
@@ -109,57 +70,24 @@
    "category": "游戏",
    "pipeline": [
     "Opus 5.5 规划关卡",
-    "Tripo CLI 生成 3D 资产",
+    "Tripo CLI 生成细节",
     "Unity 引擎整合"
    ],
    "platform": "X",
+   "plain": "一天时间做出来的开放世界风格游戏，角色和场景都是 AI 生成的。",
+   "relevance": "展示了 AI 辅助做大型游戏场景的完整流程，适合参考。",
+   "level": "进阶",
    "ts": "2026-11-02T13:52:00+00:00",
    "score": 267.8735,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "开源宇宙探索器 Universe Explorer",
-   "summary": "包含 20 个真实星系和 767 颗行星的 3D 交互式网页应用，附带科幻设计系统。",
-   "how": "完全由 Codex (GPT-6.1 Sol) 辅助构建，基于 Three.js 实现实时渲染。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "展示了 Codex 在处理复杂 3D 数学和图形学代码时的能力。",
-   "source": "@velrino",
-   "uses": [
-    "3D",
-    "小工具"
-   ],
-   "models": [
-    "GPT"
-   ],
-   "agents": [
-    "Codex"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/velrino/status/2116660027385925858"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "Codex 编写粒子系统",
-    "Three.js 渲染星系",
-    "Suno 生成背景音乐"
-   ],
-   "platform": "X",
-   "ts": "2026-11-02T13:36:00+00:00",
-   "score": 94.6195,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "单图生成 360° 旋转互动视频",
-   "summary": "并非传统 3D 建模，而是通过 AI 将单张图片转化为可随手机倾斜而转动的伪 3D 视频。",
-   "how": "使用 MiniMax H3 模型配合 ORB360 LoRA 训练，实现帧序列的前后位移模拟立体感。",
+   "title": "手机倾斜就能看的 3D 效果画作",
+   "summary": "利用 AI 视频模型把静态图片变成 360° 旋转的视频，配合陀螺仪实现伪 3D 效果。",
+   "how": "使用 MiniMax H3 模型加上 ORB360 LoRA 微调生成。",
    "endorsement": "@Hailuo_AI（引用点评）：H3 + ORB360 LoRA has been turning heads for weeks. Now it’s gone interactive.",
-   "why": "低成本实现类似 VR 的视觉反馈，适合移动端内容创作。",
+   "why": "非常实用的视觉动效技巧，适合短视频创作。",
    "source": "@monoradio102",
    "uses": [
     "动画视频",
@@ -171,120 +99,147 @@
     {
      "label": "作品",
      "url": "https://x.com/monoradio102/status/2116746974716432602"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/Hailuo_AI/status/2117108833055277108"
     }
    ],
-   "top": false,
+   "top": true,
    "category": "动画视频",
    "pipeline": [
-    "MiniMax H3 生成基础视频",
-    "ORB360 LoRA 增强旋转",
-    "手机陀螺仪交互"
+    "输入单张原画",
+    "MiniMax H3 生成旋转视频",
+    "ORB360 LoRA 增强立体感"
    ],
    "platform": "X",
+   "plain": "不用建复杂的 3D 模型，一张平面的画就能随着手机转动产生立体错觉。",
+   "relevance": "做视觉设计或海报时，可以用这种低成本方式增加互动感。",
+   "level": "入门",
    "ts": "2026-11-02T04:17:00+00:00",
    "score": 7037.835,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "AI 生成的恐怖捉鬼游戏",
-   "summary": "一款真正具有惊吓效果的恐怖游戏，展示了多模态 AI 在游戏氛围营造上的潜力。",
-   "how": "结合 OpenAI Astra 6 的逻辑能力与 Tripo 的 3D 资产生成，通过 Unity 引擎落地。",
-   "endorsement": "@tripoai（回复）：Astra 6 + Unity + Tripo is a terrifyingly good stack. Happy Halloween!",
-   "why": "提供了除卡通风格外，写实/恐怖风格游戏的 AI 制作参考。",
-   "source": "@ashen_one",
+   "title": "观众能攻击主播的 Twitch 游戏",
+   "summary": "为 Codex x TwitchCon 黑客松开发的互动游戏，弹幕即武器。",
+   "how": "使用 OpenAI Codex 进行核心逻辑开发。",
+   "endorsement": "@OpenAIDevs（回复）：chat, chill please",
+   "why": "展示了 AI 编程工具在游戏互动机制上的应用。",
+   "source": "@nikmlnkr",
    "uses": [
     "游戏"
    ],
-   "models": [
-    "GPT"
+   "models": [],
+   "agents": [
+    "Codex"
    ],
-   "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/ashen_one/status/2116589723271450810"
+     "url": "https://x.com/nikmlnkr/status/2116524847975268651"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2117250373014749584"
     }
    ],
    "top": false,
    "category": "游戏",
    "pipeline": [
-    "Astra 6 生成剧情",
-    "Unity CLI 搭建框架",
-    "Tripo 3D 生成怪物",
-    "Fish Audio 配音"
+    "Codex 编写逻辑",
+    "Twitch API 接入弹幕",
+    "实时渲染战斗画面"
    ],
    "platform": "X",
-   "ts": "2026-11-01T23:29:00+00:00",
-   "score": 45.8945,
+   "plain": "直播时观众发弹幕就能控制武器打主播，主播只能靠走位躲避求生。",
+   "relevance": "如果做直播内容，这种强互动的玩法能极大提升趣味性。",
+   "level": "开发者",
+   "ts": "2026-11-02T13:40:00+00:00",
+   "score": 7.3905,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "无登录的番茄钟学习计时器",
+   "summary": "用 AI 快速搭建的个人效率工具，支持中英文和深色模式。",
+   "how": "全程使用 Codex 生成代码。",
+   "endorsement": "@OpenAIDevs（回复）：now it's time to study!",
+   "why": "典型的“一个周末能做出来”的小工具案例。",
+   "source": "@Kikakin66",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/Kikakin66/status/2116545730890621437"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2117250033112293652"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "Codex 生成前端代码",
+    "配置本地存储",
+    "部署到免费托管平台"
+   ],
+   "platform": "X",
+   "plain": "一个极简的学习计时器，不用注册账号，打开网页就能用，还能记录一周的数据。",
+   "relevance": "适合用来管理自己写剧本或剪视频的时间。",
+   "level": "入门",
+   "ts": "2026-11-02T13:38:00+00:00",
+   "score": 9.2425,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Antigravity 用于蛋白质结构研究",
-   "summary": "Google DeepMind 研究人员利用 Antigravity 导航数百万未表征蛋白质并生成湿实验计划。",
-   "how": "通过 Antigravity UI sidecars 构建交互式界面，让 Agent 协助检查结构并制定实验步骤。",
+   "title": "12G HackerNews 全量数据集公开",
+   "summary": "Hugging Face 上提供了完整的 HN 历史数据，Karpathy 的项目就是基于此。",
+   "how": "直接从 Hugging Face 下载数据集文件。",
    "endorsement": "",
-   "why": "展示了 Agent 在科学计算和复杂数据分析领域的最新应用边界。",
-   "source": "@antigravity",
+   "why": "信息差来源，有了数据就能复刻很多爆款工具。",
+   "source": "@vista8",
    "uses": [
+    "工作流",
     "趋势"
    ],
    "models": [],
-   "agents": [
-    "Antigravity"
-   ],
+   "agents": [],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/antigravity/status/2116952756342677919"
+     "url": "https://x.com/vista8/status/2117144714516517148"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-01T17:57:00+00:00",
-   "score": 1505.3955,
+   "plain": "网上有人把过去 20 年的科技论坛帖子打包好了，可以免费下载下来喂给 AI。",
+   "relevance": "你可以用它训练自己的 AI 助手，让它更懂科技圈的黑话和热点。",
+   "level": "进阶",
+   "ts": "2026-11-02T06:40:00+00:00",
+   "score": 683.1804999999999,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Claude API 新增 Message Threads Beta",
-   "summary": "长对话和 Agent 循环现在可以通过服务端保持上下文，显著降低请求大小和首字延迟。",
-   "how": "启用 `message-threads-2026-08-12` beta header，后续请求仅发送新消息而非全量历史。",
+   "title": "TapTap 制造支持对话回滚",
+   "summary": "更新日志显示新增了对话回滚功能，并优化了模型选择界面。",
+   "how": "在编辑器界面点击对应的对话气泡即可回滚。",
    "endorsement": "",
-   "why": "对于构建长周期 Agent 应用的开发者来说，能大幅节省 Token 成本并提升响应速度。",
-   "source": "Claude Platform",
-   "uses": [
-    "工作流"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "GitHub",
-     "url": "https://docs.claude.com/en/release-notes/overview#2026-11-02"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "网站",
-   "ts": "2026-11-02T00:00:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "TapTap 制造支持代码回滚与 Excel 导入",
-   "summary": "对话回滚功能回归，允许一键恢复到之前的代码版本；新增对 CSV/Excel/HTML 格式文档的支持。",
-   "how": "在编辑器中直接使用回滚按钮，或在资源管理中上传表格数据作为游戏配置源。",
-   "endorsement": "",
-   "why": "降低了 AI 编程试错的心理负担，方便策划案直接转化为游戏数据。",
-   "source": "TapTap Maker",
+   "why": "直接降低了非程序员使用 AI 造游戏的门槛。",
+   "source": "TapTap 制造",
    "uses": [
     "游戏",
     "工作流"
@@ -301,94 +256,77 @@
    "category": "",
    "pipeline": [],
    "platform": "TapTap",
+   "plain": "用 AI 改代码改坏了，现在可以一键退回到之前的版本，不用担心全盘崩溃。",
+   "relevance": "如果你在用 TapTap 做小游戏，这个功能能救命。",
+   "level": "入门",
    "ts": "2026-11-02T00:00:00+00:00",
    "score": 0.0,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Gemini 2.5 Pro 弃用与自动路由",
-   "summary": "Gemini 2.5 Pro 正式弃用，12 月 1 日后所有请求将自动路由至 Gemini 3.8 Flash 并按其计费。",
-   "how": "开发者需尽快迁移代码中的模型名称，或接受自动降级带来的性能变化。",
+   "title": "Claude API 长对话提速",
+   "summary": "Messages API 推出 message threads beta 版，服务端保留上下文，客户端只传新消息。",
+   "how": "在请求头中添加 `message-threads-2026-08-12`。",
    "endorsement": "",
-   "why": "提醒依赖旧版 Gemini API 的项目及时更新，避免服务中断或意外扣费。",
-   "source": "Gemini API",
+   "why": "解决 Agent 开发中的性能痛点。",
+   "source": "Claude Platform",
    "uses": [
-    "工作流"
+    "工作流",
+    "趋势"
    ],
    "models": [
-    "Gemini"
+    "Claude"
    ],
-   "agents": [],
+   "agents": [
+    "Claude Code"
+   ],
    "links": [
     {
      "label": "原文",
-     "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-11-02"
+     "url": "https://docs.claude.com/en/release-notes/overview#2026-11-02"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "网站",
+   "plain": "跟 AI 聊得越久它反应越慢？现在官方出了新功能，能让超长对话也保持秒回。",
+   "relevance": "如果你在开发需要长期记忆的 Agent，这能大幅改善体验。",
+   "level": "开发者",
    "ts": "2026-11-02T00:00:00+00:00",
    "score": 0.0,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "Agentic Engineering 的常见误区",
-   "summary": "指出人类不应成为 Agent 工作流的瓶颈，提倡建立“近循环”系统让 Agent 自主运行大部分任务。",
-   "how": "通过设计自动化监控和反馈机制，减少人工 Prompting 的频率。",
+   "title": "设计师转型 AI 工程师的一年",
+   "summary": "分享了自己从零基础到搭建自动化 Agent 系统、开源获 9000 Star 的心路历程。",
+   "how": "利用 Agent 自动化系统和持续学习。",
    "endorsement": "",
-   "why": "对于希望提升 AI 编程效率的用户，提供了从“手动驾驶”到“自动驾驶”的思维转变。",
-   "source": "IndyDevDan",
+   "why": "印证了读者画像中“不一定写代码也能做出东西”的可能性。",
+   "source": "@Khazix0918",
    "uses": [
-    "工作流",
-    "趋势"
-   ],
-   "models": [],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "观看",
-     "url": "https://www.youtube.com/watch?v=1v7ldJiyH-Y"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "YouTube",
-   "ts": "2026-11-02T14:00:00+00:00",
-   "score": 20.142,
-   "day": ""
-  },
-  {
-   "kind": "opinion",
-   "title": "浙大团队定义个人 Agent 标准",
-   "summary": "发布 nanoMuse 论文，以 Meta Muse 为对照，探讨理想个人 Agent 应具备的系统架构和能力。",
-   "how": "开源了相关代码和论文，供社区研究和复现。",
-   "endorsement": "",
-   "why": "学术界开始介入 Agent 形态的定义，可能影响未来个人助理的开发方向。",
-   "source": "@shao__meng",
-   "uses": [
-    "趋势"
+    "趋势",
+    "工作流"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/shao__meng/status/2117171145342644530"
+     "url": "https://x.com/Khazix0918/status/2117054331849720246"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-02T08:25:00+00:00",
-   "score": 199.685,
+   "plain": "一个完全不懂代码的设计师，靠 AI 工具一年做出了百万用户的产品。",
+   "relevance": "对于想用 AI 跨界做产品的创作者来说，这是最好的励志样本。",
+   "level": "入门",
+   "ts": "2026-11-02T00:41:00+00:00",
+   "score": 532.616,
    "day": ""
   },
   {
@@ -414,6 +352,9 @@
    "category": "其他",
    "pipeline": [],
    "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-02T15:26:00+00:00",
    "score": 12093.713,
    "day": ""
@@ -441,16 +382,49 @@
    "category": "其他",
    "pipeline": [],
    "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-02T14:49:00+00:00",
    "score": 10.765,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@shettyprajwal_: Thank you for 500 followers! Let's ship thi",
+   "summary": "Thank you for 500 followers! Let's ship this game before GTA 6 release!! This is day 10 of building GTA style Bengaluru game! Below is an ACTUAL GAMEPLAY FOOTAG",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/shettyprajwal_/status/2114914992310907216"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-02T13:38:00+00:00",
+   "score": 199.0255,
    "day": ""
   }
  ],
  "agent_cards": [
   {
    "agent": "Claude Code",
-   "change": "API 新增 message threads beta，优化长对话延迟；支持通过 MCP 接入 Tripo 3D 资产库。",
-   "tip": "尝试使用 Karpathy 的思路，用 Claude 批量清洗本地数据（如 RSS、邮件）以构建个性化信息源。",
+   "change": "API 层面支持 Message Threads Beta，显著降低长对话的首字延迟（TTFT）。",
+   "tip": "在处理大量文本（如 Karpathy 的 HackerTube 项目）时，尝试开启该特性以保持流畅度。",
    "links": [
     {
      "label": "原文",
@@ -460,19 +434,19 @@
   },
   {
    "agent": "Codex",
-   "change": "在 OpenAI DevDay Hackathon 中表现活跃，常用于快速构建 Web App 和游戏原型。",
-   "tip": "结合 GPT-6.1 Sol 的强大推理能力，可用于处理复杂的 3D 坐标计算和物理引擎逻辑。",
+   "change": "在 DevDay 黑客松中表现亮眼，多个获奖作品均基于 Codex 构建。",
+   "tip": "适合用于快速生成带有特定逻辑的小型 Web App 或游戏原型。",
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/velrino/status/2116660027385925858"
+     "url": "https://x.com/im_yash/status/2117058393177506146"
     }
    ]
   },
   {
    "agent": "Antigravity",
-   "change": "被 Google DeepMind 用于蛋白质结构导航和实验计划生成，支持 UI Sidecars 交互。",
-   "tip": "关注其在科学计算和复杂数据分析领域的 Agent 编排能力。",
+   "change": "Google DeepMind 展示了其在科学领域的应用能力。",
+   "tip": "除了写代码，还可以利用其 Sidecars UI 插件来可视化复杂数据（如蛋白质结构）。",
    "links": [
     {
      "label": "原文",
@@ -483,11 +457,11 @@
  ],
  "actions": [
   {
-   "title": "搭建个人版 HackerTube 或精选阅读器",
-   "use": "小工具",
-   "direction": "做小工具 / Skill",
-   "time": "半天",
-   "first_step": "下载 HuggingFace 上的 HackerNews 数据集，使用 Claude Opus 5.5 编写脚本筛选特定主题的高赞链接。",
+   "title": "复刻一个垂直领域的“纯净版”推荐站",
+   "use": "工作流",
+   "direction": "改进工作流 / 做小工具",
+   "time": "一个周末",
+   "first_step": "去 Hugging Face 搜索 'HackerNews' 数据集，或者寻找你所在领域（如电影剧本、设计灵感）的类似开源数据，丢给 Claude 让它帮你筛选出 Top 100 资源。",
    "links": [
     {
      "label": "基于",
@@ -496,53 +470,52 @@
    ]
   },
   {
-   "title": "测试 Tripo MCP 集成",
-   "use": "3D",
-   "direction": "改进工作流",
-   "time": "30 分钟",
-   "first_step": "在 Claude Code 或 Cursor 中配置 Tripo MCP 服务器，尝试用自然语言搜索并下载一个 3D 模型放入项目。",
+   "title": "尝试“文字描述 -> 3D 场景”的游戏开发管线",
+   "use": "游戏",
+   "direction": "了解趋势 / 做小工具",
+   "time": "半天",
+   "first_step": "阅读 @Nenlyonis 的推文，了解如何用 Claude Code 调用 Tripo 的接口，试着生成一个简单的 3D 房间场景。",
    "links": [
     {
      "label": "基于",
-     "url": "https://t.co/6L0w4ecgBU"
+     "url": "https://x.com/Nenlyonis/status/2117253593371922601"
     }
    ]
   },
   {
-   "title": "体验 TapTap 制造的代码回滚功能",
-   "use": "游戏",
-   "direction": "了解趋势",
+   "title": "测试单图转 3D 视差效果的短视频模板",
+   "use": "动画视频",
+   "direction": "内容选题",
    "time": "30 分钟",
-   "first_step": "打开 TapTap 制造编辑器，故意让 AI 写一段有 Bug 的代码，然后使用新的回滚功能恢复，观察其对开发心态的影响。",
+   "first_step": "找一张你设计的海报或插画，使用 MiniMax H3 或类似的图生视频工具，尝试生成一段 360 度环绕视角的视频，看看是否适合作为 B 站视频的片头。",
    "links": [
     {
      "label": "基于",
-     "url": "https://maker.taptap.cn/help/updates#2026-11-02"
+     "url": "https://x.com/monoradio102/status/2116746974716432602"
     }
    ]
   }
  ],
  "summaries": {
   "works": [
-   "Tripo 官方推出 3D Junkyard 平台，支持 MCP 接入 Claude Code/Codex",
-   "Karpathy 用 Claude Opus 5.5 过滤 HN 数据做出 HackerTube",
-   "开发者利用 Codex + Tripo + Unity 快速生成恐怖游戏和动作游戏 Demo"
+   "Codex + Tripo 成为 AI 游戏开发标配管线",
+   "Karpathy 的 HackerTube 爆火，引发数据二创热潮",
+   "MiniMax H3 结合 LoRA 实现单图转 3D 交互"
   ],
   "tips": [
-   "Antigravity 被用于蛋白质结构导航与实验计划生成",
-   "Claude API 新增 message threads beta，优化长对话首字延迟",
-   "TapTap 制造更新：支持对话回滚代码版本及 CSV/Excel 文档上传"
+   "Hugging Face 提供 12G HackerNews 数据集可白嫖",
+   "TapTap 制造新增对话回滚功能防代码写崩",
+   "Antigravity 可用于处理百万级蛋白质结构验证"
   ],
   "agents": [
-   "Codex 成为 DevDay Hackathon 热门工具，用于构建宇宙探索器和番茄钟",
-   "Claude Code 结合 Tripo MCP 实现 3D 资产搜索与复用",
-   "GPT-Live API 开放 SIP 电话呼叫功能"
+   "Claude Code：长对话支持消息线程，降低首字延迟",
+   "Codex：被广泛用于快速生成独立小游戏和工具",
+   "Cursor：配合 Grok Bot 在 X 平台内直接运行网页游戏"
   ]
  },
  "routes": [
-  "Opus 5.5 关卡设计 → Tripo CLI 填充细节 → Unity 引擎运行",
-  "HuggingFace 数据集下载 → Claude Opus 5.5 过滤清洗 → 前端展示",
-  "Codex 编写逻辑 → Three.js 渲染场景 → Suno 生成配乐"
+  "Opus 5.5 规划关卡 → Tripo CLI 生成 3D 资产 → Unity/Blender 组装",
+  "下载 HF 开源数据集 → Claude Opus 5.5 清洗筛选 → 搭建垂直推荐网站"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

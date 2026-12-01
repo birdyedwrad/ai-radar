@@ -1,162 +1,50 @@
 {
  "date": "2026-11-17",
- "overview": "腾讯 Hy4 Flash 与 Qwen4-Max 发布，AI 3D 生成与 Agent 编码工具迎来密集更新。",
- "window_text": "最近 24 小时（截止 2026-11-17 15:24 UTC）",
+ "overview": "腾讯 Hy4 Flash 与 Qwen4-Max 发布，Tripo 3D Agent 工作流爆火，Claude Code 支持 iPhone Duo。",
+ "window_text": "最近 24 小时（截止 2026-12-01 04:13 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "AI Agent 全自动跑通 3D 生产管线",
-   "summary": "展示如何利用 Claude Fable 5.2 配合 Tripo Agentic Canvas，从想法直接生成、绑定骨骼并动画化 3D 角色。",
-   "how": "使用 Claude Fable 5.2 进行任务规划，通过 Tripo Agentic Canvas 执行节点式 3D 资产生成与批量处理。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "适合需要快速产出 3D 素材的 B 站创作者或独立开发者。",
-   "source": "@heyrobinai / @tripoai",
-   "uses": [
-    "3D",
-    "工作流"
-   ],
-   "models": [
-    "Claude",
-    "Tripo"
-   ],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/heyrobinai/status/2121533550059004169"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2122655269301932218"
-    }
-   ],
-   "top": true,
-   "category": "3D",
-   "pipeline": [
-    "Claude Fable 5.2 规划节点",
-    "Tripo Agentic Canvas 生成资产",
-    "批量 Rig 与 Animate"
-   ],
-   "platform": "X",
-   "ts": "2026-11-17T11:37:00+00:00",
-   "score": 271.444,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "用 Hy4 Flash 一小时生成完整小游戏",
-   "summary": "用户利用腾讯新发布的 Hy4 Flash 模型，在 63 分钟内从零构建了一款包含剑、火箭、医疗包等元素的 3D 游戏。",
-   "how": "直接使用 Tencent Hy4 Flash 模型生成游戏代码与资源，无需复杂外部工具链。",
+   "title": "Hy4 Flash 一键生成 3D 游戏场景",
+   "summary": "用户测试 Hy4 Flash 模型，15 分钟内生成了包含多种元素的 3D 游戏场景，成本比前代低十倍。",
+   "how": "使用 Hy4 Flash 模型输入提示词，通过 WorkBuddy 平台免费体验。",
    "endorsement": "@TencentHunyuan 引用点评，未附评论。",
-   "why": "验证了 Flash 类模型在游戏原型开发中的极速潜力。",
-   "source": "@kate_osita_ / @TencentHunyuan",
+   "why": "低成本快速出 Demo，适合内容创作。",
+   "source": "@RebeccahAdson / TencentHunyuan",
    "uses": [
-    "游戏"
+    "游戏",
+    "趋势"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/kate_osita_/status/2122289623837896727"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/TencentHunyuan/status/2122590350594412569"
+     "url": "https://x.com/RebeccahAdson/status/2122289568615723264"
     }
    ],
    "top": true,
    "category": "游戏",
    "pipeline": [
-    "Hy4 Flash 生成游戏机制",
-    "63分钟完成开发"
-   ],
-   "platform": "X",
-   "ts": "2026-11-17T07:19:00+00:00",
-   "score": 190.827,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Hy4 Flash 极速生成 3D 浮空宝塔",
-   "summary": "中文博主展示用 Hy4 Flash 生成的 3D 体素浮空宝塔，强调其速度快且免费两周的优势。",
-   "how": "通过提示词直接让 Hy4 Flash 生成 3D 体素风格场景。",
-   "endorsement": "@TencentHunyuan 引用点评，未附评论。",
-   "why": "适合需要快速搭建 3D 背景或场景的视频创作者。",
-   "source": "@leo114119 / @TencentHunyuan",
-   "uses": [
-    "3D"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/leo114119/status/2122313773910458855"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/TencentHunyuan/status/2122583422845812857"
-    }
-   ],
-   "top": true,
-   "category": "3D",
-   "pipeline": [
     "Hy4 Flash 生成 3D 场景",
-    "15分钟完成建模"
+    "WorkBuddy 平台运行"
    ],
    "platform": "X",
-   "ts": "2026-11-17T06:51:00+00:00",
-   "score": 19.4285,
+   "plain": "用腾讯新模型快速做出带剑、火箭的 3D 小游戏，只要十几分钟。",
+   "relevance": "适合快速验证游戏创意或做 B 站演示视频。",
+   "level": "入门",
+   "ts": "2026-11-17T07:13:00+00:00",
+   "score": 196.013,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Hy4 Flash vs Haiku 5.5：孔雀 SVG 动画实测",
-   "summary": "对比测试显示 Hy4 Flash 在生成孔雀 SVG 动画时成本极低（$0.0244），但作者仍偏好 Haiku 5.5 的效果。",
-   "how": "使用相同 Prompt 让两个模型生成孔雀 SVG 动画，记录时间与成本。",
-   "endorsement": "@TencentHunyuan 引用点评，未附评论。",
-   "why": "为选择低成本 SVG 生成模型提供参考数据。",
-   "source": "@SahilPanhotra / @TencentHunyuan",
-   "uses": [
-    "动画视频",
-    "趋势"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/SahilPanhotra/status/2122257048184455329"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/TencentHunyuan/status/2122583415287611596"
-    }
-   ],
-   "top": false,
-   "category": "动画视频",
-   "pipeline": [
-    "Hy4 Flash 生成 SVG",
-    "对比 Claude Haiku 5.5"
-   ],
-   "platform": "X",
-   "ts": "2026-11-17T06:51:00+00:00",
-   "score": 63.23,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "一套工作流生成整个舞蹈团队",
-   "summary": "利用 Tripo Agentic Canvas 将四个舞者概念统一处理，生成网格、贴图并绑定骨骼，最后通过文本提示生成嘻哈、街舞等动作。",
-   "how": "输入多个角色概念，在 Tripo 中运行 Smart Mesh -> Texture -> Rig 流水线，并用文本控制动作。",
+   "title": "Tripo 批量生成并动画化舞蹈角色",
+   "summary": "利用 Tripo Agentic Canvas 将四个舞者概念转化为 3D 模型，并通过文本提示生成嘻哈、街舞等动作。",
+   "how": "上传概念图至 Tripo，运行 Smart Mesh -> Texture -> Rig 流水线，输入动作描述。",
    "endorsement": "@tripoai 转发，未附评论。",
-   "why": "展示了 AI 批量生成带动作角色的强大能力，适合群像视频。",
-   "source": "@dylannknox / @tripoai",
+   "why": "完整的 AI 3D 角色生产管线，极具参考价值。",
+   "source": "@dylannknox / Tripo",
    "uses": [
     "3D",
     "动画视频"
@@ -175,129 +63,63 @@
      "url": "https://x.com/tripoai/status/2122484332237652283"
     }
    ],
-   "top": false,
+   "top": true,
    "category": "3D",
    "pipeline": [
     "Tripo Agentic Canvas",
-    "Smart Mesh → Texture → Rig",
-    "文本驱动动作"
+    "Smart Mesh",
+    "Texture",
+    "Rig",
+    "Text Prompt Animation"
    ],
    "platform": "X",
+   "plain": "给四个跳舞的概念图，AI 自动建模、贴图、绑骨，还能让角色动起来。",
+   "relevance": "为动画短片或游戏 NPC 快速制作资产。",
+   "level": "进阶",
    "ts": "2026-11-17T00:17:00+00:00",
    "score": 109.694,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "GPT+Codex 打造多视频同步对比播放器",
-   "summary": "日本开发者用 GPT 和 Codex 制作了一个基于 mpv 的工具，可同时播放多个视频并应用 LUT，极大提升实拍素材筛选效率。",
-   "how": "使用 GPT 辅助设计架构，Codex 编写核心播放与同步逻辑。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "对视频剪辑师和创作者极具实用价值，解决多版本对比痛点。",
-   "source": "@YAMIKEN123 / @OpenAIDevs",
+   "title": "Slack Moji：文字描述生成 Emoji",
+   "summary": "一个 Hugging Face Space，允许用户通过自然语言描述即时生成自定义 Slack Emoji。",
+   "how": "访问 HF Space，输入描述，查看生成的像素风格图标。",
+   "endorsement": "",
+   "why": "轻量级实用工具，易于集成到工作流。",
+   "source": "cfahlgren1/slack-moji (HF)",
    "uses": [
-    "小工具",
-    "工作流"
+    "小工具"
    ],
-   "models": [
-    "GPT"
-   ],
-   "agents": [
-    "Codex"
-   ],
+   "models": [],
+   "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/YAMIKEN123/status/2121851687933821035"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/OpenAIDevs/status/2122418037181820931"
+     "url": "https://huggingface.co/spaces/cfahlgren1/slack-moji"
     }
    ],
-   "top": false,
+   "top": true,
    "category": "工具应用",
    "pipeline": [
-    "GPT + Codex",
-    "基于 mpv 开发",
-    "多视频同步对比"
+    "Tiny Model",
+    "Browser Rendering"
    ],
-   "platform": "X",
-   "ts": "2026-11-16T19:54:00+00:00",
-   "score": 199.87,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "企业级开源自媒体运营系统",
-   "summary": "一个完全开源的自媒体运营系统，支持多平台内容数据可视化、涨粉转化分析，并配备一键发布助手插件。",
-   "how": "GitHub 开源项目，集成各平台 API 进行数据抓取与展示。",
-   "endorsement": "",
-   "why": "适合需要管理多账号、分析数据的 B 站 UP 主或新媒体运营。",
-   "source": "@liyue_ai / @czzzzzzJ_",
-   "uses": [
-    "小工具",
-    "工作流"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/liyue_ai/status/2122521280511619353"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [
-    "开源项目",
-    "多平台数据可视化",
-    "发布助手插件"
-   ],
-   "platform": "X",
-   "ts": "2026-11-17T02:44:00+00:00",
-   "score": 1092.457,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "SubCast：播客学习神器，边听边问",
-   "summary": "开源工具 SubCast 支持全网播客搜索、本地 ASR 转写、LLM 实时问答及金句海报生成，解决海外播客无字幕痛点。",
-   "how": "结合本地语音识别模型与大语言模型 API，实现音视频内容的深度交互。",
-   "endorsement": "",
-   "why": "极大提升信息获取效率，适合依赖播客学习的创作者。",
-   "source": "@vista8",
-   "uses": [
-    "小工具",
-    "工作流"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/vista8/status/2122712433441849731"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [
-    "本地 ASR 模型",
-    "LLM 问答",
-    "YouTube 订阅导入"
-   ],
-   "platform": "X",
-   "ts": "2026-11-17T15:24:00+00:00",
-   "score": 275.589,
+   "platform": "Hugging Face",
+   "plain": "输入一段话，浏览器里的小模型直接画出对应的 Slack 表情。",
+   "relevance": "丰富日常沟通或设计素材库。",
+   "level": "入门",
+   "ts": "2026-11-16T16:52:00+00:00",
+   "score": 143.0,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Claude Code 新增 Xcode 插件支持",
-   "summary": "Claude Code 桌面版现已支持 Xcode 插件，可直接构建、运行、测试 App 并渲染 SwiftUI 预览。",
-   "how": "在终端运行 `/plugin install xcode@claude-plugins-official` 即可启用。",
+   "title": "Claude Code 支持 iPhone Duo 模拟器",
+   "summary": "Claude Code 桌面版新增对 iPhone Duo 的支持，可模拟折叠/展开状态测试布局。",
+   "how": "安装 macOS 版 Claude Code，连接 Xcode 27.1+，使用 App Resizability skill。",
    "endorsement": "",
-   "why": "iOS/macOS 开发者可将 AI 编程无缝融入原生开发环境。",
+   "why": "提升移动开发效率的新特性。",
    "source": "@ClaudeDevs",
    "uses": [
     "工作流"
@@ -311,92 +133,97 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/ClaudeDevs/status/2122439104419790958"
+     "url": "https://x.com/ClaudeDevs/status/2122439098740674839"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "在 Claude Code 桌面版里能直接测试折叠屏手机的应用布局。",
+   "relevance": "如果你在做移动端 UI 适配，这能省不少事。",
+   "level": "开发者",
    "ts": "2026-11-16T21:18:00+00:00",
-   "score": 223.5405,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "Claude Code 验证工作流最佳实践",
-   "summary": "Anthropic 官方博客分享 Claude Code 团队如何思考“验证”，指出现在测试和基准检查成本降低，应鼓励 AI 自我验证。",
-   "how": "参考博客文章中的策略，配置 Claude Code 自动运行测试套件。",
-   "endorsement": "",
-   "why": "提升 AI 生成代码的可靠性，减少人工调试时间。",
-   "source": "@ClaudeDevs / HN",
-   "uses": [
-    "工作流"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/ClaudeDevs/status/2122457608963395586"
-    },
-    {
-     "label": "HN讨论",
-     "url": "https://news.ycombinator.com/item?id=50529612"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-16T22:31:00+00:00",
-   "score": 15897.548999999999,
+   "score": 15903.7715,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Antigravity UI 全面重构，强化多 Agent 编排",
-   "summary": "Google Antigravity 界面从头重建，专为并行编排多个 Agent 设计，提供即时可见性与完全控制权。",
-   "how": "更新 Antigravity 客户端以体验新的并行 Agent 管理界面。",
+   "title": "Gemini API 支持语音编辑转录",
+   "summary": "Gemini 3.5 Transcribe 模型更新，支持对已有文本进行语音驱动的编辑、重写和格式化。",
+   "how": "调用 gemini-3.5-transcribe API，传入 source_text 和编辑指令。",
    "endorsement": "",
-   "why": "适合需要同时运行多个 AI 任务的高级用户。",
-   "source": "@antigravity",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [
-    "Antigravity"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/antigravity/status/2122514607726043205"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-17T02:18:00+00:00",
-   "score": 2784.2605,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol",
-   "summary": "OpenAI 推出两款新模型：GPT-6.2 Astra 针对高难度推理与编码，GPT-6.2 Sol 针对日常编码与 Agent 工作流。",
-   "how": "通过 Responses API 或 Chat Completions 调用新模型 ID。",
-   "endorsement": "",
-   "why": "为不同复杂度的编码任务提供更精准的模型选择。",
-   "source": "OpenAI Developers Changelog",
+   "why": "音频处理能力的实质增强。",
+   "source": "Google AI",
    "uses": [
     "工作流",
     "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-11-17"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "新的 Gemini 模型不仅能听写，还能根据你的指令修改已转录的文字。",
+   "relevance": "优化视频字幕校对或会议记录整理流程。",
+   "level": "开发者",
+   "ts": "2026-11-17T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Harness Engineer 岗位兴起讨论",
+   "summary": "Reddit 热议为何企业需自建 Agent Harness，指出模型负责推理，Harness 负责上下文管理和工具执行。",
+   "how": "",
+   "endorsement": "",
+   "why": "揭示 AI 应用开发的深层架构需求。",
+   "source": "@shao__meng",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2122492485872308640"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "大家开始讨论为什么有了现成 AI 编程工具，公司还要专门招人搭“脚手架”。",
+   "relevance": "了解 AI 工程落地的最新分工趋势。",
+   "level": "入门",
+   "ts": "2026-11-17T00:50:00+00:00",
+   "score": 91.483,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "GPT Image 2.5 生成东方幻想海报",
+   "summary": "分享使用 GPT Image 2.5 生成“守岸人”主题 3D CG 海报的详细提示词和效果。",
+   "how": "使用特定中文提示词，强调 semi-realistic anime-style 3D character render。",
+   "endorsement": "",
+   "why": "高质量的视觉生成案例，提示词可复用。",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频",
+    "小工具"
    ],
    "models": [
     "GPT"
@@ -404,26 +231,63 @@
    "agents": [],
    "links": [
     {
+     "label": "作品",
+     "url": "https://x.com/liyue_ai/status/2122360041919685073"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "GPT Image 2.5",
+    "Prompt Engineering"
+   ],
+   "platform": "X",
+   "plain": "用 GPT 图像模型画出高精度的 3D 风格东方幻想女性角色海报。",
+   "relevance": "视觉设计灵感，可用于视频封面或宣传图。",
+   "level": "入门",
+   "ts": "2026-11-16T16:04:00+00:00",
+   "score": 18.8505,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "SubCast：本地化播客转写与问答工具",
+   "summary": "推荐 SubCast 工具，支持全网播客订阅、本地 ASR 转写、LLM 问答及金句海报生成。",
+   "how": "下载开源项目，配置本地 CLI 和 API，导入 YouTube 订阅源。",
+   "endorsement": "",
+   "why": "解决英文播客无字幕痛点，提升信息获取效率。",
+   "source": "@vista8",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
      "label": "原文",
-     "url": "https://developers.openai.com/changelog#2026-11-17"
+     "url": "https://x.com/vista8/status/2122712433441849731"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
-   "platform": "网站",
-   "ts": "2026-11-17T00:00:00+00:00",
-   "score": 0.0,
+   "platform": "X",
+   "plain": "一个开源软件，能把长播客转成文字，还能让你边听边问 AI 问题。",
+   "relevance": "辅助学习海外优质播客内容，提取选题灵感。",
+   "level": "进阶",
+   "ts": "2026-11-17T15:24:00+00:00",
+   "score": 275.589,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "TapTap 制造支持 PC/Mac 实机测试",
-   "summary": "TapTap 制造更新后，用户在 PC/Mac 上可使用实际测试功能拉起 TapTap 进行实机测试，并优化了额度可视化。",
-   "how": "在 TapTap 制造后台开启实机测试选项。",
+   "title": "TapTap 制造更新：可视化额度与实机测试",
+   "summary": "TapTap 制造更新日志显示，Free 模型新增额度可视化，PC/Mac 端支持拉起 TapTap 进行实机测试。",
+   "how": "登录 TapTap 制造后台查看更新。",
    "endorsement": "",
-   "why": "简化移动端游戏开发的测试流程。",
-   "source": "TapTap 制造更新日志",
+   "why": "改善独立游戏开发者的调试体验。",
+   "source": "TapTap 制造",
    "uses": [
     "游戏",
     "工作流"
@@ -440,19 +304,197 @@
    "category": "",
    "pipeline": [],
    "platform": "TapTap",
+   "plain": "做游戏的平台现在能看到剩余额度百分比，还能直接在电脑上测手机游戏。",
+   "relevance": "如果你在用 TapTap 做小游戏，这些更新很实用。",
+   "level": "入门",
    "ts": "2026-11-17T00:00:00+00:00",
    "score": 0.0,
    "day": ""
   },
   {
-   "kind": "opinion",
-   "title": "软件工厂是临时问题，Agent 协作空间才是关键",
-   "summary": "观点认为模型终将学会自建软件工厂，更值得关注的是如何构建让人与 Agent 高效协作的工作空间。",
-   "how": "",
-   "endorsement": "",
-   "why": "启发读者思考未来 AI 编程工具的形态。",
-   "source": "@trq212",
+   "kind": "work",
+   "title": "Hy4 Flash 生成 3D 体素浮空宝塔",
+   "summary": "用户测试 Hy4 Flash，认为其速度不错，能力接近 DeepSeek v4.1 Flash，且目前免费两周。",
+   "how": "输入提示词生成 3D 体素艺术。",
+   "endorsement": "@TencentHunyuan 引用点评，未附评论。",
+   "why": "免费窗口期，适合尝试低成本 3D 生成。",
+   "source": "@leo114119",
    "uses": [
+    "3D",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/leo114119/status/2122313773910458855"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Hy4 Flash",
+    "One-shot Generation"
+   ],
+   "platform": "X",
+   "plain": "用腾讯新模型一次性生成了一个复杂的 3D 体素风格宝塔。",
+   "relevance": "展示 Flash 类模型在 3D 建模上的性价比。",
+   "level": "入门",
+   "ts": "2026-11-17T06:51:00+00:00",
+   "score": 19.4285,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Antigravity SDK 多智能体协作教程",
+   "summary": "演示 Gemini 4 Hydrogen 和 Carbon 通过 Antigravity SDK 协作，自动化处理 GitHub Issue 和 PR。",
+   "how": "参考 Google DevRel Nohe 的视频教程，配置双 Agent 工作流。",
+   "endorsement": "",
+   "why": "前沿的多 Agent 协作实践案例。",
+   "source": "@googledevs",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2122449973300298188"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "谷歌展示了如何让两个 AI 助手配合，自动修 Bug 和改界面。",
+   "relevance": "学习如何编排多个 Agent 处理复杂开发任务。",
+   "level": "开发者",
+   "ts": "2026-11-16T22:01:00+00:00",
+   "score": 447.325,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Kling Image 4.0 发布",
+   "summary": "快手可灵发布 Kling Image 4.0，强调其在瞬间捕捉和世界扩展方面的能力。",
+   "how": "访问可灵官网体验。",
+   "endorsement": "",
+   "why": "国内头部视频/图像模型的重要更新。",
+   "source": "@Kling_ai",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Kling_ai/status/2122707362603794601"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "可灵发布了新的图像生成模型，号称能探索画面之外的世界。",
+   "relevance": "关注视频/图像生成模型的迭代，寻找更好的素材来源。",
+   "level": "入门",
+   "ts": "2026-11-17T15:04:00+00:00",
+   "score": 4509.0925,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Tripo 构建中世纪市场 3D 场景",
+   "summary": "基于 Fable 5.2 的热潮，作者使用 Tripo Agentic Canvas 从参考图生成了包含角色、摊位的完整 3D 场景。",
+   "how": "上传参考图，利用 Tripo 的节点规划功能生成资产并组装。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "展示了从单图到完整场景的 AI 生成潜力。",
+   "source": "@alex_prompter",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [
+    "Tripo",
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/alex_prompter/status/2122298882050687171"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Tripo Agentic Canvas",
+    "Scene Construction"
+   ],
+   "platform": "X",
+   "plain": "用 Tripo 把一张参考图变成了整个热闹的中世纪集市，包括摊位和人物。",
+   "relevance": "为故事背景或游戏关卡提供快速搭建方案。",
+   "level": "进阶",
+   "ts": "2026-11-17T00:16:00+00:00",
+   "score": 144.484,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code 验证机制思考",
+   "summary": "官方博客文章阐述 Claude Code 团队关于 Verification 的理念，强调廉价检查对代码质量的提升。",
+   "how": "阅读博客链接，了解如何在 Claude Code 中启用更多验证步骤。",
+   "endorsement": "",
+   "why": "深入理解 AI 编程的核心逻辑。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Anthropic 团队解释为什么让 AI 自己检查代码（跑测试、基准）能让它写得更好。",
+   "relevance": "理解如何更好地利用 AI 编程工具的自我纠错能力。",
+   "level": "开发者",
+   "ts": "2026-11-17T10:20:00+00:00",
+   "score": 900.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenRouter 集成进 Hugging Face",
+   "summary": "Hugging Face 宣布与 OpenRouter 合作，直接集成路由功能，统一 Token 和 Endpoint。",
+   "how": "在 HF Hub 上使用集成的 Inference Widget。",
+   "endorsement": "",
+   "why": "基础设施整合，降低多模型使用门槛。",
+   "source": "@huggingface",
+   "uses": [
+    "工作流",
     "趋势"
    ],
    "models": [],
@@ -460,45 +502,118 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/trq212/status/2122438326431154210"
+     "url": "https://x.com/huggingface/status/2122393775314264519"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-16T21:15:00+00:00",
-   "score": 7904.0635,
+   "plain": "以后在 Hugging Face 上就能直接用 OpenRouter 调各种大模型，不用换账号。",
+   "relevance": "简化模型调用流程，方便对比不同模型效果。",
+   "level": "开发者",
+   "ts": "2026-11-16T18:18:00+00:00",
+   "score": 2832.0465,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "LongCat 音频驱动数字人视频",
+   "summary": "Hugging Face Trending Space，展示 Meituan LongCat 的音频驱动 Talking-head 视频生成能力。",
+   "how": "上传图片和音频文件，生成同步口型的视频。",
+   "endorsement": "",
+   "why": "高质量开源数字人生成方案。",
+   "source": "victor/LongCat-Video-Avatar-1.6 (HF)",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/victor/LongCat-Video-Avatar-1.6"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "LongCat-Video-Avatar 1.6",
+    "Audio-driven Generation"
+   ],
+   "platform": "Hugging Face",
+   "plain": "美团开源的工具，传段录音就能让照片里的人开口说话。",
+   "relevance": "制作口播视频或虚拟主播内容的利器。",
+   "level": "进阶",
+   "ts": "2026-11-16T16:01:00+00:00",
+   "score": 40.0,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "为何已有 Claude Code 还需自建 Harness？",
-   "summary": "讨论指出 Harness 负责上下文管理、工具执行与状态保存，并非重复造轮子，而是将模型接入实际工作的必要配套。",
+   "title": "Windows 收集 AI 编程工具数据争议",
+   "summary": "HN 热帖指出 Windows 11 可能收集编码代理和开发者工具的使用遥测数据。",
    "how": "",
    "endorsement": "",
-   "why": "帮助理解 Agent 基础设施的重要性。",
-   "source": "@shao__meng / Reddit",
+   "why": "关乎开发者隐私的重要行业动态。",
+   "source": "Hacker News",
    "uses": [
-    "趋势",
-    "工作流"
+    "趋势"
    ],
    "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50524736"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "有文章说 Windows 11 在偷偷记录你用了哪些 AI 编程助手，引发隐私担忧。",
+   "relevance": "注意开发环境的数据隐私风险。",
+   "level": "入门",
+   "ts": "",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Gemini 4 Carbon 用于 UX 文案把关",
+   "summary": "博主分享技巧：用 Claude 做规划和执行，用 Gemini 4 Carbon 专门优化交互设计和界面文案。",
+   "how": "在 Claude Code 工作流中引入 Gemini API 进行二次审查。",
+   "endorsement": "",
+   "why": "实用的多模型互补工作流。",
+   "source": "@Khazix0918",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Gemini",
+    "Claude"
+   ],
    "agents": [
     "Claude Code"
    ],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/shao__meng/status/2122492485872308640"
+     "url": "https://x.com/Khazix0918/status/2122692392218464305"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-17T00:50:00+00:00",
-   "score": 91.483,
+   "plain": "有人发现让 Gemini 4 Carbon 检查 Claude 写的界面文案，用户体验会更好。",
+   "relevance": "多模型协作优化产品细节的思路。",
+   "level": "进阶",
+   "ts": "2026-11-17T14:04:00+00:00",
+   "score": 344.2265,
    "day": ""
   },
   {
@@ -524,148 +639,136 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Product Hunt",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-17T14:48:00+00:00",
    "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Slack Moji (cfahlgren1/slack-moji)",
-   "summary": "Describe an emoji. A tiny model paints it in your browser.",
-   "how": "",
-   "endorsement": "",
-   "why": "",
-   "source": "Hugging Face Spaces",
-   "uses": [
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://huggingface.co/spaces/cfahlgren1/slack-moji"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [],
-   "platform": "Hugging Face",
-   "ts": "2026-11-16T16:52:00+00:00",
-   "score": 143.0,
    "day": ""
   }
  ],
  "agent_cards": [
   {
    "agent": "Claude Code",
-   "change": "v2.1.326 发布，支持 Agent Teams 模式下的 Code Mode；新增 Xcode 插件；优化 iPhone Duo 模拟器支持。",
-   "tip": "尝试安装 Xcode 插件 (`/plugin install xcode@claude-plugins-official`) 以直接在 IDE 内测试 SwiftUI。",
+   "change": "v2.1.326: 支持在 Agent Teams 模式下开启 Code Mode；新增工具规则警告。",
+   "tip": "利用新发布的 Xcode 插件，在终端直接构建、运行和测试 SwiftUI 预览。",
    "links": [
     {
-     "label": "原文",
+     "label": "GitHub",
      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/ClaudeDevs/status/2122439104419790958"
     }
    ]
   },
   {
    "agent": "Antigravity",
-   "change": "UI 全面重构，专为多 Agent 并行编排设计；DeepMind 扩大科学家免费访问计划。",
-   "tip": "关注 Gemini 4 Carbon 在实验室场景（物理、数学）中的多步问题解决能力。",
+   "change": "UI 全面重构，专为并行编排多个 Agent 设计；SDK 支持 Gemini 4 系列协作。",
+   "tip": "尝试使用 Antigravity SDK 配置双 Agent 工作流来自动化处理 GitHub Issues。",
    "links": [
     {
-     "label": "原文",
+     "label": "X",
      "url": "https://x.com/antigravity/status/2122514607726043205"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/googledevs/status/2122449973300298188"
     }
    ]
   },
   {
    "agent": "Codex",
-   "change": "OpenAI 邀请社区参与纽约创造活动；GPT-6.2 Sol 模型针对日常编码与 Agent 工作流优化。",
-   "tip": "利用 Codex 快速构建小型实用工具，如视频对比播放器。",
+   "change": "OpenAI 邀请社区参与纽约线下创造活动；GPT-6.2 Astra/Sol 模型上线。",
+   "tip": "关注 OpenAI 开发者动态，尝试用新模型进行更复杂的 Agent 工作流测试。",
    "links": [
     {
-     "label": "原文",
+     "label": "X",
      "url": "https://x.com/fedesarquis/status/2122451544675070442"
+    },
+    {
+     "label": "Changelog",
+     "url": "https://developers.openai.com/changelog#2026-11-17"
     }
    ]
   }
  ],
  "actions": [
   {
-   "title": "试用 Hy4 Flash 生成 3D 场景原型",
-   "use": "3D",
-   "direction": "做小工具 / Skill",
+   "title": "试用 Hy4 Flash 生成 3D 游戏原型",
+   "use": "游戏",
+   "direction": "内容选题 / 做小工具",
    "time": "30 分钟",
-   "first_step": "前往 Kenari 或 OpenRouter 查找 hy4-flash:free 端点，输入简单 Prompt 生成一个 3D 物体。",
+   "first_step": "访问 WorkBuddy 平台，利用 Hy4 Flash 免费额度生成一个简单的 3D 场景或物体。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/kenarihq/status/2122343355120288164"
+     "url": "https://x.com/RebeccahAdson/status/2122289568615723264"
     }
    ]
   },
   {
-   "title": "配置 Claude Code Xcode 插件",
-   "use": "工作流",
+   "title": "研究 Tripo 角色动画工作流",
+   "use": "3D",
    "direction": "改进工作流",
-   "time": "15 分钟",
-   "first_step": "在终端运行 `/plugin install xcode@claude-plugins-official`，并在 Claude Code 桌面版中打开 iOS 模拟器测试。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/ClaudeDevs/status/2122439104419790958"
-    }
-   ]
-  },
-  {
-   "title": "研究 Tripo Agentic Canvas 批量角色工作流",
-   "use": "动画视频",
-   "direction": "内容选题",
    "time": "半天",
-   "first_step": "阅读 @heyrobinai 和 @dylannknox 的帖子，了解如何用文本驱动批量生成带动作的 3D 角色。",
+   "first_step": "观看 @dylannknox 的视频，了解 Smart Mesh -> Texture -> Rig 的具体参数设置。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/heyrobinai/status/2121533550059004169"
+     "url": "https://x.com/dylannknox/status/2121443808412135903"
     }
    ]
   },
   {
-   "title": "部署 SubCast 播客学习工具",
+   "title": "部署 SubCast 辅助播客学习",
    "use": "小工具",
    "direction": "做小工具 / Skill",
    "time": "一个周末",
-   "first_step": "访问 Vista8 提到的 GitHub 仓库，下载 SubCast 并配置本地 ASR 模型与 LLM API Key。",
+   "first_step": "从 GitHub 下载 SubCast 源码，配置本地 ASR 模型以转写感兴趣的海外 AI 播客。",
    "links": [
     {
      "label": "基于",
      "url": "https://x.com/vista8/status/2122712433441849731"
     }
    ]
+  },
+  {
+   "title": "体验 Claude Code 的 iOS 模拟功能",
+   "use": "工作流",
+   "direction": "了解趋势",
+   "time": "30 分钟",
+   "first_step": "如果在使用 macOS，安装 Claude Code 桌面版并尝试加载 Xcode 插件。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/ClaudeDevs/status/2122439098740674839"
+    }
+   ]
   }
  ],
  "summaries": {
   "works": [
-   "Hy4 Flash 被广泛用于快速生成 3D 游戏场景、体素建筑及 SVG 动画。",
-   "Tripo Agentic Canvas 结合 Claude Fable 5.2 实现批量角色生成与动作绑定。",
-   "Codex 和 GPT 社区涌现大量实用小工具，如多视频对比播放器与自媒体运营系统。"
+   "Hy4 Flash 生成 3D 游戏和体素宝塔，成本极低且速度快",
+   "Tripo Agentic Canvas 实现从概念到动画的完整 3D 角色流水线",
+   "Slack Moji 等在线 AI 工具可直接试用"
   ],
   "tips": [
-   "Claude Code 新增 Xcode 插件支持，并优化了代码验证工作流。",
-   "Antigravity UI 全面重构，支持多 Agent 并行编排与可视化监控。",
-   "Gemini 4 Hydrogen/Carbon 在字体生成、UI 迭代及复杂 Bug 修复中展现互补优势。"
+   "Claude Code 新增 Xcode 插件，支持在终端构建和测试 iOS 应用",
+   "Antigravity SDK 展示 Gemini 4 Hydrogen/Carbon 协作修复 GitHub Issue",
+   "SubCast 开源播客转写工具，支持本地 ASR 和 LLM 问答"
   ],
   "agents": [
-   "Claude Code v2.1.326 发布，增强 Agent Teams 模式下的 Code Mode 支持。",
-   "OpenAI 推出 gpt-6.2-astra 和 gpt-6.2-sol，分别针对高难度推理与日常编码。",
-   "TapTap 制造更新 PC/Mac 实机测试功能，并优化 Free 模型额度可视化。"
+   "Claude Code v2.1.326 优化了 Agent Teams 模式下的代码执行",
+   "Codex 社区举办纽约线下活动，鼓励用 Codex 创造真实项目",
+   "llama.cpp 优化 CI 流程，使用 HF Buckets 加速开发"
   ]
  },
  "routes": [
-  "Claude Fable 5.2 规划任务 → Tripo Agentic Canvas 生成资产 → Rig & Animate 批量输出",
-  "GPT Image 2.5 生成概念图 → Codex/Claude Code 编写逻辑 → 本地 WebAssembly/QEMU 沙箱运行",
-  "Hy4 Flash 生成 3D 场景/游戏原型 → OpenRouter/Kenari 低成本调用 → 快速验证创意"
+  "Tripo Agentic Canvas → Smart Mesh → Texture → Rig → Text Prompt Animation",
+  "Hy4 Flash → One-shot 3D Game Generation → WorkBuddy Platform",
+  "GPT Image 2.5 → 3D CG Poster Generation → Oriental Fantasy Style"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

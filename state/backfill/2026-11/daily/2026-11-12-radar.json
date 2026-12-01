@@ -1,50 +1,16 @@
 {
  "date": "2026-11-12",
- "overview": "MiniMax H3 Image 爆发，Fable 5.2 展现恐怖游戏开发能力，Gemini 推出决策 API。",
- "window_text": "最近 24 小时（截止 2026-11-12 15:45 UTC）",
+ "overview": "MiniMax H3 Image 爆发，Fable 5.2 展现恐怖游戏生成能力，Runway 接入 Tripo 3D。",
+ "window_text": "最近 24 小时（截止 2026-11-12 15:35 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "Fable 5.2 一下午做出完整 3D 动作游戏",
-   "summary": "作者使用 Claude Fable 5.2 消耗 45 亿 token，在一个下午内生成了包含模型、场景、动作设计的完整 3D 游戏，最终输出为一个 30MB 的 HTML 文件。",
-   "how": "通过提供工具接口，让 Fable 5.2 自主完成场景设计和游戏细节填充。",
+   "title": "MiniMax H3 Image 生成 AAA 级 3D 游戏场景",
+   "summary": "社区测试显示 MiniMax H3 Image 在处理中世纪木屋、石墙等复杂 3D 环境的 PBR 纹理、模块化道具和光影氛围上效果极佳。",
+   "how": "使用 Prompt 描述专业 3D 游戏资产展示，利用 H3 Image 的 4K 生成能力。",
    "endorsement": "",
-   "why": "展示了 AI 独立开发复杂交互应用的极限能力",
-   "source": "@op7418",
-   "uses": [
-    "游戏",
-    "趋势"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/op7418/status/2120694045299327187"
-    }
-   ],
-   "top": true,
-   "category": "游戏",
-   "pipeline": [
-    "Fable 5.2 生成模型/场景",
-    "自动编写动作逻辑",
-    "打包为单文件 HTML"
-   ],
-   "platform": "X",
-   "ts": "2026-11-12T01:43:00+00:00",
-   "score": 1360.934,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "MiniMax H3 Image 生成 AAA 级 3D 游戏环境",
-   "summary": "利用 MiniMax H3 Image 生成的中世纪木屋等场景，展现了极佳的光影、尺度和氛围感，适合作为游戏资产参考。",
-   "how": "Prompt 强调 PBR textures, modular game props, studio lighting。",
-   "endorsement": "@Hailuo_AI（引用点评）：We honestly didn’t expect H3-Image to handle AAA game worlds and 3D environments this well.",
-   "why": "高质量游戏美术资产的快速生成方案",
-   "source": "@aripratama293",
+   "why": "适合需要快速搭建视觉场景的创作者。",
+   "source": "@aripratama293 / @yourPlugAI",
    "uses": [
     "3D",
     "游戏"
@@ -64,168 +30,64 @@
    "top": true,
    "category": "3D",
    "pipeline": [
-    "H3 Image 生成环境贴图",
+    "MiniMax H3 Image 生成环境",
     "PBR 纹理处理",
-    "模块化道具展示"
+    "AAA 风格渲染"
    ],
    "platform": "X",
+   "plain": "用最新的 MiniMax 图像模型，几秒钟就能做出像 3A 大作一样的游戏背景图。",
+   "relevance": "做游戏或动画时，不用找美术外包也能快速出高质量场景概念图。",
+   "level": "入门",
    "ts": "2026-11-12T04:29:00+00:00",
    "score": 52.6055,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "fal 插件在 ChatGPT 内制作 60 秒商业广告",
-   "summary": "演示了如何在 ChatGPT 中直接使用 fal 插件，结合 GPT Image 和 FLUX 模型，从零开始生成并编辑一段完整的视频广告。",
-   "how": "使用 GPT Image 2.6 生成数百个关键帧，再用 FLUX 3 Max 进行动画化处理。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "端到端的 AI 视频制作工作流示例",
-   "source": "@fal",
+   "title": "Fable 5.2 一下午生成完整 3D 动作游戏",
+   "summary": "用户分享 Claude Fable 5.2 消耗 45 亿 token，在一个下午内完成了包含模型、场景、动作设计的 3D 游戏，并打包成 30MB 的 HTML 文件。",
+   "how": "向 Fable 5.2 提供工具和指令，由其自主完成场景设计和游戏细节填充。",
+   "endorsement": "",
+   "why": "展示了 AI 独立开发复杂交互内容的极限能力。",
+   "source": "@op7418",
    "uses": [
-    "动画视频",
+    "游戏",
     "小工具"
-   ],
-   "models": [
-    "GPT"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/fal/status/2120576821301223619"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/OpenAIDevs/status/2120578485811073156"
-    }
-   ],
-   "top": false,
-   "category": "动画视频",
-   "pipeline": [
-    "GPT Image 2.6 生成关键帧",
-    "FLUX 3 Max 动画化",
-    "剪辑合成"
-   ],
-   "platform": "X",
-   "ts": "2026-11-11T18:04:00+00:00",
-   "score": 173.6595,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Codex 辅助设计的开源桌面机器人 Robbi",
-   "summary": "作者重建了桌面机器人，其自定义 PCB 电路板几乎完全由 Codex 设计，项目已开源。",
-   "how": "使用 Codex 进行硬件电路设计，结合新电机和距离传感器。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "AI 编程工具向硬件设计领域的延伸",
-   "source": "@Ace_Builder_",
-   "uses": [
-    "小工具",
-    "趋势"
-   ],
-   "models": [],
-   "agents": [
-    "Codex"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/Ace_Builder_/status/2120157101318091041"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/OpenAIDevs/status/2120673972136079530"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [
-    "Codex 设计 PCB",
-    "定制电机与传感器",
-    "开源硬件组装"
-   ],
-   "platform": "X",
-   "ts": "2026-11-12T00:24:00+00:00",
-   "score": 81.225,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Tripo + Fable 5.2 自动生成 3D 场景",
-   "summary": "结合 Tripo Agentic Canvas 和 Claude Fable 5.2，实现了从一张图片自动生成 3D 场景的工作流。",
-   "how": "虽然物体有破绽，但作为“泵出”式的原型生成非常实用。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "Agent 协作加速 3D 资产生产",
-   "source": "@iquto_yamada",
-   "uses": [
-    "3D",
-    "工作流"
    ],
    "models": [
     "Claude"
    ],
-   "agents": [],
+   "agents": [
+    "Claude Code"
+   ],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/iquto_yamada/status/2120293172907749382"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2120758506496368992"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "Tripo Agentic Canvas",
-    "Claude Fable 5.2 调度",
-    "单图转 3D 场景"
-   ],
-   "platform": "X",
-   "ts": "2026-11-12T06:00:00+00:00",
-   "score": 20.96,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "YouArt Desktop 1:1 复刻抖音爆款视频",
-   "summary": "使用 YouArt Desktop 的“爆款复刻”模板，仅通过原视频和角色图，成功将人物替换为原创角色 Malfoy，并改变了服装和场景。",
-   "how": "利用特定模板保持运镜和表情一致，同时通过 Prompt 修改视觉元素。",
-   "endorsement": "",
-   "why": "极具实操性的短视频内容创作技巧",
-   "source": "@liyue_ai",
-   "uses": [
-    "动画视频"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/liyue_ai/status/2120758499009311063"
+     "url": "https://x.com/op7418/status/2120694045299327187"
     }
    ],
    "top": true,
-   "category": "动画视频",
+   "category": "游戏",
    "pipeline": [
-    "上传原视频",
-    "输入角色三视图",
-    "提示词控制服装/场景",
-    "YouArt 渲染"
+    "Claude Fable 5.2 编码",
+    "单文件 HTML 输出",
+    "浏览器运行"
    ],
    "platform": "X",
-   "ts": "2026-11-12T06:00:00+00:00",
-   "score": 203.3275,
+   "plain": "让 AI 写代码，一个下午就做出了一个能在网页里玩的 3D 动作游戏。",
+   "relevance": "即使不懂编程，也能通过自然语言指令让 AI 帮你做出可玩的游戏原型。",
+   "level": "进阶",
+   "ts": "2026-11-12T01:43:00+00:00",
+   "score": 1360.934,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Runway 集成 Tripo H3.1 支持 3D 生成",
-   "summary": "Runway 正式支持 3D 模型生成，用户可通过文本或图像调用 Tripo H3.1 生成详细 3D 模型，并可导出至其他工具。",
-   "how": "在 Runway 界面直接选择 3D 模式，输入 Prompt 或上传图片。",
+   "title": "Runway 正式集成 Tripo 3D 生成",
+   "summary": "Runway 宣布支持 3D 功能，内置 Tripo H3.1 模型，允许用户从文本/图像生成 3D 模型，调整角度作为参考，并导出模型。",
+   "how": "在 Runway 界面选择 3D 模式，输入提示词或上传图片，使用 Tripo H3.1 生成。",
    "endorsement": "",
-   "why": "打通了视频生成与 3D 建模的壁垒",
+   "why": "简化了 3D 资产获取流程。",
    "source": "@runwayml",
    "uses": [
     "3D",
@@ -241,10 +103,13 @@
      "url": "https://x.com/runwayml/status/2120883301833400668"
     }
    ],
-   "top": false,
+   "top": true,
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "在 Runway 里可以直接把文字或图片变成 3D 模型，还能导出给其他软件用。",
+   "relevance": "打通了从 2D 创意到 3D 资产的流程，方便制作定格动画或游戏素材。",
+   "level": "入门",
    "ts": "2026-11-12T14:15:00+00:00",
    "score": 248.23,
    "day": ""
@@ -252,10 +117,10 @@
   {
    "kind": "tip",
    "title": "Antigravity 上线浏览器自动化功能",
-   "summary": "Antigravity 现在可以控制浏览器，实现从研究、写代码到实时验证的闭环。用户可以指定登录状态，下载需审批。",
-   "how": "在 Antigravity 中启用 Browser use 功能，允许 Agent 访问网页进行测试。",
+   "summary": "Antigravity 推出 Browser use 功能，连接研究、编码和实时验证。用户可以控制登录权限，下载需审批，支持多任务并行。",
+   "how": "在 Antigravity 中启用浏览器工具，Agent 会在沙箱或指定环境中运行代码并截图反馈。",
    "endorsement": "",
-   "why": "大幅减少前端开发和调试的人工介入",
+   "why": "提升 Web 开发调试效率。",
    "source": "@antigravity",
    "uses": [
     "工作流",
@@ -275,6 +140,9 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "谷歌的编程助手现在能自己打开浏览器，帮你检查写的代码对不对。",
+   "relevance": "做网页项目时，不用再手动刷新浏览器看效果，AI 会自动验证。",
+   "level": "开发者",
    "ts": "2026-11-11T16:37:00+00:00",
    "score": 2850.0495,
    "day": ""
@@ -282,10 +150,10 @@
   {
    "kind": "update",
    "title": "Google 发布 Gemini Decisions API",
-   "summary": "推出基于 Gemini Decision 1 的新 API，专门用于多模态决策。一次可处理最多 1000 个问题，返回校准后的概率和置信度，不生成文本。",
-   "how": "适用于客服分类、内容审核等需要快速判断的场景，成本极低。",
+   "summary": "基于 Gemini Decision 1 模型，专为多模态决策设计。支持文本、图像、音频等输入，返回校准后的概率和置信度，不生成文本。",
+   "how": "调用 Decisions API，传入输入数据和最多 1000 个独立问题。",
    "endorsement": "",
-   "why": "低成本高效处理批量判断任务的利器",
+   "why": "为批量数据处理提供了低成本高效方案。",
    "source": "@GoogleAIStudio",
    "uses": [
     "工作流",
@@ -305,17 +173,134 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "一种专门用来做选择题的 AI，一次能问一千个问题，只给答案不给废话。",
+   "relevance": "适合做内容审核、自动分类标签，比让大模型写文章再提取答案快得多。",
+   "level": "开发者",
    "ts": "2026-11-11T18:15:00+00:00",
    "score": 2944.604,
    "day": ""
   },
   {
+   "kind": "work",
+   "title": "用 AI 逆向 Anker 录音豆并重构客户端",
+   "summary": "作者使用 Rea 工具逆向 Anker 录音豆蓝牙协议，并用 Claude Fable 5.2 重新设计客户端，增加了本地 ASR 转写和知识库功能。",
+   "how": "逆向协议 -> 使用 Fable 5.2 编写前端 -> 集成 qwen0.6b ASR 模型。",
+   "endorsement": "",
+   "why": "典型的软硬结合 + AI 重构案例。",
+   "source": "@berryxia",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "Claude",
+    "Qwen"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/berryxia/status/2120751596762276226"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Rea 逆向蓝牙协议",
+    "Claude Fable 5.2 重构 UI",
+    "接入千问 ASR"
+   ],
+   "platform": "X",
+   "plain": "有人用 AI 破解了一个录音硬件的通讯方式，还给它重新做了一个更好用的软件。",
+   "relevance": "展示了 AI 在硬件交互和本地化软件改造上的潜力，适合极客玩法。",
+   "level": "开发者",
+   "ts": "2026-11-12T05:32:00+00:00",
+   "score": 225.211,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "YouArt Desktop 一键复刻抖音爆款视频",
+   "summary": "用户利用 YouArt Desktop 的“爆款复刻”模板，将原创角色 Malfoy 替换进参考视频，实现了服装、场景和表情的精准迁移。",
+   "how": "上传原视频和角色三视图，输入提示词要求替换人物及服装场景。",
+   "endorsement": "",
+   "why": "实用的短视频创作工作流。",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/liyue_ai/status/2120758499009311063"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "YouArt Desktop 模板",
+    "角色三视图替换",
+    "爆款视频复刻"
+   ],
+   "platform": "X",
+   "plain": "上传自己的角色图和参考视频，AI 就能自动把视频里的人换成你的角色，动作表情都一样。",
+   "relevance": "做短视频时，可以快速套用热门模板，降低拍摄成本。",
+   "level": "入门",
+   "ts": "2026-11-12T06:00:00+00:00",
+   "score": 203.3275,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Tripo + Claude 自动生成 3D 场景",
+   "summary": "结合 Tripo Agentic Canvas 和 Claude Fable 5.2，实现从单张图像自动生成 3D 场景，虽然部分物体有瑕疵，但具备可用性。",
+   "how": "使用 Tripo 的 Agent 功能解析图像，调用 Fable 进行对象分割和建模。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "探索了 AI 辅助 3D 场景搭建的新路径。",
+   "source": "@iquto_yamada",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [
+    "Claude",
+    "Tripo"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/iquto_yamada/status/2120293172907749382"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Tripo Agentic Canvas",
+    "Claude Fable 5.2 调度",
+    "单图转 3D 场景"
+   ],
+   "platform": "X",
+   "plain": "把一张画丢进去，AI 自动把它拆解成一个个 3D 物体，拼成一个立体的世界。",
+   "relevance": "对于做游戏关卡或动画背景，能快速把平面概念转化为立体空间。",
+   "level": "进阶",
+   "ts": "2026-11-12T06:00:00+00:00",
+   "score": 20.96,
+   "day": ""
+  },
+  {
    "kind": "update",
    "title": "TapTap 制造更新：支持对话分叉与引用",
-   "summary": "开发者可以基于之前的回复创建分支对话，继承上下文；同时支持在对话中引用其他对话链接，自动生成索引。",
-   "how": "在编辑器中点击节点即可分叉，或使用 @ 引用其他对话。",
+   "summary": "新增对话分叉功能，允许基于回复创建继承上下文的分支；支持对话引用，自动生成索引；画布功能全量开放。",
+   "how": "在 TapTap 制造编辑器中使用新的对话节点功能。",
    "endorsement": "",
-   "why": "优化了复杂剧情游戏的开发体验",
+   "why": "优化了 AI 游戏开发的叙事工作流。",
    "source": "TapTap 制造",
    "uses": [
     "游戏",
@@ -333,88 +318,60 @@
    "category": "",
    "pipeline": [],
    "platform": "TapTap",
+   "plain": "做游戏时的 AI 聊天窗口可以像树枝一样分叉，还能引用之前的聊天记录。",
+   "relevance": "在设计游戏剧情或多分支叙事时，能更好地管理复杂的上下文关系。",
+   "level": "进阶",
    "ts": "2026-11-12T00:00:00+00:00",
    "score": 0.0,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "Miora 平台免费试用 MiniMax H3-Image",
-   "summary": "Miora 平台首发接入 MiniMax H3-Image，并在 11月11日至17日期间提供免费访问额度。",
-   "how": "注册 Miora 账号即可体验高保真图像生成。",
-   "endorsement": "@MiniMax_AI（回复）：Thanks Miora for bringing MiniMax H3 Image to your creators. Free through Nov 17, go try it!",
-   "why": "获取最新图像模型的免费渠道",
-   "source": "@Miora_Design",
-   "uses": [
-    "动画视频",
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/Miora_Design/status/2120522643434778810"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/MiniMax_AI/status/2120590348808495465"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-11T18:51:00+00:00",
-   "score": 7.438,
-   "day": ""
-  },
-  {
    "kind": "work",
-   "title": "开源 Anker 录音豆客户端 (含 MCP)",
-   "summary": "作者逆向工程了 Anker 录音豆的蓝牙协议，开发了开源客户端，支持本地语音转文字，并集成了 MCP 以便 Claude 调用。",
-   "how": "使用 Rea 工具逆向，接入 Qwen ASR 模型，通过 MCP 协议打通 AI 助手。",
-   "endorsement": "",
-   "why": "硬件+AI 软件结合的典型极客项目",
-   "source": "@berryxia",
+   "title": "Codex 辅助设计的开源桌面机器人",
+   "summary": "作者重建了桌面机器人 Robbi，其自定义 PCB 几乎完全由 Codex 设计，包含新电机和距离传感器，项目已开源。",
+   "how": "使用 Codex 生成 PCB 布局和设计文件，然后进行物理组装。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "AI 赋能实体硬件开发的典型案例。",
+   "source": "@Ace_Builder_",
    "uses": [
     "小工具",
-    "工作流"
+    "趋势"
    ],
-   "models": [
-    "Qwen"
-   ],
+   "models": [],
    "agents": [
-    "MCP"
+    "Codex"
    ],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/berryxia/status/2120751596762276226"
+     "url": "https://x.com/Ace_Builder_/status/2120157101318091041"
     }
    ],
    "top": false,
-   "category": "工具应用",
+   "category": "其他",
    "pipeline": [
-    "Rea 逆向蓝牙协议",
-    "千问 ASR 本地转录",
-    "MCP 连接 Claude"
+    "Codex 设计 PCB",
+    "开源硬件组装",
+    "机器人控制"
    ],
    "platform": "X",
-   "ts": "2026-11-12T05:32:00+00:00",
-   "score": 225.211,
+   "plain": "一个人用 AI 帮忙设计了电路板，从零造出了一个会动的桌面机器人。",
+   "relevance": "证明了非电子专业背景的人也能借助 AI 完成复杂的硬件原型开发。",
+   "level": "开发者",
+   "ts": "2026-11-12T00:24:00+00:00",
+   "score": 81.225,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "用 ChatGPT Sites 为 Rust 软件建官网",
-   "summary": "作者为其 Rust 编写的刺绣软件 ZigZag 使用 ChatGPT Sites 快速搭建了官方网站。",
-   "how": "利用 ChatGPT 的建站功能，无需手写前端代码。",
+   "title": "ChatGPT 内直接生成 60 秒商业广告片",
+   "summary": "fal 团队展示如何在 ChatGPT 中通过插件，使用 GPT Image 生成关键帧，FLUX 3 Max 制作动画，最终合成 60 秒商业广告。",
+   "how": "安装 fal 插件，在 ChatGPT 中调用图像和视频生成模型。",
    "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "非程序员也能快速上线产品页面",
-   "source": "@simpsoka",
+   "why": "展示了 LLM 作为视频创作中枢的可能性。",
+   "source": "@fal",
    "uses": [
-    "小工具",
+    "动画视频",
     "工作流"
    ],
    "models": [
@@ -424,130 +381,31 @@
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/simpsoka/status/2120589620014621163"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/OpenAIDevs/status/2120638330027339920"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [
-    "ChatGPT Sites 搭建",
-    "Rust 后端对接"
-   ],
-   "platform": "X",
-   "ts": "2026-11-11T22:02:00+00:00",
-   "score": 104.7755,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Tripo x MAKEROAD 联名实体模型",
-   "summary": "展示了使用 Tripo 生成的赛车和游艇模型，并与线下展会联动。",
-   "how": "通过 Tripo 生成 3D 资产，用于实体制造或展示。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "AI 3D 生成走向实体落地的案例",
-   "source": "@TribooVast",
-   "uses": [
-    "3D"
-   ],
-   "models": [
-    "Tripo"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/TribooVast/status/2120532005872136437"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2120725039230370282"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "Tripo 生成赛车/游艇",
-    "实体打印/展示"
-   ],
-   "platform": "X",
-   "ts": "2026-11-12T03:47:00+00:00",
-   "score": 2.34,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Live Film：沉浸式电影概念片",
-   "summary": "结合 MiniMax H3 的能力、fal 推理优化和 Emmy 获奖创意团队制作的沉浸式电影短片。",
-   "how": "使用 SOTA 开源权重模型进行高质量视频生成。",
-   "endorsement": "@MiniMax_AI 转发，未附评论。",
-   "why": "高端 AI 视频制作的标杆案例",
-   "source": "@RenLeanna",
-   "uses": [
-    "动画视频"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/RenLeanna/status/2120632214656594091"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/MiniMax_AI/status/2120903270537543980"
+     "url": "https://x.com/fal/status/2120576821301223619"
     }
    ],
    "top": false,
    "category": "动画视频",
    "pipeline": [
-    "MiniMax H3 Image 生成",
-    "沉浸式电影概念"
+    "GPT Image 2.6 关键帧",
+    "FLUX 3 Max 动画",
+    "fal 插件合成"
    ],
    "platform": "X",
-   "ts": "2026-11-12T15:35:00+00:00",
-   "score": 40.432,
+   "plain": "不用切换软件，直接在 ChatGPT 里就能用 AI 生成一段完整的广告视频。",
+   "relevance": "简化了视频制作流程，适合快速产出短片或演示视频。",
+   "level": "入门",
+   "ts": "2026-11-11T18:04:00+00:00",
+   "score": 173.6595,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "国内模型脚步放缓，蒸馏 Fable 被拒",
-   "summary": "传闻某中国大实验室请求帮助将 Fable 蒸馏进其模型被拒，建议对方使用无版权书籍训练。反映出国内模型创新节奏的变化。",
+   "title": "AI 对白领职业的冲击与数据中心岗位的增长",
+   "summary": "数据显示美国科技公司空缺职位增长，但产品经理、设计等白领岗位缩减，而数据中心技术员、供应链等实体岗位大幅增加。",
    "how": "",
    "endorsement": "",
-   "why": "了解行业竞争格局与信息差",
-   "source": "@xiaohu",
-   "uses": [
-    "趋势"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/xiaohu/status/2120741262710149129"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-12T04:51:00+00:00",
-   "score": 227.2175,
-   "day": ""
-  },
-  {
-   "kind": "opinion",
-   "title": "AI 对白领就业的冲击分析",
-   "summary": "数据显示美国软件行业职位停滞，产品经理和设计岗位缩减，而数据中心等实体岗位增加。AI 正在引发类似工业革命的白领危机。",
-   "how": "",
-   "endorsement": "",
-   "why": "宏观视角理解 AI 对职业的影响",
+   "why": "宏观视角的职业趋势洞察。",
    "source": "@oran_ge",
    "uses": [
     "趋势"
@@ -564,18 +422,195 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "虽然软件行业职位停滞，但建数据中心的工人需求大增，AI 正在改变就业结构。",
+   "relevance": "了解行业风向，有助于规划个人技能树，避免纯执行类工作的替代风险。",
+   "level": "入门",
    "ts": "2026-11-11T23:39:00+00:00",
    "score": 134.709,
    "day": ""
   },
   {
-   "kind": "opinion",
-   "title": "Anthropic 三天写出 AMD GPU 内核",
-   "summary": "Anthropic 路演爆料，使用 Mythos 模型三天内完成了以前需数十名工程师数月才能完成的 AMD GPU 内核适配。",
-   "how": "",
+   "kind": "work",
+   "title": "用 H3 Image 生成精美地理作业海报",
+   "summary": "用户展示使用 MiniMax H3 Image 生成的地理主题图像，被官方评价为让地理作业变得简单且美观。",
+   "how": "输入地理相关提示词，使用 H3 Image 生成高质感图像。",
+   "endorsement": "@Hailuo_AI（引用点评）：Okay, geography homework just got a lot easier.",
+   "why": "展示了 AI 在教育视觉化中的应用。",
+   "source": "@MaxVOAO",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/MaxVOAO/status/2120474783724994998"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "MiniMax H3 Image",
+    "地理作业可视化",
+    "艺术风格化"
+   ],
+   "platform": "X",
+   "plain": "学生用 AI 把枯燥的地理作业变成了挂在墙上好看的装饰画。",
+   "relevance": "启发如何将教育或信息类内容转化为具有视觉吸引力的海报。",
+   "level": "入门",
+   "ts": "2026-11-12T08:52:00+00:00",
+   "score": 41.281,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Luma 推出角色替换与插入功能",
+   "summary": "Luma 新增 Character Swap & Insert 功能，允许在同一镜头中替换角色、车辆，或添加/移除特定元素（如狗）。",
+   "how": "在 Luma 平台上传视频，框选目标区域进行替换或插入操作。",
    "endorsement": "",
-   "why": "见证 AI 编程效率的量级提升",
-   "source": "@oran_ge",
+   "why": "强大的视频局部重绘能力。",
+   "source": "@LumaLabsAI",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/LumaLabsAI/status/2120645286519562294"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "拍好的视频里，想换演员、加只狗或者删掉路人，现在用 AI 一键就能改。",
+   "relevance": "后期修改视频时，不用重拍就能满足客户的各种奇葩修改意见。",
+   "level": "入门",
+   "ts": "2026-11-11T22:30:00+00:00",
+   "score": 27.3745,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 ChatGPT Sites 为 Rust 软件做官网",
+   "summary": "开发者使用 ChatGPT Sites 为其基于 Rust 的刺绣软件 ZigZag 创建了官方网站。",
+   "how": "在 ChatGPT 中描述软件功能和风格，生成静态站点。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "低门槛的产品展示解决方案。",
+   "source": "@simpsoka",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/simpsoka/status/2120589620014621163"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "ChatGPT Sites",
+    "Rust 后端",
+    "前端展示"
+   ],
+   "platform": "X",
+   "plain": "不会写网页代码？用 ChatGPT 就能给你的软件做一个漂亮的介绍网站。",
+   "relevance": "适合独立开发者快速搭建产品落地页，无需关注前端细节。",
+   "level": "入门",
+   "ts": "2026-11-11T22:02:00+00:00",
+   "score": 104.7755,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude 协助艺术家编写互动装置代码",
+   "summary": "艺术家 Mariko Mori 在其回顾展“All That Shines”中，使用 Claude 编写计算机生成动画的代码，作为视频装置的一部分。",
+   "how": "艺术家描述视觉效果，Claude 生成相应的图形代码。",
+   "endorsement": "",
+   "why": "跨界应用的灵感来源。",
+   "source": "@claudeai",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/claudeai/status/2120669165316915259"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "知名艺术家在办展时，用 Claude 写了电脑动画的代码，让艺术更酷。",
+   "relevance": "说明即使是纯艺术领域，AI 编程也能成为实现创意的有力工具。",
+   "level": "进阶",
+   "ts": "2026-11-12T00:05:00+00:00",
+   "score": 6426.1935,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Tripo 联名 MAKEROAD 打造实体赛车",
+   "summary": "Tripo 与 MAKEROAD 合作，展示由 AI 生成的赛车和游艇模型，并推出相关钥匙扣周边。",
+   "how": "使用 Tripo 生成高精度 3D 模型，通过 3D 打印技术制造实物。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "AI 3D 落地的商业化案例。",
+   "source": "@TribooVast",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/TribooVast/status/2120532005872136437"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Tripo 生成赛车",
+    "3D 打印",
+    "实体周边"
+   ],
+   "platform": "X",
+   "plain": "AI 生成的 3D 赛车模型，真的被打印出来做成了联名周边。",
+   "relevance": "展示了从数字资产到实体产品的完整闭环，适合想做周边的创作者。",
+   "level": "入门",
+   "ts": "2026-11-12T03:47:00+00:00",
+   "score": 2.34,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "MiniMax H3 开源生态爆发",
+   "summary": "MiniMax H3 开源 100 天，已有 1,472 个模型基于它构建，在 Hugging Face 下载量超过 1.48 亿次。",
+   "how": "",
+   "endorsement": "@MiniMax_AI 转发，未附评论。",
+   "why": "确认了该模型的社区影响力和稳定性。",
+   "source": "@RyanLeeMiniMax",
    "uses": [
     "趋势"
    ],
@@ -584,15 +619,85 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/oran_ge/status/2120669369013555248"
+     "url": "https://x.com/RyanLeeMiniMax/status/2120489349485862941"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-12T00:05:00+00:00",
-   "score": 70.6695,
+   "plain": "MiniMax 的开源模型火了，已经有上千个衍生模型，下载量破亿。",
+   "relevance": "意味着未来会有更多免费、好用的 AI 工具基于此模型开发。",
+   "level": "入门",
+   "ts": "2026-11-11T18:09:00+00:00",
+   "score": 767.332,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Epic AI MegaJam 黑客松预告",
+   "summary": "参赛者宣布参加 2026 Epic AI MegaJam，将使用 Unreal Engine 和 UEFN，并尝试结合 Tripo 进行工作流开发。",
+   "how": "在 UE 环境中集成 AI 生成资产和逻辑。",
+   "endorsement": "@tripoai（回复）：Best of luck... excited to see how Tripo fits into your UE workflow.",
+   "why": "行业风向标，观察 AI 在游戏引擎中的实际整合。",
+   "source": "@DavidRaymondRP",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/DavidRaymondRP/status/2120576843384238473"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Unreal Engine",
+    "UEFN",
+    "Tripo 资产"
+   ],
+   "platform": "X",
+   "plain": "一场大型 AI 游戏比赛开始了，选手要用 AI 工具在虚幻引擎里做游戏。",
+   "relevance": "关注比赛获奖作品，能学到最前沿的 AI 游戏开发技巧。",
+   "level": "进阶",
+   "ts": "2026-11-12T03:36:00+00:00",
+   "score": 47.125,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Show HN: Klad - 可编程绘画应用",
+   "summary": "Klad 是一款源代码可用的绘画应用，旨在让编码代理（Coding Agent）能够驱动它进行绘图操作，解决游戏开发中美术资源生成的痛点。",
+   "how": "通过 API 或脚本接口让 AI Agent 控制画笔和图层。",
+   "endorsement": "",
+   "why": "填补了 AI 在矢量/位图精细编辑领域的工具空白。",
+   "source": "ambewas / GitHub",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/klad-app/klad"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一款专门为 AI 编程助手设计的画图软件，你可以让 AI 帮你画画。",
+   "relevance": "如果你在做游戏或动画，可以用它来自动化生成简单的图形资源。",
+   "level": "开发者",
+   "ts": "2026-11-11T16:00:00+00:00",
+   "score": 255.0,
    "day": ""
   },
   {
@@ -618,6 +723,9 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Product Hunt",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-11T16:07:00+00:00",
    "score": 0.0,
    "day": ""
@@ -645,6 +753,9 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Hugging Face",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-12T01:49:00+00:00",
    "score": 42.0,
    "day": ""
@@ -652,20 +763,9 @@
  ],
  "agent_cards": [
   {
-   "agent": "Antigravity",
-   "change": "Browser Use 功能全面推广",
-   "tip": "开启后让 Agent 自动打开浏览器验证你刚写的代码效果，无需手动刷新。",
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/antigravity/status/2120556423474028576"
-    }
-   ]
-  },
-  {
    "agent": "Claude Code",
-   "change": "Fable 5.2 展现极强长程任务能力",
-   "tip": "尝试让它一次性生成整个小型 Web Game 或复杂 UI，而非逐个组件编写。",
+   "change": "Fable 5.2 版本展现出极强的长上下文处理能力，能一次性生成复杂游戏逻辑。",
+   "tip": "尝试让 Claude Code 处理整个项目的重构，而不仅仅是单个函数。",
    "links": [
     {
      "label": "原文",
@@ -674,9 +774,20 @@
    ]
   },
   {
+   "agent": "Antigravity",
+   "change": "新增 Browser Use 功能，支持自动化网页测试和多任务并行。",
+   "tip": "在开发 Web 应用时，开启浏览器工具让 Agent 自动截图验证 UI 变化。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2120556423474028576"
+    }
+   ]
+  },
+  {
    "agent": "Codex",
-   "change": "硬件设计能力被社区验证",
-   "tip": "可用于辅助生成简单的 PCB 原理图或嵌入式 C 代码。",
+   "change": "在硬件设计领域取得突破，成功辅助设计开源机器人的 PCB 电路。",
+   "tip": "如果你有电子制作需求，可以尝试让 Codex 生成原理图代码或 BOM 表。",
    "links": [
     {
      "label": "原文",
@@ -687,11 +798,11 @@
  ],
  "actions": [
   {
-   "title": "测试 Fable 5.2 的游戏生成能力",
+   "title": "体验 Fable 5.2 的游戏生成能力",
    "use": "游戏",
    "direction": "做小工具 / Skill",
    "time": "半天",
-   "first_step": "打开 Claude Code，输入 Prompt：“创建一个单文件 HTML 的 3D 跑酷游戏，使用 Three.js，包含跳跃和障碍物。”",
+   "first_step": "打开 Claude Code，输入提示词：“创建一个单文件 HTML 的 3D 跑酷游戏，使用 Three.js，包含跳跃和障碍物。”",
    "links": [
     {
      "label": "基于",
@@ -700,66 +811,66 @@
    ]
   },
   {
-   "title": "利用 YouArt 复刻热门视频模板",
-   "use": "动画视频",
+   "title": "测试 MiniMax H3 Image 的场景生成",
+   "use": "3D",
    "direction": "内容选题",
    "time": "30 分钟",
-   "first_step": "找一个近期抖音/B站热门的特效视频，截取关键帧，配合自己的角色图，在 YouArt Desktop 中使用“爆款复刻”模板生成。",
+   "first_step": "访问 Picsart 或 OiiOii，使用 H3 Image 模型，Prompt：“Professional 3D game asset environment pack showcase render, medieval cabin, PBR textures, studio lighting”。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/liyue_ai/status/2120758499009311063"
+     "url": "https://x.com/Picsart/status/2120801832150696318"
     }
    ]
   },
   {
-   "title": "体验 Antigravity 的浏览器闭环",
-   "use": "工作流",
+   "title": "利用 Runway + Tripo 制作 3D 动画片段",
+   "use": "动画视频",
    "direction": "改进工作流",
-   "time": "15 分钟",
-   "first_step": "在 Antigravity 中编写一个简单的 React 组件，然后指令它：“启动服务器并在浏览器中截图验证样式是否正确。”",
+   "time": "一个周末",
+   "first_step": "在 Runway 中输入文本生成 3D 模型，调整角度后导出，导入 Blender 或直接用 Runway 的视频功能生成动态效果。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/antigravity/status/2120556423474028576"
+     "url": "https://x.com/runwayml/status/2120883301833400668"
     }
    ]
   },
   {
-   "title": "探索 MiniMax H3 Image 的 3D 质感",
-   "use": "3D",
+   "title": "研究 Gemini Decisions API 用于内容分类",
+   "use": "工作流",
    "direction": "了解趋势",
    "time": "30 分钟",
-   "first_step": "前往 Miora 或其他接入平台，使用 Prompt “Professional 3D game asset environment pack showcase render, PBR textures, studio lighting” 生成几张背景图备用。",
+   "first_step": "阅读 Google AI Studio 文档，思考如何将你现有的视频标签系统迁移到这个只需判断不需生成的 API 上。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/aripratama293/status/2120477374232019091"
+     "url": "https://x.com/GoogleAIStudio/status/2120581284690801060"
     }
    ]
   }
  ],
  "summaries": {
   "works": [
-   "MiniMax H3 Image 被广泛用于生成 AAA 级 3D 场景、海报和壁纸",
-   "Claude Fable 5.2 仅用一下午就开发出完整的 3D 动作游戏",
-   "Runway 集成 Tripo H3.1，支持从文本/图像直接生成 3D 模型"
+   "MiniMax H3 Image 被大量用于生成 AAA 级 3D 游戏场景和写实纹理",
+   "Claude Fable 5.2 仅用一下午就生成了完整的 3D 动作游戏 HTML",
+   "Runway 正式集成 Tripo H3.1，支持从文本/图像直接生成 3D 模型"
   ],
   "tips": [
    "Antigravity 推出浏览器自动化功能，可闭环验证代码",
-   "Google AI Studio 开放 Gemini Decisions API，适合批量判断任务",
-   "TapTap 制造更新对话分叉与引用功能，优化工作流"
+   "Google 发布 Gemini Decisions API，专用于批量判断而非生成文本",
+   "TapTap 制造更新对话分叉与引用功能，优化 AI 游戏开发工作流"
   ],
   "agents": [
-   "Claude Code / Fable 5.2：在复杂逻辑（如游戏开发、ECU逆向）上表现惊艳",
+   "Claude Code / Fable 5.2：在复杂逻辑（如游戏、逆向工程）上表现惊艳",
    "Codex：被用于设计开源桌面机器人的 PCB 电路",
-   "Antigravity：新增浏览器操作能力，实现研究到验证的闭环"
+   "Antigravity：新增浏览器操作能力，能自动测试网页应用"
   ]
  },
  "routes": [
-  "H3 Image 生成素材 → Runway/Tripo 转 3D → Blender/Codex 组装场景",
-  "Fable 5.2 编写核心逻辑 → HTML 单文件封装 → 浏览器运行测试",
-  "YouArt Desktop 提取爆款视频结构 → 替换角色资产 → 一键复刻视频"
+  "MiniMax H3 Image 生成 PBR 贴图 → Tripo 构建 3D 资产 → Runway 渲染视频",
+  "Claude Fable 5.2 编写核心逻辑 → 输出单文件 HTML 游戏 → 浏览器直接运行",
+  "Anker 录音豆蓝牙协议逆向 → Rea 工具分析 → Claude Fable 5.2 重构客户端"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

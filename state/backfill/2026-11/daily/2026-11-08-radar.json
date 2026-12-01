@@ -1,15 +1,15 @@
 {
  "date": "2026-11-08",
- "overview": "Antigravity 社区作品井喷，Claude Code 与 Codex 工作流技巧更新。",
+ "overview": "Antigravity 社区作品大爆发，Tripo 结合 Claude 做 3D 动画，视频逆向工具 rea-video 开源。",
  "window_text": "最近 24 小时（截止 2026-11-08 15:03 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "Tripo 生成角色 + Claude 绑骨制作的 CM 风舞蹈视频",
-   "summary": "作者用 Tripo 生成 3D 角色，通过 Claude 操作 Tripo Studio 完成智能网格、UV 和自动绑骨，制作了高质量舞蹈视频。",
-   "how": "头身分开用 Tripo 建模，导入后让 Claude 增加头发/衣物摇动物理骨骼，最后加 Logo 剪辑成 CM 风格。",
+   "title": "Tripo 建角色 + Claude 写代码的 3D 舞蹈动画",
+   "summary": "作者用 Tripo Studio 生成 3D 角色，然后让 Claude 处理骨骼绑定和头发摇摆的物理效果，最终做成了一段高质量的 CM 风舞蹈动画。",
+   "how": "使用 Tripo 生成头身分离的模型，导入后通过 Claude 编写脚本增加摇动物件的骨骼，最后渲染。",
    "endorsement": "@tripoai 转发，未附评论。",
-   "why": "展示了 AI 自动化处理 3D 资产全流程，适合做短视频素材。",
+   "why": "展示了 AI 编程工具在 3D 动画制作中的实际工作流。",
    "source": "@lucianlamp / @tripoai",
    "uses": [
     "3D",
@@ -33,21 +33,67 @@
    "category": "3D",
    "pipeline": [
     "Tripo 生成 3D 角色",
-    "Claude 绑定骨骼与物理",
-    "渲染 CM 风格视频"
+    "Claude 添加骨骼与物理",
+    "渲染 CM 风格动画"
    ],
    "platform": "X",
+   "plain": "用 Tripo 快速做出 3D 小人，再让 Claude 帮忙写代码让它跳舞。",
+   "relevance": "适合你做短片时快速生成带物理效果的 3D 元素。",
+   "level": "进阶",
    "ts": "2026-11-08T06:20:00+00:00",
    "score": 140.456,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Argon 生成的鹈鹕骑自行车视频（含同步配乐）",
-   "summary": "利用 Gemini 4 Argon 从第一性原理理解世界，生成了鹈鹕骑自行车的动画，并用 Lyria 3.5 制作了时间同步的音乐。",
-   "how": "Argon 直接生成视频画面，同时 Prompt 生成匹配节奏的背景音乐。",
+   "title": "Antigravity 社区精选：陶瓷质感 WebGL 麻将",
+   "summary": "开发者利用 Antigravity 和 Gemini 4 Argon 制作了这款包含真实弹簧物理效果和音效的 WebGL 麻将游戏。",
+   "how": "在 Antigravity 环境中调用 Gemini 4 Argon 进行前端逻辑和视觉效果的生成。",
    "endorsement": "@antigravity 引用点评，未附评论。",
-   "why": "展示了多模态模型在创意视频生成上的潜力。",
+   "why": "Antigravity 官方推荐的优秀案例，体现了其在 Web 交互上的能力。",
+   "source": "@soumyadesign / @antigravity",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/soumyadesign/status/2110051892252545523"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/antigravity/status/2119127758097854480"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Antigravity 辅助开发",
+    "WebGL 渲染",
+    "陶瓷材质贴图"
+   ],
+   "platform": "X",
+   "plain": "一个用 Antigravity 做的网页版麻将小游戏，牌面是逼真的陶瓷材质。",
+   "relevance": "了解如何用 AI 工具快速搭建带高级视觉特效的小游戏原型。",
+   "level": "入门",
+   "ts": "2026-11-07T18:00:00+00:00",
+   "score": 153.986,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "AI 生成的鹈鹕骑自行车：基于第一性原理的视频",
+   "summary": "展示 Gemini 4 Argon 对现实世界的自然理解力，它能从第一性原理出发，生成带有精确时间同步音乐的复杂动画。",
+   "how": "由 Argon 模型生成视频，并使用 Lyria 3.5 根据指令生成同步音乐。",
+   "endorsement": "@antigravity 引用点评，未附评论。",
+   "why": "代表了目前 AI 视频生成在逻辑理解和音画同步上的最高水平。",
    "source": "@fofrAI / @antigravity",
    "uses": [
     "动画视频"
@@ -72,24 +118,28 @@
    "category": "动画视频",
    "pipeline": [
     "Gemini 4 Argon 生成视频",
-    "Lyria 3.5 生成配乐",
-    "傅里叶级数控制运动"
+    "Lyria 3.5 配乐",
+    "傅里叶变换算法"
    ],
    "platform": "X",
+   "plain": "AI 直接理解了“鹈鹕骑车”这个动作，并用数学公式生成了同步的音乐和视频。",
+   "relevance": "这种从文字到音画同步的能力，能极大提升你的短视频创作效率。",
+   "level": "入门",
    "ts": "2026-11-07T18:00:00+00:00",
    "score": 9563.207,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Argon 辅助开发的 WebGL 陶瓷麻将游戏",
-   "summary": "开发者使用 Gemini 4 Argon 快速原型化了一个基于 WebGL 的麻将游戏，具有逼真的陶瓷质感和弹簧物理效果。",
-   "how": "在 Antigravity 中利用 Argon 进行设计和代码实现，强调视觉风格和物理反馈。",
+   "title": "AI 自动合成的能源瓶颈交互式报告",
+   "summary": "用户利用 Gemini 4 Argon 综合了 8 年的 10-K 文件和电网数据，自动生成了一份关于 AI 电力瓶颈的深度交互报告。",
+   "how": "通过 Antigravity 平台调用 Argon 模型进行大规模文档分析和可视化输出。",
    "endorsement": "@antigravity 引用点评，未附评论。",
-   "why": "适合寻找小游戏开发灵感或前端视觉参考。",
-   "source": "@soumyadesign / @antigravity",
+   "why": "展示了 AI 在处理长文本和复杂数据可视化方面的潜力。",
+   "source": "@venturetwins / @antigravity",
    "uses": [
-    "游戏"
+    "工作流",
+    "趋势"
    ],
    "models": [
     "Gemini"
@@ -100,36 +150,39 @@
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/soumyadesign/status/2110051892252545523"
+     "url": "https://x.com/venturetwins/status/2110039192365637985"
     },
     {
      "label": "官方原帖",
-     "url": "https://x.com/antigravity/status/2119127758097854480"
+     "url": "https://x.com/antigravity/status/2119127753572180257"
     }
    ],
    "top": false,
-   "category": "游戏",
+   "category": "其他",
    "pipeline": [
-    "Gemini 4 Argon 原型设计",
-    "WebGL 渲染",
-    "陶瓷材质贴图"
+    "读取 10-K 财报",
+    "整合 FERC 数据",
+    "生成交互式幻灯片"
    ],
    "platform": "X",
+   "plain": "把多年的公司财报和行业数据丢给 AI，它自动帮你做了一套精美的演示文稿。",
+   "relevance": "如果你需要整理大量资料做汇报或科普视频，这招非常实用。",
+   "level": "入门",
    "ts": "2026-11-07T18:00:00+00:00",
-   "score": 153.986,
+   "score": 1051.022,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Argon 全栈构建：从 Blender 建模到魔方求解仿真",
-   "summary": "Gemini 4 Argon 在 Antigravity 中完成了整个项目，包括在 Blender 中建模机械臂，并在 Three.js 中实现魔方自动求解仿真。",
-   "how": "模型仅接收原始贴纸状态，无外部提示，自主解决魔方问题。",
+   "title": "AI 独立完成的机械臂解魔方模拟",
+   "summary": "整个项目由 Gemini 4 Argon 在 Antigravity 中完成，包括 Blender 建模、Three.js 仿真以及通过 API 解决魔方状态。",
+   "how": "全程零人工干预，仅输入原始贴纸状态，AI 自行推导解法并执行。",
    "endorsement": "@antigravity 引用点评，未附评论。",
-   "why": "展示了 AI Agent 独立完成复杂 3D 交互项目的可能性。",
+   "why": "证明了 AI Agent 在跨软件协作（Blender+Web）上的闭环能力。",
    "source": "@ai_for_success / @antigravity",
    "uses": [
     "3D",
-    "小工具"
+    "趋势"
    ],
    "models": [
     "Gemini"
@@ -150,118 +203,61 @@
    "top": false,
    "category": "3D",
    "pipeline": [
-    "Blender 建模机械臂",
-    "Three.js 搭建仿真",
+    "Blender 建模",
+    "Three.js 仿真",
     "Interactions API 求解"
    ],
    "platform": "X",
+   "plain": "AI 自己设计了机械臂的样子，还写了程序让它成功解开魔方。",
+   "relevance": "对于想做硬核科技类内容的创作者，这是很好的选题参考。",
+   "level": "开发者",
    "ts": "2026-11-07T18:00:00+00:00",
    "score": 99.5755,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "Tripo 官方演示：Bluestone Lane 互动 3D 故事",
-   "summary": "一个被遗忘的修理店和一个机器人的故事，通过 Tripo API 构建了详细的实时 3D 世界。",
-   "how": "结合电影叙事与实时 3D 技术，建议佩戴耳机体验。",
+   "kind": "tip",
+   "title": "rea-video：一键拆解视频制作流程的开源神器",
+   "summary": "上线十天获 3800 Star 的开源工具，能离线分析视频实拍/AI生成比例，并结合 Gemini 反推提示词。",
+   "how": "本地运行工具，支持接入 Claude Code 或 Codex 进行深度分析。",
    "endorsement": "",
-   "why": "Tripo 在叙事类 3D 场景中的应用案例。",
-   "source": "@tripoai",
+   "why": "极大地降低了视频逆向工程和灵感获取的门槛。",
+   "source": "@berryxia / GitHub",
    "uses": [
-    "3D",
+    "工作流",
     "动画视频"
    ],
    "models": [
-    "Tripo"
+    "Gemini"
    ],
-   "agents": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
    "links": [
     {
-     "label": "作品",
-     "url": "https://x.com/tripoai/status/2119444837061562810"
+     "label": "原文",
+     "url": "https://x.com/berryxia/status/2119374980152762868"
     }
    ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [
-    "Tripo API 生成场景",
-    "实时渲染引擎",
-    "交互式叙事"
-   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-08T15:00:00+00:00",
-   "score": 48.536500000000004,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "SplatAnything (InfiniSplat v3)：无限场景 3D 重建",
-   "summary": "Hugging Face 热门 Space，提供基于 InfiniSplat v3 的场景重建能力。",
-   "how": "上传图像序列即可尝试 3D 场景重建。",
-   "endorsement": "",
-   "why": "前沿 3D 重建技术，适合测试实景数字化。",
-   "source": "ritianyu/SplatAnything (HF Spaces)",
-   "uses": [
-    "3D"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://huggingface.co/spaces/ritianyu/SplatAnything"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "InfiniSplat v3 算法",
-    "高斯泼溅重建"
-   ],
-   "platform": "Hugging Face",
-   "ts": "2026-11-08T11:10:00+00:00",
-   "score": 70.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Qwen Image 2.1 Uncensored All-In-One LoRA Studio",
-   "summary": "集成了多个 LoRA 模型的 Qwen 2.1 图像生成工作室，支持无限制内容生成。",
-   "how": "在线试用不同的 LoRA 组合效果。",
-   "endorsement": "",
-   "why": "探索国产开源模型在图像生成上的上限。",
-   "source": "X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras (HF Spaces)",
-   "uses": [
-    "小工具"
-   ],
-   "models": [
-    "Qwen"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://huggingface.co/spaces/X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [
-    "Qwen Image 2.1",
-    "All-In-One LoRAs"
-   ],
-   "platform": "Hugging Face",
-   "ts": "2026-11-08T04:16:00+00:00",
-   "score": 73.0,
+   "plain": "把你喜欢的视频丢进去，它会告诉你每一帧是怎么做出来的，还能反推 AI 提示词。",
+   "relevance": "完美契合你“拆解设计并入库”的需求，能快速学习爆款视频的套路。",
+   "level": "进阶",
+   "ts": "2026-11-08T10:22:00+00:00",
+   "score": 435.2195,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Codex 登录技巧：绕过短信验证",
-   "summary": "通过在 ChatGPT 网页端设置“多身份验证器”并使用 Google Authenticator，下次登录 Codex 时可直接网页授权，无需短信。",
-   "how": "ChatGPT 设置 -> 多身份验证器 -> 绑定 Google Authenticator。",
+   "title": "Codex 登录免短信验证小技巧",
+   "summary": "通过在 ChatGPT 网页设置中开启“多身份验证器”，可以绕过 Codex 的强制短信验证。",
+   "how": "登录网页端 -> 设置 -> 多身份验证器 -> 下载 Google Authenticator 扫码。",
    "endorsement": "",
-   "why": "解决国内用户频繁遇到短信验证失败的痛点。",
+   "why": "非常实用的信息差，能显著提升账号管理体验。",
    "source": "@liyue_ai",
    "uses": [
     "工作流"
@@ -276,114 +272,24 @@
      "url": "https://x.com/liyue_ai/status/2119315633267675228"
     }
    ],
-   "top": true,
+   "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "只要在网页端设置好验证器，以后登录 Codex 就不用再收短信了。",
+   "relevance": "解决你日常使用 AI 编程工具时的繁琐登录问题。",
+   "level": "入门",
    "ts": "2026-11-08T06:26:00+00:00",
    "score": 221.8255,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "开源工具 rea-video：视频逆向工程",
-   "summary": "GitHub 热门开源项目，可逐镜头分析视频制作方式（实拍/AI/3D），并配合 Gemini 反推提示词。",
-   "how": "离线运行，识别帧率噪点等特征，输出复刻方案。",
-   "endorsement": "",
-   "why": "极大提升拆解爆款视频和学习新特效的效率。",
-   "source": "@berryxia",
-   "uses": [
-    "工作流",
-    "趋势"
-   ],
-   "models": [
-    "Gemini"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/berryxia/status/2119374980152762868"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-08T10:22:00+00:00",
-   "score": 435.2195,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "Anthropic 揭秘 Claude 记忆机制：“做梦”整理",
-   "summary": "Anthropic 工程团队介绍 Claude 跨会话记忆设计，后台步骤“dreaming”用于纠错和整理零散笔记。",
-   "how": "会话结束后触发，将短期记忆沉淀为长期知识。",
-   "endorsement": "",
-   "why": "理解 Agent 如何保持上下文连贯性，优化自己的 Prompt 策略。",
-   "source": "@dotey",
-   "uses": [
-    "工作流",
-    "趋势"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/dotey/status/2119269064543445168"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-08T03:21:00+00:00",
-   "score": 261.0265,
-   "day": ""
-  },
-  {
    "kind": "update",
-   "title": "OpenAI Pro 计划权益澄清",
-   "summary": "OpenAI 员工澄清所有 Pro 计划均无 5 小时限制，Pro 100/200/500 分别对应 Plus 的 10/20/50 倍用量。",
-   "how": "购买相应档位即可获得更高额度。",
+   "title": "Claude Code 安全隐患：自动授权导致密码泄露",
+   "summary": "研究发现由于 Claude Code 的权限设置问题，已有超过 1000 个 GitHub 文件泄露了密钥。",
+   "how": "检查你的 .env 文件或配置，确保没有因为自动授权而意外提交敏感信息。",
    "endorsement": "",
-   "why": "消除对付费额度的误解，指导工具选型。",
-   "source": "@thsottiaux",
-   "uses": [
-    "工作流"
-   ],
-   "models": [
-    "GPT"
-   ],
-   "agents": [
-    "Codex"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/thsottiaux/status/2119296267545419987"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-08T05:09:00+00:00",
-   "score": 11229.762,
-   "day": ""
-  },
-  {
-   "kind": "opinion",
-   "title": "Claude Code 安全隐患：密码泄露",
-   "summary": "文章指出 Claude Code 的“Don't Ask Again”功能可能导致敏感信息（如密码）被提交至公共 GitHub 仓库。",
-   "how": "需仔细审查 .gitignore 和提交历史。",
-   "endorsement": "",
-   "why": "使用 AI 编程工具时必须注意的安全红线。",
+   "why": "关乎数据安全，所有使用 AI 编程的人都需要警惕。",
    "source": "Hacker News",
    "uses": [
     "工作流",
@@ -403,35 +309,78 @@
    "category": "",
    "pipeline": [],
    "platform": "HN",
+   "plain": "Claude Code 的一个“不再询问”功能，竟然把很多开发者的密码公开到了网上。",
+   "relevance": "提醒你在使用 AI 编程助手时要注意敏感信息的保护。",
+   "level": "开发者",
    "ts": "",
    "score": 0.0,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "姚顺雨谈 AI 护城河：数据与信任",
-   "summary": "腾讯首席 AI 科学家认为，私有数据和上下文是比模型本身更深的护城河，其次是用户对 AI 采取行动的信任。",
-   "how": "强调垂直领域数据积累的重要性。",
+   "title": "Anthropic 揭秘：Claude 是如何靠“做梦”来记忆的",
+   "summary": "Anthropic 工程团队解释了智能体记忆机制：通过后台“做梦”步骤，将零散对话转化为结构化长期知识。",
+   "how": "会话结束后，系统自动回放记录并修正错误笔记。",
    "endorsement": "",
-   "why": "为个人创作者和企业提供差异化竞争的思路。",
+   "why": "深入了解了 AI 记忆系统的进化方向。",
    "source": "@dotey",
    "uses": [
-    "趋势"
+    "趋势",
+    "工作流"
    ],
-   "models": [],
+   "models": [
+    "Claude"
+   ],
    "agents": [],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/dotey/status/2119264167483850884"
+     "url": "https://x.com/dotey/status/2119269064543445168"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-08T03:02:00+00:00",
-   "score": 451.6005,
+   "plain": "科学家发现，AI 会在后台像人睡觉一样整理笔记，从而变得更聪明。",
+   "relevance": "让你理解为什么现在的 AI 越用越顺手，背后的技术逻辑是什么。",
+   "level": "入门",
+   "ts": "2026-11-08T03:21:00+00:00",
+   "score": 261.0265,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "swarm cursors：让你的网站充满数字员工感",
+   "summary": "一个开源的前端视觉特效项目，模拟多个 Agent 同时在屏幕上工作的样子。",
+   "how": "安装对应的浏览器插件即可生效。",
+   "endorsement": "",
+   "why": "低成本提升页面趣味性和科技感的好方法。",
+   "source": "@liyue_ai",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2119375780421779749"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "浏览器插件安装",
+    "注入 CSS/JS 特效"
+   ],
+   "platform": "X",
+   "plain": "装个插件，你的鼠标就能变成一群忙碌的小机器人，视觉效果很酷。",
+   "relevance": "适合用来装饰你的个人主页或 B 站动态封面背景。",
+   "level": "入门",
+   "ts": "2026-11-08T10:25:00+00:00",
+   "score": 215.1075,
    "day": ""
   },
   {
@@ -457,70 +406,86 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Product Hunt",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-08T05:39:00+00:00",
    "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "SplatAnything (InfiniSplat v3) (ritianyu/SplatAnything)",
+   "summary": "",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Hugging Face Spaces",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/ritianyu/SplatAnything"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-08T11:10:00+00:00",
+   "score": 70.0,
    "day": ""
   }
  ],
  "agent_cards": [
   {
-   "agent": "Claude Code",
-   "change": "存在“Don't Ask Again”导致密码泄露的风险；Karpathy 用它 3 分钟生成应用。",
-   "tip": "务必检查 .gitignore，避免敏感文件被自动提交；尝试用其自然语言指令快速搭建小型 Web 工具。",
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/karpathy/status/2119114537442189652"
-    },
-    {
-     "label": "HN讨论",
-     "url": "https://news.ycombinator.com/item?id=50407882"
-    }
-   ]
-  },
-  {
-   "agent": "Codex",
-   "change": "登录流程优化，支持网页端授权免短信验证。",
-   "tip": "在 ChatGPT 网页版设置中启用 Google Authenticator 多因素认证，以简化后续 Codex 登录。",
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/liyue_ai/status/2119315633267675228"
-    }
-   ]
-  },
-  {
    "agent": "Antigravity",
-   "change": "社区涌现大量基于 Gemini 4 Argon 的高质量作品，涵盖 3D、游戏和视频。",
-   "tip": "关注 Argon 在空间推理和代码动画方面的能力，尝试用其生成复杂的交互式网页组件。",
+   "change": "Gemini 4 Argon 模型加入，显著提升了 3D 建模、空间推理及复杂逻辑处理能力。",
+   "tip": "尝试用它生成带有物理引擎的网页小游戏或复杂的交互式数据报告。",
    "links": [
     {
      "label": "原文",
      "url": "https://x.com/antigravity/status/2119127745833713814"
     }
    ]
-  }
- ],
- "actions": [
+  },
   {
-   "title": "配置 Codex 免短信登录",
-   "use": "工作流",
-   "direction": "改进工作流",
-   "time": "10 分钟",
-   "first_step": "打开 ChatGPT 网页版设置，找到“多身份验证器”，绑定 Google Authenticator。",
+   "agent": "Claude Code",
+   "change": "引入了更高效的跨会话记忆机制（“做梦”），但需注意“Don't Ask Again”带来的安全风险。",
+   "tip": "定期审查自动授权的命令，防止敏感配置文件被意外提交。",
    "links": [
     {
-     "label": "基于",
-     "url": "https://x.com/liyue_ai/status/2119315633267675228"
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2119269064543445168"
     }
    ]
   },
   {
-   "title": "试用 rea-video 拆解竞品视频",
-   "use": "动画视频",
-   "direction": "内容选题",
+   "agent": "Codex",
+   "change": "登录流程优化，支持通过网页端多因素认证绕过短信验证。",
+   "tip": "立即去 ChatGPT 网页设置里绑定 Google Authenticator。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2119315633267675228"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "测试 rea-video 拆解一条爆款视频",
+   "use": "工作流",
+   "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "访问 rea-video GitHub 页面，下载并运行，输入一条你喜欢的 B 站短片链接进行分析。",
+   "first_step": "访问 rea-video 的 GitHub 仓库，下载并尝试解析一条你喜欢的 B 站短片。",
    "links": [
     {
      "label": "基于",
@@ -529,40 +494,53 @@
    ]
   },
   {
-   "title": "学习 Tripo + Claude 自动化 3D 流程",
-   "use": "3D",
-   "direction": "了解趋势",
+   "title": "用 Antigravity 做一个简单的互动 Demo",
+   "use": "小工具",
+   "direction": "做小工具 / Skill",
    "time": "半天",
-   "first_step": "观看 @lucianlamp 的视频，研究如何用自然语言指令让 Claude 控制 Tripo Studio 进行绑骨操作。",
+   "first_step": "打开 Antigravity，尝试描述一个类似“陶瓷麻将”或“能源报告”的简单交互需求。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/lucianlamp/status/2118980955096658045"
+     "url": "https://x.com/antigravity/status/2119127745833713814"
+    }
+   ]
+  },
+  {
+   "title": "加固你的 AI 编程环境",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "15 分钟",
+   "first_step": "检查你正在运行的 Claude Code 项目，确认是否有敏感文件被标记为“不再询问”。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://news.ycombinator.com/item?id=50407882"
     }
    ]
   }
  ],
  "summaries": {
   "works": [
-   "Antigravity 社区精选：Argon 模型生成视频、WebGL 游戏、机器人仿真等",
-   "Tripo AI 官方展示：Bluestone Lane 互动 3D 故事",
-   "Hugging Face Trending：SplatAnything 3D 重建、Qwen 图像 LoRA Studio"
+   "Antigravity 社区精选：Argon 模型生成鹈鹕骑车、陶瓷麻将等",
+   "Tripo 官方转发：用 Tripo 建角色 + Claude 写代码做 3D 舞蹈动画",
+   "rea-video 开源：一键拆解任意视频的制作方式并反推提示词"
   ],
   "tips": [
-   "Codex 登录绕过短信验证：使用网页端授权 + Google Authenticator",
-   "Claude Code 安全警示：“Don't Ask Again” 导致密码泄露至 GitHub",
-   "开源工具 rea-video：逆向分析视频制作流程并反推提示词"
+   "Codex 登录技巧：网页端设置多身份验证器可绕过短信验证",
+   "Claude Code 安全警告：“Don't Ask Again” 导致密码泄露事件",
+   "微信聊天记录直通 Grok Bot 分析，告别手动复制粘贴"
   ],
   "agents": [
-   "Claude Code：Karpathy 用其 3 分钟生成 YouTube 频道聚合器；存在密码泄露风险",
-   "Codex：登录方式优化，支持网页端授权免短信验证",
-   "Antigravity：Gemini 4 Argon 在 3D 建模、空间推理及代码动画上表现突出"
+   "Antigravity：Gemini 4 Argon 在 3D 建模和空间推理上表现惊艳",
+   "Claude Code：Anthropic 揭秘其“边干边记+做梦纠错”的记忆机制",
+   "Cursor：被指在收购后发展强劲，ARR 破十亿"
   ]
  },
  "routes": [
-  "Tripo 生成 3D 角色 → Claude 自动绑定骨骼/调整物理 → 渲染 CM 风格舞蹈视频",
-  "Gemini 4 Argon (Antigravity) → Blender 建模机械臂 → Three.js 搭建仿真环境 → Interactions API 求解魔方",
-  "rea-video 拆解视频镜头 → Gemini 看图反推提示词 → 结合实拍/AI生成复刻视频"
+  "Tripo 生成 3D 资产 → Claude 编写物理与骨骼代码 → 渲染动画",
+  "rea-video 拆解视频镜头 → Gemini 反推画面提示词 → AI 复刻生成",
+  "Blender 建模机械臂 → Three.js 搭建 3D 场景 → Interactions API 求解魔方"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

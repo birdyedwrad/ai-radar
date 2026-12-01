@@ -1,19 +1,19 @@
 {
  "date": "2026-11-14",
- "overview": "Gemini 4 Hydrogen 与 Decisions API 发布，Claude Code 桌面端大更新。",
- "window_text": "最近 24 小时（截止 2026-11-14 15:04 UTC）",
+ "overview": "Google 发布 Gemini Decision 模型与 Antigravity 编排器，Claude Code 桌面端大更新。",
+ "window_text": "最近 24 小时（截止 2026-12-01 04:13 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "Gemini 4 Hydrogen 5分钟将设计图转为网站",
-   "summary": "使用 Gemini 4 Hydrogen 分析设计图片，耗时 5分27秒生成了完全可用的网站。",
-   "how": "上传设计图给 Gemini 4 Hydrogen，模型自动解析视觉元素并编写前端代码。",
+   "title": "Gemini 4 Hydrogen 5分钟生成完整网站",
+   "summary": "用户展示使用 Gemini 4 Hydrogen 分析设计图并生成完全可用的交互式图书馆和阅读追踪器网站。",
+   "how": "上传设计图，让 Gemini 4 Hydrogen 解析并生成前端代码。",
    "endorsement": "@googledevs（官方精选）：Interactive library and reading tracker",
-   "why": "适合快速验证视觉设计与前端落地，提升做小工具效率。",
+   "why": "验证了从静态设计到动态原型的极速转化能力。",
    "source": "@thebuggeddev",
    "uses": [
-    "工作流",
-    "小工具"
+    "小工具",
+    "工作流"
    ],
    "models": [
     "Gemini"
@@ -33,25 +33,28 @@
    "category": "工具应用",
    "pipeline": [
     "Gemini 4 Hydrogen",
-    "分析设计图",
-    "生成网站"
+    "分析设计图片",
+    "生成完整网页"
    ],
    "platform": "X",
+   "plain": "把一张设计图丢给 AI，它能在 5 分钟内直接写出一个能用的网页。",
+   "relevance": "适合快速将视觉设计转化为可交互的 Demo，省去手写 CSS/JS 的时间。",
+   "level": "入门",
    "ts": "2026-11-13T17:22:00+00:00",
    "score": 124.1495,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Gemini 4 Hydrogen 生成 3D 迷你天文岛",
-   "summary": "模型生成了一个包含精细色彩、光照和细节的 3D 迷你天文学家浮空岛环境。",
-   "how": "通过提示词要求 Gemini 4 Hydrogen 构建 3D miniature Astronomer's Floating Island。",
+   "title": "Gemini 4 Hydrogen 生成 3D 微型天文台",
+   "summary": "使用 Gemini 4 Hydrogen 构建了一个 3D 微型天文学家浮岛，展示了其在色彩、光照和微小细节上的进步。",
+   "how": "通过提示词要求模型生成包含特定元素（如浮岛、天文台）的 3D 环境。",
    "endorsement": "@googledevs（官方精选）：Mini 3D environment",
-   "why": "展示 AI 在 3D 场景生成上的进步，可用于游戏或动画背景。",
+   "why": "展示了 AI 在复杂 3D 场景生成上的最新水准。",
    "source": "@pankajkumar_dev",
    "uses": [
     "3D",
-    "游戏"
+    "动画视频"
    ],
    "models": [
     "Gemini"
@@ -71,23 +74,102 @@
    "category": "3D",
    "pipeline": [
     "Gemini 4 Hydrogen",
-    "生成 3D 场景"
+    "生成 3D 环境",
+    "渲染光影细节"
    ],
    "platform": "X",
+   "plain": "AI 仅凭文字描述就能搭建出带有精美光影和细节的 3D 虚拟场景。",
+   "relevance": "为 B 站视频或动画提供高质量的 3D 背景素材，无需手动建模。",
+   "level": "进阶",
    "ts": "2026-11-13T17:22:00+00:00",
    "score": 142.111,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "量子轨道可视化与诗歌动画",
-   "summary": "用 Gemini 4 Hydrogen 制作了从 1s 到 4f 的量子轨道合并为 H₂ 的动画，配有程序化环境音和诗意字幕。",
-   "how": "利用 Gemini 4 Hydrogen 生成科学可视化内容，结合音频和文本渲染。",
+   "title": "Gemini 4 Hydrogen 制作氢气科普短片",
+   "summary": "官方演示如何利用自定义 Skill 和简单简报，让 Gemini 4 Hydrogen 从想法直接生成关于“氢”元素的宣传短片。",
+   "how": "使用自定义 Skill，指定主题，模型自动搜索公共领域档案素材并进行连续剪辑和旁白合成。",
+   "endorsement": "",
+   "why": "提供了从文案到成片的全自动化视频工作流参考。",
+   "source": "@GeminiApp",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/GeminiApp/status/2121363868425306372"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Gemini 4 Hydrogen",
+    "检索公共档案素材",
+    "自动剪辑配音"
+   ],
+   "platform": "X",
+   "plain": "输入一个主题，AI 自动找素材、剪辑画面并配上解说，生成一支完整的短片。",
+   "relevance": "极大简化科普类或解说类视频的初剪流程，适合批量生产内容。",
+   "level": "入门",
+   "ts": "2026-11-13T22:05:00+00:00",
+   "score": 4393.434,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "全球闪电实时生成音乐地球仪",
+   "summary": "利用 Gemini 4 Hydrogen 快速构建原型，将实时闪电数据映射为 3D 视觉涟漪和生成式环境音乐。",
+   "how": "接入实时闪电 API，使用模型生成 3D  globe 逻辑及音频合成算法。",
+   "endorsement": "",
+   "why": "展示了 AI 在创意编程和数据可视化结合上的潜力。",
+   "source": "@GeminiApp",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/GeminiApp/status/2121288322161225992"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "Gemini 4 Hydrogen",
+    "实时数据映射",
+    "生成式音效"
+   ],
+   "platform": "X",
+   "plain": "一个互动 3D 地球仪，把世界各地的实时闪电变成可视化的波纹和背景音乐。",
+   "relevance": "灵感来源：如何将抽象数据（如弹幕、点赞）转化为直观的视觉或听觉反馈。",
+   "level": "开发者",
+   "ts": "2026-11-13T17:05:00+00:00",
+   "score": 1123.613,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "量子轨道可视化与诗歌字幕",
+   "summary": "通过 Gemini 4 Hydrogen 自身视角，可视化从 1s 到 4f 的量子轨道合并过程，配合程序化环境音和字幕。",
+   "how": "编写物理模拟逻辑，结合程序化音频生成和动态字幕系统。",
    "endorsement": "@googledevs（官方精选）：Quantum orbital visualizer",
-   "why": "B站科普短片的好灵感，AI 可直接生成带解说的科学动画。",
+   "why": "科学与艺术结合的优秀案例，适合做知识类视频素材。",
    "source": "@Moleh1ll",
    "uses": [
-    "动画视频"
+    "动画视频",
+    "小工具"
    ],
    "models": [
     "Gemini"
@@ -104,114 +186,105 @@
     }
    ],
    "top": false,
-   "category": "动画视频",
+   "category": "其他",
    "pipeline": [
     "Gemini 4 Hydrogen",
-    "生成科普动画"
+    "物理模拟",
+    "程序化音频"
    ],
    "platform": "X",
+   "plain": "展示氢原子电子轨道变化的科学可视化页面，还配有程序生成的诗意字幕。",
+   "relevance": "学习如何用代码生成具有艺术感的科学解释性动画。",
+   "level": "进阶",
    "ts": "2026-11-13T17:22:00+00:00",
    "score": 38.668,
    "day": ""
   },
   {
+   "kind": "work",
+   "title": "终端原生挂机工厂游戏 Terminactory",
+   "summary": "使用 Rust 和 ratatui 库开发的终端内闲置工厂游戏，允许玩家在等待长耗时 Agent 任务时游玩。",
+   "how": "基于 Rust 语言，使用 TUI 框架实现游戏循环和状态管理。",
+   "endorsement": "",
+   "why": "有趣的独立开发案例，展示了终端应用的交互可能性。",
+   "source": "Show HN",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://gitlab.com/snipedbywifi/terminactory"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50497132"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Rust",
+    "ratatui",
+    "终端渲染"
+   ],
+   "platform": "网站",
+   "plain": "一款运行在命令行里的像素风工厂建造游戏，适合在等待 AI 任务时摸鱼。",
+   "relevance": "了解如何在非图形界面下构建复杂的交互逻辑，启发极简 UI 设计。",
+   "level": "开发者",
+   "ts": "2026-11-14T14:05:00+00:00",
+   "score": 525.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Isometric SF：像素风旧金山地图",
+   "summary": "作者将 1300 平方英里的湾区数据转换为统一的像素地图，保留了地标特征且极具探索乐趣。",
+   "how": "获取 Google 3D Tiles 数据，通过算法将其降维并重绘为等距像素风格。",
+   "endorsement": "",
+   "why": "独特的数据处理与视觉重构案例。",
+   "source": "Show HN",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://isometricsf.com/"
+    },
+    {
+     "label": "技术文章",
+     "url": "https://www.justinchavez.com/blog/isometric-sf-how/"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "Google Photorealistic 3D Tiles",
+    "像素化处理",
+    "WebGL"
+   ],
+   "platform": "网站",
+   "plain": "把真实的卫星地图转换成了复古的等距像素风格，可以随意探索著名地标。",
+   "relevance": "视觉风格参考：如何将真实地理数据转化为特定的艺术风格。",
+   "level": "进阶",
+   "ts": "2026-11-13T17:58:00+00:00",
+   "score": 771.0,
+   "day": ""
+  },
+  {
    "kind": "tip",
-   "title": "Antigravity + ChatCut MCP 高效剪辑视频",
-   "summary": "通过 Antigravity 连接本地 ChatCut Desktop MCP 服务器，大幅降低 Token 消耗并提升剪辑速度。",
-   "how": "在 Antigravity 中注册 chatcut_desktop stdio MCP 服务器，发送特定提示词让 AI 控制剪辑软件。",
+   "title": "Antigravity 推出动态工作流 (/run-workflow)",
+   "summary": "Google Antigravity 上线 Dynamic Workflows，用户可使用 /run-workflow 让 Agent 编写 Python 脚本来编排并行和串行子 Agent。",
+   "how": "在 Antigravity 中调用 /run-workflow，审查生成的 Python 脚本后执行，实现确定性的控制流。",
    "endorsement": "",
-   "why": "直接优化 B 站视频后期流程，解决剪辑繁琐痛点。",
-   "source": "@liyue_ai",
-   "uses": [
-    "工作流",
-    "动画视频"
-   ],
-   "models": [
-    "Gemini"
-   ],
-   "agents": [
-    "Antigravity",
-    "MCP"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/liyue_ai/status/2121527207315263822"
-    }
-   ],
-   "top": true,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-14T08:54:00+00:00",
-   "score": 76.559,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Claude Code 桌面端支持自定义主题",
-   "summary": "用户可通过 mods 更改颜色、添加动态背景，打造个性化界面。",
-   "how": "告诉 Claude 你想要的样子，或使用 theme-examples 插件快速开始。",
-   "endorsement": "",
-   "why": "提升长时间写代码时的视觉舒适度，符合读者对视觉设计的偏好。",
-   "source": "@ClaudeDevs",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/ClaudeDevs/status/2121392666244186327"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-13T23:59:00+00:00",
-   "score": 24132.2355,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Claude Code Projects 功能重大升级",
-   "summary": "Coordinator 更主动，支持跨并行线程协调任务；新增 /btw 和 /fork 命令管理上下文。",
-   "how": "在 Project 中创建主控 Session，利用子 Session 处理具体任务，使用 /fork 尝试不同方案。",
-   "endorsement": "",
-   "why": "优化多任务开发工作流，适合复杂项目拆解。",
-   "source": "@ClaudeDevs",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/ClaudeDevs/status/2121375309287301360"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-13T22:51:00+00:00",
-   "score": 19553.568,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Antigravity 推出 Dynamic Workflows",
-   "summary": "使用 /run-workflow 让 Agent 编写 Python 脚本编排并行/串行子 Agent，实现确定性控制流。",
-   "how": "输入 /run-workflow，审查生成的脚本后运行，避免 Prompt Drift。",
-   "endorsement": "",
-   "why": "增强 Agent 自动化开发的稳定性，适合构建复杂 Skill。",
+   "why": "这是目前处理多 Agent 协作最可控的方式之一。",
    "source": "@antigravity",
    "uses": [
     "工作流",
@@ -227,24 +300,64 @@
      "url": "https://x.com/antigravity/status/2121327669534933025"
     }
    ],
-   "top": false,
+   "top": true,
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "在 AI 编程工具里输入命令，它能自动写代码来指挥多个 AI 助手并行干活。",
+   "relevance": "解决复杂项目中 AI 容易跑偏的问题，让你能精确控制每个步骤的执行顺序。",
+   "level": "进阶",
    "ts": "2026-11-13T19:41:00+00:00",
    "score": 3395.4675,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "低成本方案：Opus 规划 + Fable 评估",
-   "summary": "日常用 Opus 5.5 干活，做完方案后让 Opus 调用 Fable 5.2 智能体进行评估，平衡成本与质量。",
-   "how": "提示词：“你可以请求你自己 Fable5.2 模型评估下方案，看还有什么补充”。",
+   "kind": "update",
+   "title": "Claude Code 桌面端重大更新：Projects 与主题",
+   "summary": "Claude Code 桌面端推出 Projects 功能，支持跨线程协调任务；新增自定义主题（颜色、动画背景）；优化本地文件夹访问和线程分享。",
+   "how": "更新桌面客户端，在 Projects 面板创建项目，使用 /btw 或 /fork 管理分支对话。",
    "endorsement": "",
-   "why": "实用的省钱技巧，适合高频使用 AI 编程工具的读者。",
-   "source": "@vista8",
+   "why": "显著改善了 Claude Code 的日常使用体验和多任务管理能力。",
+   "source": "@ClaudeDevs",
    "uses": [
     "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2121375309287301360"
+    },
+    {
+     "label": "主题更新",
+     "url": "https://x.com/ClaudeDevs/status/2121392666244186327"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Claude 桌面版现在能像项目经理一样同时盯着好几个任务，还能换皮肤。",
+   "relevance": "提升多任务处理效率，自定义界面能让长时间编码更舒适。",
+   "level": "入门",
+   "ts": "2026-11-13T22:51:00+00:00",
+   "score": 19553.568,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "低成本高质量：Opus 规划 + Fable 评估",
+   "summary": "建议日常使用 Claude Opus 5.5 进行规划和执行，完成后指令其调用智能体请求 Fable 5.2 进行评估和补充。",
+   "how": "在 Prompt 中加入：“你可以请求你自己 Fable5.2 模型评估下方案，看还有什么补充”。",
+   "endorsement": "",
+   "why": "实用的省钱技巧，平衡了成本与最终交付质量。",
+   "source": "@vista8",
+   "uses": [
+    "工作流",
+    "小工具"
    ],
    "models": [
     "Claude"
@@ -262,54 +375,93 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "用便宜的模型做主要工作，只在最后让它叫个贵的模型来检查作业。",
+   "relevance": "在保证输出质量的前提下，大幅降低日常使用高级模型的 Token 费用。",
+   "level": "进阶",
    "ts": "2026-11-14T08:10:00+00:00",
    "score": 78.66,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "混合 Agent 开发流：Claude + Codex",
-   "summary": "Claude 负责规划、前端和收尾，Codex (GPT-6.1 Sol) 负责后端和数据处理，最后由 Codex 审查。",
-   "how": "配置 CLAUDE.md 定义分工，使用 codex-worker 脚本派活给本机 Codex。",
+   "title": "Antigravity + ChatCut 高效视频剪辑",
+   "summary": "通过在 Antigravity 中注册 ChatCut Desktop MCP 服务器，利用 Gemini 4 的能力加速视频剪辑，且 Token 消耗较低。",
+   "how": "配置 stdio MCP 服务器指向 ChatCut 可执行文件，然后在 Antigravity 中下达剪辑指令。",
    "endorsement": "",
-   "why": "目前社区公认的高效全栈开发组合，值得借鉴。",
-   "source": "@Khazix0918",
+   "why": "具体的工具链组合，可直接复用于视频创作。",
+   "source": "@liyue_ai",
    "uses": [
+    "动画视频",
     "工作流"
    ],
    "models": [
-    "Claude",
-    "GPT"
+    "Gemini"
    ],
    "agents": [
-    "Claude Code",
-    "Codex"
+    "Antigravity",
+    "MCP"
    ],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/Khazix0918/status/2121602766976237610"
+     "url": "https://x.com/liyue_ai/status/2121527207315263822"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-14T13:54:00+00:00",
-   "score": 944.042,
+   "plain": "连接剪辑软件后，让 AI 帮你自动完成繁琐的视频剪切工作，还省流量。",
+   "relevance": "直接优化你的视频后期流程，减少重复劳动。",
+   "level": "进阶",
+   "ts": "2026-11-14T08:54:00+00:00",
+   "score": 76.559,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google 发布 Gemini Decision 1 决策模型",
+   "summary": "Gemini Decision 1 现已可用，支持从文本、图像、文档中提取结构化决策（是/否、多选一、评分），具备概率输出。",
+   "how": "通过 Vercel AI Gateway、LangChain 或 OpenRouter 接入该模型 API。",
+   "endorsement": "@vercel_dev（引用点评）：Get structured decisions with probabilities...",
+   "why": "填补了通用大模型在确定性分类任务上的空白。",
+   "source": "@googledevs",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2121392674909340090"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一种专门用来做选择题和判断题的新 AI，能给出概率，适合分类和路由。",
+   "relevance": "可用于构建更智能的内容审核、自动标签分类或客服路由系统。",
+   "level": "开发者",
+   "ts": "2026-11-14T00:00:00+00:00",
+   "score": 576.737,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "Anthropic 揭秘 Always-on Agent 架构",
-   "summary": "解读 Anthropic 文章，指出常驻 Agent 靠收件箱、计时器、记忆、权限、发件箱五部分维持，大部分时间处于休眠状态以省 Token。",
-   "how": "参考《Building always-on agents》中的组件划分。",
+   "title": "Anthropic 拆解“永远在线”的 Agent 架构",
+   "summary": "解读 Anthropic 关于 Building always-on agents 的文章，强调收件箱、计时器、记忆、权限和发件箱五个核心组件的职责划分。",
+   "how": "参考文章中的架构设计，区分事件驱动与轮询机制。",
    "endorsement": "",
-   "why": "理解如何构建低成本的后台自动化助理。",
+   "why": "对构建长期运行的自动化工作流有重要指导意义。",
    "source": "@dotey",
    "uses": [
-    "趋势",
-    "工作流"
+    "工作流",
+    "趋势"
    ],
    "models": [],
    "agents": [],
@@ -323,212 +475,24 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "真正的 AI 助理大部分时间在睡觉，只有收到邮件或定时触发时才醒来干活。",
+   "relevance": "理解如何设计低功耗、高响应的个人 AI 助理，避免资源浪费。",
+   "level": "进阶",
    "ts": "2026-11-14T00:56:00+00:00",
    "score": 308.47,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "Isometric SF：旧金山湾区像素地图",
-   "summary": "将 1300 平方英里的旧金山湾区 Google 3D 瓦片转换为连贯的等距像素艺术地图。",
-   "how": "获取 Google Photorealistic 3D Tiles，通过算法转化为像素风格。",
-   "endorsement": "",
-   "why": "独特的视觉风格，可启发地图类或城市题材的创意项目。",
-   "source": "juscha1",
-   "uses": [
-    "3D",
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://isometricsf.com/"
-    },
-    {
-     "label": "HN讨论",
-     "url": "https://news.ycombinator.com/item?id=50487228"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [
-    "Google Photorealistic 3D Tiles",
-    "像素化处理"
-   ],
-   "platform": "网站",
-   "ts": "2026-11-13T17:58:00+00:00",
-   "score": 771.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Terminactory：终端原生放置工厂游戏",
-   "summary": "一款在终端里运行的舒适工厂游戏，适合等待长时 Agent 任务时游玩。",
-   "how": "使用 Rust 和 ratatui 库开发。",
-   "endorsement": "",
-   "why": "有趣的独立游戏案例，展示终端 UI 的可能性。",
-   "source": "snipedbywifi",
-   "uses": [
-    "游戏"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://gitlab.com/snipedbywifi/terminactory"
-    },
-    {
-     "label": "HN讨论",
-     "url": "https://news.ycombinator.com/item?id=50497132"
-    }
-   ],
-   "top": false,
-   "category": "游戏",
-   "pipeline": [
-    "Rust",
-    "ratatui"
-   ],
-   "platform": "网站",
-   "ts": "2026-11-14T14:05:00+00:00",
-   "score": 525.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "ContentIn for Agents",
-   "summary": "允许从 Claude 或 ChatGPT 直接调度 LinkedIn 帖子。",
-   "how": "集成 AI 助手与社交媒体发布平台。",
-   "endorsement": "",
-   "why": "简化内容分发流程的小工具。",
-   "source": "Product Hunt",
-   "uses": [
-    "小工具",
-    "工作流"
-   ],
-   "models": [
-    "Claude",
-    "GPT"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://www.producthunt.com/products/contentin"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [],
-   "platform": "Product Hunt",
-   "ts": "2026-11-14T10:37:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Scarlet：AI 视频编辑器",
-   "summary": "面向 macOS 和 Windows 的开源 AI 视频编辑工具。",
-   "how": "TypeScript 开发，GitHub 星标超 1k。",
-   "endorsement": "",
-   "why": "潜在的本地视频剪辑替代方案。",
-   "source": "Forward-Future",
-   "uses": [
-    "动画视频",
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "GitHub",
-     "url": "https://github.com/Forward-Future/scarlet"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [],
-   "platform": "GitHub",
-   "ts": "2026-11-13T17:02:00+00:00",
-   "score": 52.6,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Gemini Decision 1 上线 OpenRouter/Vercel",
-   "summary": "Google 首个决策模型 Gemini Decision 1 可在 OpenRouter 和 Vercel AI Gateway 使用，支持结构化决策输出。",
-   "how": "传入文本/图像/音频，输出带概率的分类、路由或评分结果。",
-   "endorsement": "@googledevs（引用点评）：Meet the Gemini Decisions API...",
-   "why": "为 Agent 提供可靠的逻辑判断能力，非纯生成式。",
-   "source": "@ModelsOnOR / @vercel_dev",
-   "uses": [
-    "工作流",
-    "趋势"
-   ],
-   "models": [
-    "Gemini"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/ModelsOnOR/status/2120582580592676930"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/googledevs/status/2121392675123265611"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-14T00:00:00+00:00",
-   "score": 52.809,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "DeepSeek 全家桶 API Skill",
-   "summary": "封装 DeepSeek 的 TTS、ASR、OCR、搜索等 API 为一个 Skill，方便调用。",
-   "how": "npx skills add joeseesun/qiaomu-deepseek-api",
-   "endorsement": "",
-   "why": "一站式接入多模态能力，适合快速搭建原型。",
-   "source": "@vista8",
-   "uses": [
-    "小工具",
-    "工作流"
-   ],
-   "models": [
-    "DeepSeek"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/vista8/status/2121422264147333211"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-14T01:57:00+00:00",
-   "score": 101.038,
-   "day": ""
-  },
-  {
    "kind": "opinion",
-   "title": "Agent 产品核心在于单任务成本",
-   "summary": "对比 Reason 和 Codex，指出企业关注的是同等效果下的更低成本，而非单纯性能。",
-   "how": "参考 DeepSWE 和 Terminal-Bench 的成本对比图。",
+   "title": "Agent 产品的核心竞争力是单任务成本",
+   "summary": "指出 Reason 等新一代 Agent 产品相比 Codex 的优势在于极低的单任务解决成本，这决定了常驻型 Agent 的 ROI。",
+   "how": "对比不同模型/Agent 在相同基准测试下的成本曲线。",
    "endorsement": "",
-   "why": "提醒读者在选择 Agent 方案时关注 ROI。",
+   "why": "提醒读者关注工具的经济性，而不仅仅是性能。",
    "source": "@shao__meng",
    "uses": [
-    "趋势"
+    "趋势",
+    "工作流"
    ],
    "models": [],
    "agents": [
@@ -544,18 +508,21 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "不管 AI 多聪明，如果干一次活太贵，企业就不会一直开着它。",
+   "relevance": "在选择工具或设计自己的 Skill 时，必须考虑 Token 效率和单次调用成本。",
+   "level": "入门",
    "ts": "2026-11-14T00:04:00+00:00",
    "score": 5.87,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "@vercel_dev: Gemini Decision 1 from @GoogleAI is now availab",
-   "summary": "Gemini Decision 1 from @GoogleAI is now available on AI Gateway. Get structured decisions with probabilities from text, images, docs, video, and audio. Use it t",
+   "title": "ContentIn for Agents",
+   "summary": "Schedule LinkedIn posts from Claude or ChatGPT, free Discussion | Link",
    "how": "",
    "endorsement": "",
    "why": "",
-   "source": "官方点名的社区作品",
+   "source": "Product Hunt",
    "uses": [
     "小工具"
    ],
@@ -564,122 +531,131 @@
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/vercel_dev/status/2120583758244151327"
+     "url": "https://www.producthunt.com/products/contentin"
     }
    ],
    "top": false,
-   "category": "其他",
+   "category": "工具应用",
    "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-14T00:00:00+00:00",
-   "score": 60.6885,
+   "platform": "Product Hunt",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-14T10:37:00+00:00",
+   "score": 0.0,
    "day": ""
   }
  ],
  "agent_cards": [
   {
-   "agent": "Claude Code",
-   "change": "v2.1.325 修复 zstd 解码安全问题；桌面端新增自定义主题、Projects 协调器升级、/btw 和 /fork 命令。",
-   "tip": "利用 Projects 的主控 Session 协调子任务，或用 /fork 在不中断当前工作的情况下探索新方案。",
+   "agent": "Antigravity",
+   "change": "Rollout of Dynamic Workflows (/run-workflow) and Orchestrator mode.",
+   "tip": "Use /run-workflow to generate a Python script that deterministically orchestrates parallel sub-agents, avoiding prompt drift.",
    "links": [
     {
-     "label": "Release",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325"
-    },
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2121327669534933025"
+    }
+   ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "Desktop app updates: Custom themes via mods, improved Projects coordination, thread sharing/reminders.",
+   "tip": "In Projects, use /btw to spawn side threads for unrelated questions without losing context in the main task.",
+   "links": [
     {
-     "label": "Updates",
+     "label": "原文",
      "url": "https://x.com/ClaudeDevs/status/2121375309287301360"
     }
    ]
   },
   {
-   "agent": "Antigravity",
-   "change": "集成 Gemini 4 Hydrogen；新增 Orchestrator 模式自动选择模型；推出 Dynamic Workflows (/run-workflow)。",
-   "tip": "使用 /run-workflow 生成 Python 脚本来编排复杂的子 Agent 任务，确保执行确定性。",
+   "agent": "Codex",
+   "change": "OpenAI announces 'Parallel for Startups' providing free credits for agentic web teams.",
+   "tip": "If you are building agent tools, check eligibility for free credits from YC-backed programs or apply directly.",
    "links": [
     {
-     "label": "Dynamic Workflows",
-     "url": "https://x.com/antigravity/status/2121327669534933025"
-    },
-    {
-     "label": "Orchestrator",
-     "url": "https://x.com/googledevs/status/2121364688848265490"
+     "label": "原文",
+     "url": "https://x.com/p0/status/2120925212493656164"
     }
    ]
   }
  ],
  "actions": [
   {
-   "title": "尝试 Antigravity + ChatCut 剪辑视频",
-   "use": "动画视频",
+   "title": "尝试 Antigravity 的动态工作流",
+   "use": "工作流",
    "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "安装 ChatCut Desktop，并在 Antigravity 中按照 @liyue_ai 的教程注册 MCP 服务器。",
+   "first_step": "打开 Antigravity，在一个复杂任务中输入 `/run-workflow`，观察它生成的 Python 编排脚本，并尝试修改其中的并行逻辑。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/liyue_ai/status/2121527207315263822"
+     "url": "https://x.com/antigravity/status/2121327669534933025"
     }
    ]
   },
   {
-   "title": "定制 Claude Code 桌面端主题",
+   "title": "配置 Claude Code 桌面端 Projects",
    "use": "工作流",
-   "direction": "了解趋势",
+   "direction": "改进工作流",
    "time": "15 分钟",
-   "first_step": "更新 Claude Code 桌面端，告诉它“我想把背景改成深色星空风格”，测试 Mods 功能。",
+   "first_step": "更新 Claude Code 桌面版，创建一个名为“剧本创作”的 Project，尝试在其中开启两个不同的 Session 分别处理大纲和对白，体验协调器的作用。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/ClaudeDevs/status/2121392666244186327"
+     "url": "https://x.com/ClaudeDevs/status/2121375309287301360"
     }
    ]
   },
   {
-   "title": "实践混合 Agent 开发流",
-   "use": "小工具",
-   "direction": "做小工具",
-   "time": "半天",
-   "first_step": "修改你的 CLAUDE.md，加入 @Khazix0918 分享的规则，让 Claude 指挥 Codex 写后端代码。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/Khazix0918/status/2121602766976237610"
-    }
-   ]
-  },
-  {
-   "title": "测试 Gemini 4 Hydrogen 网页生成",
-   "use": "小工具",
+   "title": "测试 Gemini 4 Hydrogen 的 3D 生成能力",
+   "use": "3D",
    "direction": "内容选题",
-   "time": "1 小时",
-   "first_step": "找一张喜欢的 UI 设计图，丢给 Gemini 4 Hydrogen，看它能否像 @thebuggeddev 那样快速还原成 HTML/CSS。",
+   "time": "半天",
+   "first_step": "访问 Google AI Studio，使用 Gemini 4 Hydrogen 提示词：“Create a 3D interactive scene of a floating island with a telescope”，查看生成的 HTML/Three.js 代码效果。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/thebuggeddev/status/2120952661046689992"
+     "url": "https://x.com/pankajkumar_dev/status/2119806041596780701"
+    }
+   ]
+  },
+  {
+   "title": "实施“便宜主力+昂贵质检”策略",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "立即",
+   "first_step": "在下一次让 Claude Opus 生成代码或文案后，追加一句：“请调用 Fable 5.2 智能体评估此方案的潜在缺陷并提出优化建议”。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/vista8/status/2121516132641505658"
     }
    ]
   }
  ],
  "summaries": {
   "works": [
-   "Gemini 4 Hydrogen 被官方精选用于生成互动图书馆、3D 天文岛和量子轨道可视化。",
-   "Antigravity 结合 ChatCut MCP 实现 AI 视频剪辑提速。"
+   "Gemini 4 Hydrogen 5分钟生成完整网站、3D场景及量子轨道可视化",
+   "Antigravity + ChatCut 结合实现低 Token 消耗的 AI 视频剪辑",
+   "Pixel-art 旧金山地图、终端挂机游戏等独立开源项目受关注"
   ],
   "tips": [
-   "Claude Code 桌面端新增自定义主题、Projects 协调器及 /btw /fork 命令。",
-   "利用 Claude Opus 调用 Fable 5.2 智能体进行方案评估以节省成本。"
+   "Antigravity 推出 /run-workflow 动态工作流，用 Python 脚本控制子 Agent",
+   "Claude Code 桌面端支持自定义主题、Projects 协调多任务及线程分享",
+   "利用 Claude Opus 调用 Fable 5.2 进行方案评估以节省成本"
   ],
   "agents": [
-   "Antigravity 推出 Dynamic Workflows (/run-workflow) 和 Orchestrator 模式。",
-   "Claude Code v2.1.325 修复安全漏洞并优化 VS Code 体验。"
+   "Antigravity：新增 Orchestrator 模式自动分配算力，支持 Dynamic Workflows",
+   "Claude Code：v2.1.325 修复安全漏洞，桌面端 Projects 功能大幅升级",
+   "Codex：韩国区大使任命，Parallel for Startups 提供免费额度"
   ]
  },
  "routes": [
-  "Gemini 4 Hydrogen → 分析设计图 → 生成完整网站",
-  "Antigravity → Gemini 4 → ChatCut Desktop MCP → 视频剪辑",
-  "Claude (规划/前端) → Codex (后端/数据) → Claude (收尾)"
+  "Gemini 4 Hydrogen → 分析设计图/文本 → 生成前端代码/3D场景",
+  "Antigravity → /run-workflow → Python 脚本编排并行子 Agent",
+  "ChatCut MCP → Antigravity (Gemini 4) → 自动化视频剪辑"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

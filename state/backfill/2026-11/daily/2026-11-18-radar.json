@@ -1,95 +1,19 @@
 {
  "date": "2026-11-18",
- "overview": "Kling Image 4.0 发布并获官方力推，Claude Code 推出实验性 Code Mode。",
+ "overview": "Kling Image 4.0 发布，支持 8K 生成与漫画工作流；Claude Code 推出实验性 Code Mode。",
  "window_text": "最近 24 小时（截止 2026-11-18 15:56 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "Kling Image 4.0 原生 8K 生成与细节测试",
-   "summary": "社区测试显示 Kling Image 4.0 在放大 400% 时依然保持毛孔、睫毛等极高细节，且成本低于 Nano Banana 2.1。",
-   "how": "使用 Kling Image 4.0 生成原生 8K 分辨率图像，对比其他模型的局部放大效果。",
-   "endorsement": "@Kling_ai（回复）：随便放大。这就是 8K。🔍 #KlingImage4",
-   "why": "适合需要高分辨率素材或精细视觉设计的 B 站内容创作。",
-   "source": "@aimlapi / @Kling_ai",
-   "uses": [
-    "动画视频",
-    "小工具"
-   ],
-   "models": [
-    "Kling",
-    "Gemini"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/aimlapi/status/2122881744353300919"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/Kling_ai/status/2123056879740051476"
-    }
-   ],
-   "top": true,
-   "category": "动画视频",
-   "pipeline": [
-    "Kling Image 4.0 生成图像",
-    "导入视频编辑软件"
-   ],
-   "platform": "X",
-   "ts": "2026-11-18T14:12:00+00:00",
-   "score": 406.83,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "用 Kling Image 4.0 制作漫画的五步工作流",
-   "summary": "作者分享了利用新模型制作漫画的完整流程，包括角色设定、3D 构图、页面生成和后期精修。",
-   "how": "步骤为：角色创建 → 3D 软件做分镜(Neame) → 页面生成 → 按格子修改 → 添加文字。",
-   "endorsement": "@Kling_ai 转发，未附评论。",
-   "why": "对写中文剧本和做视觉设计的读者有直接参考价值。",
-   "source": "@yachimat_manga",
-   "uses": [
-    "动画视频",
-    "工作流"
-   ],
-   "models": [
-    "Kling"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/yachimat_manga/status/2122948119943860626"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/Kling_ai/status/2123042374628839572"
-    }
-   ],
-   "top": true,
-   "category": "动画视频",
-   "pipeline": [
-    "Kling Image 4.0 生成角色",
-    "3D 软件打光排版",
-    "逐格修改与文字添加"
-   ],
-   "platform": "X",
-   "ts": "2026-11-18T13:15:00+00:00",
-   "score": 95.8645,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "3天用 AI 栈开发的浏览器端类黑魂游戏",
-   "summary": "开发者仅用 3 天时间，无需构建步骤，在浏览器中实现了包含全光照和音效的黑魂风游戏。",
-   "how": "技术栈组合：Fable 5.2 + Opus 5.5 (Claude Code) 处理代码，Tripo 负责 3D 模型，Seedream 负责美术。",
-   "endorsement": "@tripoai（回复）：三天，一个浏览器，一整个世界——很自豪看到 Tripo 驱动这些 3D 资产。",
-   "why": "展示了多 Agent 协作快速产出可玩 Demo 的可能性。",
+   "title": "三天用 AI 做出浏览器版类黑魂游戏",
+   "summary": "作者利用 Three.js 和 Claude Fable 5.2 构建了一个无需编译步骤、直接在浏览器运行的 Dark Souls 风格游戏，集成了灯光、音效和特效。",
+   "how": "使用 Fable 5.2 + Opus 5.5 在 Claude Code 中处理逻辑，Seedream 5.0 Pro 生成贴图，Tripo 生成 3D 模型。",
+   "endorsement": "",
+   "why": "技术栈组合清晰，适合周末尝试复刻简化版。",
    "source": "@MengTo",
    "uses": [
     "游戏",
-    "3D"
+    "小工具"
    ],
    "models": [
     "Claude",
@@ -112,23 +36,66 @@
    "top": true,
    "category": "游戏",
    "pipeline": [
-    "Claude Fable 5.2 写逻辑",
-    "Three.js 搭建场景",
     "Tripo 生成 3D 资产",
-    "Seedream 5.0 Pro 生成贴图"
+    "Three.js 搭建场景",
+    "Claude Code 编写逻辑"
    ],
    "platform": "X",
+   "plain": "开发者仅用三天时间，借助 AI 编程工具和 3D 生成模型，做出了一个能在浏览器里玩的动作游戏。",
+   "relevance": "展示了 AI 辅助独立游戏开发的极限速度，适合寻找小项目灵感。",
+   "level": "进阶",
    "ts": "2026-11-18T04:09:00+00:00",
    "score": 1131.1485,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "在 Tripo Agentic Canvas 中构建游戏角色",
-   "summary": "用户演示了如何通过节点式画布，从一个灵感概念直接衍生出完整的角色及其装备部件。",
-   "how": "利用 Tripo 的新功能，从单一概念出发，自动拆分身体、盔甲、道具和头发等多个独立资产。",
+   "title": "五步流程用 Kling 4.0 制作漫画",
+   "summary": "视频演示了角色创建、3D 辅助绘制分镜、页面生成、单格修正及文字添加五个步骤。",
+   "how": "主要依赖 Kling Image 4.0 的高一致性和细节表现力。",
+   "endorsement": "@Kling_ai 转发，未附评论。",
+   "why": "流程标准化，适合内容创作者快速产出视觉故事。",
+   "source": "@yachimat_manga",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/yachimat_manga/status/2122948119943860626"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/Kling_ai/status/2123042374628839572"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Kling Image 4.0 生成角色/背景",
+    "3D 软件辅助构图",
+    "后期合成"
+   ],
+   "platform": "X",
+   "plain": "一位日本创作者分享了如何用最新的可灵图像模型，从角色设计到最终成稿制作漫画的完整视频教程。",
+   "relevance": "为视觉叙事和剧本可视化提供了高效的 AI 工作流参考。",
+   "level": "入门",
+   "ts": "2026-11-18T13:15:00+00:00",
+   "score": 95.8645,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "在 Tripo 新画布中一键生成游戏角色",
+   "summary": "展示了 Tripo Agentic Canvas 如何将单一概念转化为结构化的 3D 资产集合。",
+   "how": "上传概念图，利用 Agentic Canvas 的多节点编辑功能拆分并细化各个部件。",
    "endorsement": "@tripoai 转发，未附评论。",
-   "why": "适合需要快速迭代 3D 角色设计的创作者。",
+   "why": "直观展示了 AI 3D 工作流的自动化潜力。",
    "source": "@luccacerf",
    "uses": [
     "3D",
@@ -151,60 +118,175 @@
    "top": false,
    "category": "3D",
    "pipeline": [
-    "节点艺术概念输入",
-    "Agentic Canvas 拆分资产",
-    "导出游戏角色"
+    "Tripo Agentic Canvas 概念输入",
+    "自动拆分资产",
+    "导出模型"
    ],
    "platform": "X",
+   "plain": "用户通过 Tripo 的新界面，从一个艺术概念图直接生成了包含身体、盔甲、道具等分离部件的完整 3D 角色。",
+   "relevance": "极大降低了 3D 建模门槛，适合需要快速原型的游戏或动画项目。",
+   "level": "入门",
    "ts": "2026-11-18T02:55:00+00:00",
    "score": 45.4825,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "完全离线的 XR 语言学习应用",
-   "summary": "Google AI Edge Gallery 团队展示了如何用 Antigravity 从零开发一款不依赖网络的语音教学 App。",
-   "how": "结合 ASR、Gemma 4 和 TTS SDK，通过 Figma MCP 将设计稿直接转化为真实代码。",
-   "endorsement": "",
-   "why": "展示了 AI 辅助移动端小工具开发的完整闭环。",
-   "source": "@antigravity",
+   "title": "AI 生成复古 PS1 风格个人作品集",
+   "summary": "利用 GPT-6.2 Astra 的代码生成能力，构建了具有怀旧感的 Web 交互体验。",
+   "how": "通过精心设计的 Prompt 引导模型模仿旧式游戏机的 UI 和交互逻辑。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "独特的视觉风格实现思路，可用于个人主页或创意网页。",
+   "source": "@Angaisb_",
    "uses": [
     "小工具",
-    "工作流"
+    "趋势"
    ],
-   "models": [],
-   "agents": [
-    "Antigravity",
-    "MCP"
+   "models": [
+    "GPT"
    ],
+   "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/antigravity/status/2122848700233925006"
+     "url": "https://x.com/Angaisb_/status/2122763897845559617"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/thsottiaux/status/2122953161921196052"
     }
    ],
    "top": false,
-   "category": "工具应用",
+   "category": "其他",
    "pipeline": [
-    "手绘草图",
-    "ASR/Gemma 4/TTS SDK 集成",
-    "Figma MCP 映射代码"
+    "GPT-6.2 Astra 提示词工程",
+    "PS1 风格渲染模拟"
    ],
    "platform": "X",
-   "ts": "2026-11-18T00:25:00+00:00",
-   "score": 2034.018,
+   "plain": "测试者让 GPT-6.2 Astra 在一个类似 PlayStation 1 的控制台环境中生成了一个交互式个人作品集。",
+   "relevance": "展示了大模型在特定美学风格（如复古像素/低多边形）下的创意编码能力。",
+   "level": "进阶",
+   "ts": "2026-11-17T19:34:00+00:00",
+   "score": 201.617,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "把 Excel 表格变成像素动画画布",
-   "summary": "利用大模型的空间理解能力，将成千上万个表格单元格缩小并重新排列成动态的像素艺术场景。",
-   "how": "在 Antigravity 环境中调用 Gemini 4 Hydrogen 处理表格数据并生成动画代码。",
+   "title": "Atlas 风格化场景制作教程",
+   "summary": "展示了如何通过特定参数和流程，让 AI 生成具有强烈艺术风格的 3D 环境。",
+   "how": "基于 Atlas 工具的特定功能组合，配合社区分享的 Prompt 技巧。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "填补了 AI 3D 在艺术风格化领域的空白。",
+   "source": "@xbh_artist",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xbh_artist/status/2122661449554428020"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2122887517481632069"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Atlas 风格化场景生成",
+    "教程复现"
+   ],
+   "platform": "X",
+   "plain": "艺术家分享了一套使用 Atlas 工具制作独特风格化 3D 场景的方法，并在评论区提供了详细教程。",
+   "relevance": "对于追求非写实、艺术化 3D 风格的视觉设计师有参考价值。",
+   "level": "进阶",
+   "ts": "2026-11-18T03:00:00+00:00",
+   "score": 199.755,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code 推出实验性 Code Mode",
+   "summary": "Code Mode 允许 Claude 编写脚本以链式调用工具，解决了传统单次调用的局限性。",
+   "how": "设置环境变量 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 即可开启。",
    "endorsement": "",
-   "why": "极具创意的网页动画思路，适合做 B 站趣味科普开头。",
+   "why": "这是 Agent 工作流的一次重要进化，值得立即尝试。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2122801681939234950"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Claude Code 现在可以写脚本来自动连接多个工具，并且在长命令运行时也能继续和你对话。",
+   "relevance": "显著提升复杂自动化任务的执行效率和交互流畅度。",
+   "level": "开发者",
+   "ts": "2026-11-17T21:18:00+00:00",
+   "score": 14046.702,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini Tasks 全面免费并向更多地区开放",
+   "summary": "Tasks 功能基于 Gemini 4 Hydrogen，支持后台长时间运行任务，包括预订、比价和多步操作。",
+   "how": "在 Gemini 首页切换 Chat 到 Task 模式，或通过邮件/短信触发。",
+   "endorsement": "",
+   "why": "零成本提升生产力，适合所有 B 站 UP 主处理杂务。",
+   "source": "@GeminiApp",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GeminiApp/status/2122737596971503885"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "谷歌将 Gemini 的任务模式对数亿用户免费开放，你可以直接把邮件转发给 Gemini 让它帮你安排日程或整理笔记。",
+   "relevance": "极大地简化了日常事务处理，减少了在不同应用间切换的成本。",
+   "level": "入门",
+   "ts": "2026-11-17T17:04:00+00:00",
+   "score": 4269.053,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用 Antigravity 和 MuJoCo 快速训练机器人",
+   "summary": "结合 Gemini 4 Hydrogen 的空间推理能力和 Antigravity 的开发环境，实现了从草图到实机部署的快速迭代。",
+   "how": "使用新的 robotics plugin 连接支持的机械臂，在 MuJoCo 中调整参数后部署。",
+   "endorsement": "",
+   "why": "代表了具身智能开发的新范式。",
    "source": "@GoogleDeepMind",
    "uses": [
-    "动画视频",
+    "趋势",
     "小工具"
    ],
    "models": [
@@ -215,302 +297,67 @@
    ],
    "links": [
     {
-     "label": "作品",
-     "url": "https://x.com/GoogleDeepMind/status/2122807824531275826"
+     "label": "原文",
+     "url": "https://x.com/GoogleDeepMind/status/2122767521925230896"
     }
    ],
    "top": false,
-   "category": "动画视频",
+   "category": "",
    "pipeline": [
-    "Google Sheets 单元格数据",
-    "Gemini 4 Hydrogen 空间推理",
-    "Antigravity 编写脚本"
+    "Antigravity 连接硬件",
+    "MuJoCo 仿真",
+    "自然语言指令"
    ],
    "platform": "X",
-   "ts": "2026-11-17T21:43:00+00:00",
-   "score": 2714.6605,
+   "plain": "谷歌展示了如何通过聊天界面，在虚拟环境中训练机器人完成抓取任务，然后直接部署到真实机械臂上。",
+   "relevance": "虽然不直接做机器人，但展示了 AI 在物理仿真和复杂逻辑控制上的潜力。",
+   "level": "开发者",
+   "ts": "2026-11-17T19:03:00+00:00",
+   "score": 1496.7085,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "百年专利档案的 3D 复活计划",
-   "summary": "将 20 世纪的平面发明图纸转化为可旋转、可拆解的交互式 3D 模型。",
-   "how": "在 Google AI Studio 中使用 Gemini 4 Hydrogen 进行空间推理和代码生成。",
+   "kind": "update",
+   "title": "Claude Desktop 提供最新构建通道",
+   "summary": "Anthropic 推出了更频繁的桌面端更新机制，允许用户手动选择更新频率。",
+   "how": "进入 Settings > Desktop app，切换 Release Channel 为 Latest。",
    "endorsement": "",
-   "why": "适合历史类、科技类视频的视觉呈现方式。",
-   "source": "@googledevs",
-   "uses": [
-    "3D",
-    "动画视频"
-   ],
-   "models": [
-    "Gemini"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/googledevs/status/2122804618547826841"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "上传专利图纸",
-    "Gemini 4 Hydrogen 建模",
-    "交互式拆解展示"
-   ],
-   "platform": "X",
-   "ts": "2026-11-17T21:30:00+00:00",
-   "score": 569.255,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "基于真实地图数据的机甲动作演示",
-   "summary": "测试 GPT-6.2 系列模型根据自然语言指令生成复杂的 Three.js 城市漫游动画。",
-   "how": "提示词要求模型让机甲在曼哈顿等地踩踏，并调用 OpenStreetMap 数据。",
-   "endorsement": "",
-   "why": "验证了新模型在处理地理数据和物理模拟方面的能力。",
-   "source": "@simonw",
-   "uses": [
-    "游戏",
-    "3D"
-   ],
-   "models": [
-    "GPT"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/simonw/status/2122822310428279136"
-    }
-   ],
-   "top": false,
-   "category": "游戏",
-   "pipeline": [
-    "GPT-6.2 Astra 生成代码",
-    "OpenStreetMap 数据接入",
-    "Three.js 渲染引擎"
-   ],
-   "platform": "X",
-   "ts": "2026-11-17T22:40:00+00:00",
-   "score": 381.558,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "Claude Code 开启实验性 Code Mode",
-   "summary": "Claude 现在可以编写脚本来串联各种工具，并且在执行耗时命令时仍能与你互动。",
-   "how": "设置环境变量 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 即可启用。",
-   "endorsement": "",
-   "why": "大幅提升自动化工作流的灵活性和交互体验。",
+   "why": "获取早期功能的简单方法。",
    "source": "@ClaudeDevs",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/ClaudeDevs/status/2122801681939234950"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-17T21:18:00+00:00",
-   "score": 14046.702,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "GPT-6.2 Sol 成为代码审查利器",
-   "summary": "实测发现 GPT-6.2 Sol xhigh 版本在查找后端 Bug 方面比前代提升显著，准确率达 84%。",
-   "how": "在代码审查场景下优先使用 Sol xhigh，虽然比 Astra 慢但性价比高。",
-   "endorsement": "",
-   "why": "对于非专业程序员，这是保证项目质量的关键技巧。",
-   "source": "@Khazix0918",
-   "uses": [
-    "工作流",
-    "趋势"
-   ],
-   "models": [
-    "GPT"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/Khazix0918/status/2122811072025694318"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-17T21:56:00+00:00",
-   "score": 147.45850000000002,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "Opus 5.5 的智能截图打码功能",
-   "summary": "模型在处理登录后台截图转 GIF 时，能自动识别并遮挡敏感信息。",
-   "how": "直接上传含敏感信息的截图给 Opus 5.5 处理。",
-   "endorsement": "",
-   "why": "做教程视频时保护隐私的实用小技巧。",
-   "source": "@vista8",
    "uses": [
     "工作流"
    ],
    "models": [
     "Claude"
    ],
-   "agents": [],
+   "agents": [
+    "Claude Code"
+   ],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/vista8/status/2122984134519972212"
+     "url": "https://x.com/ClaudeDevs/status/2122821051910684824"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-18T09:23:00+00:00",
-   "score": 33.8465,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Claude Code v2.1.327 版本更新",
-   "summary": "增加了安装 GitHub App 前的确认机制，并支持通过 stdin 读取 MCP 服务器配置以保护 Token。",
-   "how": "运行 claude mcp add-json <name> - 来安全地添加配置。",
-   "endorsement": "",
-   "why": "提升了使用 MCP 连接外部工具时的安全性。",
-   "source": "GitHub Releases",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [
-    "Claude Code",
-    "MCP"
-   ],
-   "links": [
-    {
-     "label": "GitHub",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "GitHub",
-   "ts": "2026-11-17T23:17:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Gemini 4 Neon 正式 GA",
-   "summary": "新一代旗舰模型上线，定价 $3.00/1M tokens，专注于高效完成复杂软件工程任务。",
-   "how": "通过 Gemini API 付费层级直接调用 gemini-4-neon。",
-   "endorsement": "",
-   "why": "目前跑分最强的模型之一，值得尝试替换现有主力模型。",
-   "source": "Google Cloud",
-   "uses": [
-    "趋势",
-    "工作流"
-   ],
-   "models": [
-    "Gemini"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-11-18"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "网站",
-   "ts": "2026-11-18T00:00:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "TapTap 制造云端画布支持 3D 与 UI 切分",
-   "summary": "更新后可以在云端画布直接生成视频和 3D 模型，并能一键切分设计稿资源。",
-   "how": "在画布选中设计稿后点击切分，结果会自动回到画布并可下载。",
-   "endorsement": "",
-   "why": "简化了从视觉设计到游戏资源的转化流程。",
-   "source": "TapTap 制造",
-   "uses": [
-    "游戏",
-    "3D"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://maker.taptap.cn/help/updates#2026-11-18"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "TapTap",
-   "ts": "2026-11-18T00:00:00+00:00",
-   "score": 0.0,
+   "plain": "Windows 和 Mac 用户可以在设置中选择“Latest”频道，以更快地获得新功能修复，但稳定性可能略低于默认版本。",
+   "relevance": "适合喜欢尝鲜且能容忍偶尔 Bug 的高级用户。",
+   "level": "入门",
+   "ts": "2026-11-17T22:35:00+00:00",
+   "score": 3392.686,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "AI 编码代理导致瓶颈转移至代码审查",
-   "summary": "研究发现随着 AI 生成代码速度加快，人工审查代码的压力和时间成本反而成为了新的开发瓶颈。",
-   "how": "关注如何优化 Review 流程或使用更强的模型辅助审查。",
+   "title": "GPT-6.2 发布引发争议，效率成关键指标",
+   "summary": "社区对 GPT-6.2 Astra/Sol 的评价两极分化，有人认为其“不说人话”，但实测显示其在特定任务（如找 Bug）上准确率大幅提升。",
+   "how": "",
    "endorsement": "",
-   "why": "提醒读者在使用 AI 编程时要重视质量控制环节。",
-   "source": "Harvard Researchers / HN",
-   "uses": [
-    "趋势",
-    "工作流"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "HN讨论",
-     "url": "https://news.ycombinator.com/item?id=50538303"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "HN",
-   "ts": "",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "opinion",
-   "title": "关于 GPT-6.2 发布后的舆论争议",
-   "summary": "部分 KOL 认为 GPT-6.2 广告策略失误，但实际测试显示其在效率和对齐度上有显著提升。",
-   "how": "理性看待营销噪音，亲自测试模型在具体任务上的表现。",
-   "endorsement": "",
-   "why": "帮助读者过滤无效信息，聚焦模型实质变化。",
-   "source": "@swyx / @dotey",
+   "why": "避免被情绪化言论误导，关注实际评测数据。",
+   "source": "@dotey / @Khazix0918",
    "uses": [
     "趋势"
    ],
@@ -521,15 +368,52 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/swyx/status/2122862646265520150"
+     "url": "https://x.com/dotey/status/2122755808689549335"
+    },
+    {
+     "label": "讨论",
+     "url": "https://news.ycombinator.com/item?id=50535230"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-18T01:21:00+00:00",
-   "score": 439.629,
+   "plain": "OpenAI 发布了 GPT-6.2，虽然部分博主批评其协作性下降，但数据显示其在代码审查和效率基准测试中表现强劲。",
+   "relevance": "了解不同模型的实际优劣势，有助于在剧本创作或代码调试时选择合适的工具。",
+   "level": "入门",
+   "ts": "2026-11-17T18:16:00+00:00",
+   "score": 228.774,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 代理正在改变审计行业的工作方式",
+   "summary": "文章指出 AI 在处理复杂逻辑和发现异常方面展现出超越传统人力检查的潜力。",
+   "how": "",
+   "endorsement": "",
+   "why": "拓宽对 AI 应用场景的认知边界。",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50547777"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "一项试验表明，AI 代理在审计过程中提出的关键问题比人类会计师更具洞察力，这可能预示着知识工作的变革。",
+   "relevance": "反映了 AI 在专业领域从“辅助”向“主导”角色的转变趋势。",
+   "level": "入门",
+   "ts": "",
+   "score": 0.0,
    "day": ""
   },
   {
@@ -555,6 +439,9 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Product Hunt",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-18T14:11:00+00:00",
    "score": 0.0,
    "day": ""
@@ -582,108 +469,149 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Hugging Face",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-17T20:18:00+00:00",
    "score": 61.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@kusurichan_: Qwen4より先にHy4の方が先に公開されてる！？！？ 総パラメータ224Bでアクティブ12",
+   "summary": "Qwen4より先にHy4の方が先に公開されてる！？！？ 総パラメータ224Bでアクティブ12Bだから大体FNの倍くらいだしQwen3.8 Flash Next動かしててまだ計算資源余ってたら乗り換えられるくらいのサイズ感じゃん 官方点名: @TencentHunyuan（转发） · 官方原帖",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kusurichan_/status/2122933254336786706"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-18T14:18:00+00:00",
+   "score": 43.697,
    "day": ""
   }
  ],
  "agent_cards": [
   {
    "agent": "Claude Code",
-   "change": "v2.1.327 发布；新增实验性 Code Mode，允许模型编写脚本串联工具并保持实时交互。",
-   "tip": "设置环境变量 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 体验更流畅的工具链调用。",
+   "change": "v2.1.327 发布，新增 Code Mode 实验性功能，支持脚本化工具链调用；GitHub App 安装增加确认步骤。",
+   "tip": "启用 Code Mode 来处理需要连续调用多个 API 或工具的复杂自动化任务。",
    "links": [
     {
      "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327"
+    },
+    {
+     "label": "技巧",
      "url": "https://x.com/ClaudeDevs/status/2122801681939234950"
     }
    ]
   },
   {
    "agent": "Antigravity",
-   "change": "深度集成 Gemini 4 Hydrogen，强化了空间推理和离线应用开发能力。",
-   "tip": "尝试使用 Figma MCP 插件，将设计稿直接映射为可运行的前端代码。",
+   "change": "集成 Gemini 4 Hydrogen，增强空间推理和低延迟代码生成能力；新增机器人开发插件。",
+   "tip": "利用 Antigravity 的 Figma MCP 功能，直接将设计稿转换为可运行的前端代码。",
    "links": [
     {
      "label": "原文",
+     "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity"
+    },
+    {
+     "label": "案例",
      "url": "https://x.com/antigravity/status/2122848700233925006"
     }
    ]
   },
   {
-   "agent": "MCP",
-   "change": "Claude Code 支持通过 stdin 读取 JSON 配置，避免在命令行暴露敏感 Token。",
-   "tip": "使用 `claude mcp add-json <name> -` 命令更安全地管理 MCP 服务器。",
+   "agent": "Tripo AI",
+   "change": "推出 Agentic Canvas，支持从概念图自动生成并拆分 3D 资产；启动 Mission TRIPOssible 创作者计划。",
+   "tip": "使用 Agentic Canvas 快速生成游戏角色的基础模型，再导入 Blender 进行精细调整。",
    "links": [
     {
-     "label": "GitHub",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327"
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2123068729332289620"
     }
    ]
   }
  ],
  "actions": [
   {
-   "title": "测试 Kling Image 4.0 的高清海报生成能力",
-   "use": "动画视频",
-   "direction": "内容选题",
-   "time": "30 分钟",
-   "first_step": "访问 Runware 或 fal.ai，使用 Kling Image 4.0 生成一张包含复杂排版的 8K 宣传图，观察文字清晰度。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/runwareai/status/2122706412019097696"
-    }
-   ]
-  },
-  {
-   "title": "复现“Excel 变像素画”的创意动画",
-   "use": "小工具",
-   "direction": "改进工作流",
-   "time": "半天",
-   "first_step": "打开 Google AI Studio，选择 Gemini 4 Hydrogen，上传一个简单的 CSV 表格，让它写一段 HTML/JS 代码将其渲染为动态像素画。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/GoogleDeepMind/status/2122807824531275826"
-    }
-   ]
-  },
-  {
-   "title": "启用 Claude Code 的 Code Mode 优化工作流",
+   "title": "尝试 Claude Code 的 Code Mode",
    "use": "工作流",
-   "direction": "做小工具 / Skill",
-   "time": "15 分钟",
-   "first_step": "在终端设置 `export CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`，然后让 Claude 帮你写一个串联多个 API 调用的 Python 脚本。",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "在终端设置环境变量 `export CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1`，然后尝试让 Claude 写一个脚本批量处理你的图片文件。",
    "links": [
     {
      "label": "基于",
      "url": "https://x.com/ClaudeDevs/status/2122801681939234950"
     }
    ]
+  },
+  {
+   "title": "复刻浏览器小游戏 Demo",
+   "use": "游戏",
+   "direction": "做小工具 / Skill",
+   "time": "一个周末",
+   "first_step": "参考 MengTo 的帖子，使用 Tripo 生成一个简单的 3D 角色，然后用 Claude Code 指导你用 Three.js 搭建一个最基础的移动场景。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/MengTo/status/2121896633848017145"
+    }
+   ]
+  },
+  {
+   "title": "利用 Gemini Tasks 自动化邮件处理",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "15 分钟",
+   "first_step": "打开 Gmail，将一封待办邮件转发给 `gemini@google.com`，观察它如何自动提取信息并建议下一步行动。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/GeminiApp/status/2122738775516418224"
+    }
+   ]
   }
  ],
  "summaries": {
   "works": [
-   "Kling Image 4.0 支持原生 8K 生成与高级文字渲染，被大量创作者用于漫画和海报制作。",
-   "MengTo 使用 Three.js、Claude Fable 5.2 和 Tripo 在 3 天内开发出浏览器端类黑魂游戏。",
-   "Google DeepMind 展示 Gemini 4 Hydrogen 结合 Antigravity 将 Google Sheets 变成像素画布。"
+   "Kling Image 4.0 被官方多次点名，用于生成 8K 写实图像、漫画分镜及游戏角色。",
+   "MengTo 使用 Three.js + Claude Fable 5.2 + Tripo 在浏览器中构建了类黑魂游戏。",
+   "Google DeepMind 展示 Gemini 4 Hydrogen 将 Google Sheets 变为像素画布的能力。"
   ],
   "tips": [
-   "Claude Code 新增 Code Mode，允许模型编写脚本串联工具并在长命令运行时继续对话。",
-   "Antigravity 团队分享离线应用开发流程：手绘草图 -> ASR/Gemma/TTS SDK -> Figma MCP 映射代码。",
-   "GPT-6.2 Sol xhigh 在代码审查评测中表现优异，能找出 84% 的隐藏 Bug。"
+   "Claude Code 新增 Code Mode，允许模型编写脚本串联工具并实时响应。",
+   "Gemini Tasks 功能免费开放，支持通过邮件转发或即时消息直接分配任务。",
+   "Antigravity 结合 MuJoCo 和机器人插件，可通过对话快速部署机械臂任务。"
   ],
   "agents": [
-   "Claude Code v2.1.327 更新，增加 GitHub App 安装确认及从 stdin 读取 MCP JSON 的功能。",
-   "Gemini API 正式 GA 了 Gemini 4 Neon，主打复杂软件工程和高性价比任务完成。",
-   "TapTap 制造云端画布升级，现已支持视频/3D 模型生成以及 UI 设计稿自动切分。"
+   "Claude Code v2.1.327：增加 GitHub App 安装确认，优化 MCP JSON 读取方式。",
+   "Antigravity：集成 Gemini 4 Hydrogen，提升空间推理与代码生成的低延迟表现。",
+   "Tripo AI：推出 Agentic Canvas，支持从概念图拆分资产并生成完整游戏角色。"
   ]
  },
  "routes": [
-  "Tripo 生成角色 → three.js 搭场景 → Claude Code 写逻辑",
-  "手绘草图 → Antigravity 编程 → Figma MCP 映射 UI → Gemma 4 本地推理",
-  "Kling Image 4.0 生成素材 → 3D 软件排版 → 批量导出高清海报"
+  "Kling Image 4.0 生成高保真素材 → 视频/动画制作",
+  "Tripo 生成 3D 资产 → Three.js 搭建场景 → Claude Code 编写逻辑",
+  "Figma 设计稿 → Antigravity (MCP) 映射代码 → Android/iOS 应用"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

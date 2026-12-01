@@ -1,18 +1,19 @@
 {
  "date": "2026-11-27",
- "overview": "Antigravity 社区爆发，Gemini 4 Neon 展现极强游戏与视频生成能力；Tripo 推出 MCP 打通 3D 工作流。",
- "window_text": "最近 24 小时（截止 2026-11-27 15:41 UTC）",
+ "overview": "Antigravity 社区爆发，Gemini 4 Neon 一天搞定 GTA 原型；Tripo 推出 MCP 打通 AI Agent 3D 工作流。",
+ "window_text": "最近 24 小时（截止 2026-12-01 04:13 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "一天做出的“家庭版 GTA 6”原型",
-   "summary": "Reddit 用户利用 Google Antigravity 和 Gemini 4 Neon，在一天内完成了包含动画、音效和游戏逻辑的 GTA 风格原型。",
-   "how": "导入资产后，由 Gemini 4 Neon 自动处理动画、寻找音效并编写核心玩法逻辑。",
+   "title": "一天做出的“GTA 6 at home”原型",
+   "summary": "使用 Gemini 4 Neon 在 Google Antigravity 中完成，Neon 处理了动画、音效和游戏逻辑。",
+   "how": "导入资产后，由 Gemini 4 Neon 自动处理动画、音效和游戏逻辑编写。",
    "endorsement": "@antigravity（引用点评）：Builders shipped full game prototypes in a single day over the weekend, including \"GTA 6 at home\" built...",
-   "why": "展示 AI 快速验证游戏玩法原型的极限速度",
+   "why": "极佳的 B 站视频素材：展示 AI 一天做游戏的震撼效果。",
    "source": "@jurlycat / Reddit u/Apart_Potato959",
    "uses": [
-    "游戏"
+    "游戏",
+    "趋势"
    ],
    "models": [
     "Gemini"
@@ -24,71 +25,31 @@
     {
      "label": "作品",
      "url": "https://x.com/jurlycat/status/2124688090858131714"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/antigravity/status/2126005564547252730"
     }
    ],
    "top": true,
    "category": "游戏",
    "pipeline": [
+    "Antigravity",
+    "Gemini 4 Neon",
     "导入资产",
-    "Gemini 4 Neon 处理动画/音效/逻辑"
+    "生成动画与音效"
    ],
    "platform": "X",
+   "plain": "网友用 Google 的 AI 编程工具，花了一天时间就做出了一个类似 GTA 的开放世界游戏雏形。",
+   "relevance": "展示了 AI 快速搭建复杂交互原型的极限，适合寻找内容选题和灵感。",
+   "level": "入门",
    "ts": "2026-11-26T17:30:00+00:00",
    "score": 120.937,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Antigravity 全自动化制作九份无人机绝景视频",
-   "summary": "日本创作者仅使用 Antigravity，结合 Colab 和 Blender，全自动生成了类似《千与千寻》风格的台湾九份 30 秒无人机视角视频。",
-   "how": "在 Antigravity 中串联 Colab 进行数据处理，调用 Blender 建模渲染，最后用 gemini-omni-1.2-flash 生成视频。",
-   "endorsement": "@antigravity（引用点评）：Creators also paired Antigravity with Colab and Blender for end-to-end 3D and video workflows, includin...",
-   "why": "端到端 AI 视频工作流的极佳参考",
-   "source": "@niramayo2096",
-   "uses": [
-    "动画视频",
-    "3D"
-   ],
-   "models": [
-    "Gemini"
-   ],
-   "agents": [
-    "Antigravity"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/niramayo2096/status/2124629937504272760"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/antigravity/status/2126005564547252730"
-    }
-   ],
-   "top": true,
-   "category": "动画视频",
-   "pipeline": [
-    "Antigravity",
-    "Colab",
-    "Blender",
-    "gemini-omni-1.2-flash"
-   ],
-   "platform": "X",
-   "ts": "2026-11-26T17:30:00+00:00",
-   "score": 324.049,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "可上手撕扯的互动游戏：织物实验室",
-   "summary": "基于 GPT-6.2 Astra 开发的网页互动 Demo，实现了逼真的布料弹性、透肤反光及撕裂效果。",
-   "how": "画面与人体建模使用 Three.js 和 WebGL，布料运动由 JavaScript 实时演算，丝袜质感通过 GLSL 着色器实现，声音随张力动态调整。",
+   "title": "可上手撕扯的「织物实验室」互动游戏",
+   "summary": "利用 GPT-6.2 Astra 解决布料弹性、材质等问题，结合 Three.js 和 Web Audio API 实现实时演算。",
+   "how": "画面和人体建模用 Three.js/WebGL，布料运动用 JavaScript 实时演算，丝袜透肤反光用 GLSL 着色器，破洞记录在遮罩上。",
    "endorsement": "",
-   "why": "前端物理模拟与视觉效果的完美结合",
+   "why": "高赞作品，视觉效果好，可作为网页动效设计的参考。",
    "source": "@liyue_ai",
    "uses": [
     "游戏",
@@ -110,21 +71,140 @@
     "GPT-6.2 Astra",
     "Three.js",
     "WebGL",
-    "GLSL 着色器",
-    "Web Audio API"
+    "GLSL"
    ],
    "platform": "X",
+   "plain": "一个能在浏览器里玩的网页小游戏，你可以用鼠标拖拽、撕裂布料，还能听到真实的物理反馈声音。",
+   "relevance": "前端物理特效与互动的优秀案例，适合拆解其视觉表现力。",
+   "level": "进阶",
    "ts": "2026-11-27T15:34:00+00:00",
    "score": 6308.825,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Fable 5.2 一下午生成的 3D 动作游戏合集",
-   "summary": "《黑神话》制作人冯骥推荐的 Fable 5.2 游戏合集，其中包含 op7418 制作的 3D 动作游戏。",
-   "how": "Fable 5.2 消耗 45 亿 token，在一个下午内完成模型、场景、动作设计及优化，最终输出为单个 30MB 的 HTML 文件。",
+   "title": "Karpathy 的《文明》风格美国数据地图",
+   "summary": "Claude 读取 31 个真实数据源，写了 4.5 万行代码，生成了包含 19 层数据的交互式地图。",
+   "how": "通过 Claude 长时间连续运行，整合公开数据源并生成复杂的可视化代码。",
    "endorsement": "",
-   "why": "AI 独立生成完整 3D 游戏的效率标杆",
+   "why": "数据可视化的创新玩法，极具传播潜力。",
+   "source": "@AlchainHust",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/AlchainHust/status/2126123117118722185"
+    }
+   ],
+   "top": true,
+   "category": "其他",
+   "pipeline": [
+    "Claude",
+    "真实数据源",
+    "代码生成"
+   ],
+   "platform": "X",
+   "plain": "AI 大佬 Karpathy 让 Claude 跑了 7 个小时，把美国的 GDP、产业等真实数据变成了一张像《文明》游戏一样的地图。",
+   "relevance": "将枯燥数据转化为趣味游戏化界面的绝佳思路，适合科普视频制作。",
+   "level": "开发者",
+   "ts": "2026-11-27T01:17:00+00:00",
+   "score": 29.084,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "水墨风动作游戏《夜雨断刃》",
+   "summary": "创作者使用 Yoroll Code 结合 Tripo 提供的 3D 资产，实现了水墨风格的战斗体验。",
+   "how": "在 Yoroll Code 中调用 @tripoai 生成的 3D 资产构建游戏场景。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "独特的视觉风格，展示了 AI 在游戏美术上的多样性。",
+   "source": "@YorollAI",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/YorollAI/status/2125378935768965548"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Yoroll Code",
+    "Tripo",
+    "3D Assets"
+   ],
+   "platform": "X",
+   "plain": "把一幅水墨画变成了可以玩的动作格斗游戏，角色和场景都是 AI 生成的 3D 模型。",
+   "relevance": "传统艺术风格与 AI 游戏生成的结合，适合国风内容创作。",
+   "level": "入门",
+   "ts": "2026-11-27T03:34:00+00:00",
+   "score": 35.859,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "全自动化制作的九份无人机风景视频",
+   "summary": "仅使用 Antigravity 内部环境，串联 Colab、Blender 和 gemini-omni 模型完成端到端制作。",
+   "how": "Antigravity 调度 Colab 和 Blender 进行 3D 场景构建与渲染，最后用 gemini-omni 生成视频。",
+   "endorsement": "@antigravity（引用点评）：Creators also paired Antigravity with Colab and Blender for end-to-end 3D and video workflows, includin...",
+   "why": "全自动视频生成流程对提升日常视频产出效率有启发。",
+   "source": "@niramayo2096",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity",
+    "Blender MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/niramayo2096/status/2124629937504272760"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Antigravity",
+    "Colab",
+    "Blender",
+    "gemini-omni-1.2-flash"
+   ],
+   "platform": "X",
+   "plain": "日本网友用 AI 工具链全自动生成了一段台湾九份的 30 秒无人机视角绝美风景视频。",
+   "relevance": "展示了 AI 自动化视频生成的完整工作流，无需手动剪辑。",
+   "level": "进阶",
+   "ts": "2026-11-26T17:30:00+00:00",
+   "score": 324.049,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "一下午 45 亿 Token 做出的 3D 动作游戏",
+   "summary": "被《黑神话》制作人冯骥推荐的游戏合集之一，展示了 AI 独立开发游戏的极速体验。",
+   "how": "完全由 Fable 5.2 生成所有代码和资源，打包为单个 30MB 的 HTML 文件。",
+   "endorsement": "",
+   "why": "适合作为“AI 做游戏有多快”的视频案例。",
    "source": "@op7418",
    "uses": [
     "游戏"
@@ -146,92 +226,20 @@
     "HTML"
    ],
    "platform": "X",
+   "plain": "国内博主用 Fable 5.2 模型，在一个下午内生成了一个包含模型、场景、动作的完整 3D 游戏，且只有一个 HTML 文件。",
+   "relevance": "验证了大模型在复杂逻辑和 3D 资源整合上的恐怖能力。",
+   "level": "入门",
    "ts": "2026-11-27T13:55:00+00:00",
    "score": 157.9075,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "Tripo Studio MCP：让 AI Agent 直接操作 3D 创作",
-   "summary": "Tripo 推出 MCP 服务器，允许 ChatGPT、Cursor、Claude 等 Agent 直接调用其 3D 生成能力。",
-   "how": "开发者通过配置 Tripo Studio MCP，让本地或云端 Agent 根据指令生成、修改 3D 模型。",
-   "endorsement": "",
-   "why": "打通了文本 Agent 到 3D 资产的最后一公里",
-   "source": "@tripoai",
-   "uses": [
-    "3D",
-    "工作流"
-   ],
-   "models": [],
-   "agents": [
-    "MCP",
-    "Cursor",
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/tripoai/status/2126330210714862005"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "Tripo Studio MCP",
-    "ChatGPT",
-    "Cursor",
-    "Claude"
-   ],
-   "platform": "X",
-   "ts": "2026-11-27T15:00:00+00:00",
-   "score": 635.809,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Astra 6.2 辅助硬件设计与渲染",
-   "summary": "用户利用 Astra 6.2 在 KiCAD 中绘制功能原理图，并直接在 Blender 中渲染整个设备外观。",
-   "how": "AI 协助完成从电路原理图设计到 3D 外观渲染的全流程。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "跨软件协作的新范式",
-   "source": "@rameadows",
-   "uses": [
-    "3D",
-    "趋势"
-   ],
-   "models": [
-    "GPT"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/rameadows/status/2126109804460753280"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/OpenAIDevs/status/2126340520691597739"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [
-    "Astra 6.2",
-    "KiCAD",
-    "Blender"
-   ],
-   "platform": "X",
-   "ts": "2026-11-27T15:41:00+00:00",
-   "score": 172.5695,
-   "day": ""
-  },
-  {
    "kind": "tip",
-   "title": "Antigravity 交互优化技巧：强制实时汇报",
-   "summary": "针对 Antigravity 长时间静默的问题，通过在 GEMINI.md 中添加特定指令，使其像 Claude 一样边做边说。",
-   "how": "在 GEMINI.md 中加入：“干活时边做边说：动手前一句话说要做什么；之后不用每步都说，有发现、换方向、卡住，或者连着干了四五步时再说一句，沉默不行。”",
+   "title": "Antigravity 实时汇报进度技巧",
+   "summary": "通过在配置文件中添加特定指令，强制模型在执行长任务时输出阶段性状态。",
+   "how": "在 GEMINI.md 中添加：“干活时边做边说：动手前一句话说要做什么；之后不用每步都说，有发现、换方向、卡住，或者连着干了四五步时再说一句，沉默不行。”",
    "endorsement": "",
-   "why": "显著提升长任务的可控感",
+   "why": "直接可用的 Prompt 优化，提升日常编码体验。",
    "source": "@Khazix0918",
    "uses": [
     "工作流"
@@ -250,17 +258,20 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "给 Google 的 AI 编程工具加一句提示词，它就能像人类助手一样边干活边跟你说话，不再闷头苦干。",
+   "relevance": "极大改善 AI 编程时的掌控感，避免等待焦虑。",
+   "level": "进阶",
    "ts": "2026-11-27T12:38:00+00:00",
    "score": 1598.7185,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "低成本 AI MV 制作流程",
-   "summary": "分享一种省钱的 AI 视频制作方式：用 Opus 5.5 负责代码、剪辑和转场，用图片模型生成素材。",
-   "how": "Opus 5.5 编写动画代码让静态图片动起来，仅在关键镜头使用昂贵的视频模型。",
+   "title": "AI MV 低成本制作工作流",
+   "summary": "混合使用不同能力的模型来降低视频生成成本。",
+   "how": "1. Opus 5.5 负责写代码、剪辑、转场和非人物动画；2. 图片模型负责生成场景和人物；3. 仅关键镜头使用昂贵的视频模型。",
    "endorsement": "",
-   "why": "极具性价比的视频创作方案",
+   "why": "直接优化视频制作预算和流程。",
    "source": "@op7418",
    "uses": [
     "动画视频",
@@ -269,9 +280,7 @@
    "models": [
     "Claude"
    ],
-   "agents": [
-    "Claude Code"
-   ],
+   "agents": [],
    "links": [
     {
      "label": "原文",
@@ -280,52 +289,96 @@
    ],
    "top": false,
    "category": "",
-   "pipeline": [
-    "Opus 5.5 (代码/剪辑)",
-    "图片模型 (场景/人物)"
-   ],
+   "pipeline": [],
    "platform": "X",
+   "plain": "做带剧情的 AI 视频时，用最强的代码模型负责结构和转场，用便宜的图片模型负责画面，能省一大笔钱。",
+   "relevance": "针对视频创作者的实用省钱攻略，平衡质量与成本。",
+   "level": "进阶",
    "ts": "2026-11-27T06:57:00+00:00",
    "score": 98.6385,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "TapTap 制造会员订阅与 UI 更新",
-   "summary": "制造 Max/Ultra 会员支持到期前 3 天申请；优化 Web 端对话列表及 UI 编辑器交互。",
-   "how": "",
+   "title": "Tripo Studio MCP 正式发布",
+   "summary": "Tripo 推出 MCP 服务器，允许各类 AI Agent 直接调用其 3D 创建能力。",
+   "how": "连接 Tripo Studio MCP 后，Agent 可执行生成、精调 3D 模型的操作。",
    "endorsement": "",
-   "why": "国内 AI 游戏创作平台的功能迭代",
-   "source": "TapTap 制造",
+   "why": "对于需要频繁使用 3D 素材的设计师和开发者是重大利好。",
+   "source": "@tripoai",
    "uses": [
-    "游戏",
+    "3D",
     "工作流"
    ],
-   "models": [],
-   "agents": [],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [
+    "MCP",
+    "Cursor",
+    "Claude Code"
+   ],
    "links": [
     {
      "label": "原文",
-     "url": "https://maker.taptap.cn/help/updates#2026-11-27"
+     "url": "https://x.com/tripoai/status/2126330210714862005"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
-   "platform": "TapTap",
-   "ts": "2026-11-27T00:00:00+00:00",
-   "score": 0.0,
+   "platform": "X",
+   "plain": "现在你可以直接在 ChatGPT、Cursor 或 Claude Code 里指挥 AI 帮你生成和修改 3D 模型了。",
+   "relevance": "打通了文本/图像到 3D 资产的最后一公里，无需切换软件。",
+   "level": "开发者",
+   "ts": "2026-11-27T15:00:00+00:00",
+   "score": 635.809,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Antigravity 编排器 vs 蜂群模式解析",
+   "summary": "Orchestrator 是大模型规划+小模型执行，上下文共享；Swarm 是多助手并行分工。",
+   "how": "Orchestrator 默认 Gemini 4 Neon 规划，Hydrogen 执行；Swarm 需斜杠命令调出，成员间有质检员。",
+   "endorsement": "",
+   "why": "深入理解工具特性，避免误用导致额度浪费或效果不佳。",
+   "source": "@AxtonLiu",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/AxtonLiu/status/2126111272035115455"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "搞清 Google AI 工具里的两种多智能体模式：一个是“一人指挥”，一个是“多人协作”。",
+   "relevance": "帮助读者根据任务复杂度选择合适的 Agent 模式。",
+   "level": "进阶",
+   "ts": "2026-11-27T00:30:00+00:00",
+   "score": 48.1735,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Kimi 开放免费 API 额度支持科研",
-   "summary": "Kimi 宣布为全球科学研究提供免费 API 额度，包括 PhD 学生和研究团队。",
-   "how": "提交研究问题及验证方法申请。",
-   "endorsement": "",
-   "why": "获取高质量模型额度的新渠道",
-   "source": "@Kimi_Moonshot",
+   "title": "Llama App 支持多模型并发",
+   "summary": "新增 Mix-and-match 功能，允许用户在复杂工作流中同时调用多个模型。",
+   "how": "在应用中配置不同的模型组合。",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "多模型协同是未来 Agent 应用的重要形态。",
+   "source": "@Llama_app",
    "uses": [
+    "小工具",
     "趋势"
    ],
    "models": [],
@@ -333,53 +386,131 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/Kimi_Moonshot/status/2126154696947871760"
+     "url": "https://x.com/Llama_app/status/2126317456637747608"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-27T03:22:00+00:00",
-   "score": 3162.9905,
+   "plain": "Llama 应用更新后，可以同时运行好几个不同的 AI 模型来处理复杂任务。",
+   "relevance": "了解移动端/桌面端 AI 应用的最新功能趋势。",
+   "level": "入门",
+   "ts": "2026-11-27T15:38:00+00:00",
+   "score": 179.8645,
    "day": ""
   },
   {
-   "kind": "opinion",
-   "title": "MCP 在 2027 年将重新崛起",
-   "summary": "尽管 Skills 和命令行曾受追捧，但 Code Mode 和事件推送正让 MCP 回归主流，特别是在 Linear 和 Notion 等应用中。",
-   "how": "",
-   "endorsement": "",
-   "why": "判断未来 Agent 工具链的关键风向",
-   "source": "@shao__meng / Philipp Schmid",
+   "kind": "update",
+   "title": "Codex 可操控本地科研软件",
+   "summary": "用户利用 Codex 安装并操作本地的 Pymol 软件，调查了 15 万个蛋白质结构。",
+   "how": "在电脑上安装 Pymol，Codex 通过命令行或接口直接操作该软件。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "拓展了对 AI 编程工具应用场景的认知边界。",
+   "source": "@curiouswavefn",
    "uses": [
+    "工作流",
     "趋势"
    ],
    "models": [],
    "agents": [
-    "MCP"
+    "Codex"
    ],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/shao__meng/status/2126304895930454467"
+     "url": "https://x.com/curiouswavefn/status/2124607318914728107"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-27T13:19:00+00:00",
-   "score": 19.982,
+   "plain": "OpenAI 的 Codex 现在可以直接控制你电脑上的专业软件（如 Pymol）来做数据分析。",
+   "relevance": "展示了 AI Agent 从“写代码”向“操作软件”跨越的能力。",
+   "level": "开发者",
+   "ts": "2026-11-26T20:26:00+00:00",
+   "score": 206.892,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "免费电子学入门网站 Electronics 101",
+   "summary": "开发者 Dilum Sanjaya 制作的开源项目，将电路原理转化为可拖拽旋转的 3D 模型。",
+   "how": "基于 Web 技术实现 3D 渲染和实时电流模拟。",
+   "endorsement": "",
+   "why": "优秀的 UI/UX 案例，且内容本身有趣。",
+   "source": "@dotey",
+   "uses": [
+    "小工具",
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/dotey/status/2126157234144989236"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Electronics 101",
+    "3D Interactive"
+   ],
+   "platform": "X",
+   "plain": "一个不用注册就能用的网站，里面有 68 节 3D 互动课，教你怎么搭电路。",
+   "relevance": "优质的科普类互动设计参考，适合学习如何制作教育类 H5。",
+   "level": "入门",
+   "ts": "2026-11-27T03:32:00+00:00",
+   "score": 534.527,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Claude Code 导演的过年动画",
+   "summary": "使用 Renoise 的手绘 2D 动画技能和 MAGI-2 模型，由 Claude Code 统筹生成。",
+   "how": "调用 renoise-hand-painted-cel-2d 技能，输入指令让 Claude Code 执行动画生成流程。",
+   "endorsement": "",
+   "why": "具体的 Skill 应用案例，可直接复用。",
+   "source": "@xiaohu",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xiaohu/status/2126255083646296384"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Renoise",
+    "MAGI-2",
+    "Claude Code"
+   ],
+   "platform": "X",
+   "plain": "有人用 Claude Code 配合专门的动画技能包，自动生成了一段很有年味的赛璐璐风格短片。",
+   "relevance": "探索 AI 导演动画的新路径，适合短视频创作者尝试。",
+   "level": "进阶",
+   "ts": "2026-11-27T10:01:00+00:00",
+   "score": 52.3715,
    "day": ""
   },
   {
    "kind": "opinion",
    "title": "Vibe Coding 的爽点与痛点",
-   "summary": "Vibe Coding 最爽的是瞬间搞定 80%，最不爽的是不知道剩下 20% 哪里出了问题。",
+   "summary": "开发者总结 Vibe Coding 的体验：80% 的快速成功掩盖了 20% 的调试痛苦。",
    "how": "",
    "endorsement": "",
-   "why": "精准概括当前 AI 编程体验",
+   "why": "精准击中当前 AI 编程用户的心理状态。",
    "source": "@hylarucoder",
    "uses": [
     "趋势"
@@ -396,8 +527,77 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "大家讨论 AI 编程：最爽的是瞬间搞定大部分工作，最烦的是剩下那 20% 的 Bug 找不到原因。",
+   "relevance": "共鸣感强，适合作为视频开头引入话题。",
+   "level": "入门",
    "ts": "2026-11-27T06:06:00+00:00",
    "score": 32.109,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "MCP 协议在 2027 年的前景",
+   "summary": "Google DeepMind 专家撰文看好 MCP，认为 Code Mode 和内置 Skills 正在修复其缺陷。",
+   "how": "",
+   "endorsement": "",
+   "why": "行业风向标，影响未来工具链的选择。",
+   "source": "@shao__meng",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2126304895930454467"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "虽然之前有人说 MCP 太占内存不好用，但现在随着新功能的加入，它又变得香起来了。",
+   "relevance": "判断技术栈选型的重要依据，关注 Agent 生态发展。",
+   "level": "开发者",
+   "ts": "2026-11-27T13:19:00+00:00",
+   "score": 19.982,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "口语化提示词反而更有效？",
+   "summary": "Reddit 热帖讨论：31 年经验开发者惊讶于用“水坏了”这种模糊指令能让 Claude 修好 GTA 移植问题。",
+   "how": "",
+   "endorsement": "",
+   "why": "引发关于人机交互方式的深度思考。",
+   "source": "@shao__meng",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://x.com/shao__meng/status/2126158574565155132"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "资深程序员发现，跟 AI 说话越随意、越像人话，有时候做出来的东西反而比精心写的指令更好。",
+   "relevance": "挑战传统的 Prompt Engineering 观念，提供新的沟通思路。",
+   "level": "入门",
+   "ts": "2026-11-27T03:38:00+00:00",
+   "score": 7.9535,
    "day": ""
   },
   {
@@ -423,54 +623,30 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Product Hunt",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-27T13:32:00+00:00",
    "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "@Llama_app: Llama can now run multiple models simultaneously",
-   "summary": "Llama can now run multiple models simultaneously Mix-and-match different models for your complex workflows https://t.co/JbkMxObstv 官方点名: @huggingface（转发） · 官方原帖",
-   "how": "",
-   "endorsement": "",
-   "why": "",
-   "source": "官方点名的社区作品",
-   "uses": [
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/Llama_app/status/2126317456637747608"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-27T15:38:00+00:00",
-   "score": 179.8645,
    "day": ""
   }
  ],
  "agent_cards": [
   {
    "agent": "Antigravity",
-   "change": "官方发布社区精选，展示 Gemini 4 Neon 在游戏原型和视频生成中的强大能力。",
-   "tip": "在 GEMINI.md 中添加指令要求模型“边做边说”，以解决长时间静默导致的失控感。",
+   "change": "社区大量使用 Gemini 4 Neon 进行游戏和视频的全自动工作流开发。",
+   "tip": "在 GEMINI.md 中添加指令要求模型“边做边说”，以获取实时进度反馈。",
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/antigravity/status/2126005564547252730"
+     "url": "https://x.com/Khazix0918/status/2126294658431201385"
     }
    ]
   },
   {
    "agent": "Claude Code",
-   "change": "被用于导演 Renoise 手绘 2D 赛璐璐动画，以及 Karpathy 的文明风格数据可视化项目。",
-   "tip": "结合 MAGI-2 模型，Claude Code 可以无需复杂提示词直接生成高质量动画视频。",
+   "change": "能够长时间运行复杂任务（如 Karpathy 的 7 小时地图生成），并可通过 Skill 调用外部工具。",
+   "tip": "尝试使用 renoise-hand-painted-cel-2d 等特定 Skill 来简化垂直领域（如动画）的创作流程。",
    "links": [
     {
      "label": "原文",
@@ -480,19 +656,19 @@
   },
   {
    "agent": "Codex",
-   "change": "更新至 0.174.0-alpha.8；被用于自动化 PCB 设计和蛋白质结构分析。",
-   "tip": "安装 Pymol 后，Codex 可直接操作它进行大规模结构调查。",
+   "change": "展现出直接操作本地非 Web 软件（如 Pymol）的能力，突破了纯代码生成的限制。",
+   "tip": "可以尝试让 Codex 操作你本地的其他 CLI 或 GUI 自动化工具。",
    "links": [
     {
-     "label": "GitHub",
-     "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.8"
+     "label": "原文",
+     "url": "https://x.com/curiouswavefn/status/2124607318914728107"
     }
    ]
   },
   {
    "agent": "MCP",
-   "change": "Tripo 推出 Studio MCP，允许 Agent 直接控制 3D 生成流程。",
-   "tip": "Philipp Schmid 认为 MCP 将因 Code Mode 和内置 Skills 的支持而在 2027 年回暖。",
+   "change": "Tripo Studio MCP 上线，支持主流 Agent 直接接入 3D 生成服务。",
+   "tip": "如果你在做 3D 相关项目，立即配置 Tripo MCP 以消除手动导出导入模型的步骤。",
    "links": [
     {
      "label": "原文",
@@ -503,11 +679,11 @@
  ],
  "actions": [
   {
-   "title": "尝试 Antigravity 的“边做边说”模式",
+   "title": "优化你的 AI 编程交互体验",
    "use": "工作流",
    "direction": "改进工作流",
-   "time": "10 分钟",
-   "first_step": "打开你的 GEMINI.md 文件，复制 @Khazix0918 提供的指令片段添加进去，然后运行一个长任务测试反馈。",
+   "time": "30 分钟",
+   "first_step": "打开你的 Antigravity 配置文件 GEMINI.md，复制粘贴 @Khazix0918 推荐的“边做边说”提示词。",
    "links": [
     {
      "label": "基于",
@@ -516,11 +692,24 @@
    ]
   },
   {
-   "title": "复刻低成本 AI MV 制作流程",
-   "use": "动画视频",
+   "title": "尝试用 AI 生成 3D 游戏原型",
+   "use": "游戏",
    "direction": "内容选题",
+   "time": "一个周末",
+   "first_step": "参考 @jurlycat 的案例，在 Antigravity 中使用 Gemini 4 Neon，尝试导入几个简单的 3D 资产，让它生成一个可移动的方块场景。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/jurlycat/status/2124688090858131714"
+    }
+   ]
+  },
+  {
+   "title": "测试低成本 AI 视频工作流",
+   "use": "动画视频",
+   "direction": "改进工作流",
    "time": "半天",
-   "first_step": "使用 Midjourney 或 DALL-E 生成一组风格统一的场景图，然后让 Claude Code 编写 JS 代码实现简单的视差滚动或 Ken Burns 效果。",
+   "first_step": "按照 @op7418 的建议，用 Opus 5.5 写一段视频转场代码，然后用 Midjourney 或 SDXL 生成几张静态图，看能否合成流畅的伪视频。",
    "links": [
     {
      "label": "基于",
@@ -529,11 +718,11 @@
    ]
   },
   {
-   "title": "接入 Tripo MCP 测试 3D 生成",
+   "title": "接入 Tripo MCP 提升 3D 效率",
    "use": "3D",
    "direction": "做小工具 / Skill",
-   "time": "1 小时",
-   "first_step": "访问 Tripo Studio MCP 链接，将其配置到你的 Cursor 或 Claude Desktop 中，尝试用自然语言生成一个简单的游戏道具模型。",
+   "time": "30 分钟",
+   "first_step": "访问 Tripo Studio MCP 链接，将其添加到你的 Cursor 或 Claude Code 配置中，试着让 AI “生成一个红色的苹果 3D 模型”。",
    "links": [
     {
      "label": "基于",
@@ -544,25 +733,25 @@
  ],
  "summaries": {
   "works": [
-   "Antigravity + Gemini 4 Neon 一天做出 GTA 6 原型及九份无人机视频",
-   "织物实验室用 GPT-6.2 Astra 实时演算布料物理",
-   "Fable 5.2 一下午生成 30MB 的 3D 动作游戏"
+   "Reddit 用户用 Antigravity + Gemini 4 Neon 一天做出“GTA 6 at home”原型",
+   "@liyue_ai 用 GPT-6.2 Astra 手搓可互动撕扯的「织物实验室」网页游戏",
+   "Karpathy 让 Claude 连跑 7 小时写出《文明》风格美国数据可视化地图"
   ],
   "tips": [
-   "GEMINI.md 加一句话让 Antigravity 像 Claude 一样汇报进度",
-   "Opus 5.5 写代码转场 + 图片模型做场景的低成本 MV 流程",
-   "Orchestrator 模式上下文共享实测：大模型规划、快模型执行"
+   "在 Antigravity 的 GEMINI.md 加一句话即可实现类似 Claude 的实时进度汇报",
+   "做 AI MV 省钱技巧：Opus 5.5 写代码剪辑转场，图片模型生成场景人物",
+   "Antigravity 中 Orchestrator（编排器）与 Swarm（蜂群）模式的区别与上下文共享机制"
   ],
   "agents": [
-   "Antigravity：官方精选多模态与游戏开发案例",
-   "Claude Code：导演手绘赛璐璐动画",
-   "Codex：自动化 PCB 设计与蛋白质结构分析"
+   "Tripo Studio MCP 发布，ChatGPT、Cursor、Claude Code 等可直接调用 3D 生成能力",
+   "Llama 应用支持同时运行多个模型混合工作流",
+   "Codex 能直接操作本地安装的 Pymol 软件进行蛋白质结构分析"
   ]
  },
  "routes": [
-  "Gemini 4 Neon → three.js/WebGL → 实时物理/游戏逻辑",
-  "Antigravity → Colab → Blender → gemini-omni (全自动视频)",
-  "Tripo Studio MCP → AI Agent (Cursor/Claude) → 3D 资产生成"
+  "Antigravity (规划) → Gemini 4 Neon (执行/动画/逻辑) → 导入资产 → 单文件 HTML 游戏原型",
+  "GPT-6.2 Astra (建模/物理演算) → Three.js / WebGL (渲染) → GLSL (材质着色)",
+  "AI Agent (Claude/Cursor) → Tripo Studio MCP → 生成并精调 3D 模型"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

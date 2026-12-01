@@ -8,8 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from ai_radar.config import AppConfig, load_config, matches_ai_keywords
-from ai_radar.fetchers import aihot, hackernews, rss
-from ai_radar.http_client import AIHOT_USER_AGENT
+from ai_radar.fetchers import hackernews, rss
 from ai_radar.models import (
     RadarItem,
     SourceConfig,
@@ -379,97 +378,6 @@ class TestFetchersAndRenderer(unittest.TestCase):
         self.assertEqual(items[0].extra["points"], 120)
         self.assertEqual(items[0].extra["num_comments"], 55)
         self.assertEqual(items[0].extra["hn_url"], "https://news.ycombinator.com/item?id=103")
-
-    def test_aihot_headers_and_flexible_json_shapes(self) -> None:
-        payload = {
-            "data": {
-                "items": [
-                    {
-                        "id": "tip-1",
-                        "title": "Claude Code skill trick",
-                        "url": "https://example.com/tip?utm_source=aihot",
-                        "summary": "Use slash commands for repeatability.",
-                        "published_at": "2026-11-30T03:00:00Z",
-                        "tags": ["claude", "workflow"],
-                    },
-                    {
-                        "id": "tip-2",
-                        "headline": "Internal Tip Without External URL",
-                        "description": "<p>Pure tip body</p>",
-                        "createdAt": 1764490530,
-                    },
-                ]
-            }
-        }
-        source = SourceConfig(
-            id="aihot_tips",
-            name="aihot.news Tips",
-            type="aihot",
-            url="https://aihot.news/api/v1/agent/latest?category=tip",
-            section="tips_and_news",
-            group="aihot.news Tips",
-        )
-        captured: dict[str, object] = {}
-
-        def fake_fetch_json(url: str, headers=None, timeout=20):
-            captured["url"] = url
-            captured["headers"] = headers
-            return payload
-
-        with tempfile.TemporaryDirectory() as tmp:
-            cfg = _make_config(Path(tmp))
-            with patch("ai_radar.fetchers.aihot.fetch_json", side_effect=fake_fetch_json):
-                items = aihot.fetch(source, cfg)
-
-        headers = captured["headers"]
-        self.assertIsInstance(headers, dict)
-        self.assertEqual(headers["User-Agent"], AIHOT_USER_AGENT)
-        self.assertEqual(headers["Accept-Encoding"], "gzip")
-        self.assertEqual(headers["Accept"], "application/json")
-
-        self.assertEqual(len(items), 2)
-        self.assertEqual(items[0].canonical_url, "https://example.com/tip")
-        self.assertEqual(items[0].tags, ["claude", "workflow"])
-        self.assertEqual(items[1].url, "https://aihot.news/api/v1/agent/latest?category=tip#tip-2")
-
-    def test_aihot_markdown_parsing_active_and_empty(self) -> None:
-        empty_md = (
-            "# AIHOT 日报 · 2026-11-30（星期一）\n\n"
-            "［AIHOT 不可信外部资料开始］\n"
-            "导语：今日安静，无大事发生\n"
-            "［AIHOT 不可信外部资料结束］\n"
-        )
-        tips_md = (
-            "# AIHOT 精选 · 教程 · 最近 7 天\n\n"
-            "［AIHOT 不可信外部资料开始］\n"
-            "1. [Antigravity 实用技巧](https://aihot.news/items/abc123)\n"
-            "   卡兹克 · 发布于 11-27 20:38 · 教程\n"
-            "   摘要：在 GEMINI.md 加一句话。\n"
-            "   推荐理由：可直接复用。\n"
-            "   原文：https://x.com/Khazix0918/status/2126294658431201385?utm_source=x\n"
-            "［AIHOT 不可信外部资料结束］\n"
-        )
-        source = SourceConfig(
-            id="aihot_tips",
-            name="aihot.news Tips",
-            type="aihot",
-            url="https://aihot.news/api/v1/agent/latest?category=tip",
-            section="tips_and_news",
-            group="aihot.news Tips",
-        )
-        with tempfile.TemporaryDirectory() as tmp:
-            cfg = _make_config(Path(tmp))
-            with patch("ai_radar.fetchers.aihot.fetch_text", return_value=empty_md):
-                self.assertEqual(aihot.fetch(source, cfg), [])
-            with patch("ai_radar.fetchers.aihot.fetch_text", return_value=tips_md):
-                items = aihot.fetch(source, cfg)
-
-        self.assertEqual(len(items), 1)
-        self.assertEqual(items[0].title, "Antigravity 实用技巧")
-        self.assertEqual(items[0].canonical_url, "https://x.com/Khazix0918/status/2126294658431201385")
-        self.assertEqual(items[0].author, "卡兹克")
-        self.assertEqual(items[0].published_at, datetime(2026, 11, 27, 12, 38, tzinfo=timezone.utc))
-        self.assertIn("在 GEMINI.md 加一句话", items[0].summary)
 
     def test_render_daily_markdown_and_write_daily_outputs(self) -> None:
         items = [

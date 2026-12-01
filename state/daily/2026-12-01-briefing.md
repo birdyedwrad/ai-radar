@@ -1,97 +1,98 @@
-**早报日期：2026-12-01｜最近 48 小时（截止 2026-12-01 04:43 UTC）｜今日总览：Codex Cloud 支持浏览器测试，Claude Code 推出 Projects 并行任务。**
+**早报日期：2026-12-01｜最近 48 小时（截止 2026-12-01 04:43 UTC）｜今日总览：Codex Cloud 支持浏览器与桌面操作；TapTap 制造精选多款 AI 游戏可直接试玩。**
 
 ## 作品墙
 
-- **[@tripoai · 3D · 工作流 · Codex · MCP · Blender MCP] Codex 调度 Tripo 和 Blender 生成完整 3D 场景**
-  - **内容**：通过一张参考图和提示词，利用 Codex 编排 Tripo Studio MCP 生成 8 个带纹理的 3D 资产，并用 Blender MCP 自动组装成完整场景。
-  - **怎么做的**：使用 Codex 作为主控，调用 Tripo Studio MCP 进行 3D 资产生成，随后调用 Blender MCP 进行多视角检查和场景组装。
-  - **为什么推给你**：展示了 AI Agent 自动化 3D 资产生产线的潜力
-  - [作品](https://x.com/tripoai/status/2127417373447831842)
-- **[@balakhonoff · 趋势 · GPT] 用 GPT-6.2 Astra 控制 SO-101 机械臂完成复杂动作**
-  - **内容**：开发者利用 GPT-6.2 Astra 结合 LeRobot HF SO-101 机械臂，通过试错学习实现了高精度的物理操作。
-  - **怎么做的**：将 GPT-6.2 Astra 接入机器人控制回路，让模型通过视觉反馈和试错来优化机械臂的运动轨迹。
-  - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：AI 在具身智能领域的最新应用案例
-  - [作品](https://x.com/balakhonoff/status/2127153043569254471)
-- **[@kevin_t_ngo · 游戏 · 小工具 · Claude · MCP] 一天内用 Fable 5.2 和 fal MCP 做出像素风银河恶魔城**
-  - **内容**：开发者使用 Fable 5.2 和 fal MCP，在没有游戏引擎的情况下，纯靠 JavaScript 程序化生成并实时渲染了一个像素风游戏。
-  - **怎么做的**：利用 Fable 5.2 生成核心逻辑，通过 fal MCP 处理资源或渲染指令，直接在浏览器中运行。
-  - **为什么推给你**：展示了纯代码生成游戏的极致效率
-  - [作品](https://x.com/kevin_t_ngo/status/2127446377525637433)
-- **[@kevin_t_ngo · 动画视频 · 小工具 · Claude] Claude 用 JavaScript 逐帧绘制的蚂蚁与西瓜短片**
-  - **内容**：一个关于蚂蚁和西瓜的短篇故事，每一帧画面都是由 Claude 编写的 JavaScript 代码直接绘制生成的。
-  - **怎么做的**：指示 Claude 编写复杂的 Canvas 绘图函数，通过代码逻辑而非图像素材来呈现动画效果。
-  - **为什么推给你**：适合 B 站创作者探索代码生成动画的新形式
-  - [作品](https://x.com/kevin_t_ngo/status/2127440116461535391)
-- **[TapTap 制造 · 游戏] TapTap 制造精选：《键落之时》等 AI 游戏可试玩**
-  - **内容**：TapTap 制造平台推出了多款由 AI 辅助开发的精选游戏，包括《键落之时》、《越跳越有钱》等，支持网页直接试玩。
-  - **怎么做的**：使用 TapTap 制造的 AI 工具链进行游戏逻辑和美术资源的快速迭代。
-  - **为什么推给你**：国内 AI 游戏创作平台的最新成果展示
+- **[TapTap 制造 · 游戏] TapTap 制造官方精选 AI 游戏合集**
+  - **内容**：包含《键落之时》、《越跳越有钱》、《请勿拆机》等 20+ 款由 TapTap 制造生成的精选 AI 游戏。
+  - **为什么推给你**：直接体验国内 AI 游戏制作工具的产出质量
   - [作品](https://www.taptap.cn/app/913365) [作品](https://www.taptap.cn/app/876002)
-- **[Hugging Face Spaces · 小工具] Kandinsky ImageSR 2.0：一步式图像超分与增强**
-  - **内容**：kandinskylab 推出的新 Space，提供基于 Kandinsky 架构的一步式图像增强和超分辨率服务。
-  - **怎么做的**：上传低清图片，模型通过单步扩散过程直接输出高清增强版。
-  - **为什么推给你**：实用的图像处理小工具，可用于素材修复
+- **[@tripoai · 3D · Codex · Blender MCP] Codex 编排 Tripo 与 Blender 生成完整 3D 场景**
+  - **内容**：演示了如何利用 Codex 调用 Tripo Studio MCP 生成带纹理的 3D 资产，再调用 Blender MCP 进行组装和多视角检查。
+  - **怎么做的**：输入参考图和 Prompt，Codex 协调 Tripo 生成资产，Blender MCP 导入并布局。
+  - **为什么推给你**：自动化 3D 场景搭建的新思路
+  - [作品](https://x.com/tripoai/status/2127417373447831842)
+- **[@kevin_t_ngo · 游戏 · Claude] 一天做出的纯代码像素风银河恶魔城**
+  - **内容**：使用 Fable 5.2 和 fal MCP，全程无 Sprite 资源，所有图形实时程序化渲染。
+  - **怎么做的**：利用 LLM 生成核心逻辑和渲染代码，通过 fal MCP 处理可能的音频或简单特效。
+  - **为什么推给你**：极简技术栈的游戏开发案例
+  - [作品](https://x.com/kevin_t_ngo/status/2127446377525637433)
+- **[kandinskylab · 小工具] Kandinsky ImageSR 2.0 在线超分工具**
+  - **内容**：一步式图像增强和超分辨率处理 Demo。
+  - **怎么做的**：上传低清图片，点击生成即可得到高清版本。
+  - **为什么推给你**：即开即用的图像增强方案
   - [作品](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo)
+- **[joelniklaus · 小工具] Harness Leaderboard：选择最适合你的编码代理外壳**
+  - **内容**：对比不同 Coding-agent harness 的性能表现。
+  - **怎么做的**：访问 Hugging Face Space 查看数据。
+  - **为什么推给你**：优化个人 AI 编程环境配置
+  - [作品](https://huggingface.co/spaces/joelniklaus/harness-leaderboard)
 - **[Product Hunt · 小工具] Parallel AI for Google Ads**
   - **内容**：Stop burning ad spend. Audit, build & run campaigns safely Discussion | Link
   - [作品](https://www.producthunt.com/products/parallel-4)
 - **[官方点名的社区作品 · 小工具] @TribooVast:  Tripo Xmas Challenge is officially LIVE! Bring**
   - **内容**：Tripo Xmas Challenge is officially LIVE! Bring your Christmas characters to life, unleash your 3D creativity, and celebrate with creators around the world! $1,0
   - [作品](https://x.com/TribooVast/status/2127617434287018329)
+- **[官方点名的社区作品 · 小工具] @opencode: Hy4 flash did 125T tokens across 164.8K users in **
+  - **内容**：Hy4 flash did 125T tokens across 164.8K users in its first two weeks you can keep using it for free in OpenCode or get $100 of usage for $10 with OpenCode Go ht
+  - [作品](https://x.com/opencode/status/2127442432409399313)
 
 ## 技巧
 
-- **[@GoogleAIStudio · 工作流 · Gemini] Google AI Studio 重构文档以适配 Coding Agents**
-  - **内容**：Google 宣布 Gemini API 文档已迁移至 AI Studio，并针对 AI 编程助手进行了优化，提供 llms.txt 和 Markdown 格式。
-  - **怎么做的**：开发者可以让自己的 Agent 直接读取这些为机器优化的文档页面，降低 Token 消耗并提高准确性。
-  - **为什么推给你**：提升 Agent 查阅文档效率的最佳实践
+- **[@GoogleAIStudio · 工作流 · Gemini] Google AI Studio 为 Agent 优化文档结构**
+  - **内容**：AI Studio 成为 Gemini API 文档中心，新增 llms.txt 和 .md 格式，专为 Coding Agents 设计以降低 Token 成本。
+  - **怎么做的**：访问 ai.studio 获取最新的 OpenAPI spec 和 Markdown 文档。
+  - **为什么推给你**：优化 AI 编程时的上下文注入
   - [原文](https://x.com/GoogleAIStudio/status/2127481942493037009)
+- **[@vista8 · 小工具 · Qwen] 百度文心 Unlimited SVG 模型发布**
+  - **内容**：Unlimited SVG 是一个 0.5B 激活参数的小模型，能像人类画师一样逐笔复刻图像为高度可编辑的 SVG。
+  - **怎么做的**：部署开源模型，输入图像即可生成结构化 SVG 代码。
+  - **为什么推给你**：低成本实现位图转矢量图
+  - [原文](https://x.com/vista8/status/2127607056085688816)
+- **[@xiaohu · 动画视频 · Seedance] 字节 Seed Audio 1.5：视频自动配音配乐**
+  - **内容**：Seed Audio 1.5 支持单次最长 6 分钟生成，能识别画面内容匹配对白、音效和音乐，支持多角色音色分离。
+  - **怎么做的**：上传视频，模型分析画面语义后生成对应的音轨。
+  - **为什么推给你**：视频后期制作的效率神器
+  - [原文](https://x.com/xiaohu/status/2127431043032707225)
 
 ## 更新
 
-- **[@ClaudeDevs · 工作流 · Claude · Claude Code] Claude Code 推出 Projects 功能，支持并行任务协调**
-  - **内容**：Claude Code 的 Projects 功能进入 Beta，允许用户在一个持续对话中分配大型任务，Claude 会自动将其拆分为多个线程并行执行。
-  - **怎么做的**：在组织设置中开启 Project coordinator，即可创建项目并让 Claude 协调子任务。
-  - **为什么推给你**：极大提升复杂项目的开发管理效率
-  - [原文](https://x.com/ClaudeDevs/status/2127508383783903626)
-- **[@OpenAIDevs · 工作流 · GPT · Codex] Codex Cloud 新增浏览器与桌面环境支持**
-  - **内容**：Codex Cloud 现在允许用户在云端环境中直接使用浏览器和桌面应用，用于构建、测试功能或复现 Bug。
-  - **怎么做的**：在 Plus/Pro/Business 计划中，选择 Work in -> Cloud -> Default environment，即可启动带有 GUI 的云端实例。
-  - **为什么推给你**：解决了云端 Agent 无法进行可视化测试的痛点
+- **[@OpenAIDevs · 工作流 · Codex] Codex Cloud 重大更新：支持浏览器与桌面操作**
+  - **内容**：DevDay 后 Codex Cloud 推出多项改进：支持 SSH 接入 VM、默认环境一键启动、内置浏览器用于复现 Bug 和测试功能。
+  - **怎么做的**：在 Plus/Pro/Business 计划中，新建任务选择 Work in -> Cloud -> Default environment。
+  - **为什么推给你**：提升 Web 开发调试效率
   - [原文](https://x.com/OpenAIDevs/status/2127535412822659537)
-- **[@ClaudeDevs · 工作流 · Claude · Claude Code] Anthropic 发布 Claude Security 插件 GitHub Action**
-  - **内容**：Claude Code 的安全插件现已支持作为 GitHub Action 运行，可自动审查 Pull Request 中的漏洞并建议修复方案。
-  - **怎么做的**：安装 /plugin install claude-security@claude-plugins-official，并在 CI/CD 流程中配置该 Action。
-  - **为什么推给你**：自动化代码安全审计的新利器
-  - [原文](https://x.com/ClaudeDevs/status/2127487260300079139)
+- **[@ClaudeDevs · 工作流 · Claude · Claude Code] Claude Code Projects 功能扩展至企业版**
+  - **内容**：Claude Code Projects 进入 Beta，支持将大型任务（如 RFP 回答、代码迁移）拆分为并行线程执行。
+  - **怎么做的**：管理员在 Organization settings > Projects 开启 Project coordinator。
+  - **为什么推给你**：提升团队级 AI 编程协作效率
+  - [原文](https://x.com/ClaudeDevs/status/2127508383783903626)
+- **[@dotey · 工作流 · Antigravity] Antigravity 条款放宽：允许被其他 Agent 调用**
+  - **内容**：Google 修改条款，明确允许第三方界面套壳、作为 SubAgent 被调用以及 CLI 无头模式运行，仅禁止绕过 Runtime。
+  - **怎么做的**：在 Claude Code 或其他框架中集成 Antigravity 作为工具节点。
+  - **为什么推给你**：解锁多 Agent 协作的新可能
+  - [原文](https://x.com/dotey/status/2127614521762074895)
 
 ## 观点
 
-- **[@dotey · 趋势] 牛津公布 2026 年度词 slopaganda：AI 批量生产的宣传垃圾**
-  - **内容**：牛津大学出版社将 slopaganda 定为年度词，指代利用生成式 AI 制作并在社交媒体大范围传播的低质量宣传内容。
-  - **怎么做的**：该词结合了 slop（AI 垃圾内容）和 propaganda（宣传），反映了当前互联网信息环境的恶化趋势。
-  - **为什么推给你**：提醒创作者注意内容质量与真实性
-  - [原文](https://x.com/dotey/status/2127577199528354261)
-- **[@dotey · 趋势 · Claude] Anthropic 主动推迟旗舰模型训练以加强安全**
-  - **内容**：Anthropic CEO Dario Amodei 发文称，公司决定将下一代旗舰模型的预训练推迟至少 6 周，并将核心研发人员调岗至安全工作。
-  - **怎么做的**：此举旨在响应“Pace the Frontier”倡议，通过自我减速来确保 AI 发展的安全性与控制权。
-  - **为什么推给你**：前沿实验室对 AI 安全态度的重要风向标
-  - [原文](https://x.com/dotey/status/2127478248405696984)
+- **[@steipete · 趋势 · Cursor] Cursor 更名为 Grok Build 引发争议**
+  - **内容**：Cursor 宣布更名为 Grok Build 并重写底层以提升速度，但社区对其品牌定位表示困惑。
+  - **为什么推给你**：了解开发工具生态的最新动态
+  - [原文](https://x.com/steipete/status/2127518604203864384)
 
 ## Agent 工具动态
 
-- **Claude Code**：v2.1.333 及 Projects Beta：新增 REVIEW.md 支持；Projects 功能允许并行协调多线程任务。；技巧：尝试使用 Projects 功能将一个大型重构任务拆解，观察 Claude 如何自动分发子任务。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
-- **Codex**：Cloud 版本重大更新：支持 SSH 连接、OIDC 短期凭证、以及内置浏览器/桌面环境用于测试。；技巧：利用新的 Default environment，无需本地配置即可在云端运行需要 GUI 交互的 Web 应用测试。 [原文](https://x.com/OpenAIDevs/status/2127535424994415031)
-- **Antigravity**：服务条款更新：明确允许被其他 AI 编程工具（如 Claude Code）作为子智能体或工具调用。；技巧：可以在 herdr 或其他框架中集成 Antigravity CLI，利用其无头模式执行自动化脚本。 [原文](https://x.com/dotey/status/2127614521762074895)
+- **Claude Code**：v2.1.333: 增加 /code-review 对 REVIEW.md 的支持；Gateway 增加 spend_limit_reached 错误码。；技巧：尝试在仓库根目录添加 REVIEW.md 来定制代码审查规则。 [GitHub](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
+- **Codex**：Cloud 版本更新：支持 SSH 接入、默认环境、内置浏览器/桌面操作。；技巧：利用 Default environment 快速启动无需配置的云端调试会话。 [原文](https://x.com/OpenAIDevs/status/2127535424994415031)
+- **Gemini CLI**：v0.73.0-nightly: 修复 Windows 下 IDE CLI 路径引号问题，规范化 Hook 命令名称。；技巧：Windows 用户建议更新至最新版以解决路径兼容性问题。 [GitHub](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1)
+- **Antigravity**：服务条款更新：明确允许作为子智能体被调用，违规仅暂停该服务不影响 Google 账号。；技巧：可以在 Claude Code 或自定义工作流中安全地集成 Antigravity 作为后端能力。 [原文](https://x.com/op7418/status/2127617763833524340)
 
 ## 我能怎么用
 
-1. **体验 Codex Cloud 的浏览器测试能力**（改进工作流；30 分钟）
-   - **第一步**：登录 OpenAI 账号，进入 Codex Cloud，创建一个 Default environment 的任务，尝试让它打开一个网页并截图。
-2. **调研 TapTap 制造的 AI 游戏案例**（内容选题；半天）
-   - **第一步**：访问 TapTap 制造精选页面，试玩《键落之时》，分析其关卡设计和美术风格是如何通过 AI 工具实现的。
-3. **配置 Claude Code Projects 进行并行开发**（改进工作流；一个周末）
-   - **第一步**：在 Claude Code 的组织设置中开启 Project coordinator，选择一个正在进行的中型项目，尝试用 Projects 功能管理其子任务。
+1. **试用 Codex Cloud 的浏览器调试功能**（改进工作流；30 分钟）
+   - **第一步**：登录 OpenAI 后台，新建任务选择 'Work in -> Cloud -> Default environment'，尝试让它打开一个本地预览链接。
+2. **体验 TapTap 制造的 AI 游戏**（内容选题；1 小时）
+   - **第一步**：打开 https://www.taptap.cn/app/913365 试玩《键落之时》，观察其交互逻辑和美术风格。
+3. **使用 Kandinsky 修复旧素材**（做小工具 / Skill；15 分钟）
+   - **第一步**：访问 HF Space 链接，上传一张低分辨率的图片测试超分效果。
 
 > 自动核验：出处与数字均能在原始素材中找到

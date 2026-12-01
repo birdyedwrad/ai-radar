@@ -1,15 +1,15 @@
 {
  "date": "2026-11-11",
- "overview": "MiniMax H3 Image 发布，Antigravity 推出 /swarm 多智能体协作，Claude 上线白板与表格。",
+ "overview": "MiniMax H3 Image 强势发布，游戏资产与动画生成能力惊艳；Claude 推出白板、表格及 MCP Apps 重大更新。",
  "window_text": "最近 24 小时（截止 2026-11-11 15:35 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "零代码用 AI 打造两倍于《上古卷轴》体量的开放世界 RPG",
-   "summary": "作者不懂编程，仅用几天时间通过 AI 工具从零构建了一款名为 AOD 的大型开放世界游戏。",
-   "how": "使用 Fable 5.2 和 Opus 5.5 进行核心开发，结合 Tesana、Three.js 以及 Tripo 和 Blender 处理 3D 模型。",
-   "endorsement": "@tripoai（引用点评）：从零开始构建大型开放世界 RPG。Tripo + Fable 5.2 + Blender 技术栈的实际应用。",
-   "why": "展示了非程序员利用 AI 工具链独立完成复杂游戏开发的极限能力。",
+   "title": "非程序员用 AI 打造 2 倍于《上古卷轴》体量的开放世界 RPG",
+   "summary": "作者利用 Fable 5.2、Opus 5.5、Tripo 等工具链，从零构建了名为 AOD 的开放世界游戏。",
+   "how": "使用 Tripo 生成 3D 模型，Blender 进行后期处理，Fable 5.2 辅助代码编写。",
+   "endorsement": "@tripoai（引用点评）：从零开始构建大规模开放世界 RPG。Tripo + Fable 5.2 + Blender 技术栈的实际应用。",
+   "why": "展示了完整的 AI 游戏开发闭环，适合想尝试独立游戏开发的读者。",
    "source": "@M__Houser",
    "uses": [
     "游戏"
@@ -32,30 +32,34 @@
    "top": true,
    "category": "游戏",
    "pipeline": [
-    "Fable 5.2 & Opus 5.5 写逻辑",
-    "Tripo 生成 3D 模型",
-    "Blender 建模"
+    "Fable 5.2 规划架构",
+    "Tripo 生成 3D 资产",
+    "Three.js 搭建场景"
    ],
    "platform": "X",
+   "plain": "一个不懂代码的人，仅用几天时间就做出了规模巨大的奇幻角色扮演游戏。",
+   "relevance": "证明了普通人也能借助 AI 完成超大型游戏项目，极具鼓舞性。",
+   "level": "进阶",
    "ts": "2026-11-11T12:54:00+00:00",
    "score": 3037.8015,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "3 小时内用 AI 完成高质量 3D 游戏角色制作",
-   "summary": "展示了一套高效的 3D 角色创作工作流，从模型生成到动态参考一气呵成。",
-   "how": "Tripo 分别生成身体、武器和盔甲；Fable 5.2 调用 Seedance 2.5 生成视频参考；最后通过 Blender MCP 完成整合。",
-   "endorsement": "@tripoai（回复）：@luccacerf 令人惊叹的工作流！",
-   "why": "为 3D 美术和独立开发者提供了极具实操价值的 AI 辅助建模管线。",
+   "title": "3 小时极速产出高精度游戏角色",
+   "summary": "作者详细分享了使用 Fable 5.2、Tripo 和 Blender MCP 协同工作的具体步骤。",
+   "how": "Tripo 分别生成身体、武器和盔甲；Fable 5.2 调用 Seedance 生成视频参考；最后通过 Blender MCP 整合。",
+   "endorsement": "@tripoai（回复）：惊人的工作流！",
+   "why": "直接可复用的 3D 资产快速生产管线。",
    "source": "@luccacerf",
    "uses": [
-    "3D"
+    "3D",
+    "小工具"
    ],
    "models": [
     "Claude",
-    "Seedance",
-    "Tripo"
+    "Tripo",
+    "Seedance"
    ],
    "agents": [
     "Blender MCP"
@@ -73,92 +77,67 @@
    "top": true,
    "category": "3D",
    "pipeline": [
-    "Tripo 生成 3D 资产",
-    "Fable 5.2 调用 Seedance 2.5 生成视频参考",
-    "Blender MCP 整合"
+    "Tripo 生成部件",
+    "Seedance 生成参考视频",
+    "Blender MCP 组装"
    ],
    "platform": "X",
+   "plain": "利用 AI 工具链，在短短三小时内完成了从建模到动画参考的角色制作。",
+   "relevance": "为需要快速出视觉素材的内容创作者提供了高效的工作流参考。",
+   "level": "开发者",
    "ts": "2026-11-11T01:29:00+00:00",
    "score": 462.3645,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "纯代码驱动：用 Fable 5.2 生成动画片头与 MV",
-   "summary": "所有视觉元素均由代码生成，展示了 AI 在程序化动画领域的强大潜力。",
-   "how": "让 Claude Fable 5.2 编写 Python 动画脚本，随后在 Blender 中进行渲染输出。",
-   "endorsement": "",
-   "why": "适合有代码基础的创作者探索“代码即艺术”的新型动画工作流。",
-   "source": "@kevin_t_ngo",
+   "title": "本地 RTX 5090 实现 5 分钟生成一段电影级镜头",
+   "summary": "测试显示 MiniMax H3 Image 配合 LTX-2.5 可以在本地 GPU 上高速生成连贯的视频镜头。",
+   "how": "完全在本地环境运行，利用新硬件优势实现秒级图像生成和分钟级视频合成。",
+   "endorsement": "@Hailuo_AI 转发，未附评论。",
+   "why": "展示了本地化 AI 视频生成的最新极限速度。",
+   "source": "@Noukin_Camera",
    "uses": [
     "动画视频"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/kevin_t_ngo/status/2120540964909711415"
-    }
-   ],
-   "top": false,
-   "category": "动画视频",
-   "pipeline": [
-    "Claude Fable 5.2 编写 Python 动画代码",
-    "Blender 渲染"
-   ],
-   "platform": "X",
-   "ts": "2026-11-11T15:35:00+00:00",
-   "score": 585.7695,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "罗马尼亚神话的浮世绘风格视觉重构",
-   "summary": "将东欧神话故事与日本传统浮世绘风格巧妙结合，视觉效果惊艳。",
-   "how": "使用 MiniMax H3-Image 模型进行跨文化风格的图像生成。",
-   "endorsement": "@Hailuo_AI（引用点评）：又一次世界级的文化交流 🌍🤝",
-   "why": "展示了 H3 Image 在处理复杂文化符号和艺术风格融合上的极高上限。",
-   "source": "@DreamStarter_1",
-   "uses": [
-    "趋势"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/DreamStarter_1/status/2120210804578406594"
+     "url": "https://x.com/Noukin_Camera/status/2120438293464862779"
     },
     {
      "label": "官方原帖",
-     "url": "https://x.com/Hailuo_AI/status/2120732051980882056"
+     "url": "https://x.com/Hailuo_AI/status/2120464653109334074"
     }
    ],
    "top": false,
-   "category": "其他",
+   "category": "动画视频",
    "pipeline": [
-    "MiniMax H3 Image 生成图像"
+    "MiniMax H3 Image 生成关键帧",
+    "LTX-2.5 本地运行",
+    "RTX 5090 加速"
    ],
    "platform": "X",
-   "ts": "2026-11-11T13:45:00+00:00",
-   "score": 17.832,
+   "plain": "不需要联网，在自己的高性能电脑上就能快速生成高质量的动画片段。",
+   "relevance": "对于注重隐私或希望摆脱云端排队限制的动画创作者是重大利好。",
+   "level": "开发者",
+   "ts": "2026-11-11T10:32:00+00:00",
+   "score": 2577.9695,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "基于参数化提示词模板的 AI 漫画页生成",
-   "summary": "作者构建了一套可替换类型、分镜布局和音效的提示词模板，实现全页漫画生成。",
-   "how": "利用 MiniMax H3 Image 结合自定义的参数化 Prompt 模板批量生成漫画内容。",
-   "endorsement": "@Hailuo_AI（引用点评）：仿佛回到了小时候看漫画并想象下一页的时光 🦸",
-   "why": "为网文改编或快速产出视觉小说提供了标准化的 AI 生成方案。",
+   "title": "一键生成整页漫画的智能模板",
+   "summary": "作者构建了一套基于 MiniMax H3 Image 的参数化提示词系统，专门用于生成漫画。",
+   "how": "替换类型、分镜布局、色调和音效文字，即可得到完全不同的漫画页面。",
+   "endorsement": "@Hailuo_AI（引用点评）：仿佛回到了小时候看漫画并想象下一页的日子。",
+   "why": "提供了现成的漫画生成 Prompt 结构，可直接用于内容创作。",
    "source": "@aimikoda",
    "uses": [
-    "动画视频"
+    "动画视频",
+    "小工具"
    ],
    "models": [],
    "agents": [],
@@ -175,55 +154,25 @@
    "top": false,
    "category": "其他",
    "pipeline": [
-    "MiniMax H3 Image 生成漫画页面"
+    "MiniMax H3 Image",
+    "参数化提示词模板"
    ],
    "platform": "X",
+   "plain": "通过调整几个关键词，就能让 AI 画出分镜合理、风格统一的漫画页面。",
+   "relevance": "非常适合想要快速可视化剧本或创作条漫的用户。",
+   "level": "入门",
    "ts": "2026-11-11T10:26:00+00:00",
    "score": 171.0655,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "单卡极速 OCR：低成本处理万页行业文档",
-   "summary": "使用轻量级开源模型在单张显卡上以极低成本完成了海量文档的数字化。",
-   "how": "在 Hugging Face Jobs 上使用 vLLM 部署 LightOnOCR-3-0.8B，实现了约 7.7 页/秒的处理速度。",
+   "title": "HF 热门模型 Idol：3 秒生成百万点云 3D 模型",
+   "summary": "Idol 是一个开源的图生 3D 模型，仅需 7.2GB 显存即可运行。",
+   "how": "基于 6 亿参数的预训练模型，采用 Apache 2.0 协议开源。",
    "endorsement": "@huggingface 转发，未附评论。",
-   "why": "对于需要处理大量文本资料的研究者或媒体人，这是极具性价比的本地化方案。",
-   "source": "@vanstriendaniel",
-   "uses": [
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/vanstriendaniel/status/2120217929522528513"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/huggingface/status/2120509303509700812"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [
-    "LightOnOCR-3-0.8B 识别文档",
-    "vLLM 部署优化"
-   ],
-   "platform": "X",
-   "ts": "2026-11-11T13:29:00+00:00",
-   "score": 589.091,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Hugging Face 爆款：低显存极速图生 3D 模型 Idol",
-   "summary": "一款仅需不到 7.2GB 显存即可在 3 秒内生成百万级高斯泼溅模型的开源项目。",
-   "how": "由西班牙团队 Sperid Labs 开发，采用 Apache 2.0 协议，专为高效 3D 资产生成设计。",
-   "endorsement": "@huggingface 转发，未附评论。",
-   "why": "极大地降低了 3D 资产生成的硬件门槛，适合个人创作者快速原型验证。",
-   "source": "@NielsRogge",
+   "why": "目前性价比最高的轻量级 3D 生成方案之一。",
+   "source": "@NielsRogge / Sperid Labs",
    "uses": [
     "3D"
    ],
@@ -242,52 +191,66 @@
    "top": false,
    "category": "3D",
    "pipeline": [
-    "Idol 模型图生 3D"
+    "Idol 模型推理"
    ],
    "platform": "X",
+   "plain": "上传一张图片，几秒钟内就能得到一个细节丰富的 3D 模型。",
+   "relevance": "极低门槛的 3D 资产获取方式，适合快速搭建虚拟场景。",
+   "level": "入门",
    "ts": "2026-11-10T21:10:00+00:00",
    "score": 658.2875,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "BRIA RMBG 3.0：高精度一键背景移除",
-   "summary": "目前 Hugging Face 上最热门的图像背景移除工具之一。",
-   "how": "基于 BRIA 最新发布的 RMBG 3.0 模型，提供精准的边缘检测与背景分离。",
-   "endorsement": "",
-   "why": "日常海报设计和素材处理必备的基础效率工具。",
-   "source": "briaai/BRIA-RMBG-3.0",
+   "title": "低成本批量处理万页文档 OCR",
+   "summary": "作者演示了如何用 LightOnOCR 模型以每秒 7.7 页的速度处理化石燃料行业文档。",
+   "how": "在 Hugging Face Jobs 上使用单张 RTX PRO 6000，总成本仅 1.67 美元。",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "展示了 AI 在文档数字化方面的极致效率和经济性。",
+   "source": "@vanstriendaniel",
    "uses": [
-    "小工具"
+    "小工具",
+    "工作流"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0"
+     "url": "https://x.com/vanstriendaniel/status/2120217929522528513"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/huggingface/status/2120509303509700812"
     }
    ],
    "top": false,
-   "category": "其他",
+   "category": "工具应用",
    "pipeline": [
-    "BRIA RMBG 3.0 抠图"
+    "LightOnOCR-3-0.8B",
+    "vLLM",
+    "Hugging Face Jobs"
    ],
-   "platform": "Hugging Face",
-   "ts": "2026-11-11T09:15:00+00:00",
-   "score": 67.0,
+   "platform": "X",
+   "plain": "用极少的钱和一块显卡，就能把厚厚的纸质书变成可搜索的电子文本。",
+   "relevance": "适合需要整理大量参考资料、剧本或文献的研究型创作者。",
+   "level": "开发者",
+   "ts": "2026-11-11T13:29:00+00:00",
+   "score": 589.091,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Antigravity 重磅更新：/swarm 多智能体并行协作",
-   "summary": "通过一条斜杠命令即可启动多个专业 Agent，在共享消息板上协同完成任务。",
-   "how": "在 Antigravity 桌面版或 CLI 中输入 /swarm，系统会自动拆解任务并分配给不同的 Agent 并行执行。",
+   "title": "Antigravity 推出 /swarm 多智能体协作模式",
+   "summary": "Google Antigravity 新增 /swarm 命令，允许用户在桌面端和 CLI 中编排专业化 Agent 并行工作。",
+   "how": "输入一个提示词，系统会自动拆解任务，分配给不同的 Agent 并在共享看板上同步进度。",
    "endorsement": "",
-   "why": "彻底改变了单人操作 AI 的模式，让复杂项目的自动化程度大幅提升。",
+   "why": "这是目前处理长周期、高复杂度 AI 项目的最佳实践之一。",
    "source": "@antigravity",
    "uses": [
-    "工作流"
+    "工作流",
+    "趋势"
    ],
    "models": [],
    "agents": [
@@ -303,110 +266,66 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "你可以像指挥团队一样，让多个 AI 助手同时开工解决一个大问题。",
+   "relevance": "极大提升复杂编程或设计任务的执行效率，减少等待时间。",
+   "level": "进阶",
    "ts": "2026-11-10T22:15:00+00:00",
    "score": 3687.3375,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Claude 全面升级：白板、表格与嵌入式应用",
-   "summary": "Claude 推出了原生白板、电子表格功能，并允许用户将第三方应用直接嵌入对话界面。",
-   "how": "付费用户现可使用 Claude Whiteboards 进行头脑风暴，利用 Sheets 管理数据，并通过 MCP Apps 运行外部工具。",
+   "title": "Claude 重磅更新：白板、表格与 MCP Apps",
+   "summary": "Claude 推出了 Whiteboards（白板）、Sheets（表格）和 Data（数据）功能，并增强了 MCP Apps 支持。",
+   "how": "付费用户可在 Web 和桌面端体验；开发者可通过 MCP 服务器将完整应用嵌入 Claude。",
    "endorsement": "",
-   "why": "标志着 Claude 正从一个聊天机器人进化为全能的生产力工作台。",
-   "source": "@claudeai",
+   "why": "显著增强了 Claude 作为生产力工具的交互能力。",
+   "source": "@claudeai / @ClaudeDevs",
    "uses": [
     "工作流"
    ],
    "models": [],
    "agents": [
-    "Claude Code"
+    "Claude Code",
+    "MCP"
    ],
    "links": [
     {
      "label": "原文",
      "url": "https://x.com/claudeai/status/2120206365759094857"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/FrigadeHQ/yogurt"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "Claude 现在能帮你画流程图、做 Excel 表，还能直接在对话里打开网页和应用。",
+   "relevance": "让你的日常办公和内容策划流程更顺畅，无需频繁切换软件。",
+   "level": "入门",
    "ts": "2026-11-10T17:26:00+00:00",
    "score": 70736.8545,
    "day": ""
   },
   {
-   "kind": "update",
-   "title": "Gemini 4 Carbon 发布：主打长周期复杂推理",
-   "summary": "谷歌最强模型 Gemini 4 Carbon 正式上线，特别强化了网络安全和长程 Agent 工作流。",
-   "how": "该模型能够深入探索问题并运行长时间的验证循环，适合处理复杂的软件工程任务。",
-   "endorsement": "",
-   "why": "为需要深度思考和多步骤执行的复杂创意项目提供了更强大的底层支持。",
-   "source": "@GoogleAIStudio",
-   "uses": [
-    "趋势"
-   ],
-   "models": [
-    "Gemini"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/GoogleAIStudio/status/2120187576489222302"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-10T16:11:00+00:00",
-   "score": 2896.5095,
-   "day": ""
-  },
-  {
    "kind": "tip",
-   "title": "Codex 接入 Runway：代码环境直接预览视频素材",
-   "summary": "开发者现在可以在 Codex 和 ChatGPT 中直接调用 Runway 插件查看角色动作和视频效果。",
-   "how": "安装 Runway 插件后，可将产品照片转化为视频广告或在代码中实时预览动画原型。",
+   "title": "斯坦福 CS329Z《AI Agent 工程》课程资料公开",
+   "summary": "课程录像、作业代码仓库全部开源，涵盖 RAG、工具调用、多智能体等核心主题。",
+   "how": "第一份作业指导你用几美元的成本复刻一个简易版的 Claude Code。",
    "endorsement": "",
-   "why": "打通了代码开发与视觉呈现的壁垒，极大提升了视频制作的迭代效率。",
-   "source": "@OpenAIDevs",
+   "why": "填补了市面上缺乏系统性 Agent 开发教程的空白。",
+   "source": "@dotey / Stanford Online",
    "uses": [
-    "工作流"
+    "工作流",
+    "趋势"
    ],
    "models": [],
    "agents": [
-    "Codex"
+    "Claude Code"
    ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/OpenAIDevs/status/2120258357533749755"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-10T20:52:00+00:00",
-   "score": 675.4905,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "斯坦福 CS329Z 课程公开：教你从零构建 AI Agent",
-   "summary": "斯坦福大学将其 AI Agent 工程课程的讲座视频和作业代码全部开源。",
-   "how": "课程涵盖 Agent 结构、RAG、记忆、多智能体等核心概念，第一份作业指导如何用几美元写出一个类似 Claude Code 的工具。",
-   "endorsement": "",
-   "why": "系统学习如何设计和优化自己的 AI 助手工作流的绝佳教材。",
-   "source": "@dotey",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [],
    "links": [
     {
      "label": "原文",
@@ -417,17 +336,53 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "名校教授手把手教你怎么从零搭建一个聪明的 AI 助手。",
+   "relevance": "系统学习如何更好地使用和定制 AI 编程工具的最佳资源。",
+   "level": "开发者",
    "ts": "2026-11-11T05:31:00+00:00",
    "score": 1258.864,
    "day": ""
   },
   {
-   "kind": "opinion",
-   "title": "软件设计的重心正转向“让人更好地验收 Agent 成果”",
-   "summary": "随着 Agent 承担更多操作，软件界面不再是为了让人手动点击，而是为了让人能清晰地审查和微调 AI 的输出。",
-   "how": "以 Claude Artifacts 为例，其优秀之处在于能让用户看到 Agent 的操作历史并进行评论式修改。",
+   "kind": "update",
+   "title": "Gemini API 新增 Decision 1 模型",
+   "summary": "发布了 Gemini Decision 1 和 Decisions API，支持零输出 Token 的快速二元或分类决策。",
+   "how": "适用于文本、图像、音频等多种模态的快速判断场景。",
    "endorsement": "",
-   "why": "这一观点深刻揭示了未来人机协作界面的设计趋势，对做工具和 UI 很有启发。",
+   "why": "降低了简单判断类任务的计算成本和延迟。",
+   "source": "Gemini API Changelog",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-11-11"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一种反应极快、专门用来做判断的新 AI 模型。",
+   "relevance": "如果你在做自动化分类或筛选内容的工具，这个模型能省很多 Token。",
+   "level": "开发者",
+   "ts": "2026-11-11T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "软件设计的重心正从“给人用”转向“给 Agent 用”",
+   "summary": "指出随着 Agent 普及，软件的核心价值变成了如何让 Agent 更高效地调用，以及让人更容易验收结果。",
+   "how": "对比了传统 GUI 软件与 Claude Artifacts 等新形态的差异。",
+   "endorsement": "",
+   "why": "深刻洞察了 AI 时代人机交互模式的变革。",
    "source": "@dotey",
    "uses": [
     "趋势"
@@ -437,25 +392,28 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/dotey/status/2120345202804101583"
+     "url": "https://x.com/dotey/status/2120312745543315897"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-11T02:37:00+00:00",
-   "score": 102.95,
+   "plain": "未来的软件界面可能不再那么重要，因为 AI 会直接替你操作后台。",
+   "relevance": "理解这一趋势有助于你更好地选择和使用新的 AI 工具。",
+   "level": "入门",
+   "ts": "2026-11-11T00:28:00+00:00",
+   "score": 189.8905,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "DeepMind 首次用 AI 数学证明 Signal 协议安全性",
-   "summary": "谷歌 DeepMind 团队利用 AlphaProof Code 框架，成功对 Signal 即时通讯协议的底层机器码进行了形式化验证。",
-   "how": "通过 AI 生成超过 600 万行 Lean 证明代码，人类专家仅需审核其中关键的 1%。",
+   "title": "DeepMind 首次用 AI 数学证明 Signal 协议安全",
+   "summary": "AlphaProof Code 框架成功对 Signal 的生产级代码进行了形式化验证。",
+   "how": "AI 生成了超过 600 万行 Lean 证明代码，人类专家只需审查关键的 1%。",
    "endorsement": "@GoogleDeepMind 转发，未附评论。",
-   "why": "证明了 AI 在极度严谨的逻辑验证领域已具备超越人类的潜力，是安全领域的里程碑。",
-   "source": "@pushmeet",
+   "why": "标志着 AI 在软件工程安全性上的里程碑式突破。",
+   "source": "@pushmeet / Google DeepMind",
    "uses": [
     "趋势"
    ],
@@ -463,28 +421,91 @@
    "agents": [],
    "links": [
     {
-     "label": "原文",
+     "label": "作品",
      "url": "https://x.com/pushmeet/status/2120127611137634376"
     },
     {
      "label": "官方原帖",
-     "url": "https://x.com/GoogleDeepMind/status/2120484246401777737"
+     "url": "https://x.com/GoogleDeepMind/status/2120498225560043908"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "科学家利用 AI 检查了加密聊天软件的最底层代码，确认它非常安全。",
+   "relevance": "展示了 AI 在严谨逻辑验证领域的巨大潜力，不仅仅是写诗画画。",
+   "level": "入门",
    "ts": "2026-11-11T12:45:00+00:00",
    "score": 6140.9455,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "BRIA RMBG 3.0 (briaai/BRIA-RMBG-3.0)",
+   "summary": "Remove the background from any image with RMBG 3.0",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Hugging Face Spaces",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/briaai/BRIA-RMBG-3.0"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-11T09:15:00+00:00",
+   "score": 67.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@DreamStarter_1: Romanian myths in ukiyo-e style, then broug",
+   "summary": "Romanian myths in ukiyo-e style, then brought to life. MiniMax H3-Image. @MiniMax_AI https://t.co/h8nLWxX5DL 官方点名: @Hailuo_AI（引用点评） · 官方原话: Another world-class ",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/DreamStarter_1/status/2120210804578406594"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-11T13:45:00+00:00",
+   "score": 17.832,
    "day": ""
   }
  ],
  "agent_cards": [
   {
    "agent": "Antigravity",
-   "change": "新增 /swarm 命令，支持多 Agent 并行协作与共享消息板。",
-   "tip": "尝试用 /swarm 将一个复杂的视频剪辑任务拆解为脚本生成、素材筛选和初步合成三个子任务。",
+   "change": "新增 /swarm 命令，支持多 Agent 并行协作；集成 Gemini 4 Carbon 模型。",
+   "tip": "尝试使用 /swarm 将一个复杂的网页开发任务拆解为前端、后端和设计三个子任务并行执行。",
    "links": [
     {
      "label": "原文",
@@ -494,8 +515,8 @@
   },
   {
    "agent": "Claude Code",
-   "change": "全面支持 MCP Apps 扩展，允许在 Claude 内部运行完整的交互式应用。",
-   "tip": "利用新推出的 Claude Whiteboards 功能，在开始写剧本前先与 AI 一起梳理人物关系图谱。",
+   "change": "MCP Apps 扩展支持嵌入式网站和屏幕操作；所有 Pro/Max/Ultra 用户获得一次免费额度重置。",
+   "tip": "利用新的 MCP Apps 功能，尝试在 Claude 内部直接运行一个简单的交互式数据分析脚本。",
    "links": [
     {
      "label": "原文",
@@ -505,8 +526,8 @@
   },
   {
    "agent": "Codex",
-   "change": "集成 Runway 插件，实现在代码编辑器中直接预览视频生成结果。",
-   "tip": "在编写网页动画代码时，直接用 Codex 调用 Runway 生成对应的角色动作参考视频。",
+   "change": "支持通过插件连接 Runway ML，实现代码到视频的联动。",
+   "tip": "在 Codex 中配置 Runway 插件，尝试根据生成的代码逻辑自动创建对应的演示视频。",
    "links": [
     {
      "label": "原文",
@@ -517,11 +538,24 @@
  ],
  "actions": [
   {
-   "title": "体验 Antigravity 的多智能体协作",
+   "title": "体验 MiniMax H3 Image 生成游戏/漫画素材",
+   "use": "游戏",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "访问 EvoLink 或 fal.ai，使用 MiniMax H3 Image 模型，输入‘吉卜力风格的赛博朋克街道’或‘热血少年漫画分镜’进行测试。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/EvoLinkAi/status/2120195461889843455"
+    }
+   ]
+  },
+  {
+   "title": "使用 Antigravity /swarm 重构一个小项目",
    "use": "工作流",
    "direction": "改进工作流",
-   "time": "30 分钟",
-   "first_step": "打开 Antigravity，输入 /swarm 并给出一个包含文案撰写和配图建议的短视频选题任务。",
+   "time": "半天",
+   "first_step": "打开 Google Antigravity，输入 /swarm 加上你的项目需求（如‘做一个带登录功能的个人博客’），观察多 Agent 如何在看板上协作。",
    "links": [
     {
      "label": "基于",
@@ -530,64 +564,53 @@
    ]
   },
   {
-   "title": "测试 MiniMax H3 Image 的游戏资产生成能力",
-   "use": "3D",
+   "title": "学习斯坦福 CS329Z 第一份作业",
+   "use": "小工具",
    "direction": "做小工具 / Skill",
-   "time": "半天",
-   "first_step": "访问 fal.ai 或 Runware，上传一张参考图并使用 H3 Image 生成一套统一风格的 UI 图标或场景贴图。",
+   "time": "一个周末",
+   "first_step": "前往 GitHub 搜索 CS329Z 相关仓库，下载第一份作业代码，尝试运行并理解其如何调用大模型 API 来模拟 Claude Code 的行为。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/fal/status/2120184895423062521"
+     "url": "https://x.com/dotey/status/2120388990616433083"
     }
    ]
   },
   {
-   "title": "利用 Claude Whiteboards 规划下期视频大纲",
+   "title": "试用 Claude 新功能进行头脑风暴",
    "use": "工作流",
-   "direction": "内容选题",
+   "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "登录 Claude 付费版，新建一个 Whiteboard，输入你的粗略想法让 AI 帮你整理成可视化的思维导图。",
+   "first_step": "在 Claude 桌面版中创建一个新对话，要求它使用‘Whiteboard’功能为你下周的 B 站视频选题画一个思维导图。",
    "links": [
     {
      "label": "基于",
      "url": "https://x.com/claudeai/status/2120206368619831597"
     }
    ]
-  },
-  {
-   "title": "研究斯坦福 AI Agent 课程的第一份作业",
-   "use": "小工具",
-   "direction": "了解趋势",
-   "time": "一个周末",
-   "first_step": "搜索 Stanford Online YouTube 频道，观看 CS329Z 课程关于 Agent 架构的第一讲。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/shao__meng/status/2120332529203056748"
-    }
-   ]
   }
  ],
  "summaries": {
   "works": [
-   "MiniMax H3 Image 成为社区首选图像模型，大量用于生成游戏资产、3D场景和漫画风格作品。",
-   "Fable 5.2 结合 Tripo 和 Blender MCP 的 3D 角色与游戏开发工作流被官方多次点名。"
+   "MiniMax H3 Image 成为今日焦点，大量社区作品用于生成 AAA 级游戏资产、吉卜力风格场景和漫画页面。",
+   "Fable 5.2 结合 Tripo 和 Blender 的 3D 工作流被广泛验证，有人用它做开放世界 RPG 和游戏角色。",
+   "Hugging Face 热门模型 Idol 展示了极快的图生 3D 能力，适合快速原型制作。"
   ],
   "tips": [
-   "Antigravity 推出 /swarm 命令，支持在桌面端和 CLI 中并行编排多个专业 Agent。",
-   "Claude 正式推出 Whiteboards、Sheets 和 Data，并支持将完整应用嵌入 Claude 界面。"
+   "Antigravity 推出 /swarm 命令，支持多 Agent 并行协作处理复杂任务。",
+   "Claude 新增 Whiteboards、Sheets 和 Data 功能，并大幅扩展了 MCP Apps 的支持范围。",
+   "斯坦福 CS329Z《AI Agent 工程》课程资料全面公开，包含从零构建 Claude Code 的作业。"
   ],
   "agents": [
-   "Antigravity：新增 /swarm 命令和多 Agent 共享消息板功能。",
-   "Claude Code：支持 MCP Apps 扩展，可在 Claude 内运行完整应用并提供交互工具。",
-   "Codex：集成 Runway 插件，可直接在代码环境中预览角色动画和视频广告。"
+   "Antigravity：新增 /swarm 命令和多 Agent 协调面板。",
+   "Claude Code/Devs：MCP Apps 支持嵌入式网站和工具操作；全量用户获得免费额度重置。",
+   "Codex：支持通过插件调用 Runway 进行视频生成。"
   ]
  },
  "routes": [
-  "MiniMax H3 Image 生成参考图 → Tripo 生成 3D 资产 → Blender MCP 组装场景",
-  "Fable 5.2 编写 Python 动画脚本 → Blender 渲染视频/游戏画面",
-  "Antigravity /swarm 启动多 Agent → 共享消息板分配任务 → 并行构建与验证"
+  "MiniMax H3 Image 生成高质量参考图 → LTX-2.5 或 Seedance 转为动态视频",
+  "Tripo 生成 3D 基础模型 → Fable 5.2/Claude Code 编写逻辑 → Blender MCP 整合渲染",
+  "使用 Antigravity /swarm 拆解复杂项目 → 多个子 Agent 并行开发模块 → 汇总验收"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

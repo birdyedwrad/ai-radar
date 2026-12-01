@@ -63,6 +63,9 @@ class RadarEntry:
     category: str = ""
     pipeline: list[str] = field(default_factory=list)
     platform: str = ""
+    plain: str = ""     # 这是什么：plain-language, no jargon
+    relevance: str = "" # 跟你有什么关系
+    level: str = ""     # 入门 / 进阶 / 开发者
     ts: str = ""        # ISO UTC time of the source post (from raw data, not the model)
     score: float = 0.0  # popularity from raw engagement numbers (likes / points / stars / views)
     day: str = ""       # issue date this entry belongs to (month overview)
@@ -118,7 +121,9 @@ class RadarDoc:
                               "agents": list(e.get("agents") or []), "links": links(e.get("links")), "top": bool(e.get("top")),
                               "category": str(e.get("category") or ""), "pipeline": [str(x) for x in e.get("pipeline") or [] if x],
                               "platform": str(e.get("platform") or ""), "ts": str(e.get("ts") or ""),
-                              "score": float(e.get("score") or 0), "day": str(e.get("day") or "")})
+                              "score": float(e.get("score") or 0), "day": str(e.get("day") or ""),
+                              "plain": str(e.get("plain") or ""), "relevance": str(e.get("relevance") or ""),
+                              "level": str(e.get("level") or "")})
                 for e in d.get("entries") or [] if isinstance(e, dict) and e.get("title")
             ],
             agent_cards=[AgentCard(str(c.get("agent") or ""), str(c.get("change") or ""), str(c.get("tip") or ""), links(c.get("links")))
@@ -188,6 +193,32 @@ def _work_category(raw: str) -> str:
     return raw.strip() if len(raw.strip()) <= 6 else "其他"
 
 
+LEVELS = ("入门", "进阶", "开发者")
+_DEV_HINTS = ("api", "sdk", "changelog", "release", "cli ", "参数", "接口", "版本", "端点", "endpoint")
+
+
+def _level_of(e: "RadarEntry") -> str:
+    """Model's level if valid; otherwise a conservative default by kind / platform."""
+    if e.level in LEVELS:
+        return e.level
+    text = f"{e.title} {e.summary}".lower()
+    if e.kind == "update" or (e.platform in ("GitHub", "HN") and e.kind != "work") or any(h in text for h in _DEV_HINTS):
+        return "开发者"
+    if e.kind == "tip":
+        return "进阶"
+    return "入门"
+
+
+def load_glossary(path: Path) -> dict[str, str]:
+    if not path.is_file():
+        return {}
+    try:
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError:
+        return {}
+    return {str(k): str(v) for k, v in data.items() if k and v}
+
+
 def normalize_facets(doc: RadarDoc, taxonomy: dict[str, Any]) -> None:
     """Map free-form use/model/agent strings to the taxonomy's filter keys (dedup, keep order)."""
     use_keys = [u["key"] for u in taxonomy.get("uses") or []]
@@ -212,6 +243,7 @@ def normalize_facets(doc: RadarDoc, taxonomy: dict[str, Any]) -> None:
 
     for e in doc.entries:
         e.platform = platform_of(e.links[0].url) if e.links else "网站"
+        e.level = _level_of(e)
         if e.kind == "work":
             e.category = _work_category(e.category)
         e.uses = uses_of([str(u) for u in e.uses]) or (["工作流"] if e.kind in ("tip", "update") else ["趋势"])
@@ -402,6 +434,7 @@ def backfill_works(doc: RadarDoc, raw_md: str, target: int = 8) -> int:
                 platform=platform_of(it.url),
                 uses=["游戏"] if category == "游戏" else ["小工具"],
                 links=[Link("作品", it.url)],
+                level="入门",
             )
         )
 

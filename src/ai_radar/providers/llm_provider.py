@@ -143,7 +143,8 @@ def maybe_generate_briefing(
                     f"work 要从『官方点名的社区作品』和『可以直接试的 AI 作品与应用』两个板块里挑，"
                     f"Hugging Face Spaces、Product Hunt、TapTap、B站公开赛只要板块里有内容就各至少选 1 条；"
                     f"每个出现过更新或技巧的 Agent 工具各一张 agent_cards；"
-                    f"work 要填 category 和 pipeline，并写 summaries 和 routes。\n\n"
+                    f"work 要填 category 和 pipeline，并写 summaries 和 routes；"
+                    f"每条都要写大白话的 plain、relevance，并标 level。\n\n"
                     f"{compact_raw}"
                 ),
             },

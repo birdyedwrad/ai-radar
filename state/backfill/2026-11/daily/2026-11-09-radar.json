@@ -1,19 +1,84 @@
 {
  "date": "2026-11-09",
- "overview": "Claude Fable 5.2发布，Antigravity赋能化学家，TapTap支持AI游戏二次开发。",
- "window_text": "最近 24 小时（截止 2026-11-09 15:55 UTC）",
+ "overview": "TapTap 新增试玩 Demo，Antigravity 发布知识工作版，GPT-6.2 Sol 审美惊艳。",
+ "window_text": "最近 24 小时（截止 2026-12-01 04:13 UTC）",
  "entries": [
   {
-   "kind": "work",
-   "title": "Codex改造廉价智能手表接入iOS通知",
-   "summary": "作者利用Codex对廉价智能手表进行深度改造，实现了蓝牙解析、固件重写以及与iOS通知的联动。",
-   "how": "通过Codex解析蓝牙通信和SDK，调整屏幕驱动并烧写自制固件，最终连接iOS通知功能。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "展示AI Agent在硬件逆向与底层代码修改上的强大能力。",
-   "source": "@tf_makimaki / @OpenAIDevs",
+   "kind": "update",
+   "title": "TapTap 制造新增试玩 Demo 与快捷命令",
+   "summary": "首页新增试玩 Demo，允许开发者直接体验并进行二次开发；输入框支持自定义快捷命令。",
+   "how": "在 TapTap 制造平台内点击 Demo 即可开始修改代码或素材。",
+   "endorsement": "",
+   "why": "适合快速验证游戏玩法创意",
+   "source": "TapTap 制造",
    "uses": [
-    "小工具",
-    "工作流"
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://maker.taptap.cn/help/updates#2026-11-09"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "TapTap",
+   "plain": "做游戏时可以直接拿官方给的半成品改，还能设置自己的常用指令。",
+   "relevance": "大幅缩短你从 0 到 1 做出 AI 小游戏的时间。",
+   "level": "入门",
+   "ts": "2026-11-09T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "DeepMind 用 Antigravity 加速化学研究",
+   "summary": "化学家使用 Antigravity 从专利中提取数据，分析药效并提议新分子，全程仅需一小时。",
+   "how": "利用 Antigravity 的文档解析和逻辑推理能力自动化科研流程。",
+   "endorsement": "",
+   "why": "了解 Agent 在非编程领域的潜力",
+   "source": "@antigravity",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2119490135049867264"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [
+    "Antigravity 读取专利",
+    "提取化合物数据",
+    "生成交互式查看器"
+   ],
+   "platform": "X",
+   "plain": "AI 能自动阅读复杂的化学论文和专利，帮科学家找新药配方。",
+   "relevance": "展示 Agent 处理专业文档的极限能力。",
+   "level": "进阶",
+   "ts": "2026-11-08T18:00:00+00:00",
+   "score": 1013.8065,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Codex 改造廉价智能手表",
+   "summary": "作者使用 Codex 逆向工程廉价手表，重写固件并接入 iOS 通知系统。",
+   "how": "通过 Codex 分析 SDK 和通信协议，生成适配代码。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "跨界应用的灵感来源",
+   "source": "@tf_makimaki",
+   "uses": [
+    "小工具"
    ],
    "models": [],
    "agents": [
@@ -30,62 +95,28 @@
     }
    ],
    "top": true,
-   "category": "工具应用",
+   "category": "其他",
    "pipeline": [
-    "Codex分析蓝牙通信",
-    "Codex调整画面驱动",
-    "Codex编写新固件"
+    "Codex 解析蓝牙",
+    "编写自制固件",
+    "连接 iOS 通知"
    ],
    "platform": "X",
+   "plain": "让 AI 写代码把几十块的手表改成能收手机消息的智能设备。",
+   "relevance": "硬核玩法，展示 AI 解决底层技术难题的能力。",
+   "level": "开发者",
    "ts": "2026-11-09T13:51:00+00:00",
    "score": 2147.389,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "基于Tripo与Vision Pro的空间落叶交互体验",
-   "summary": "作者在Apple Vision Pro上构建了控制秋天落叶的空间计算体验，其中的3D资产由AI生成。",
-   "how": "使用Tripo生成高质量的银杏叶3D资产，并在Apple Vision Pro上进行空间计算渲染。",
-   "endorsement": "@tripoai（官方精选）：为Apple Vision Pro打造的美丽空间计算体验。3D银杏叶资产由Tripo生成。",
-   "why": "展示了AI 3D生成结合空间计算的视觉潜力，适合做创意短片。",
-   "source": "@xbh_artist / @tripoai",
-   "uses": [
-    "3D",
-    "动画视频"
-   ],
-   "models": [
-    "Tripo"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/xbh_artist/status/2119732653192847453"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2119796177382383622"
-    }
-   ],
-   "top": true,
-   "category": "3D",
-   "pipeline": [
-    "Tripo生成银杏叶3D资产",
-    "Apple Vision Pro空间渲染"
-   ],
-   "platform": "X",
-   "ts": "2026-11-09T14:16:00+00:00",
-   "score": 405.1935,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "多模态AI流水线制作MV《They Already Saw It》",
-   "summary": "创作者使用多种AI工具组合完成了一部音乐视频，并公开了部分提示词。",
-   "how": "使用Midjourney生成基础图像，H3处理视频动态，Suno生成配乐，并用Claude辅助整体创作。",
-   "endorsement": "@Hailuo_AI（引用点评）：完美的周一早晨氛围。☕🌞",
-   "why": "提供了完整的AI视频生成工具链参考，可直接用于B站内容创作。",
-   "source": "@techhalla / @Hailuo_AI",
+   "title": "全 AI 制作短片《They Already Saw It》",
+   "summary": "作者分享了一部由 Midjourney、H3、Suno 和 Claude 共同完成的短片。",
+   "how": "分步骤使用不同模型生成视觉、动态和音频，最后整合。",
+   "endorsement": "@Hailuo_AI 引用点评：Perfect Monday morning vibes. ☕🌞",
+   "why": "学习如何组合多个 AI 工具",
+   "source": "@techhalla",
    "uses": [
     "动画视频"
    ],
@@ -106,27 +137,68 @@
    "top": false,
    "category": "动画视频",
    "pipeline": [
-    "Midjourney生成图像",
-    "H3生成视频",
-    "Suno生成音乐",
-    "Claude辅助创作"
+    "Midjourney 绘图",
+    "H3 生成视频",
+    "Suno 作曲",
+    "Claude 辅助"
    ],
    "platform": "X",
+   "plain": "不用相机，全靠几个 AI 工具配合做出的精美短片。",
+   "relevance": "多工具串联的视频制作流参考。",
+   "level": "进阶",
    "ts": "2026-11-09T02:06:00+00:00",
    "score": 181.588,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Yuri首部AI歌剧《弗兰肯斯坦》改编",
-   "summary": "一部改编自《弗兰肯斯坦》的AI歌剧，展示了Coding结合生成式内容的范式。",
-   "how": "大量使用编程能力介入从脚本创作到生成、剪辑、特效的本地工具体系，提升效率。",
+   "title": "Apple Vision Pro 互动秋叶体验",
+   "summary": "作者在 Apple Vision Pro 上构建了一个可交互的 3D 落叶场景。",
+   "how": "使用 Tripo 生成高精度的 3D 银杏叶资产，导入引擎开发。",
+   "endorsement": "@tripoai 官方精选：A beautiful spatial computing experience built for Apple Vision Pro. The 3D ginkgo leaf assets were generated with Tripo.",
+   "why": "了解 AI 在 VR/AR 中的应用",
+   "source": "@xbh_artist",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xbh_artist/status/2119732653192847453"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2119796177382383622"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Tripo 生成银杏叶",
+    "Vision Pro 空间搭建"
+   ],
+   "platform": "X",
+   "plain": "戴上眼镜就能用手控制飘落的 3D 银杏叶。",
+   "relevance": "空间计算与 AI 生成资产的结合案例。",
+   "level": "入门",
+   "ts": "2026-11-09T14:16:00+00:00",
+   "score": 405.1935,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Yuri 首部 AI 歌剧《弗兰肯斯坦》",
+   "summary": "改编自《弗兰肯斯坦》，大量使用 Coding 能力介入从脚本到特效的全流程。",
+   "how": "利用 storyWeave 等平台，通过代码控制生成参数和剪辑逻辑。",
    "endorsement": "",
-   "why": "探索了AI在长篇叙事和复杂视听艺术中的工程化应用。",
+   "why": "前沿的内容生产方式",
    "source": "@hq4ai",
    "uses": [
-    "动画视频",
-    "趋势"
+    "动画视频"
    ],
    "models": [],
    "agents": [],
@@ -137,28 +209,30 @@
     }
    ],
    "top": false,
-   "category": "其他",
+   "category": "动画视频",
    "pipeline": [
-    "本地工具体系介入脚本创作",
-    "生成式内容输出",
-    "自动化剪辑与特效"
+    "Coding 介入脚本",
+    "生成式内容制作",
+    "本地工具体系剪辑"
    ],
    "platform": "X",
+   "plain": "用写代码的方式去管理 AI 视频生成，做出了像电影一样的歌剧。",
+   "relevance": "探索“代码+生成”的新创作范式。",
+   "level": "进阶",
    "ts": "2026-11-09T11:09:00+00:00",
    "score": 158.9535,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "开源录屏软件Capwise支持Agent自动调用",
-   "summary": "Capwise内测版发布，具备自动字幕、美化及支持第三方Agent调用的CLI接口。",
-   "how": "提供CLI接口供第三方Agent调用实现自动录屏，内置摄像头美颜和背景美化功能。",
+   "title": "开源录屏软件 Capwise 内测",
+   "summary": "支持鼠标缩放、美颜及 CLI 接口，可由第三方 Agent 调用自动录屏。",
+   "how": "安装开源版 Capwise，配置快捷键或使用命令行触发录制。",
    "endorsement": "",
-   "why": "非常适合用来自动化生成B站教程视频的素材。",
+   "why": "优化视频后期工作流",
    "source": "@vista8",
    "uses": [
-    "小工具",
-    "工作流"
+    "小工具"
    ],
    "models": [],
    "agents": [],
@@ -171,126 +245,153 @@
    "top": false,
    "category": "工具应用",
    "pipeline": [
-    "Capwise录制视频",
-    "自动生成双语字幕",
-    "鼠标点击自动缩放"
+    "Capwise 录屏",
+    "自动生成字幕",
+    "Agent 调用 CLI"
    ],
    "platform": "X",
+   "plain": "录完视频自动加双语字幕，还能让 AI 帮你操作录制过程。",
+   "relevance": "提升 B 站教程视频制作效率的神器。",
+   "level": "进阶",
    "ts": "2026-11-09T10:50:00+00:00",
    "score": 226.467,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "开源自托管AI协作聊天平台agentes-chat",
-   "summary": "一个允许团队与AI Agent在频道中协作的开源Slack替代品。",
-   "how": "基于TypeScript开发，支持Docker部署，Agent可运行在Claude、ChatGPT等模型上并使用MCP工具。",
+   "title": "GPT-6.2 Sol 生成高审美 3D 网页",
+   "summary": "用户测试灰度中的 GPT-6.2 Sol，发现其生成的 Three.js 代码具有极高的艺术审美。",
+   "how": "向 GPT-6.2 Sol 发送包含详细美学要求的 Prompt，让其直接输出完整代码。",
    "endorsement": "",
-   "why": "可作为个人或小团队的AI工作流中枢。",
-   "source": "GitHub / agentes-chat",
+   "why": "关注模型审美能力的进化",
+   "source": "@Khazix0918",
    "uses": [
-    "小工具",
-    "工作流"
+    "3D"
    ],
    "models": [
-    "Claude",
-    "GPT",
-    "Gemini"
+    "GPT"
    ],
-   "agents": [
-    "MCP"
-   ],
-   "links": [
-    {
-     "label": "GitHub",
-     "url": "https://github.com/agentes-chat/agentes-chat"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [
-    "Slack替代架构",
-    "集成Claude/GPT等模型",
-    "MCP工具调用"
-   ],
-   "platform": "GitHub",
-   "ts": "2026-11-09T00:50:00+00:00",
-   "score": 106.65,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Flide：专为决策模型设计的高性能推理引擎",
-   "summary": "针对Jev-like决策模型的推理引擎，比vLLM快9.5倍。",
-   "how": "开发了专用的推理引擎以优化特定类型模型的执行效率。",
-   "endorsement": "",
-   "why": "了解AI推理优化的前沿方向。",
-   "source": "Show HN / GitHub",
-   "uses": [
-    "小工具",
-    "趋势"
-   ],
-   "models": [],
    "agents": [],
    "links": [
     {
-     "label": "GitHub",
-     "url": "https://github.com/OmniJev/Flide"
-    },
-    {
-     "label": "HN讨论",
-     "url": "https://news.ycombinator.com/item?id=50421155"
+     "label": "作品",
+     "url": "https://x.com/Khazix0918/status/2119507514459144677"
     }
    ],
    "top": false,
-   "category": "工具应用",
+   "category": "3D",
    "pipeline": [
-    "Jev-like决策模型",
-    "Flide推理引擎加速"
+    "GPT-6.2 Sol 生成 Three.js 代码"
    ],
-   "platform": "GitHub",
-   "ts": "2026-11-09T04:43:00+00:00",
-   "score": 381.0,
+   "platform": "X",
+   "plain": "最新的 GPT 模型写的代码做出来的网页，视觉效果非常震撼。",
+   "relevance": "测试最新模型在视觉编程上的上限。",
+   "level": "开发者",
+   "ts": "2026-11-08T19:09:00+00:00",
+   "score": 1205.476,
    "day": ""
   },
   {
-   "kind": "update",
-   "title": "TapTap制造开放AI游戏Demo二次开发",
-   "summary": "首页新增试玩Demo，开发者可体验并进行二次开发，且项目归开发者所有。",
-   "how": "Demo作者已授予全部使用权限；同时优化了长文本输入表现，支持自定义快捷命令。",
+   "kind": "tip",
+   "title": "AI 产品与设计走查提示词",
+   "summary": "分享了一套让 AI 从信息架构、视觉层级等六个维度自动审查产品的 Prompt。",
+   "how": "将截图或代码交给 AI，使用特定 Prompt 让它指出缺陷并给出修复方案。",
    "endorsement": "",
-   "why": "极大降低了AI游戏开发的门槛，适合周末快速出原型。",
-   "source": "TapTap 制造",
+   "why": "提升独立开发者的设计质量",
+   "source": "@vista8",
    "uses": [
-    "游戏",
-    "小工具"
+    "工作流"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
      "label": "原文",
-     "url": "https://maker.taptap.cn/help/updates#2026-11-09"
+     "url": "https://x.com/vista8/status/2119574943021371755"
     }
    ],
-   "top": true,
+   "top": false,
    "category": "",
    "pipeline": [],
-   "platform": "TapTap",
-   "ts": "2026-11-09T00:00:00+00:00",
+   "platform": "X",
+   "plain": "让 AI 扮演产品经理和设计师，自动检查你的软件哪里不好用。",
+   "relevance": "无需人工反复测试，快速发现 UI/UX 问题。",
+   "level": "进阶",
+   "ts": "2026-11-08T23:37:00+00:00",
+   "score": 363.0395,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "GitHub PR 描述折叠技巧",
+   "summary": "Simon Willison 建议使用 HTML details 标签折叠 AI 生成的冗长 PR 描述。",
+   "how": "在 Markdown 中使用 <details><summary>...</summary></details> 包裹文本。",
+   "endorsement": "",
+   "why": "优化代码提交规范",
+   "source": "@simonw",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/simonw/status/2119650353142747181"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "把 AI 写的长篇大论藏起来，让同事看代码更清爽。",
+   "relevance": "改善团队协作体验，减少噪音。",
+   "level": "开发者",
+   "ts": "2026-11-09T04:36:00+00:00",
+   "score": 2084.44,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google Antigravity 发布知识工作版",
+   "summary": "Antigravity 推出针对 Knowledge Work 的版本，强化对非结构化数据的处理能力。",
+   "how": "访问官方博客了解新功能入口和使用场景。",
+   "endorsement": "",
+   "why": "寻找新的办公自动化方案",
+   "source": "Google Antigravity Blog",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://antigravity.google/blog/antigravity-for-knowledge-work"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "专门用来处理文档、表格等非编程任务的 AI 助手。",
+   "relevance": "扩展了 AI 编程工具的使用边界。",
+   "level": "进阶",
+   "ts": "2026-11-09T08:00:00+00:00",
    "score": 0.0,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Claude平台发布Fable 5.2与Mythos 5.2",
-   "summary": "推出了专为高要求推理和长期Agentic任务设计的Claude Fable 5.2。",
-   "how": "Mythos 5.2仅向通过验证的组织开放，Fable 5.2则面向更广泛的开发者。",
+   "title": "Claude Fable 5.2 模型上线",
+   "summary": "发布 Claude Fable 5.2，专为高难度推理和长周期 Agent 任务设计。",
+   "how": "在 API 中指定 claude-fable-5-2 模型名称。",
    "endorsement": "",
-   "why": "核心模型升级，直接影响日常编码和Agent任务的表现。",
+   "why": "跟进最强推理模型",
    "source": "Claude Platform Release Notes",
    "uses": [
-    "工作流",
     "趋势"
    ],
    "models": [
@@ -309,156 +410,103 @@
    "category": "",
    "pipeline": [],
    "platform": "网站",
+   "plain": "Claude 出了个更聪明的版本，擅长处理特别复杂、需要想很久的问题。",
+   "relevance": "剧本创作或复杂逻辑梳理时可尝试切换此模型。",
+   "level": "开发者",
    "ts": "2026-11-09T00:00:00+00:00",
    "score": 0.0,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "Antigravity助力化学家一小时完成分子方案设计",
-   "summary": "展示了如何利用Antigravity从专利中提取数据并分析药物效力。",
-   "how": "Agent自动提取化合物数据，分析驱动效力的因素，并提出带有合成路线的新候选分子。",
+   "kind": "update",
+   "title": "字节 Seedream 5.5 发布",
+   "summary": "支持超过 100 轮的像素级编辑而不损失图像一致性，增强真实感。",
+   "how": "在即梦或相关平台选择 Seedream 5.5 模型进行测试。",
    "endorsement": "",
-   "why": "展示了垂直领域Agent处理复杂文档和数据的能力。",
-   "source": "@antigravity / @GoogleDeepMind",
+   "why": "视觉设计必备更新",
+   "source": "@xiaohu",
    "uses": [
-    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Seedance"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2119774478788141417"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "画图 AI 升级了，怎么改图都不会变脸，还能做透明背景和 GIF。",
+   "relevance": "海报设计和角色一致性保持的重要工具。",
+   "level": "入门",
+   "ts": "2026-11-09T12:49:00+00:00",
+   "score": 213.9545,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "人类与 LLM 都需要草稿纸",
+   "summary": "引用博客观点，指出 Scratchpad（草稿本）机制能显著提升 LLM 和人类的思考能力。",
+   "how": "阅读链接中的博客文章《Writing as a thinking tool》。",
+   "endorsement": "",
+   "why": "深化对 Prompt 原理的理解",
+   "source": "@swyx",
+   "uses": [
     "趋势"
    ],
    "models": [],
-   "agents": [
-    "Antigravity"
-   ],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/antigravity/status/2119490135049867264"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-08T18:00:00+00:00",
-   "score": 1013.8065,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "用HTML折叠标签优化AI生成的PR描述",
-   "summary": "Simon Willison分享了一个小技巧，让AI生成的冗长PR描述不再让人头疼。",
-   "how": "将AI生成的主体内容包裹在 `<details><summary>` HTML标签中，默认折叠显示。",
-   "endorsement": "",
-   "why": "直接提升代码审查体验，适合日常开发工作流。",
-   "source": "@simonw",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
    "agents": [],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/simonw/status/2119650353142747181"
+     "url": "https://x.com/swyx/status/2119711420912939220"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-09T04:36:00+00:00",
-   "score": 2084.44,
-   "day": ""
-  },
-  {
-   "kind": "tip",
-   "title": "AI产品与设计走查提示词",
-   "summary": "分享了一套让AI模拟产品经理和UX设计师进行产品走查的提示词。",
-   "how": "设定AI角色，要求其从信息架构、用户流程等六个维度主动审视页面，并判断问题严重程度。",
-   "endorsement": "",
-   "why": "可用于打磨自己开发的小工具或网页的UI细节。",
-   "source": "@vista8",
-   "uses": [
-    "工作流",
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/vista8/status/2119574943021371755"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-08T23:37:00+00:00",
-   "score": 363.0395,
+   "plain": "文章说不管是人还是 AI，有个地方随便写写画画都能变聪明。",
+   "relevance": "理解为什么给 AI 提供中间步骤很重要。",
+   "level": "入门",
+   "ts": "2026-11-09T08:39:00+00:00",
+   "score": 444.4825,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "GPT-6.2 Sol灰度测试展现顶级审美",
-   "summary": "博主测试了灰度路由到的GPT-6.2 Sol，对其Three.js代码生成的审美大加赞赏。",
-   "how": "使用特定Prompt要求生成《时间的尽头》3D交互式网页，模型展现了极强的光影和粒子处理能力。",
+   "title": "对抗 AI 导致的“大脑过载”",
+   "summary": "博主分享了自己在使用 AI 过程中遇到的认知负荷问题及应对策略。",
+   "how": "阅读 sergeykuhne.com 上的相关文章。",
    "endorsement": "",
-   "why": "预示着下一代模型在视觉编程和前端生成上的巨大飞跃。",
-   "source": "@Khazix0918",
-   "uses": [
-    "趋势",
-    "3D"
-   ],
-   "models": [
-    "GPT"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/Khazix0918/status/2119507514459144677"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-08T19:09:00+00:00",
-   "score": 1205.476,
-   "day": ""
-  },
-  {
-   "kind": "opinion",
-   "title": "Goldman Sachs撤除交易员Claude Code权限",
-   "summary": "高盛因合规或安全原因，正在从其银行家和交易员处撤回Claude Code的使用权限。",
-   "how": "新闻指出这一变动可能反映了金融机构对AI编码工具风险的重新评估。",
-   "endorsement": "",
-   "why": "了解大型机构对AI工具的接纳边界和安全顾虑。",
+   "why": "平衡效率与健康",
    "source": "Hacker News",
    "uses": [
     "趋势"
    ],
    "models": [],
-   "agents": [
-    "Claude Code"
-   ],
+   "agents": [],
    "links": [
     {
-     "label": "原文",
-     "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers"
-    },
-    {
      "label": "HN讨论",
-     "url": "https://news.ycombinator.com/item?id=50415628"
+     "url": "https://news.ycombinator.com/item?id=50416363"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
-   "platform": "网站",
-   "ts": "2026-11-08T18:16:00+00:00",
-   "score": 2715.0,
+   "platform": "HN",
+   "plain": "很多人觉得用 AI 太累脑子，这篇文章分享了怎么缓解这种疲劳。",
+   "relevance": "长期高强度使用 AI 工具的读者需关注身心健康。",
+   "level": "入门",
+   "ts": "",
+   "score": 0.0,
    "day": ""
   },
   {
@@ -484,6 +532,9 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Hugging Face",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-09T13:26:00+00:00",
    "score": 431.0,
    "day": ""
@@ -492,8 +543,8 @@
  "agent_cards": [
   {
    "agent": "Claude Code",
-   "change": "Claude平台发布Fable 5.2，专为长期Agentic任务优化。",
-   "tip": "尝试在PR中使用<details>标签折叠AI生成的冗长描述。",
+   "change": "支持 Claude Fable 5.2 模型，提升长程推理能力",
+   "tip": "在处理复杂剧本结构或大型项目重构时，切换至 Fable 5.2 以获得更好的上下文保持力。",
    "links": [
     {
      "label": "原文",
@@ -502,35 +553,35 @@
    ]
   },
   {
-   "agent": "Codex",
-   "change": "社区展示了其强大的硬件逆向与固件修改能力。",
-   "tip": "可用于解析蓝牙协议和调试嵌入式设备驱动。",
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/tf_makimaki/status/2119758126740377972"
-    }
-   ]
-  },
-  {
    "agent": "Antigravity",
-   "change": "官方博客发布“面向知识工作”的深度指南。",
-   "tip": "学习如何让它自动提取非结构化文档（如专利）中的数据。",
+   "change": "发布 Knowledge Work 版本，拓展非编程领域应用",
+   "tip": "尝试用它来批量处理 PDF 报告或提取 Excel 中的关键数据，而不仅仅是写代码。",
    "links": [
     {
      "label": "原文",
      "url": "https://antigravity.google/blog/antigravity-for-knowledge-work"
     }
    ]
+  },
+  {
+   "agent": "Codex",
+   "change": "社区展示其在硬件逆向工程中的强大能力",
+   "tip": "遇到奇怪的报错或底层问题时，可以尝试让 Codex 分析二进制文件或日志，它可能找到突破口。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tf_makimaki/status/2119758126740377972"
+    }
+   ]
   }
  ],
  "actions": [
   {
-   "title": "利用TapTap Demo快速构建AI游戏原型",
+   "title": "利用 TapTap 试玩 Demo 快速启动游戏项目",
    "use": "游戏",
    "direction": "做小工具 / Skill",
-   "time": "一个周末",
-   "first_step": "访问 TapTap 制造官网，下载最新的试玩 Demo，尝试修改其中一个关卡逻辑。",
+   "time": "半天",
+   "first_step": "打开 TapTap 制造首页，选择一个感兴趣的 Demo 点击“二次开发”，观察其代码结构。",
    "links": [
     {
      "label": "基于",
@@ -539,53 +590,66 @@
    ]
   },
   {
-   "title": "搭建自动化录屏与字幕生成工作流",
-   "use": "工作流",
-   "direction": "改进工作流",
-   "time": "半天",
-   "first_step": "下载 Capwise 内测版，配置 CLI 接口，尝试用脚本触发一次自动录屏并生成双语字幕。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/vista8/status/2119744512448987155"
-    }
-   ]
-  },
-  {
-   "title": "优化个人项目的 UI 走查流程",
+   "title": "使用 AI 走查提示词优化现有工具界面",
    "use": "小工具",
    "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "复制 Vista 分享的 AI 走查提示词，对你最近做的一个网页或 App 进行一次全面的设计审计。",
+   "first_step": "复制 @vista8 分享的“产品经理+UX研究员”提示词，对你正在做的网页或 App 截图进行分析。",
    "links": [
     {
      "label": "基于",
      "url": "https://x.com/vista8/status/2119574943021371755"
     }
    ]
+  },
+  {
+   "title": "测试 Seedream 5.5 的多轮编辑稳定性",
+   "use": "小工具",
+   "direction": "内容选题",
+   "time": "一个周末",
+   "first_step": "在即梦中使用 Seedream 5.5 生成一张角色图，尝试连续修改服装、背景和小字，记录一致性表现。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/xiaohu/status/2119774478788141417"
+    }
+   ]
+  },
+  {
+   "title": "探索 Antigravity 在文档处理中的用法",
+   "use": "工作流",
+   "direction": "了解趋势",
+   "time": "30 分钟",
+   "first_step": "访问 Antigravity 博客，了解 Knowledge Work 版本的具体功能，思考是否能替代部分手动整理资料的工作。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://antigravity.google/blog/antigravity-for-knowledge-work"
+    }
+   ]
   }
  ],
  "summaries": {
   "works": [
-   "TapTap新增试玩Demo并开放二次开发权限",
-   "Codex成功改造廉价智能手表实现iOS通知联动",
-   "开源录屏软件Capwise内测，支持Agent调用"
+   "TapTap 首页新增可二次开发的试玩 Demo",
+   "Antigravity 被用于化学专利数据提取与分子分析",
+   "Codex 成功改造廉价智能手表并接入 iOS 通知"
   ],
   "tips": [
-   "用HTML折叠标签隐藏AI生成的冗长PR描述",
-   "使用特定提示词让AI进行产品与UI走查验收",
-   "Antigravity可自动提取专利数据并生成分子方案"
+   "TapTap 输入框支持自定义快捷命令",
+   "Claude Fable 5.2 发布，主打长程推理",
+   "Seedream 5.5 支持超百轮像素级编辑不崩"
   ],
   "agents": [
-   "Claude平台发布Fable 5.2模型",
-   "TapTap更新快捷命令与长文本输入优化",
-   "Antigravity推出面向知识工作的博客更新"
+   "TapTap 更新：支持基于官方 Demo 进行二次开发",
+   "Antigravity：推出面向知识工作的专用版本",
+   "Claude Code：Fable 5.2 模型上线，提升复杂任务表现"
   ]
  },
  "routes": [
-  "Codex解析固件 → 写入自制系统 → 联动iOS通知",
-  "Tripo生成3D资产 → Apple Vision Pro空间计算渲染",
-  "Midjourney生图 → H3视频生成 → Suno配乐 → Claude辅助"
+  "Codex 解析固件 → 调整驱动 → 联动 Grok Bot 实现硬件改造",
+  "Midjourney 生成画面 → H3 视频化 → Suno 配乐 → Claude 辅助剪辑",
+  "Antigravity 提取专利数据 → 分析药效成分 → 提出新分子合成路线"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

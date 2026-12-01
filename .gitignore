@@ -10,3 +10,5 @@ __pycache__/
 .ruff_cache/
 backups/
 state/backfill/*/ai_radar.db*
+state/backfill/*/daily/*.html
+state/backfill/*/index.html

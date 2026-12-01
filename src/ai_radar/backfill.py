@@ -20,6 +20,7 @@ from pathlib import Path
 import sys
 import time
 from typing import Any
+import urllib.error
 from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
 
@@ -27,10 +28,9 @@ from ai_radar.config import AppConfig, load_config, matches_ai_keywords
 from ai_radar.fetchers import fetch_source, hackernews
 from ai_radar.http_client import fetch_json, post_json
 from ai_radar.models import RadarItem, SourceConfig, SourceRunResult, parse_datetime
-from ai_radar.monthly_research import _fetch_x_monthly
 from ai_radar.providers.llm_provider import _extract_completion_text, maybe_generate_briefing
 from ai_radar.providers.x_official import XBudget, fetch_official_items
-from ai_radar.providers.x_provider import filter_and_rank_x_items
+from ai_radar.providers.x_provider import _extract_tweet_list, _tweet_to_item, filter_and_rank_x_items
 from ai_radar.radar_schema import RadarDoc, load_taxonomy
 from ai_radar.renderer import _atomic_write_text, render_daily_markdown, write_daily_outputs
 from ai_radar.repo_safety import enrich_and_filter_github_items
@@ -42,6 +42,121 @@ _SKIP_LIVE = {"github_trending", "github_emerging_skills", "hacker_news_front", 
               "hf_trending_spaces", "bilibili_follow"}
 # Undated feeds: put their items on the last day of the month.
 _UNDATED_TO_LAST_DAY = {"taptap_maker_showcase", "google_developers_blog"}
+
+
+_TWITTERAPI_IO_LIST_URL = "https://api.twitterapi.io/twitter/list/tweets"
+
+
+def _ensure_utc(dt: datetime | None) -> datetime:
+    if dt is None:
+        return datetime.min.replace(tzinfo=timezone.utc)
+    return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt.astimezone(timezone.utc)
+
+
+def _fetch_x_monthly(
+    config: AppConfig,
+    *,
+    since_utc: datetime,
+    max_pages: int = 100,
+) -> tuple[list[RadarItem], SourceRunResult]:
+    """Fetch up to max_pages of X list tweets over the lookback window without mutating daily state."""
+    provider = (config.x_provider or "none").strip().lower()
+    api_key = config.x_api_key.strip()
+    list_id = config.x_list_id.strip()
+    if provider in ("", "none", "off", "false") or not api_key or not list_id:
+        return (
+            [],
+            SourceRunResult(
+                source_id="x_monthly",
+                source_name="X 30-Day List (twitterapi.io)",
+                section="x",
+                status="disabled",
+            ),
+        )
+
+    started = time.monotonic()
+    since_ts = int(since_utc.timestamp())
+    headers = {"X-API-Key": api_key, "Accept": "application/json"}
+
+    collected: list[RadarItem] = []
+    seen_keys: set[str] = set()
+    raw_count = 0
+    cursor: str | None = None
+
+    try:
+        for page_idx in range(max(1, max_pages)):
+            if page_idx > 0:
+                time.sleep(0.25)
+            params: dict[str, str] = {
+                "listId": list_id,
+                "includeReplies": "true" if config.x_include_replies else "false",
+                "includeParentTweet": "true",
+                "sinceTime": str(since_ts),
+            }
+            if cursor:
+                params["cursor"] = cursor
+            request_url = f"{_TWITTERAPI_IO_LIST_URL}?{urlencode(params)}"
+            try:
+                payload = fetch_json(request_url, headers=headers, timeout=config.http_timeout)
+            except urllib.error.HTTPError as exc:
+                if exc.code == 429 and collected:
+                    break
+                raise
+
+            page_tweets = _extract_tweet_list(payload)
+            if not page_tweets:
+                break
+            raw_count += len(page_tweets)
+
+            page_has_recent = False
+            for tweet in page_tweets:
+                item = _tweet_to_item(tweet, provider_tag="twitterapi_io")
+                if item is None:
+                    continue
+                if item.published_at is None or _ensure_utc(item.published_at) >= since_utc:
+                    page_has_recent = True
+                    if item.item_key not in seen_keys:
+                        seen_keys.add(item.item_key)
+                        collected.append(item)
+
+            if not page_has_recent:
+                break
+
+            has_next = isinstance(payload, dict) and bool(payload.get("has_next_page"))
+            next_cursor = payload.get("next_cursor") if isinstance(payload, dict) else None
+            if not has_next or not next_cursor:
+                break
+            cursor = str(next_cursor)
+    except Exception as exc:
+        elapsed_ms = int((time.monotonic() - started) * 1000)
+        return (
+            collected,
+            SourceRunResult(
+                source_id="x_monthly",
+                source_name="X 30-Day List (twitterapi.io)",
+                section="x",
+                status="warn" if collected else "error",
+                fetched_count=raw_count,
+                filtered_count=len(collected),
+                elapsed_ms=elapsed_ms,
+                error=f"{type(exc).__name__}: {exc}",
+            ),
+        )
+
+    elapsed_ms = int((time.monotonic() - started) * 1000)
+    return (
+        collected,
+        SourceRunResult(
+            source_id="x_monthly",
+            source_name="X 30-Day List (twitterapi.io)",
+            section="x",
+            status="ok",
+            fetched_count=raw_count,
+            filtered_count=len(collected),
+            new_count=len(collected),
+            elapsed_ms=elapsed_ms,
+        ),
+    )
 
 
 def _log(msg: str) -> None:
@@ -382,6 +497,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--workers", type=int, default=3)
     ap.add_argument("--days", default="", help="comma-separated YYYY-MM-DD subset (for testing)")
     ap.add_argument("--overview-only", action="store_true", help="only rebuild the month overview page")
+    ap.add_argument("--regen", action="store_true",
+                    help="re-generate every day's briefing from the saved raw files (no collection, no X cost)")
     a = ap.parse_args(argv)
     out = a.out or (Path(__file__).resolve().parents[2] / "state" / "backfill" / a.month)
     if a.overview_only:
@@ -390,7 +507,38 @@ def main(argv: list[str] | None = None) -> int:
         print(build_month_overview(cfg, out, a.month, use_llm=not a.skip_llm))
         return 0
     only = {d.strip() for d in a.days.split(",") if d.strip()}
+    if a.regen:
+        return regen_month(a.month, out, a.workers, only)
     return run_backfill(a.month, out, a.x_budget, not a.skip_llm, a.workers, only)
+
+
+def regen_month(month: str, out_dir: Path, workers: int, only_days: set[str]) -> int:
+    """Re-run the model over saved raw files (e.g. after a prompt change), then rebuild the overview."""
+    cfg = load_config()
+    cfg = replace(cfg, data_dir=out_dir, db_path=out_dir / "ai_radar.db", daily_dir=out_dir / "daily")
+    raws = {p.name[:10]: p for p in sorted(cfg.daily_dir.glob(f"{month}-??-raw.md"))
+            if not only_days or p.name[:10] in only_days}
+    _log(f"regenerating {len(raws)} briefings …")
+
+    def gen(day: str) -> str:
+        for attempt in range(2):
+            try:
+                maybe_generate_briefing(cfg, raws[day], day)
+                return f"{day} ok"
+            except Exception as exc:
+                if attempt:
+                    return f"{day} failed: {exc}"
+                time.sleep(5)
+        return f"{day} failed"
+
+    failed = 0
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+        for fut in as_completed([pool.submit(gen, d) for d in raws]):
+            msg = fut.result()
+            failed += "failed" in msg
+            _log(msg)
+    build_month_overview(cfg, out_dir, month, use_llm=True)
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":

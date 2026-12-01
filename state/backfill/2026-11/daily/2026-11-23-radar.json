@@ -1,19 +1,58 @@
 {
  "date": "2026-11-23",
- "overview": "GLM-5.4 发布，支持视觉与更强编码；社区涌现大量基于 Tripo 和 Agent 的 3D/游戏作品。",
+ "overview": "GLM-5.4 发布，支持看图编程；社区涌现大量基于 Tripo 和 Agent 的 3D/游戏作品。",
  "window_text": "最近 24 小时（截止 2026-11-23 15:59 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "100+ AI Agent 协作开发的浏览器 FPS 游戏 KILLFEED",
-   "summary": "作者接入 100+ AI Agent，利用 Fable 5.2 编排 Opus 5.5 和 Astra 6.2，结合 Tripo 和 Blender 制作出快节奏浏览器 FPS。",
-   "how": "使用 @spawn 平台连接多个 Agent，分工进行代码逻辑、3D 建模和场景搭建。",
-   "endorsement": "@tripoai（回复）：Agents -> generation -> playable browser FPS. Solid stack!",
-   "why": "展示多 Agent 协作在游戏开发中的实际落地路径",
-   "source": "@majidmanzarpour / @spawn",
+   "title": "全球首个纯 AI 制作的 AAA 级科幻 FPS 游戏",
+   "summary": "作者使用 Tripo 批量生成 3D 资产，结合其他 AI 工具完成了高质量科幻 FPS 游戏的制作。",
+   "how": "使用 @tripoai 批量创建 3D 资产，全流程由 AI 辅助完成。",
+   "endorsement": "@tripoai（回复）：Incredible to see it all come to life!",
+   "why": "适合关注 AI 游戏开发上限及独立游戏制作流程的读者。",
+   "source": "@Rubzem",
    "uses": [
     "游戏",
-    "工作流"
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/Rubzem/status/2123816232109719894"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2124724381251449329"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "AI 批量生成资产",
+    "引擎搭建场景",
+    "FPS 玩法实现"
+   ],
+   "platform": "X",
+   "plain": "一个前大厂员工辞职后，完全靠 AI 工具做出了画质媲美大厂的射击游戏。",
+   "relevance": "展示了个人开发者利用 AI 突破传统游戏开发门槛的可能性。",
+   "level": "进阶",
+   "ts": "2026-11-23T04:39:00+00:00",
+   "score": 948.7705,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "100 多个 AI Agent 自动协作开发的浏览器 FPS",
+   "summary": "作者在 Spawn 平台上接入了 100 多个 AI Agent，利用 Fable 5.2、Opus 5.5 等模型协作构建了名为 KILLFEED 的游戏。",
+   "how": "使用 @spawn 平台，调度 Fable 5.2、Opus 5.5、Astra 6.2 进行逻辑与建模，结合 @customuse、@tripoai 和 @Blender 生成资产。",
+   "endorsement": "@tripoai（回复）：Agents -> generation -> playable browser FPS. Solid stack!",
+   "why": "为读者提供了多 Agent 协同工作的具体技术栈参考。",
+   "source": "@majidmanzarpour",
+   "uses": [
+    "游戏",
+    "趋势"
    ],
    "models": [
     "Claude",
@@ -33,30 +72,32 @@
    "top": true,
    "category": "游戏",
    "pipeline": [
-    "Fable 5.2 编排",
-    "Opus 5.5/Astra 6.2 建模",
-    "Tripo/Blender 资产"
+    "Spawn 平台",
+    "100+ AI Agents 协作",
+    "Tripo/CustomUse 建模",
+    "Blender 处理"
    ],
    "platform": "X",
+   "plain": "通过连接上百个 AI 智能体，让它们分工合作自动写代码、做模型并组装成游戏。",
+   "relevance": "体现了多 Agent 协作（Multi-Agent）在复杂项目中的实际应用。",
+   "level": "开发者",
    "ts": "2026-11-23T06:44:00+00:00",
    "score": 94.704,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "AirDrop 将现实照片转化为 Vision Pro 中的 3D 徒步场景",
-   "summary": "作者将 iPhone 上的格鲁吉亚徒步照片通过 AirDrop 投射到 Vision Pro，并用 Tripo 生成 3D 雏菊等细节。",
-   "how": "利用 Apple Vision Pro 的 PinchDrop 功能，结合 Tripo 生成 3D 资产增强现实感。",
-   "endorsement": "@tripoai（回复）：Love seeing Tripo bring every little detail to life! 🌼✨",
-   "why": "AI 3D 生成在空间计算设备上的创意应用",
+   "title": "在 Vision Pro 里把照片变成 3D 徒步场景",
+   "summary": "作者将 iPhone 拍摄的照片通过 PinchDrop 功能转化为 Apple Vision Pro 中的 3D 环境，细节花朵由 Tripo 生成。",
+   "how": "使用 PinchDrop on Apple Vision Pro，结合 Tripo 生成 3D 元素。",
+   "endorsement": "@tripoai（转发）：Love seeing Tripo bring every little detail to life! 🌼✨",
+   "why": "对于对 AR/VR 内容创作感兴趣的读者有启发意义。",
    "source": "@xbh_artist",
    "uses": [
     "3D",
     "小工具"
    ],
-   "models": [
-    "Tripo"
-   ],
+   "models": [],
    "agents": [],
    "links": [
     {
@@ -68,137 +109,28 @@
      "url": "https://x.com/tripoai/status/2124725883244306836"
     }
    ],
-   "top": true,
+   "top": false,
    "category": "3D",
    "pipeline": [
-    "iPhone 照片",
-    "Tripo 生成花卉",
-    "Apple Vision Pro PinchDrop"
+    "iPhone 拍照",
+    "PinchDrop 交互",
+    "Tripo 生成 3D"
    ],
    "platform": "X",
+   "plain": "拍一张风景照，就能在头显里把它变成可以互动的 3D 立体场景。",
+   "relevance": "展示了 AI 3D 生成技术在空间计算设备上的直观应用。",
+   "level": "入门",
    "ts": "2026-11-23T04:39:00+00:00",
    "score": 239.9255,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "前企业员工用 AI 打造首个 AAA 级科幻 FPS 游戏",
-   "summary": "作者辞职全职用 AI 做游戏，利用 Tripo 批量生成 3D 资产，实现了传统团队难以企及的开发速度和质量。",
-   "how": "核心在于使用 Tripo 高效生成大量高质量 3D 模型，填补 AI 游戏开发的资产短板。",
-   "endorsement": "@tripoai（回复）：Incredible to see it all come to life!",
-   "why": "个人开发者利用 AI 突破 3A 游戏开发门槛的案例",
-   "source": "@Rubzem",
-   "uses": [
-    "游戏",
-    "3D"
-   ],
-   "models": [
-    "Tripo"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/Rubzem/status/2123816232109719894"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2124724381251449329"
-    }
-   ],
-   "top": true,
-   "category": "游戏",
-   "pipeline": [
-    "Tripo 批量生成 3D 资产",
-    "AI 辅助全流程开发"
-   ],
-   "platform": "X",
-   "ts": "2026-11-23T04:39:00+00:00",
-   "score": 948.7705,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Vice Ink：一键生成 GTA 风格个人海报",
-   "summary": "无需提示词，上传一张照片即可生成类似《侠盗猎车手：罪恶都市》封面的艺术海报。",
-   "how": "内置三种标志性风格（如双片放映、四格漫画），自动处理图像风格迁移。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "极简交互的 AI 图像生成工具，适合内容创作者快速产出素材",
-   "source": "@tommy_duval_",
-   "uses": [
-    "小工具",
-    "动画视频"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/tommy_duval_/status/2123731117391954253"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2124706473490190766"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [
-    "单张照片输入",
-    "Vice City 风格化",
-    "60秒生成海报"
-   ],
-   "platform": "X",
-   "ts": "2026-11-23T03:27:00+00:00",
-   "score": 6.5585,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "仅用 4 个 Prompt 通过 Chat 创建 AOD 新角色 The Time Keeper",
-   "summary": "作者展示了如何通过自然语言对话，结合 Opus 5.5、Blender 和 Tripo，快速生成复杂的 3D 角色模型。",
-   "how": "利用 Opus 5.5 理解需求并驱动 Blender/Tripo 工作流，大幅减少手动操作。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "自然语言驱动 3D 创作的高效工作流示范",
-   "source": "@M__Houser",
-   "uses": [
-    "3D",
-    "工作流"
-   ],
-   "models": [
-    "Claude",
-    "Tripo"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/M__Houser/status/2124585579430224024"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2124706238898528326"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "Opus 5.5 对话",
-    "Blender 建模",
-    "Tripo 细化"
-   ],
-   "platform": "X",
-   "ts": "2026-11-23T03:26:00+00:00",
-   "score": 386.462,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "童年地下室 VHS 磁带库：沉浸式视频生成体验",
-   "summary": "作者将 Runway 资产库重构为童年地下室的 3D 场景，通过模拟旧电脑界面以 VHS 风格生成视频。",
-   "how": "使用 Runway App Studio 构建交互式 3D 环境，同步账户数据。",
+   "title": "一键生成的复古 VHS 风格 3D 地下室",
+   "summary": "作者将 Runway 的资产库一键生成为一个 3D 童年地下室场景，包含可互动的旧电脑和同步的视频内容。",
+   "how": "使用 App Studio 制作，整合了用户自己的 Runway 账户资产。",
    "endorsement": "@runwayml 转发，未附评论。",
-   "why": "极具创意的 UI/UX 设计，将 AI 工具包装成怀旧叙事体验",
+   "why": "适合寻找创意网页或互动叙事灵感的读者。",
    "source": "@umpherj",
    "uses": [
     "动画视频",
@@ -219,135 +151,108 @@
    "top": false,
    "category": "动画视频",
    "pipeline": [
-    "Runway App Studio",
-    "VHS 风格滤镜",
-    "家庭电脑模拟界面"
+    "App Studio",
+    "Runway 资产库",
+    "VHS 风格化"
    ],
    "platform": "X",
+   "plain": "用 App Studio 快速搭建了一个充满回忆的 3D 地下室，里面还能播放老式录像带风格的视频。",
+   "relevance": "展示了如何将现有素材库快速转化为沉浸式 3D 体验。",
+   "level": "进阶",
    "ts": "2026-11-23T14:28:00+00:00",
    "score": 64.3285,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "AI 混合纪录片《Aljoša on the Brain Train》获 Clio 金奖",
-   "summary": "这部完全由 Kling AI 动画制作的纪录片在好莱坞获得 Clio 娱乐奖金奖。",
-   "how": "结合实拍与 Kling AI 生成的动画片段，讲述故事。",
-   "endorsement": "@Kling_ai（引用点评）：A Gold Clio for Aljoša on the Brain Train... A proud milestone for AI-powered storytelling.",
-   "why": "AI 视频生成在专业影视奖项中的认可，证明其叙事潜力",
-   "source": "@davincisdigital",
+   "title": "上传照片秒变 GTA 风格海报",
+   "summary": "开发了 Vice Ink 工具，用户上传照片即可自动生成三种不同风格的 GTA 主题海报。",
+   "how": "基于特定风格模型的图像生成应用，无需用户编写 Prompt。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "为想做轻量级 AI 图片工具的读者提供产品形态参考。",
+   "source": "@tommy_duval_",
    "uses": [
-    "动画视频",
-    "趋势"
+    "小工具"
    ],
-   "models": [
-    "Kling"
-   ],
+   "models": [],
    "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/davincisdigital/status/2123777430749893093"
+     "url": "https://x.com/tommy_duval_/status/2123731117391954253"
     },
     {
      "label": "官方原帖",
-     "url": "https://x.com/Kling_ai/status/2124871880167579674"
+     "url": "https://x.com/tripoai/status/2124706473490190766"
     }
    ],
    "top": false,
-   "category": "动画视频",
+   "category": "其他",
    "pipeline": [
-    "Kling AI 动画",
-    "混合纪录片制作"
+    "单张照片输入",
+    "AI 风格迁移",
+    "海报生成"
    ],
    "platform": "X",
-   "ts": "2026-11-23T14:25:00+00:00",
-   "score": 15.3615,
+   "plain": "不需要写复杂的提示词，传一张自拍就能得到类似《侠盗猎车手》封面的艺术海报。",
+   "relevance": "典型的“套壳”应用思路，适合快速落地的小工具方向。",
+   "level": "入门",
+   "ts": "2026-11-23T03:27:00+00:00",
+   "score": 6.5585,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "44分钟用 GPT-6.2 Sol 生成“水渠山谷”3D 场景",
-   "summary": "作者利用 GPT-6.2 Sol 配合 Blender MCP 和自定义 Codex Skill，快速生成了高质量的 3D 地形场景。",
-   "how": "通过精心设计的 Prompt 和已优化的 Agent Skill，自动化完成建模和渲染流程。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "展示 LLM + MCP 在 3D 自动化生产中的效率提升",
-   "source": "@givros",
+   "title": "仅用 4 句对话生成的 3D 角色",
+   "summary": "作者通过少于 4 次的 Prompt 交互，利用 Opus 5.5、Blender 和 Tripo 组合创建了新的游戏角色 The Time Keeper。",
+   "how": "Opus 5.5 + Blender + Tripo 组合，通过对话式交互完成。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "直接关联读者的 ai-design 和 motion-studio 技能树。",
+   "source": "@M__Houser",
    "uses": [
     "3D",
     "工作流"
    ],
    "models": [
-    "GPT"
+    "Claude"
    ],
    "agents": [
-    "Blender MCP",
-    "Codex"
+    "Blender MCP"
    ],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/givros/status/2124404063802429838"
+     "url": "https://x.com/M__Houser/status/2124585579430224024"
     },
     {
      "label": "官方原帖",
-     "url": "https://x.com/OpenAIDevs/status/2124597243818701259"
+     "url": "https://x.com/tripoai/status/2124706238898528326"
     }
    ],
    "top": false,
    "category": "3D",
    "pipeline": [
-    "GPT-6.2 Sol",
-    "Blender MCP",
-    "Three.js"
+    "Chat 对话",
+    "Opus 5.5 指令",
+    "Blender 执行",
+    "Tripo 生成"
    ],
    "platform": "X",
-   "ts": "2026-11-22T20:13:00+00:00",
-   "score": 529.598,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Claude Fable 5.2 生成的浏览器策略游戏",
-   "summary": "作者要求 Claude Fable 5.2 制作一款可在浏览器中玩的策略游戏，玩家扮演 Sunrise 或 Dusk 阵营。",
-   "how": "直接通过对话让模型生成完整的游戏逻辑和前端代码。",
-   "endorsement": "",
-   "why": "LLM 独立生成可玩游戏的能力演示",
-   "source": "@kevin_t_ngo",
-   "uses": [
-    "游戏"
-   ],
-   "models": [
-    "Claude"
-   ],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/kevin_t_ngo/status/2124669366512001493"
-    }
-   ],
-   "top": false,
-   "category": "游戏",
-   "pipeline": [
-    "Claude Fable 5.2",
-    "浏览器策略游戏"
-   ],
-   "platform": "X",
-   "ts": "2026-11-23T01:00:00+00:00",
-   "score": 416.739,
+   "plain": "像聊天一样告诉 AI 想要什么角色，它就能自动调用 3D 软件帮你建好模。",
+   "relevance": "展示了自然语言驱动 3D 创作的极简工作流。",
+   "level": "进阶",
+   "ts": "2026-11-23T03:26:00+00:00",
+   "score": 386.462,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "GLM-5.4 发布：首个 Loop Transformer，支持视觉与更强编码",
-   "summary": "智谱发布 GLM-5.4，采用循环 Transformer 架构，新增视觉能力，编程性能全面提升。",
-   "how": "API 即将开放，Coding Plan 用户每周额度比上一代增加 50%。",
-   "endorsement": "",
-   "why": "国产大模型在代码和多模态领域的最新进展",
-   "source": "@Zai_org",
+   "title": "GLM-5.4 发布：支持看图编程，额度提升",
+   "summary": "GLM-5.4 向所有 Coding Plan 用户开放，新增视觉能力，编程性能更强，每周可用量比 GLM-5.3 多 50%。",
+   "how": "订阅 GLM Coding Plan 即可使用。",
+   "endorsement": "@Zai_org 转发，未附评论。",
+   "why": "高优先级信息差，直接影响读者的工具选型和成本。",
+   "source": "@ZixuanLi_ / Z.ai",
    "uses": [
     "工作流",
     "趋势"
@@ -357,27 +262,35 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/Zai_org/status/2124811995912286352"
+     "url": "https://x.com/ZixuanLi_/status/2124719275864670681"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50609685"
     }
    ],
-   "top": false,
+   "top": true,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-23T10:27:00+00:00",
-   "score": 12820.499,
+   "plain": "智谱的新模型现在能看懂图片了，而且用它写代码的免费额度比以前多了不少。",
+   "relevance": "如果你需要处理视觉相关的代码任务，这是一个更好的选择。",
+   "level": "入门",
+   "ts": "2026-11-23T04:20:00+00:00",
+   "score": 9757.023,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Agent 验证技巧：如何确保 AI 真的完成了任务",
-   "summary": "分享五条经验，指出不要依赖简单的对抗式验证，而应建立低成本确认机制。",
-   "how": "建议引入可证伪假设测试，避免 Agent 陷入无效的自我修正循环。",
+   "title": "如何真正信任 Agent 的“验证完成”",
+   "summary": "指出依赖对抗式验证容易发散，建议明确定义“做好了”的低成本确认标准，而非让 Agent 自我循环检查。",
+   "how": "设定具体的、可量化的验收指标，而不是笼统地要求 Agent 自查。",
    "endorsement": "",
-   "why": "解决 AI 编程中常见的“幻觉完成”问题，提升工作流可靠性",
+   "why": "直接改进读者使用 Claude Code/Codex 的工作流质量。",
    "source": "@dotey",
    "uses": [
-    "工作流"
+    "工作流",
+    "趋势"
    ],
    "models": [],
    "agents": [
@@ -394,21 +307,23 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "AI 助手常说“我检查过了”，但往往没真做好。这里有个方法让它别骗你。",
+   "relevance": "解决读者在使用 AI 编程工具时常见的“幻觉”痛点。",
+   "level": "进阶",
    "ts": "2026-11-22T20:37:00+00:00",
    "score": 486.991,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Kling Image 4.0：单 Prompt 生成一致主体图像集",
-   "summary": "可灵推出 Image 4.0，支持从单个提示词生成最多 10 张保持主体和风格一致的图像。",
-   "how": "适用于需要连续镜头或角色一致性参考的创作场景。",
+   "title": "Kling Image 4.0：单 Prompt 生成一致组图",
+   "summary": "Kling Image 4.0 支持从单个 Prompt 生成最多 10 张保持主体和视觉风格一致的图片。",
+   "how": "在 Kling 平台使用 Image 4.0 模型。",
    "endorsement": "",
-   "why": "提升 AI 绘图在系列内容创作中的连贯性",
+   "why": "增强读者在视觉设计与动画制作中的素材生成效率。",
    "source": "@Kling_ai",
    "uses": [
-    "动画视频",
-    "小工具"
+    "动画视频"
    ],
    "models": [
     "Kling"
@@ -424,17 +339,20 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "可灵的新版本能让你一次生成一套风格统一、人物长相不变的多张图片。",
+   "relevance": "非常适合做绘本、分镜或系列海报的设计需求。",
+   "level": "入门",
    "ts": "2026-11-23T12:45:00+00:00",
    "score": 919.9905,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "TapTap 制造更新：优化移动端对话 UI 与积分统计",
-   "summary": "协作者可自行退出项目，移动端对话页头部 UI 优化，扩展可用空间，积分消耗统计更准确。",
-   "how": "提升了多人协作编辑 AI 游戏时的体验和透明度。",
+   "title": "TapTap 制造更新：协作退出与积分优化",
+   "summary": "协作者可自行退出项目；优化移动端对话页头部 UI；修正一轮对话中生成资产的积分消耗统计。",
+   "how": "查看官方更新日志。",
    "endorsement": "",
-   "why": "国内 AI 游戏创作平台的易用性改进",
+   "why": "属于读者关注的圈子动态。",
    "source": "TapTap 制造",
    "uses": [
     "游戏",
@@ -452,17 +370,20 @@
    "category": "",
    "pipeline": [],
    "platform": "TapTap",
+   "plain": "TapTap 的 AI 游戏制作工具更新了，现在可以自己退出团队，算钱也更准了。",
+   "relevance": "如果读者参与 TapTap 的 AI 游戏共创，需注意此变化。",
+   "level": "入门",
    "ts": "2026-11-23T00:00:00+00:00",
    "score": 0.0,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "Meta 首席 AI 官：超级智能到来，缺的是行业知识而非智力",
-   "summary": "Alexandr Wang 认为 AI 智力已足够，瓶颈在于获取各行业专门知识和实验条件。",
-   "how": "文章分析了 AIME 竞赛作为转折点，以及 AI 协助证明黎曼猜想的意义。",
+   "title": "Meta 首席 AI 官：超级智能缺的是行业知识",
+   "summary": "Alexandr Wang 发表长文指出，AI 目前缺乏各行业的专门知识和实验条件，反对将社会完全交给 AI。",
+   "how": "阅读相关长文评论。",
    "endorsement": "",
-   "why": "对 AI 未来发展方向和行业落地难点的深度思考",
+   "why": "帮助读者理解当前 AI 的能力边界和投资方向。",
    "source": "@dotey / Alexandr Wang",
    "uses": [
     "趋势"
@@ -479,36 +400,43 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "大佬认为 AI 已经很聪明了，但它不懂各行各业的“行规”和实验条件。",
+   "relevance": "提示读者：垂直领域的专业知识（如剧本结构、设计规范）是 AI 难以替代的壁垒。",
+   "level": "入门",
    "ts": "2026-11-23T06:47:00+00:00",
    "score": 297.821,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "特斯拉车载 3D 画面并非传统建模，而是 AI 实时生成视频",
-   "summary": "马斯克透露特斯拉车机屏幕上的逼真环境是车载 AI 通过世界模型实时“脑补”生成的视频。",
-   "how": "利用共享视觉底座和轻量级扩散模型，在车端实时去噪生成可视化画面。",
+   "title": "Qwen3.5 尝试自我修改权重",
+   "summary": "研究者让 Qwen3.5 27B 模型在不重新训练的情况下，通过写代码修改自身权重，将数学准确率从 57.2% 提升至 63.8%。",
+   "how": "基于 arXiv 论文的研究复现。",
    "endorsement": "",
-   "why": "揭示 AI 在自动驾驶可视化领域的颠覆性应用",
-   "source": "@xiaohu",
+   "why": "前沿技术趋势，值得留意。",
+   "source": "@dotey",
    "uses": [
-    "3D",
     "趋势"
    ],
-   "models": [],
+   "models": [
+    "Qwen"
+   ],
    "agents": [],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/xiaohu/status/2124536108457562231"
+     "url": "https://x.com/dotey/status/2124775538648633370"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-22T16:10:00+00:00",
-   "score": 135.838,
+   "plain": "开源模型 Qwen 试着自己改自己的代码来提升数学成绩，虽然还没成功无限进化。",
+   "relevance": "了解 AI 自我进化的最新研究进展，虽暂不影响日常使用。",
+   "level": "开发者",
+   "ts": "2026-11-23T08:02:00+00:00",
+   "score": 163.316,
    "day": ""
   },
   {
@@ -534,6 +462,9 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Product Hunt",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-23T10:05:00+00:00",
    "score": 0.0,
    "day": ""
@@ -561,6 +492,9 @@
    "category": "工具应用",
    "pipeline": [],
    "platform": "Hugging Face",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-23T14:32:00+00:00",
    "score": 21.0,
    "day": ""
@@ -569,23 +503,19 @@
  "agent_cards": [
   {
    "agent": "Claude Code",
-   "change": "修复 Enterprise Analytics API 中 web_search_count 计数不足的问题",
-   "tip": "使用 safe-anything 插件进行代码安全审查",
+   "change": "无重大版本更新，但社区强调其在多 Agent 协作（如配合 Tripo/Blender）中的核心地位。",
+   "tip": "参考 dotey 的建议，不要只让 Claude Code 自我验证，要给它明确的、可执行的测试脚本作为验收标准。",
    "links": [
     {
      "label": "原文",
-     "url": "https://docs.claude.com/en/release-notes/overview#2026-11-23"
-    },
-    {
-     "label": "GitHub",
-     "url": "https://github.com/erkamyaman/safe-anything"
+     "url": "https://x.com/dotey/status/2124603209394078089"
     }
    ]
   },
   {
    "agent": "Codex",
-   "change": "GPT-6.2 Sol 表现强劲，可作为 Astra 的低成本替代方案",
-   "tip": "结合 Blender MCP 和自定义 Skill 加速 3D 场景生成",
+   "change": "被用于 givros 的 3D 场景生成工作流中，作为 Skill codex 的一部分。",
+   "tip": "可以尝试将常用的 Blender/Three.js 操作封装成 Codex Skill，复用性更高。",
    "links": [
     {
      "label": "原文",
@@ -595,23 +525,47 @@
   },
   {
    "agent": "Gemini CLI",
-   "change": "发布 v0.71.0-nightly 版本",
-   "tip": "",
+   "change": "Release v0.71.0-nightly.20261123.geecccfcd5",
+   "tip": "关注 nightly 版本的 changelog，可能包含最新的 API 适配或 Bug 修复。",
    "links": [
     {
      "label": "GitHub",
      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5"
     }
    ]
+  },
+  {
+   "agent": "Blender MCP",
+   "change": "在多个社区作品中（如 M__Houser, givros）被证实是与 LLM 协作生成 3D 内容的稳定桥梁。",
+   "tip": "结合 Opus 5.5 或 GPT-6.2 Sol 使用 Blender MCP，可以实现从自然语言到复杂 3D 场景的转换。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/M__Houser/status/2124585579430224024"
+    }
+   ]
   }
  ],
  "actions": [
   {
-   "title": "尝试用 Tripo + Blender 生成一个简单 3D 角色",
+   "title": "测试 GLM-5.4 的视觉编程能力",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "如果你有 GLM Coding Plan，尝试上传一张 UI 截图或手绘草图，让 GLM-5.4 生成对应的 HTML/CSS 代码，对比之前的效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/ZixuanLi_/status/2124719275864670681"
+    }
+   ]
+  },
+  {
+   "title": "复刻“对话式 3D 角色生成”工作流",
    "use": "3D",
    "direction": "做小工具 / Skill",
    "time": "半天",
-   "first_step": "访问 Tripo 官网，上传一张参考图生成基础模型，导入 Blender 调整",
+   "first_step": "配置好 Blender MCP 和 Tripo API，尝试用 Claude Opus 5.5 通过简短对话生成一个简单的 3D 道具模型。",
    "links": [
     {
      "label": "基于",
@@ -620,53 +574,53 @@
    ]
   },
   {
-   "title": "测试 GLM-5.4 的视觉编码能力",
-   "use": "工作流",
-   "direction": "了解趋势",
-   "time": "30 分钟",
-   "first_step": "登录 Z.ai 平台，上传一张 UI 截图，让 GLM-5.4 生成对应的 HTML/CSS 代码",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/Zai_org/status/2124811995912286352"
-    }
-   ]
-  },
-  {
-   "title": "优化 Agent 验证流程",
+   "title": "优化 Agent 验证机制",
    "use": "工作流",
    "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "在 Claude Code 或 Codex 的任务指令中，加入“必须提供可复现的测试用例”的要求，而非仅口头确认",
+   "first_step": "检查你当前的 Claude Code 或 Codex 提示词，移除“请自行验证”这类模糊指令，改为“请运行 test.py 并确保输出为 PASS”。",
    "links": [
     {
      "label": "基于",
      "url": "https://x.com/dotey/status/2124603209394078089"
     }
    ]
+  },
+  {
+   "title": "探索 Kling Image 4.0 的一致性生成",
+   "use": "",
+   "direction": "内容选题",
+   "time": "1 小时",
+   "first_step": "使用 Kling Image 4.0 生成一组（3-5 张）同一角色在不同动作下的图片，测试其风格一致性，看是否适合用于你的短视频分镜。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/Kling_ai/status/2124846759679607044"
+    }
+   ]
   }
  ],
  "summaries": {
   "works": [
-   "Tripo 成为社区 3D 资产生成首选，用于 FPS、角色及 VR 场景",
-   "Agent 协作开发游戏：Fable 5.2 + Opus 5.5 + Astra 6.2 构建浏览器 FPS",
-   "Runway App Studio 结合 VHS 风格实现复古视频生成体验"
+   "Rubzem 用 Tripo 批量生成资产，做出首个纯 AI AAA 级 FPS 游戏",
+   "majidmanzarpour 接入 100+ Agent 自动构建浏览器 FPS KILLFEED",
+   "xbh_artist 在 Vision Pro 上用 Tripo 捏出真实徒步场景"
   ],
   "tips": [
-   "GLM-5.4 新增视觉能力，编程订阅用户额度提升 50%",
-   "Claude Fable 5.2 可独立生成策略游戏与 Python 动画",
-   "Agent 验证需避免单纯对抗式检查，建议引入可证伪假设"
+   "GLM-5.4 新增视觉能力，能直接看图写代码，额度比上代多 50%",
+   "dotey 分享 Agent 验证经验：避免对抗式验证，需明确“做好了”的标准",
+   "Runway 集成 ChatGPT，可用 GPT-6.2 Astra 辅助生成视频素材"
   ],
   "agents": [
-   "Codex/GPT-6.2 Sol 在 Blender MCP 辅助下快速生成 3D 场景",
-   "Claude Code 插件 safe-anything 提供 Rust 编写的安全审查",
-   "Gemini CLI 发布 nightly 版本更新"
+   "Claude Code / Codex：配合 Tripo、Blender MCP 成为 3D 工作流标配",
+   "Gemini CLI：夜间版 v0.71.0 更新",
+   "TapTap 制造：优化移动端对话 UI，积分统计更精准"
   ]
  },
  "routes": [
-  "Tripo 生成 3D 资产 → Blender 处理场景/相机 → Runway/Astra 渲染视频",
-  "Fable 5.2 编排逻辑 → Opus 5.5/Astra 6.2 协同 → 浏览器可玩 FPS",
-  "GPT-6.2 Sol + Blender MCP + Three.js → 44分钟生成复杂 3D 场景"
+  "Agent 编排 (Spawn) → 模型协作 (Fable/Opus/Astra) → 3D 生成 (Tripo/Blender) → 浏览器运行",
+  "自然语言提示 → Claude Opus 5.5 + Blender MCP → Tripo 生成角色 → 实时渲染",
+  "手机拍照 → PinchDrop (Vision Pro) → Tripo 生成 3D 物体 → 混合现实展示"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

@@ -1,15 +1,15 @@
 {
  "date": "2026-11-21",
- "overview": "Antigravity 推出 /btw 多线并行功能，Tripo 发布 3D API 教程，Kling 4.0 视频模型被官方力推。",
- "window_text": "最近 24 小时（截止 2026-11-21 15:49 UTC）",
+ "overview": "Kling 4.0 发布支持 8K 图像与视频生成，Antigravity 更新 /btw 命令大幅优化多任务并行体验。",
+ "window_text": "最近 24 小时（截止 2026-12-01 04:13 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "Kling 4.0 制作的 4K HDR 恐怖短片《The Ink Doesn't Lie》",
-   "summary": "一部 90 秒的恐怖短片，展示了纹身技师将洗掉的纹身带回家的故事。",
-   "how": "使用 Kling 4.0 在原生 4K HDR 下生成，配合 Kling 4 Image 制作。",
-   "endorsement": "@Kling_ai（引用点评）：如果你有纹身，最好仔细看看...",
-   "why": "适合 B 站悬疑/恐怖类短视频的视觉风格参考",
+   "title": "Kling 4.0 制作的 90 秒恐怖短片《The Ink Doesn’t Lie》",
+   "summary": "作者使用 Kling 4.0 的原生 4K HDR 功能和 Kling 4 Image 制作了一部 90 秒的恐怖短片。",
+   "how": "使用 Kling 4.0 进行原生 4K HDR 渲染，配合 Kling 4 Image 生成基础视觉元素。",
+   "endorsement": "@Kling_ai（引用点评）：如果你也有纹身，好好看看这个 👀 #KlingAI #Kling4 #KlingImage4",
+   "why": "展示前沿视频模型在特定题材上的表现力",
    "source": "@NigelWatsonTFTC",
    "uses": [
     "动画视频"
@@ -32,56 +32,62 @@
    "category": "动画视频",
    "pipeline": [
     "Kling 4.0 生成 4K HDR 画面",
-    "Kling 4 Image 辅助生成"
+    "Kling 4 Image 辅助设计"
    ],
    "platform": "X",
+   "plain": "用可灵最新模型做的超高清恐怖短片，画面细节逼真且支持 HDR 显示。",
+   "relevance": "适合用来测试新模型的画质上限，可作为 B 站视频素材或灵感参考。",
+   "level": "入门",
    "ts": "2026-11-20T17:55:00+00:00",
    "score": 17.318,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "基于真实地形的勃朗峰滑雪模拟器",
-   "summary": "一个完全由代码生成的滑雪模拟器，能实时渲染压实的雪道和雪崩效果。",
-   "how": "在 Antigravity 中用 Gemini 4 Neon 编写，使用自定义着色器，未使用任何预制的 3D 模型。",
-   "endorsement": "",
-   "why": "展示纯代码生成复杂 3D 场景的能力，适合技术向视频选题",
-   "source": "@GoogleDeepMind",
+   "title": "OpenAI 硬件黑客松项目：Obi 桌面聊天伴侣",
+   "summary": "作者在 OpenAI 硬件黑客松上制作了名为 Obi 的 ChatGPT 伴侣，支持语音唤醒和连接电脑执行指令。",
+   "how": "基于提供的硬件套件开发，集成语音识别模块与大模型接口。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "实体 AI 伴侣是近期的热门创作方向",
+   "source": "@conniecodes",
    "uses": [
-    "3D",
     "小工具"
    ],
    "models": [
-    "Gemini"
+    "GPT"
    ],
-   "agents": [
-    "Antigravity"
-   ],
+   "agents": [],
    "links": [
     {
-     "label": "原文",
-     "url": "https://x.com/GoogleDeepMind/status/2123826572385833119"
+     "label": "作品",
+     "url": "https://x.com/conniecodes/status/2123847916355809759"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2124151334286884913"
     }
    ],
    "top": true,
-   "category": "其他",
+   "category": "工具应用",
    "pipeline": [
-    "Antigravity 编写逻辑",
-    "Gemini 4 Neon 生成 Shader",
-    "WebGL 渲染"
+    "ChatGPT 语音交互",
+    "硬件套件开发"
    ],
    "platform": "X",
-   "ts": "2026-11-20T17:11:00+00:00",
-   "score": 4215.7955,
+   "plain": "一个能听懂你说话、还能连接电脑帮你干活的实体小机器人。",
+   "relevance": "了解如何将大模型接入实体设备，为做桌面宠物类小工具提供思路。",
+   "level": "进阶",
+   "ts": "2026-11-21T14:41:00+00:00",
+   "score": 58.456,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Corner Walk：根据散步路线生成的复古游戏",
-   "summary": "OpenAI 硬件黑客松项目，通过收集用户纽约散步的数据自动生成一款复古游戏。",
-   "how": "利用 GPS 和摄像头收集数据，GPT-Live-1.1 处理后，GPT-6.2-Sol Ultrafast 构建 ModRetro 游戏。",
+   "title": "Corner Walk：根据真实散步路线生成的复古游戏",
+   "summary": "利用手机传感器收集纽约街头漫步数据，通过多个模型串联自动生成 ModRetro 风格的游戏。",
+   "how": "使用 GPS 和摄像头收集数据，调用 GPT-Live-1.1 处理，最后用 GPT-6.2-Sol Ultrafast 生成游戏代码。",
    "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "结合现实数据的生成式游戏玩法，极具创意",
+   "why": "展示了多模型串联完成复杂创意任务的流程",
    "source": "@sriramkiron",
    "uses": [
     "游戏"
@@ -104,58 +110,59 @@
    "category": "游戏",
    "pipeline": [
     "GPS/摄像头采集数据",
-    "GPT-Live-1.1 分析",
-    "GPT-6.2-Sol Ultrafast 生成 ModRetro 游戏"
+    "GPT-Live-1.1 处理",
+    "GPT-6.2-Sol Ultrafast 生成游戏"
    ],
    "platform": "X",
+   "plain": "把你平时走路的 GPS 轨迹变成一款复古像素风赛车游戏。",
+   "relevance": "将现实数据转化为游戏关卡的思路，非常适合做创意互动视频选题。",
+   "level": "开发者",
    "ts": "2026-11-20T17:30:00+00:00",
    "score": 77.9625,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Obi：桌面 ChatGPT 实体伴侣",
-   "summary": "一个类似电子宠物的桌面设备，能识别唤醒词并根据指令做出反应。",
-   "how": "在 OpenAI 硬件黑客松上，利用提供的硬件套件开发，具备语音命令识别和电脑联动功能。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "实体 AI 伴侣的设计思路可借鉴于互动装置或视频道具",
-   "source": "@conniecodes",
+   "title": "NSFW Qwen-Image 2.1 Demo",
+   "summary": "在 Hugging Face 上部署的基于 f23gg 训练的 Qwen-Image 2.1 无审查版 LoRA 演示空间。",
+   "how": "加载特定的 LoRA 权重文件并在 WebUI 中运行推理。",
+   "endorsement": "",
+   "why": "反映开源图像模型社区的微调趋势",
+   "source": "sexybaron69",
    "uses": [
-    "小工具"
+    "趋势"
    ],
    "models": [
-    "GPT"
+    "Qwen"
    ],
    "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/conniecodes/status/2123847916355809759"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/OpenAIDevs/status/2124151334286884913"
+     "url": "https://huggingface.co/spaces/sexybaron69/nsfw-lora-qwen-image-2-1-demo"
     }
    ],
    "top": false,
    "category": "其他",
    "pipeline": [
-    "3D 打印外壳",
-    "ChatGPT 语音交互",
-    "电脑连接控制"
+    "Qwen-Image 2.1 LoRA",
+    "Hugging Face Spaces 部署"
    ],
-   "platform": "X",
-   "ts": "2026-11-21T14:41:00+00:00",
-   "score": 58.456,
+   "platform": "Hugging Face",
+   "plain": "千问图像模型的一个特殊微调版本在线演示，用于生成成人内容。",
+   "relevance": "了解开源社区对国产图像模型的魔改能力，暂不建议直接用于商业项目。",
+   "level": "入门",
+   "ts": "2026-11-21T02:27:00+00:00",
+   "score": 79.0,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Antigravity 升级 /btw 指令支持多线并行",
-   "summary": "/btw 现在不仅能回答临时问题，还能在不打断主任务的情况下 Fork 和探索支线。",
-   "how": "在主 Agent 忙碌时输入 /btw，可以开启新的线程进行探索，之后再决定是否合并回主线。",
+   "title": "Antigravity /btw 命令全面升级",
+   "summary": "官方更新了 /btw 命令，现在支持分叉、探索和晋升侧边线程，彻底解决多任务切换丢失上下文的问题。",
+   "how": "在 Antigravity 界面输入 /btw 即可开启独立的侧边对话流。",
    "endorsement": "",
-   "why": "极大提升 AI 编程时的上下文切换效率",
+   "why": "极大提升复杂项目的开发效率",
    "source": "@antigravity",
    "uses": [
     "工作流"
@@ -174,18 +181,57 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "现在可以在主任务运行时，随时开个小窗口去查资料或试错，不影响主线进度。",
+   "relevance": "写剧本或调代码时遇到卡壳，可以立刻用这个功能找灵感而不打断当前工作。",
+   "level": "进阶",
    "ts": "2026-11-20T23:30:00+00:00",
    "score": 4333.948,
    "day": ""
   },
   {
-   "kind": "update",
-   "title": "Claude Code v2.1.330 发布：新增 easel 模块与企业登录",
-   "summary": "增加了内置的 easel 模块用于绘制图表，并支持 Anthropic 企业控制台管理登录。",
-   "how": "更新后，当被要求或在 MCP 指标结果下，easel 会自动绘制图表。",
+   "kind": "tip",
+   "title": "Tripo API 实战教程：从一句话到完整 3D 场景",
+   "summary": "官方发布了三部分系列教程，涵盖 AI Agent 工作流、Blender 资产生成以及自定义应用内的 API 集成。",
+   "how": "先用单条文本提示通过 Tripo API 生成独立模型，然后在 Blender 中进行美术指导和组装。",
    "endorsement": "",
-   "why": "方便在终端直接可视化数据，无需额外配置",
-   "source": "Claude Code Releases",
+   "why": "填补了 AI 生成 3D 资产到最终成片的工作流空白",
+   "source": "@tripoai",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2124155890412794058"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [
+    "文本提示词",
+    "Tripo API 生成模型",
+    "Blender 组装场景"
+   ],
+   "platform": "X",
+   "plain": "教你怎么用文字描述让 AI 建出 3D 模型，再放进软件里拼成完整的动画场景。",
+   "relevance": "做定格动画或 3D 概念图时，可以用这套流程快速搭出背景和道具。",
+   "level": "进阶",
+   "ts": "2026-11-21T15:00:00+00:00",
+   "score": 19.7935,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.330 发布",
+   "summary": "新增了 Anthropic 企业控制台登录支持，并引入了名为 easel 的内置模块，可在被要求时自动绘制图表。",
+   "how": "运行 claude auth login 后会自动应用组织设置；在对话中提及画图需求即可触发 easel。",
+   "endorsement": "",
+   "why": "企业级特性的完善有助于团队协作",
+   "source": "Anthropic",
    "uses": [
     "工作流"
    ],
@@ -203,80 +249,53 @@
    "category": "",
    "pipeline": [],
    "platform": "GitHub",
+   "plain": "编程助手更新了企业账号登录功能，还加了个能自动画图表的小插件。",
+   "relevance": "如果你在团队里用 Claude Code，现在可以直接同步公司的权限设置。",
+   "level": "开发者",
    "ts": "2026-11-20T22:32:00+00:00",
    "score": 0.0,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "Tripo 官方发布 3D 资产生成全流程教程",
-   "summary": "涵盖 AI Agent 工作流、Blender 资产生成以及自定义应用集成的三部曲教程。",
-   "how": "通过文本提示调用 Tripo API 生成单个模型，然后在 Blender 中进行组装和灯光布置。",
-   "endorsement": "",
-   "why": "为 3D 场景搭建提供了标准化的 AI 辅助流程",
-   "source": "@tripoai",
-   "uses": [
-    "3D"
-   ],
-   "models": [
-    "Tripo"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/tripoai/status/2124155890010107915"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [
-    "Tripo API 生成模型",
-    "Blender 组装与艺术指导",
-    "导出完整场景"
-   ],
-   "platform": "X",
-   "ts": "2026-11-21T15:00:00+00:00",
-   "score": 95.373,
-   "day": ""
-  },
-  {
    "kind": "update",
-   "title": "Gemini 正式支持 GIF 生成功能",
-   "summary": "所有 Google AI 订阅者可使用 Gemini Omni 1.2 Flash 模型生成高质量循环 GIF。",
-   "how": "在主聊天框或图像/视频工具中选择 GIF 格式，描述想要的内容即可生成。",
+   "title": "Gemini CLI v0.71.0 夜间版更新",
+   "summary": "修复了 Windows 下波浪号和反斜杠的路径解析问题，并优化了会话恢复逻辑（优先恢复最近活跃的会话）。",
+   "how": "通过包管理器更新至最新版本。",
    "endorsement": "",
-   "why": "快速生成社交媒体素材或视频转场动效",
-   "source": "@GeminiApp",
+   "why": "跨平台兼容性的持续改善",
+   "source": "Google",
    "uses": [
-    "动画视频"
+    "工作流"
    ],
-   "models": [
-    "Gemini"
+   "models": [],
+   "agents": [
+    "Gemini CLI"
    ],
-   "agents": [],
    "links": [
     {
-     "label": "原文",
-     "url": "https://x.com/GeminiApp/status/2123813017855103449"
+     "label": "GitHub",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261121.geecccfcd5"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-20T16:17:00+00:00",
-   "score": 3617.3045,
+   "platform": "GitHub",
+   "plain": "命令行工具修了几个小 Bug，比如 Windows 系统里的路径问题。",
+   "relevance": "如果你是重度终端用户，这次更新能让你的日常操作更顺畅。",
+   "level": "开发者",
+   "ts": "2026-11-21T01:19:00+00:00",
+   "score": 0.0,
    "day": ""
   },
   {
    "kind": "opinion",
-   "title": "大型软件项目中程序员只理解部分代码是常态",
-   "summary": "Sean Goedecke 指出，依靠自动化测试兜底比强求理解全部代码库更现实。",
-   "how": "通过充分的自动化测试覆盖来保证修改的安全性，而非依赖人工的全局理解。",
+   "title": "Runway 工程实践：Agent 几乎接管所有代码合并",
+   "summary": "自 10 月以来，Runway App Studio 合并的 Pull Request 几乎全由 Agent 编写，系统会自动审查并在浏览器中测试。",
+   "how": "建立了一套包含自动审查、浏览器端测试以及人工介入高风险决策的工程流水线。",
    "endorsement": "",
-   "why": "缓解 AI 编程时代对“黑盒”代码的焦虑",
-   "source": "@dotey",
+   "why": "展示了 AI 在软件工程中的实际落地深度",
+   "source": "@runwayml",
    "uses": [
     "趋势"
    ],
@@ -285,42 +304,18 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/dotey/status/2123936278056165393"
+     "url": "https://x.com/runwayml/status/2123875791566168423"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-21T00:27:00+00:00",
-   "score": 147.9905,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "NSFW LoRA Qwen-Image 2.1 Demo (sexybaron69/nsfw-lora-qwen-im",
-   "summary": "Adults-only demo of f23gg's Qwen-Image 2.1 LoRA",
-   "how": "",
-   "endorsement": "",
-   "why": "",
-   "source": "Hugging Face Spaces",
-   "uses": [
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://huggingface.co/spaces/sexybaron69/nsfw-lora-qwen-image-2-1-demo"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [],
-   "platform": "Hugging Face",
-   "ts": "2026-11-21T02:27:00+00:00",
-   "score": 79.0,
+   "plain": "一家知名 AI 公司透露，他们现在的代码更新基本都是 AI 写的，人类只负责高风险决策。",
+   "relevance": "这印证了 AI 编程工具的成熟度，你可以放心把更多重复性工作交给 Agent。",
+   "level": "进阶",
+   "ts": "2026-11-20T20:27:00+00:00",
+   "score": 68.5,
    "day": ""
   },
   {
@@ -346,6 +341,9 @@
    "category": "其他",
    "pipeline": [],
    "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-21T14:42:00+00:00",
    "score": 92.476,
    "day": ""
@@ -373,6 +371,9 @@
    "category": "其他",
    "pipeline": [],
    "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-21T14:42:00+00:00",
    "score": 561.363,
    "day": ""
@@ -400,16 +401,60 @@
    "category": "其他",
    "pipeline": [],
    "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-21T14:42:00+00:00",
    "score": 143.185,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "@techwithhannahm: Hardware was my first love. I studied mech",
+   "summary": "Hardware was my first love. I studied mechanical engineering and materials science and used to tinker all the time. @gonzalolarralde gave me this precious tiny ",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "官方点名的社区作品",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/techwithhannahm/status/2123844598594211957"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-21T14:41:00+00:00",
+   "score": 192.6035,
    "day": ""
   }
  ],
  "agent_cards": [
   {
+   "agent": "Claude Code",
+   "change": "v2.1.330：新增企业控制台登录支持，引入自动绘图模块 easel。",
+   "tip": "尝试在对话中要求它“画一张流程图”，测试新的 easel 模块效果。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
+    }
+   ]
+  },
+  {
    "agent": "Antigravity",
-   "change": "更新 /btw 指令支持 Fork 和支线探索；接入 MongoDB Atlas (Managed MCP) 插件。",
-   "tip": "利用 /btw 在主任务运行期间并行调试其他模块，或通过 Varun 提到的缓存扩容技巧优化配额消耗。",
+   "change": "/btw 命令升级：支持无损分叉、探索和晋升侧边线程。",
+   "tip": "在处理长剧本或复杂代码时，用 /btw 开启独立分支查找参考资料，避免污染主上下文。",
    "links": [
     {
      "label": "原文",
@@ -418,35 +463,24 @@
    ]
   },
   {
-   "agent": "Claude Code",
-   "change": "v2.1.330 版本新增 easel 内置模块（自动绘图）和企业级组织登录支持。",
-   "tip": "尝试让 Claude Code 直接在终端输出图表，或使用 skill-distill 项目将优秀会话转化为技能。",
-   "links": [
-    {
-     "label": "GitHub",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330"
-    }
-   ]
-  },
-  {
-   "agent": "Runway Agent",
-   "change": "推出全新视频制作方式，通过简短对话即可将想法转化为视频。",
-   "tip": "利用 Runway Agent 快速生成概念验证视频，缩短前期分镜制作时间。",
+   "agent": "Gemini CLI",
+   "change": "v0.71.0-nightly：修复 Windows 路径解析，优化会话恢复机制。",
+   "tip": "更新后，下次启动时它会优先带你回到刚才正在干活的那个会话窗口。",
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/runwayml/status/2123813588666134696"
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261121.geecccfcd5"
     }
    ]
   }
  ],
  "actions": [
   {
-   "title": "测试 Antigravity 的多线并行工作流",
+   "title": "测试 Antigravity 的新多任务工作流",
    "use": "工作流",
    "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "打开 Antigravity，在一个长任务运行时，尝试使用 /btw 询问一个不相关的技术问题，观察其 Fork 行为。",
+   "first_step": "打开 Antigravity，在一个长任务进行中时输入 `/btw`，试着让它去查一个无关的资料，看是否影响主线。",
    "links": [
     {
      "label": "基于",
@@ -455,53 +489,49 @@
    ]
   },
   {
-   "title": "复刻 Tripo + Blender 的 3D 场景搭建流程",
+   "title": "用 Tripo 跑通一个 3D 场景搭建流程",
    "use": "3D",
-   "direction": "做小项目",
+   "direction": "做小工具 / Skill",
    "time": "半天",
-   "first_step": "访问 Tripo 官方教程链接，尝试用一段 Prompt 生成几个基础家具模型，并在 Blender 中组合成一个简单的房间。",
+   "first_step": "阅读 Tripo 官方教程，复制他们的 Prompt 示例，尝试用 API 生成一个简单的房间模型并导入 Blender。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/tripoai/status/2124155890010107915"
+     "url": "https://x.com/tripoai/status/2124155890412794058"
     }
    ]
   },
   {
-   "title": "利用 Gemini 生成视频素材中的 GIF 元素",
-   "use": "动画视频",
+   "title": "构思一期“AI 生成复古游戏”的视频选题",
+   "use": "游戏",
    "direction": "内容选题",
-   "time": "30 分钟",
-   "first_step": "在 Gemini 中输入 Prompt：“生成一个像素风小猫敲键盘的循环 GIF”，看是否能直接用于你的视频片头。",
+   "time": "一个周末",
+   "first_step": "研究 Corner Walk 案例，思考如何用普通人的步数记录或地图轨迹作为输入，让 AI 生成一段简单的网页小游戏。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/GeminiApp/status/2123813017855103449"
+     "url": "https://x.com/sriramkiron/status/2123829426177912918"
     }
    ]
   }
  ],
  "summaries": {
   "works": [
-   "OpenAI 硬件黑客松涌现多款 AI 实体设备与游戏",
-   "Kling 4.0 生成 4K HDR 恐怖短片获官方引用点评",
-   "Gemini Neon 零预制模型纯代码生成勃朗峰滑雪模拟器"
+   "Kling 4.0 推出，支持 8K 图像生成及原生 4K HDR 视频制作",
+   "OpenAI 硬件黑客松涌现多款实体 AI 伴侣与 ModRetro 游戏"
   ],
   "tips": [
-   "Antigravity 的 /btw 指令支持 Fork 和探索支线任务",
-   "Claude Code v2.1.330 新增内置图表绘制模块 easel",
-   "Tripo 官方发布三步走教程：API 生成、Blender 组装、应用集成"
+   "Antigravity 的 /btw 命令升级，支持无损分叉和探索侧边任务",
+   "Tripo API 教程公开，展示从文本提示到 Blender 场景搭建全流程"
   ],
   "agents": [
-   "Antigravity 更新 /btw 并接入 MongoDB Atlas MCP",
-   "Claude Code 增加企业级登录配置与 easel 插件",
-   "Runway Agent 实现从对话到视频生成的全自动化"
+   "Claude Code v2.1.330 新增企业级登录配置与内置图表绘制模块 easel",
+   "Gemini CLI v0.71.0 修复 Windows 路径解析并优化会话恢复逻辑"
   ]
  },
  "routes": [
-  "Tripo API 生成资产 → Blender 组装场景 → 导出至自定义 App",
-  "GPS/摄像头采集数据 → GPT-Live-1.1 处理 → GPT-6.2-Sol 生成 ModRetro 游戏",
-  "自然语言描述 → Gemini Omni 1.2 Flash 生成 GIF → 嵌入内容创作流"
+  "文本提示 → Tripo API 生成模型 → Blender 组装动画场景",
+  "GPS/摄像头采集数据 → GPT-Live-1.1 处理 → GPT-6.2-Sol Ultrafast 生成 ModRetro 游戏"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

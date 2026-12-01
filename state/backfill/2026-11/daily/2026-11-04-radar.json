@@ -1,59 +1,225 @@
 {
  "date": "2026-11-04",
- "overview": "Codex/Astra 硬件与3D生成爆发，Claude Code 十月大更新，Tripo 挑战赛揭晓。",
+ "overview": "Claude Code 十月大更新与 MCP 自动连接，AI 游戏与 3D 工作流爆发。",
  "window_text": "最近 24 小时（截止 2026-11-04 15:50 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "用 Codex/Astra 做 USB 功率分析仪和 IKEA 音箱改造",
-   "summary": "利用 Astra 面板化设计和 Codex 辅助，完成了两个开源硬件项目：USB 功率分析仪和给 IKEA 音箱加 AirPlay 支持的替换 PCB。",
-   "how": "使用 Astra 进行面板化设计以节省成本，结合 rp2040/ina226 或 Esp32s3 芯片，通过 Astra 在 JLCPCB 上选型并下单。",
-   "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "展示了 AI 编程工具在硬件开发中的实际落地能力，适合极客读者。",
-   "source": "@RaemondBW / @OpenAIDevs",
+   "title": "24小时纯AI全流程制作独立游戏",
+   "summary": "作者使用 Opus 5.5、Flux 3 Max、GPT Image、Tripo、Blender 和 Three.js 在 24 小时内完成了一款原创游戏。",
+   "how": "Opus 负责核心逻辑，Flux/GPT 处理贴图，Tripo 生成 3D 资产，最后用 Three.js 组装。",
+   "endorsement": "@tripoai（引用点评 / 回复）：从概念到可玩游戏仅用 24 小时，Tripo 处理了 3D 资产。艺术风格和执行力令人惊叹！",
+   "why": "多工具串联的极速开发流，极具实操参考价值。",
+   "source": "@xikhar",
    "uses": [
-    "小工具",
+    "游戏",
     "工作流"
+   ],
+   "models": [
+    "Claude",
+    "GPT",
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xikhar/status/2117776295534997818"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2117832053886734560"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Opus 5.5 写代码",
+    "Flux 3 Max 生图",
+    "Tripo 建 3D",
+    "Three.js 渲染"
+   ],
+   "platform": "X",
+   "plain": "一个人一天内用AI包揽了游戏的代码、画面和3D模型，做出了完整能玩的游戏。",
+   "relevance": "展示了周末速通小游戏的极限流程，适合找灵感。",
+   "level": "进阶",
+   "ts": "2026-11-04T03:46:00+00:00",
+   "score": 19002.335,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Claude Code 1:1 还原麦积山石窟",
+   "summary": "开源了将麦积山第4窟散花楼数字化并在网页中交互展示的保姆级教程。",
+   "how": "Claude 调研考据 -> Renoise 生图 -> Tripo 造像 -> Blender 修网格 -> Three.js 网页端呈现。",
+   "endorsement": "@tripoai（回复）：让历史重现的工作太棒了！很高兴看到 Tripo 成为你雕刻工作流的一部分。",
+   "why": "中文语境下极佳的 AI 文化复原案例，适合内容创作。",
+   "source": "@berryxia",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Claude",
+    "Tripo"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/berryxia/status/2117811665018531896"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2117870129765929010"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Claude Code 调研",
+    "Renoise 生图",
+    "Tripo 建模",
+    "Blender 修模",
+    "Three.js 展示"
+   ],
+   "platform": "X",
+   "plain": "用AI查资料并生成3D模型，把古代建筑一比一搬进了网页里，还能切开看内部结构。",
+   "relevance": "视觉设计与历史科普内容的极佳结合，可直接用于B站选题。",
+   "level": "进阶",
+   "ts": "2026-11-04T06:42:00+00:00",
+   "score": 30.294,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Blender+Minimax 打造实拍风商店街",
+   "summary": "利用 Blender 进行场景立体化和预演，再用 Minimax H3 生成最终实拍感视频。",
+   "how": "1. 地图导入 Blender 立体化；2. 生成店铺图像和预演视频；3. 喂给 H3 生成实拍效果。",
+   "endorsement": "@Hailuo_AI（引用点评）：H3 在语言测试中获得了满分，无论是口语还是书写。",
+   "why": "Prerender + Video Gen 是提升视频一致性的有效路线。",
+   "source": "@boke_ai",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/boke_ai/status/2117602034967024121"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/Hailuo_AI/status/2117864294041944152"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "地图转 3D",
+    "Blender 预演",
+    "Minimax H3 生成"
+   ],
+   "platform": "X",
+   "plain": "先用软件搭出粗糙的3D街道，再让AI把它变成逼真的实拍视频，解决了运镜难题。",
+   "relevance": "解决 AI 视频不可控的痛点，适合短片制作参考。",
+   "level": "开发者",
+   "ts": "2026-11-04T06:16:00+00:00",
+   "score": 773.369,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "伦敦黑客松 LIDAR 扫描互动装置",
+   "summary": "OpenAI Dev Day 伦敦站社区黑客松作品，利用手机激光雷达扫描参会者。",
+   "how": "使用 iPhone 的 LIDAR 功能扫描人脸，通过 Astra 等工具处理数据。",
+   "endorsement": "@OpenAIDevs（回复）：每个活动都需要一个最酷的怪人 💙",
+   "why": "手机端 3D 扫描应用的趣味展示。",
+   "source": "@the__elliott",
+   "uses": [
+    "趋势"
    ],
    "models": [
     "GPT"
    ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/the__elliott/status/2117297805740184031"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2118006100238938321"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "LIDAR 扫描",
+    "Astra 硬件设计"
+   ],
+   "platform": "X",
+   "plain": "用 iPhone 扫描现场观众的脸，实时生成 3D 模型拼贴在一起。",
+   "relevance": "线下活动或互动视频的创意点子。",
+   "level": "入门",
+   "ts": "2026-11-04T15:42:00+00:00",
+   "score": 28.31,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Twitch 弹幕实时生成游戏世界",
+   "summary": "名为 Backdrop 的项目，Codex 根据 Twitch 聊天室的投票和想象实时构建互动环境。",
+   "how": "读取 Twitch Chat -> Codex 解析意图 -> 实时生成游戏元素。",
+   "endorsement": "@OpenAIDevs（回复）：有趣的创意！",
+   "why": "LLM 实时介入游戏逻辑的案例。",
+   "source": "@nigelhartmanxr",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
    "agents": [
     "Codex"
    ],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/RaemondBW/status/2117773168807166443"
+     "url": "https://x.com/nigelhartmanxr/status/2117642749809733919"
     },
     {
      "label": "官方原帖",
-     "url": "https://x.com/OpenAIDevs/status/2118007929383387390"
+     "url": "https://x.com/OpenAIDevs/status/2118003508309872989"
     }
    ],
-   "top": true,
-   "category": "工具应用",
+   "top": false,
+   "category": "游戏",
    "pipeline": [
-    "Codex/Astra 设计电路",
-    "JLCPCB 选型打样",
-    "ESP32/RP2040 烧录"
+    "Twitch 聊天抓取",
+    "Codex 实时构建"
    ],
    "platform": "X",
-   "ts": "2026-11-04T15:50:00+00:00",
-   "score": 542.5165,
+   "plain": "直播间的观众发弹幕想象场景，AI 立刻把这些想法变成主播正在玩的游戏关卡。",
+   "relevance": "互动直播玩法的新思路。",
+   "level": "开发者",
+   "ts": "2026-11-04T15:32:00+00:00",
+   "score": 15.666,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "GPT-6 Astra + Three.js 纯代码生成实时 3D 城市",
-   "summary": "作者不断迭代 GPT-6 Astra 在 Codex 中的表现，生成了一个包含机场、飞机和精细建筑的 3D 城市，全程仅使用 Three.js，未导入任何 3D 模型。",
-   "how": "通过 Codex 调用 GPT-6 Astra，编写 Three.js 代码程序化生成地形、建筑和物体。",
+   "title": "无外部模型的纯代码生成城市",
+   "summary": "持续提示 GPT-6 Astra 在 Codex 中优化细节，实现了包含机场和复杂建筑的纯代码 3D 场景。",
+   "how": "使用 Three.js 编写几何体，不依赖外部导入资源。",
    "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "纯代码生成复杂 3D 场景是前端可视化的高级技巧，极具启发性。",
-   "source": "@zavrenn / @OpenAIDevs",
+   "why": "展示了 AI 在纯代码图形学上的潜力。",
+   "source": "@zavrenn",
    "uses": [
-    "3D",
-    "小工具"
+    "3D"
    ],
    "models": [
     "GPT"
@@ -71,150 +237,95 @@
      "url": "https://x.com/OpenAIDevs/status/2118003593508769937"
     }
    ],
-   "top": true,
+   "top": false,
    "category": "3D",
    "pipeline": [
-    "GPT-6 Astra 生成逻辑",
-    "Three.js 渲染",
-    "无外部模型导入"
+    "GPT-6 Astra",
+    "Three.js"
    ],
    "platform": "X",
+   "plain": "完全靠 AI 写代码生成的 3D 城市和机场，没有用任何现成的 3D 模型文件。",
+   "relevance": "程序化生成（PCG）的极致体现。",
+   "level": "开发者",
    "ts": "2026-11-04T15:33:00+00:00",
    "score": 657.439,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "24小时用 AI 全家桶做出完整原创游戏",
-   "summary": "作者在 24 小时内利用 Opus 5.5、Flux 3 Max、GPT Image、Tripo、Blender 和 Three.js 完成了一款可玩的原创游戏，并公开了工作流。",
-   "how": "Opus 负责核心逻辑，Flux/GPT Image 生成贴图，Tripo 生成 3D 角色/道具，最后整合进 Three.js。",
-   "endorsement": "@tripoai 引用点评：24 hours from concept to a playable game, with Tripo handling the 3D assets. Incredible work by @xikhar.",
-   "why": "提供了完整的 AI 游戏开发 Pipeline，适合想快速出 Demo 的开发者。",
-   "source": "@xikhar / @tripoai",
-   "uses": [
-    "游戏",
-    "3D"
-   ],
-   "models": [
-    "Claude",
-    "GPT",
-    "Tripo"
-   ],
-   "agents": [
-    "Claude Code",
-    "Codex"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/xikhar/status/2117776295534997818"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2117832053886734560"
-    }
-   ],
-   "top": true,
-   "category": "游戏",
-   "pipeline": [
-    "Opus 5.5 写逻辑",
-    "Flux 3 Max/GPT Image 美术",
-    "Tripo 3D资产",
-    "Blender+Three.js 集成"
-   ],
-   "platform": "X",
-   "ts": "2026-11-04T03:46:00+00:00",
-   "score": 19002.335,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Claude Code + Tripo 1:1 复原麦积山散花楼",
-   "summary": "作者使用 Claude Code 进行历史考据，结合 Tripo 生成佛像，最终在网页中 1:1 还原了麦积山第4窟散花楼，支持一键切换北周原貌。",
-   "how": "难点在于考据而非建模。流程为：Claude 调研 -> Renoise/Tripo 生成素材 -> Blender 优化 -> Three.js 交互。",
-   "endorsement": "@tripoai 回复：Incredible work bringing history to life. Thrilled to see Tripo as part of your sculpting workflow!",
-   "why": "展示了 AI 在文化遗产数字化和内容创作中的深度应用，适合 B 站科普类选题。",
-   "source": "@berryxia / @tripoai",
-   "uses": [
-    "3D",
-    "动画视频"
-   ],
-   "models": [
-    "Tripo",
-    "Claude"
-   ],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/berryxia/status/2117811665018531896"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2117870129765929010"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [
-    "Claude Code 调研考据",
-    "Renoise 生图",
-    "Tripo 造像",
-    "Blender 修网格",
-    "Three.js 网页展示"
-   ],
-   "platform": "X",
-   "ts": "2026-11-04T06:42:00+00:00",
-   "score": 30.294,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "Blender 预演 + Minimax H3 生成日式商店街动画",
-   "summary": "作者先用 Blender 将地图转化为 3D 街道预演，再使用 Minimax H3 生成实拍风格的视频，特别强调了 H3 对日文招牌文字保持的能力。",
-   "how": "1. Blender 建立街道几何体；2. 拍摄预演视频作为 ControlNet/参考；3. Minimax H3 生成最终画面。",
-   "endorsement": "@Hailuo_AI 引用点评：H3 just got a perfect score on its language test, both speaking and writing. 🦉💯",
-   "why": "解决了 AI 视频中文字崩坏痛点，适合需要制作特定语言背景视频的创作者。",
-   "source": "@boke_ai / @Hailuo_AI",
+   "title": "Claude 驱动 Python 渲染定格动画",
+   "summary": "为 Pokeya 品牌制作的视频，由 Claude Opus 5.5 编写 Python 代码并在 Blender 中渲染。",
+   "how": "Claude Opus 生成 Python 脚本 -> 控制 Blender 关键帧 -> 渲染输出。",
+   "endorsement": "",
+   "why": "AI 辅助传统 CG 流程的具体案例。",
+   "source": "@kevin_t_ngo",
    "uses": [
     "动画视频",
     "3D"
    ],
    "models": [
-    "Kling"
+    "Claude"
    ],
    "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/boke_ai/status/2117602034967024121"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/Hailuo_AI/status/2117864294041944152"
+     "url": "https://x.com/kevin_t_ngo/status/2117654352374702378"
     }
    ],
    "top": false,
-   "category": "动画视频",
+   "category": "工具应用",
    "pipeline": [
-    "Blender 地图立体化",
-    "Minimax H3 视频生成",
-    "参考图约束"
+    "Python 脚本",
+    "Blender 渲染"
    ],
    "platform": "X",
-   "ts": "2026-11-04T06:16:00+00:00",
-   "score": 773.369,
+   "plain": "让 AI 写 Python 脚本控制 Blender，自动渲染出毛毡风格的定格动画视频。",
+   "relevance": "符合读者对毛绒定格动画的兴趣，自动化流程参考。",
+   "level": "开发者",
+   "ts": "2026-11-03T16:25:00+00:00",
+   "score": 205.2925,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "Claude Code 新增 ultrathink 单轮高算力模式",
-   "summary": "在消息中输入 `ultrathink` 可临时提升该轮对话的思考等级至 xhigh，无需更改全局设置，适合解决单个复杂问题。",
-   "how": "直接在 Prompt 末尾添加关键词 `ultrathink`。",
+   "kind": "update",
+   "title": "Claude 插件支持自动连接 (MCP)",
+   "summary": "基于 MCP 扩展，Claude 现在可以作为受信任的发行方，实现插件的自动连接。",
+   "how": "Team/Enterprise 管理员配置身份验证，用户登录即自动授权。",
    "endorsement": "",
-   "why": "精准控制 Token 消耗与推理深度的平衡，提升调试效率。",
+   "why": "工作流效率提升的重要更新。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2117680635561312732"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "以后用 Claude 不用一个个去登录各种软件了，管理员设置好一次，员工打开就能直接用。",
+   "relevance": "极大简化企业用户接入第三方工具的繁琐步骤。",
+   "level": "开发者",
+   "ts": "2026-11-03T18:09:00+00:00",
+   "score": 7121.0495,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 十月重磅更新",
+   "summary": "引入 mods、改进桌面端多会话管理、增加用量洞察，以及 `ultrathink` 指令。",
+   "how": "输入 `ultrathink` 临时提升单次推理强度；设置环境变量跳过权限检查。",
+   "endorsement": "",
+   "why": "高频使用的 Agent 工具实质性升级。",
    "source": "@ClaudeDevs",
    "uses": [
     "工作流"
@@ -228,55 +339,60 @@
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/ClaudeDevs/status/2117670661221134775"
+     "url": "https://x.com/ClaudeDevs/status/2117670658113155075"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "写代码时可以说“ultrathink”让它这一句特别用心想，或者开启危险模式跳过确认。",
+   "relevance": "直接提升日常编程体验和功能上限。",
+   "level": "开发者",
    "ts": "2026-11-03T17:30:00+00:00",
-   "score": 781.128,
+   "score": 11648.9355,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Claude Code 自动压缩闲置会话以节省用量",
-   "summary": "Claude Code 现在会在 Prompt Cache 过期前（约1小时）自动压缩长时间闲置的会话。恢复旧会话时只需重新处理摘要，大幅降低 Token 消耗。",
-   "how": "后台自动执行，用户无感。Pro/Max 计划恢复超长会话时效果更明显。",
+   "title": "OpenAI 发布新图像模型 GPT-Image-2.6",
+   "summary": "发布了 Sunburst 和 Flare 版本，支持调整复杂度、SVG 生成和动画 GIF 生成。",
+   "how": "通过 v1/images/generations 接口调用。",
    "endorsement": "",
-   "why": "对于长周期项目开发，能显著降低 API 成本。",
-   "source": "@ClaudeDevs",
+   "why": "填补了 AI 生成动态图标和矢量的空白。",
+   "source": "OpenAI Developers",
    "uses": [
-    "工作流"
+    "小工具",
+    "趋势"
    ],
    "models": [
-    "Claude"
+    "GPT"
    ],
-   "agents": [
-    "Claude Code"
-   ],
+   "agents": [],
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/ClaudeDevs/status/2117670659715375344"
+     "url": "https://developers.openai.com/changelog#2026-11-04"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-03T17:30:00+00:00",
-   "score": 729.9665,
+   "platform": "网站",
+   "plain": "新的画图 AI 不仅能画得更好，还能直接生成矢量图和会动的 GIF 表情包。",
+   "relevance": "设计师和短视频创作者的新利器。",
+   "level": "入门",
+   "ts": "2026-11-04T00:00:00+00:00",
+   "score": 0.0,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "Unity 官方推出 Codex 插件",
-   "summary": "Unity 发布了官方 Codex 插件，允许 Codex 在 Unity 编辑器内直接选择技能来确保任务正确完成，简化了游戏开发中的 AI 辅助流程。",
-   "how": "从 OpenAI 通用插件目录安装，配置后 Codex 可调用 Unity 内部 API。",
+   "title": "Unity 推出 Codex 官方插件",
+   "summary": "Unity 插件上架 OpenAI 目录，Codex 可选择特定技能确保任务正确完成。",
+   "how": "安装插件后，Codex 可识别 Unity 项目结构并调用专用 Skill。",
    "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "打通了 AI 编程助手与主流游戏引擎的直接联系，提升开发体验。",
+   "why": "垂直领域 Agent 集成的标杆。",
    "source": "@unitygames",
    "uses": [
     "游戏",
@@ -296,17 +412,20 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "在游戏引擎 Unity 里可以直接叫 Codex 帮忙写代码、调 Bug，而且它懂 Unity 的规矩。",
+   "relevance": "游戏开发者的福音，减少切换窗口成本。",
+   "level": "开发者",
    "ts": "2026-11-03T21:39:00+00:00",
    "score": 468.4915,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Workbuddy 自动化公众号选题与写作流程",
-   "summary": "发现 Workbuddy 可直接爬取公众号文章用于选题分析，并将原本在 Codex 上的写作流程迁移过来，只需 5 步即可实现半自动化写稿。",
-   "how": "利用 Workbuddy 的数据抓取能力获取竞品文章，结合 LLM 进行风格模仿和内容生成。",
+   "title": "Workbuddy 公众号自动写稿流",
+   "summary": "分享了从 Codex 迁移到 Workbuddy 的公众号全自动写作流程。",
+   "how": "利用 Workbuddy 的爬虫能力获取素材，结合 LLM 生成稿件。",
    "endorsement": "",
-   "why": "中文内容创作者的高效工作流参考，降低了信息搜集门槛。",
+   "why": "具体的自动化内容生产工作流。",
    "source": "@liyue_ai",
    "uses": [
     "工作流"
@@ -325,17 +444,52 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "用 Workbuddy 爬取热门文章找选题，然后自动写成文章，只需五步就能搞定。",
+   "relevance": "自媒体运营的效率神器，可迁移到其他内容平台。",
+   "level": "进阶",
    "ts": "2026-11-04T11:43:00+00:00",
    "score": 360.5625,
    "day": ""
   },
   {
+   "kind": "tip",
+   "title": "GPT Image 2.5 高级提示词技巧",
+   "summary": "指出大多数人提示词过于简略，提出了包含 7 个核心模块的结构化提示词方法。",
+   "how": "按模块填充提示词，避免发散。",
+   "endorsement": "",
+   "why": "直接可用的 Prompt 优化建议。",
+   "source": "@liyue_ai",
+   "uses": [
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2117927837386870829"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "别只说“画个美女”，要拆解成构图、光影、材质等七个模块来描述，才能发挥实力。",
+   "relevance": "提升 AI 绘图质量的关键心法。",
+   "level": "入门",
+   "ts": "2026-11-04T10:32:00+00:00",
+   "score": 459.52750000000003,
+   "day": ""
+  },
+  {
    "kind": "opinion",
-   "title": "ChatGPT 搜索量已达 Google 的 20%",
-   "summary": "OpenAI 宣布 ChatGPT 处理的搜索查询量已相当于 Google 总量的 20%，表明“问 AI”正在取代传统搜索成为主要信息获取方式。",
-   "how": "基于 OpenAI 内部数据披露。",
-   "endorsement": "@thsottiaux 回复：Asked chat and it confirmed the story",
-   "why": "SEO 策略需转向 AEO（答案引擎优化），影响内容分发逻辑。",
+   "title": "ChatGPT 搜索量已达 Google 20%",
+   "summary": "OpenAI 宣布 ChatGPT 的查询量已达到 Google 搜索量的 20%。",
+   "how": "",
+   "endorsement": "@thsottiaux（回复）：问了 Chat，它证实了这个消息。",
+   "why": "行业风向标，信息检索习惯的改变。",
    "source": "@haydenfield",
    "uses": [
     "趋势"
@@ -354,20 +508,52 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "现在大家越来越习惯问 AI 而不是搜百度/Google 了，这个比例已经很高了。",
+   "relevance": "了解流量入口的变化，对 SEO 和内容分发有启示。",
+   "level": "入门",
    "ts": "2026-11-04T07:59:00+00:00",
    "score": 663.726,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "HF Space: Sand3D Explorer - 每个 3D 对象附带 Python 构建代码",
-   "summary": "一个 Hugging Face Trending Space，展示各种 3D 对象，并提供生成这些对象的 Python 程序代码，便于学习和复用。",
-   "how": "点击空间内的 3D 对象即可查看对应的 Python 生成脚本。",
+   "kind": "opinion",
+   "title": "AI 时代代码整洁度不再重要？",
+   "summary": "讨论 AI 时代是否应放弃对代码细节和整洁度的追求，转而关注产品体验。",
+   "how": "",
    "endorsement": "",
-   "why": "适合喜欢逆向工程和学习程序化生成技术的开发者。",
-   "source": "Sandflow/sand3d-explorer",
+   "why": "技术价值观的碰撞，值得留意。",
+   "source": "@dotey",
    "uses": [
-    "3D",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2117680025860178245"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "有人认为既然都是 AI 写代码，只要产品好用就行，不用管代码写得乱不乱。",
+   "relevance": "引发关于 Vibe Coding 维护成本的思考。",
+   "level": "入门",
+   "ts": "2026-11-03T18:07:00+00:00",
+   "score": 146.0755,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Sand3D Explorer (Sandflow/sand3d-explorer)",
+   "summary": "3D objects, each with the Python program that builds it",
+   "how": "",
+   "endorsement": "",
+   "why": "",
+   "source": "Hugging Face Spaces",
+   "uses": [
     "小工具"
    ],
    "models": [],
@@ -380,147 +566,32 @@
    ],
    "top": false,
    "category": "工具应用",
-   "pipeline": [
-    "Sandflow 算法",
-    "Python 程序生成 3D"
-   ],
+   "pipeline": [],
    "platform": "Hugging Face",
+   "plain": "",
+   "relevance": "",
+   "level": "",
    "ts": "2026-11-04T14:52:00+00:00",
    "score": 75.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "HF Space: ZONOS3 Mini - 多语言 TTS 带语音克隆与控制",
-   "summary": "轻量级多语言文本转语音演示，支持语音克隆和通过 Steering Controls 调整情感或语调。",
-   "how": "上传参考音频进行克隆，输入文本并调节参数生成语音。",
-   "endorsement": "",
-   "why": "本地化部署或低成本配音的优质选择。",
-   "source": "Zyphra/ZONOS3-Mini",
-   "uses": [
-    "小工具",
-    "动画视频"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://huggingface.co/spaces/Zyphra/ZONOS3-Mini"
-    }
-   ],
-   "top": false,
-   "category": "工具应用",
-   "pipeline": [
-    "ZONOS3 Mini 模型",
-    "语音克隆",
-    "Steering Controls"
-   ],
-   "platform": "Hugging Face",
-   "ts": "2026-11-04T11:10:00+00:00",
-   "score": 70.0,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "TapTap 制造升级：单机无广告游戏自动转为独立游戏",
-   "summary": "TapTap 制造平台更新，单机无广告的游戏将自动升级为独立游戏，无需申请；其他类型需完成备案或 ICP 核准。",
-   "how": "关注后台通知，按要求提交资质。",
-   "endorsement": "",
-   "why": "简化了独立游戏开发者的上架流程，利好中小团队。",
-   "source": "TapTap 制造",
-   "uses": [
-    "游戏",
-    "趋势"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://maker.taptap.cn/help/updates#2026-11-04"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "TapTap",
-   "ts": "2026-11-04T00:00:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "opinion",
-   "title": "HN 热议：你的当前 AI Agent 工作流是怎样的？",
-   "summary": "Ask HN 帖子征集大家日常使用的 AI 订阅、Agent 设置和工作流，引发了关于如何高效集成 AI 到开发流程的深度讨论。",
-   "how": "阅读评论区的高赞回答，借鉴他人的 MCP 配置或 Prompt 技巧。",
-   "endorsement": "",
-   "why": "社区实战经验往往比官方文档更具参考价值。",
-   "source": "Hacker News",
-   "uses": [
-    "工作流",
-    "趋势"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "HN讨论",
-     "url": "https://news.ycombinator.com/item?id=50366117"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "HN",
-   "ts": "2026-11-04T14:37:00+00:00",
-   "score": 1719.0,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "@NaveenManwani17: Meet \"TAVI\", a tiny travel companion built",
-   "summary": "Meet \"TAVI\", a tiny travel companion built on an M5Stack StopWatch using @OpenAI codex. This little guy just completed its first journey! Watch the video to see",
-   "how": "",
-   "endorsement": "",
-   "why": "",
-   "source": "官方点名的社区作品",
-   "uses": [
-    "小工具"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/NaveenManwani17/status/2117287377337278742"
-    }
-   ],
-   "top": false,
-   "category": "其他",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-04T15:43:00+00:00",
-   "score": 6.655,
    "day": ""
   }
  ],
  "agent_cards": [
   {
    "agent": "Claude Code",
-   "change": "十月大更新：引入 Mods、优化桌面端多会话、新增 ultrathink 指令、自动压缩闲置会话、支持更细粒度的权限跳过（CLAUDE_CODE_EVEN_MORE_DANGEROUSLY_SKIP_PERMISSIONS）。",
-   "tip": "遇到复杂 Bug 时，在 Prompt 中加入 `ultrathink` 强制模型进行更深层次的推理，而不必改变全局配置。",
+   "change": "新增 `ultrathink` 指令提升单轮算力；支持闲置会话自动压缩以节省 Token；Pro/Max 计划恢复长对话更轻量。",
+   "tip": "遇到复杂逻辑卡壳时，在 Prompt 末尾加上 `ultrathink` 强制模型深度思考。",
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/ClaudeDevs/status/2117670658113155075"
+     "url": "https://x.com/ClaudeDevs/status/2117670661221134775"
     }
    ]
   },
   {
    "agent": "Codex",
-   "change": "Unity 官方插件发布，支持在 Unity 编辑器内直接调用 Codex 技能；Astra 面板化设计能力增强，可用于硬件选型。",
-   "tip": "如果你是 Unity 开发者，尝试安装官方 Codex 插件，让 AI 直接操作场景和组件，减少上下文切换。",
+   "change": "Unity 官方插件上线，支持调用特定 Skill 确保任务正确性；可用于构建物理宠物和实时游戏世界。",
+   "tip": "如果是 Unity 开发者，尝试安装官方插件以获得更好的上下文理解。",
    "links": [
     {
      "label": "原文",
@@ -529,20 +600,9 @@
    ]
   },
   {
-   "agent": "Antigravity",
-   "change": "发布了将遗留 Fortran 代码转换为 Rust 的详细工作流指南。",
-   "tip": "在处理老旧系统迁移时，参考其分步转换策略，先提取核心逻辑再重写。",
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/antigravity/status/2117773996695367851"
-    }
-   ]
-  },
-  {
    "agent": "MCP",
-   "change": "支持企业级管理认证（EMA），管理员可通过身份提供商统一连接插件，用户登录即自动连接，无需逐个授权。",
-   "tip": "团队管理者可利用此功能简化内部工具的接入流程，提升安全性与便利性。",
+   "change": "支持 Enterprise-managed auth (EMA)，允许组织统一配置插件身份验证，实现自动连接。",
+   "tip": "如果你是团队管理员，可以配置 EMA 让成员免登录使用 Figma、Notion 等插件。",
    "links": [
     {
      "label": "原文",
@@ -553,24 +613,11 @@
  ],
  "actions": [
   {
-   "title": "测试 Claude Code 的新增 ultrathink 模式",
-   "use": "工作流",
-   "direction": "改进工作流",
-   "time": "30 分钟",
-   "first_step": "打开 Claude Code，在一个复杂的 Debug 任务 Prompt 末尾加上 'ultrathink'，观察输出质量变化。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/ClaudeDevs/status/2117670661221134775"
-    }
-   ]
-  },
-  {
-   "title": "复现 24 小时 AI 游戏开发流程",
+   "title": "复刻“AI 游戏一日开发”工作流",
    "use": "游戏",
-   "direction": "做小项目",
+   "direction": "做小工具 / Skill",
    "time": "一个周末",
-   "first_step": "参考 @xikhar 的 Thread，使用 Tripo 生成一个简单的 3D 角色，并用 Three.js 搭建基础场景。",
+   "first_step": "参考 @xikhar 的流程，尝试用 Claude Code 写一个简单的 HTML5 Canvas 游戏逻辑，并用 Tripo 生成一个角色模型替换进去。",
    "links": [
     {
      "label": "基于",
@@ -579,11 +626,24 @@
    ]
   },
   {
-   "title": "探索 Blender + AI 视频生成的文字保持技巧",
+   "title": "优化 B 站视频制作中的 AI 绘图提示词",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "阅读 @liyue_ai 的帖子，将你的 Midjourney 或 DALL-E 提示词重构为包含“主体、环境、光影、镜头”等 7 个模块的结构化形式。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/liyue_ai/status/2117927837386870829"
+    }
+   ]
+  },
+  {
+   "title": "尝试 Blender 预演 + AI 视频生成流",
    "use": "动画视频",
    "direction": "内容选题",
    "time": "半天",
-   "first_step": "在 Blender 中创建一个带有简单文字标识的场景，导出视频，尝试用 Minimax H3 或 Kling 进行重绘，对比文字清晰度。",
+   "first_step": "在 Blender 中快速搭建一个低模场景（如街道），录制一段简单的相机漫游视频，然后作为 ControlNet 或参考图喂给 Runway/Kling 生成高质量视频。",
    "links": [
     {
      "label": "基于",
@@ -592,41 +652,39 @@
    ]
   },
   {
-   "title": "调研 AI 搜索对内容分发的影响",
-   "use": "趋势",
-   "direction": "了解趋势",
-   "time": "30 分钟",
-   "first_step": "阅读关于 ChatGPT 搜索量增长的报道，思考自己的博客或视频标题是否需要针对“问答式”搜索进行优化。",
+   "title": "配置 Claude 插件自动连接",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "15 分钟",
+   "first_step": "如果你使用 Team 版 Claude，联系管理员启用 EMA，或在个人设置中检查是否已启用 Notion/Figma 的自动连接选项。",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/haydenfield/status/2117686400149520708"
+     "url": "https://x.com/ClaudeDevs/status/2117680635561312732"
     }
    ]
   }
  ],
  "summaries": {
   "works": [
-   "Codex+Astra 实现硬件 Vibe Coding（USB分析仪、IKEA音箱改造）",
-   "GPT-6 Astra + Three.js 纯代码生成实时 3D 城市与飞机模型",
-   "Blender + Minimax H3 制作日文商店街动画，Tripo 参与麦积山石窟复原"
+   "xikhar 用 Opus+Tripo 24h 做全 AI 游戏获官方点赞",
+   "berryxia 用 Claude Code+Tripo 1:1 还原麦积山石窟",
+   "boke_ai 用 Blender+MinimaxH3 生成日本商店街实拍视频"
   ],
   "tips": [
-   "Claude Code 新增 ultrathink 单轮高算力模式及自动压缩闲置会话",
-   "MCP 支持企业级自动连接插件（EMA），无需逐个授权",
-   "Workbuddy 可爬取公众号文章辅助选题，替代部分 Codex 流程"
+   "Claude 平台支持 MCP 插件自动连接，免去重复登录",
+   "OpenAI 发布 GPT-Image-2.6 Sunburst/Flare，支持 SVG 和 GIF",
+   "Gemini API 推出 TTS 语音重混功能，可用自然语言改音色"
   ],
   "agents": [
-   "Codex：Unity 官方插件上线，支持在引擎内直接调用技能",
-   "Claude Code：十月发布 Mods、桌面端多会话优化及更细粒度权限控制",
-   "Antigravity：分享 Fortran 转 Rust 的深层工作流"
+   "Claude Code 新增 ultrathink 单轮高算力模式及闲置会话压缩",
+   "Codex 推出 Unity 官方插件，可调用特定技能辅助开发"
   ]
  },
  "routes": [
-  "Codex/Astra → JLCPCB 选型 → 实体硬件原型",
-  "GPT-6 Astra → Three.js → 实时 3D 场景渲染",
-  "Blender 预演 → Minimax H3/Seedance → 视频生成",
-  "Claude Code 调研考据 → Tripo 造像 → Blender 修模 → Three.js 网页展示"
+  "Opus 5.5 写逻辑 → Tripo 生成 3D 资产 → Three.js 渲染网页游戏",
+  "Blender 搭建场景预演 → Minimax H3 生成实拍风格视频",
+  "Claude Code 调研考据 → Tripo 造像 → Three.js 网页展示"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],

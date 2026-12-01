@@ -12,7 +12,6 @@ import urllib.request
 import zlib
 
 DEFAULT_USER_AGENT = "ai-radar/0.1 (+https://github.com/local/ai-radar)"
-AIHOT_USER_AGENT = "aihot-skill/2.0.0 (+https://aihot.news/aihot-skill/)"
 
 _NON_RETRYABLE_STATUSES = frozenset({400, 401, 403, 404, 406})
 _CHARSET_RE = re.compile(r"charset=([^\s;]+)", re.IGNORECASE)

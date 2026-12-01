@@ -1,18 +1,19 @@
 {
  "date": "2026-11-20",
- "overview": "GPT-6.2 Astra 与 Hy4 开源模型爆发，Tripo 3D 工具链与 Agent 工作流迎来密集更新。",
+ "overview": "GPT-6.2 Astra 与 Tripo 联手打造惊艳的 3D 网页游戏；Gemini 4 Neon 登顶工程榜并带来强大的视频生成能力。",
  "window_text": "最近 24 小时（截止 2026-11-20 15:59 UTC）",
  "entries": [
   {
    "kind": "work",
-   "title": "Astra 6.2 花 18 美元生成的镜面海洋小游戏",
-   "summary": "用 GPT-6.2 Astra 在一个 HTML 文件中生成了包含日食倒影、星空星座互动的完整 Three.js 游戏。",
-   "how": "通过自然语言提示词让 GPT-6.2 Astra 直接输出包含所有逻辑和资源的单文件 HTML。",
+   "title": "Astra 6.2 打造的镜面海洋小游戏",
+   "summary": "开发者用 GPT-6.2 Astra 生成了一个包含镜面反射和星空互动的完整 Three.js 游戏，只需一个 HTML 文件即可运行。",
+   "how": "使用 GPT-6.2 Astra 编写完整的 Three.js 逻辑，输出为单个 HTML 文件。",
    "endorsement": "@OpenAIDevs 转发，未附评论。",
-   "why": "适合做 B 站网页互动特效或小游戏开发参考",
-   "source": "@vib3coded",
+   "why": "适合做 B 站视频开头或网页展示，技术栈极简且效果华丽。",
+   "source": "@vib3coded / @OpenAIDevs",
    "uses": [
-    "游戏"
+    "游戏",
+    "小工具"
    ],
    "models": [
     "GPT"
@@ -31,28 +32,146 @@
    "top": true,
    "category": "游戏",
    "pipeline": [
-    "GPT-6.2 Astra 生成代码",
-    "Three.js 搭建场景"
+    "GPT-6.2 Astra 写代码",
+    "Three.js 搭场景"
    ],
    "platform": "X",
+   "plain": "用 GPT-6.2 花不到 20 美元就做出了一个能看日食、点亮星座的 3D 水面互动游戏。",
+   "relevance": "你可以参考这个思路，用 AI 快速做出视觉震撼的网页小互动。",
+   "level": "入门",
    "ts": "2026-11-20T13:46:00+00:00",
    "score": 361.3325,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Tripo 联合开发的发丝级 3D 编辑工具 Kanzashi",
-   "summary": "可以将 3D 角色的头发按毛束自动分割，并支持用画笔修正和逐束自由变形。",
-   "how": "利用 Tripo 的 AI 能力对毛发网格进行拓扑重构和 UV 生成，提供可视化笔刷和 Agent 接口。",
-   "endorsement": "@tripoai（回复）：Such a brilliant tool for the Blender community!",
-   "why": "能极大提升 3D 角色动画和视觉设计的毛发处理效率",
-   "source": "@LidaMidorin",
+   "title": "Tripo 推出 AI 驱动的 3D 画布",
+   "summary": "Tripo 发布了 Agentic Canvas，允许用户通过自然语言让 AI 代理规划整个 3D 资产的创建、变体生成和多工具切换工作流。",
+   "how": "在 Tripo Agentic Canvas 中输入目标，AI 代理自动拆解任务并调用底层工具执行。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "对需要大量 3D 元素配合剧本的视频创作者来说，是提升效率的神器。",
+   "source": "@LinusEkenstam / @tripoai",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/LinusEkenstam/status/2123392055573385525"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2123633509713731585"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Tripo Agentic Canvas 规划流程",
+    "Blender 处理资产"
+   ],
+   "platform": "X",
+   "plain": "只要描述需求，AI 就能自动帮你规划 3D 建模步骤，还能随时修改细节。",
+   "relevance": "极大降低 3D 动画素材的制作门槛，不用手动一步步建模型了。",
+   "level": "进阶",
+   "ts": "2026-11-20T04:24:00+00:00",
+   "score": 158.254,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "免费开源的本地 3D 角色摄影棚",
+   "summary": "开发者基于 Tripo 合作推出了名为「きゃらすた」的本地 3D 角色工作室 Beta 版，支持动作捕捉和 MV 导出。",
+   "how": "导入 Tripo 生成的 VRM 格式角色，利用内置工具调整面部表情和动作，最后渲染成视频。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "免去了在线工具的排队和隐私问题，适合高频产出角色表演内容。",
+   "source": "@lucianlamp / @tripoai",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/lucianlamp/status/2123630000213741772"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2123642960726396938"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Tripo 生成角色",
+    "本地软件渲染"
+   ],
+   "platform": "X",
+   "plain": "一个能在自己电脑上跑的 3D 角色工作室，可以调表情、配声音、直接导出短视频。",
+   "relevance": "非常适合用来做虚拟主播演示或者定格风格的角色动画短片。",
+   "level": "入门",
+   "ts": "2026-11-20T05:01:00+00:00",
+   "score": 134.9535,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "照片秒变 Vision Pro 沉浸式风景",
+   "summary": "作者将一张冰岛瀑布的照片转化为 3D 场景，并用 AI 编程工具制作了 Apple Vision Pro 的空间交互体验。",
+   "how": "先用 ML-SHARP 提取深度图转为 3D 网格，再用 Tripo 补充前景岩石，最后用 GPT-6.2 写交互代码。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "展示了从平面图像到空间计算的完整低成本工作流。",
+   "source": "@xbh_artist / @tripoai",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xbh_artist/status/2123680650628649116"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2123719106679681067"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "ML-SHARP 转 3D 场景",
+    "GPT-6.2 Astra 写交互",
+    "Tripo 建岩石模型"
+   ],
+   "platform": "X",
+   "plain": "把一张普通的瀑布风景照，变成了可以在苹果头显里走进去看的 3D 世界。",
+   "relevance": "如果你做旅游或风光类 Vlog，可以用这招给视频加个超酷的 3D 片头。",
+   "level": "进阶",
+   "ts": "2026-11-20T10:04:00+00:00",
+   "score": 173.4945,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "发丝级精细控制的 3D 发型工具",
+   "summary": "LidaMidorin 与 Tripo 联合开发了名为 Kanzashi 的工具，实现了 3D 毛发的自动分割、独立变形和 UV 生成。",
+   "how": "作为 Blender 插件运行，支持通过 AI Agent 接口发送指令来操作毛发节点。",
+   "endorsement": "@tripoai 回复：Such a brilliant tool for the Blender community!",
+   "why": "填补了 AI 生成 3D 角色后难以微调局部细节（如头发）的空白。",
+   "source": "@LidaMidorin / @tripoai",
    "uses": [
     "3D"
    ],
-   "models": [
-    "Tripo"
-   ],
+   "models": [],
    "agents": [],
    "links": [
     {
@@ -64,26 +183,28 @@
      "url": "https://x.com/tripoai/status/2123730202681598293"
     }
    ],
-   "top": true,
-   "category": "3D",
+   "top": false,
+   "category": "其他",
    "pipeline": [
-    "Tripo 自动分割毛束",
-    "Blender 导入修改",
-    "AI Agent 操作"
+    "Tripo 生成毛发",
+    "Blender 插件处理"
    ],
    "platform": "X",
+   "plain": "能把 3D 角色的头发自动分成一簇一簇，让你像拿画笔一样随意改变发型走向。",
+   "relevance": "做毛绒定格风格或二次元 3D 动画时，不用再头疼怎么调头发了。",
+   "level": "开发者",
    "ts": "2026-11-20T10:48:00+00:00",
    "score": 174.3235,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "Kling 4.0 实现 4K 10bit HDR 视频生成",
-   "summary": "测试了 Kling 4.0 最新的 4K 10bit HDR 功能，暗部和高光细节保留极佳。",
-   "how": "先用 Kling Image 4.0 生成高质量底图，再输入 Kling 4.0 开启 4K HDR 模式生成动态画面。",
-   "endorsement": "@Kling_ai（引用点评）：A beautiful showcase of what Kling 4.0's 4K, 10-bit HDR can do.",
-   "why": "直接提升 AI 短片制作的画质上限",
-   "source": "@kraqvoid",
+   "title": "可灵 4.0 电影级 4K HDR 夜景森林",
+   "summary": "测试者展示了 Kling 4.0 新加入的 4K 分辨率和 10-bit HDR 功能，画面光影过渡极其细腻。",
+   "how": "输入特定提示词，开启 4K 和 HDR 选项进行文生视频。",
+   "endorsement": "@Kling_ai 引用点评：A beautiful showcase of what Kling 4.0's 4K, 10-bit HDR can do.",
+   "why": "验证了国产视频大模型在高端画质上的突破，适合作为高质量素材库。",
+   "source": "@kraqvoid / @Kling_ai",
    "uses": [
     "动画视频"
    ],
@@ -101,131 +222,105 @@
      "url": "https://x.com/Kling_ai/status/2123665013768606070"
     }
    ],
-   "top": true,
-   "category": "其他",
+   "top": false,
+   "category": "动画视频",
    "pipeline": [
-    "Kling Image 4.0 生成 8K 图",
-    "Kling 4.0 生成 4K HDR 视频"
+    "Kling Image 4.0 出图",
+    "Kling 4.0 生成视频"
    ],
    "platform": "X",
+   "plain": "用可灵最新的模型，仅靠一本书的光源，就生成了一段暗部细节拉满的 4K 高清森林视频。",
+   "relevance": "可以直接拿来当悬疑或奇幻短片的空镜头，省去了昂贵的实拍打光。",
+   "level": "入门",
    "ts": "2026-11-20T06:29:00+00:00",
    "score": 14.963000000000001,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "将瀑布照片转化为 Vision Pro 沉浸式 3D 空间",
-   "summary": "作者将自己拍的瀑布照片转为了可交互的 3D 场景，并在 Vision Pro 上实现了湿滑岩石的细节。",
-   "how": "使用 ML-SHARP 重建基础地形，用 Tripo 生成特定岩石模型，最后用 GPT-6.2 Astra 编写空间计算交互代码。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "提供了从现实摄影到空间计算内容的完整 AI 工作流",
-   "source": "@xbh_artist",
+   "title": "一键生成塔罗牌风格的镭射 GIF",
+   "summary": "分享了一个神级提示词，利用 Gemini 4 Neon 的代码能力，结合 Python 图像处理库生成具有神秘虹彩箔质感的 3D 悬浮 GIF。",
+   "how": "向 Gemini 4 Neon 上传原图并附带特定的 Python 脚本生成提示词。",
+   "endorsement": "",
+   "why": "典型的“一句话解决设计难题”，完美契合日常视觉物料的快速产出。",
+   "source": "@liyue_ai",
    "uses": [
-    "3D",
-    "小工具"
-   ],
-   "models": [
-    "GPT",
-    "Tripo"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://x.com/xbh_artist/status/2123680650628649116"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2123719106679681067"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "ML-SHARP 提取 3D 场景",
-    "Tripo 生成岩石资产",
-    "GPT-6.2 Astra 写 Vision Pro 代码"
-   ],
-   "platform": "X",
-   "ts": "2026-11-20T10:04:00+00:00",
-   "score": 173.4945,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "基于 Tripo 的本地 3D 角色工作室「きゃらすた」",
-   "summary": "免费公开的 PC 端 3D 角色工作室，专门配合 Tripo 生成的 VRM 模型使用。",
-   "how": "导入 Tripo 生成的 VRM 模型后，可在软件内制作表情、动作捕捉，并导出为短视频或舞蹈 MV。",
-   "endorsement": "@tripoai 转发，未附评论。",
-   "why": "非常适合用来快速产出 VTuber 或 3D 角色动画内容",
-   "source": "@lucianlamp",
-   "uses": [
-    "3D",
+    "小工具",
     "动画视频"
    ],
    "models": [
-    "Tripo"
+    "Gemini"
    ],
    "agents": [],
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/lucianlamp/status/2123630000213741772"
-    },
-    {
-     "label": "官方原帖",
-     "url": "https://x.com/tripoai/status/2123642960726396938"
-    }
-   ],
-   "top": false,
-   "category": "3D",
-   "pipeline": [
-    "Tripo 生成 VRM 角色",
-    "本地部署 3D 工作室软件"
-   ],
-   "platform": "X",
-   "ts": "2026-11-20T05:01:00+00:00",
-   "score": 134.9535,
-   "day": ""
-  },
-  {
-   "kind": "work",
-   "title": "DepthPro2：任意分辨率的单目深度估计工具",
-   "summary": "苹果最新发布的 Depth Pro 2 模型的在线体验版，支持照片和视频的深度提取。",
-   "how": "上传任意分辨率的图片或视频，模型会快速输出高精度的度量级深度图。",
-   "endorsement": "",
-   "why": "做视差动画、3D 背景分离时必备的基础工具",
-   "source": "akhaliq/DepthPro2",
-   "uses": [
-    "小工具",
-    "3D"
-   ],
-   "models": [],
-   "agents": [],
-   "links": [
-    {
-     "label": "作品",
-     "url": "https://huggingface.co/spaces/akhaliq/DepthPro2"
+     "url": "https://x.com/liyue_ai/status/2123718495275807182"
     }
    ],
    "top": false,
    "category": "工具应用",
    "pipeline": [
-    "Apple Depth Pro 2 模型",
-    "Hugging Face Spaces 部署"
+    "Python OpenCV 处理",
+    "Gemini 4 Neon 生成动效"
    ],
-   "platform": "Hugging Face",
-   "ts": "2026-11-20T01:33:00+00:00",
-   "score": 30.0,
+   "platform": "X",
+   "plain": "随便传一张图，Gemini 就能自动写代码把它变成带有金色边框和彩虹光泽的循环动图。",
+   "relevance": "做视频封面或者社交媒体配图时，能让静态海报瞬间变得高级且有动感。",
+   "level": "入门",
+   "ts": "2026-11-20T10:02:00+00:00",
+   "score": 227.596,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "Antigravity 桌面端原生支持 SSH 远程连接",
-   "summary": "除了 Remote Control，现在可以直接在 Antigravity 桌面应用中通过 SSH 连接到远程服务器。",
-   "how": "在设置中配置 SSH 凭据即可无缝接管远程终端环境。",
+   "kind": "work",
+   "title": "用 Claude 写的村庄 3D 驾驶模拟器",
+   "summary": "Show HN 热门项目，作者是一个后端工程师，借助 Claude 从零构建了包含多辆车、多人联机的乡村驾驶模拟游戏。",
+   "how": "主要依靠 Claude Code 生成前端 WebGL 渲染逻辑和后端状态同步代码。",
    "endorsement": "",
-   "why": "方便在云端 GPU 服务器上跑大模型或复杂编译任务",
+   "why": "非常接地气的周末小项目灵感，适合做成“我用 AI 还原了家乡”的爆款视频。",
+   "source": "johnwards / Show HN",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://cherwellvalleymotorclub.app"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50574412"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Claude Code 辅助开发",
+    "WebGL 渲染地图"
+   ],
+   "platform": "网站",
+   "plain": "一个程序员用 Claude 花了一周时间，把自己老家变成了能在浏览器里开车的 3D 地图。",
+   "relevance": "证明了即使是不太懂复杂图形学的普通人，也能靠 AI 做出极具个人色彩的趣味网站。",
+   "level": "入门",
+   "ts": "2026-11-20T13:32:00+00:00",
+   "score": 396.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 桌面端支持原生 SSH",
+   "summary": "Antigravity 桌面应用正式加入了原生 SSH 支持，除了远程控制外，现在可以直接通过 SSH 连接到远程服务器进行开发。",
+   "how": "在 Antigravity 设置中配置 SSH 密钥和主机地址即可连接。",
+   "endorsement": "",
+   "why": "补齐了大型项目开发的最后一块拼图，提升了云开发体验。",
    "source": "@antigravity",
    "uses": [
     "工作流"
@@ -244,17 +339,56 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "谷歌的 AI 编程工具现在可以直接连上你的远程服务器干活了，不用来回切终端。",
+   "relevance": "如果你在云端跑复杂的渲染或训练任务，现在管理起来会方便很多。",
+   "level": "开发者",
    "ts": "2026-11-19T18:00:00+00:00",
    "score": 5218.259,
    "day": ""
   },
   {
+   "kind": "tip",
+   "title": "Codex 移动端隐藏快捷手势",
+   "summary": "官方产品经理透露，Codex 移动端可以通过双击 Home 键快速新建聊天，并且长按底部标签栏可以自定义排序。",
+   "how": "在 iOS 设备上打开 Codex，双击 Home 键即可触发新建会话。",
+   "endorsement": "@thsottiaux 回复：Just press home again",
+   "why": "这种信息差技巧能显著提升日常移动办公的效率。",
+   "source": "@thsottiaux",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/IsaiahJGonzalez/status/2123589872581493010"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/thsottiaux/status/2123626048185336175"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "在手机上用 Codex 时，双击 Home 键就能瞬间清空当前屏幕开始新对话。",
+   "relevance": "让你在通勤路上也能以极快的速度发起新的 AI 问答。",
+   "level": "入门",
+   "ts": "2026-11-20T03:54:00+00:00",
+   "score": 48.9335,
+   "day": ""
+  },
+  {
    "kind": "update",
-   "title": "Gemini API 推出 Tool Retrieval 按需加载工具",
-   "summary": "允许 Agent 扩展到数百个工具而不导致上下文膨胀，按需加载参数 Schema。",
-   "how": "在调用 Gemini API 时启用 Tool Retrieval 功能，系统会自动检索并注入当前需要的工具定义。",
+   "title": "Gemini API 引入智能工具检索",
+   "summary": "Google 宣布在 Gemini API 中加入 Tool Retrieval 功能，允许模型动态加载数百个工具的参数架构，避免上下文膨胀。",
+   "how": "在调用 API 时启用 Tool Retrieval 选项，系统会自动根据意图匹配并注入相关工具定义。",
    "endorsement": "",
-   "why": "构建复杂 MCP 或多工具 Agent 时的核心防降智技巧",
+   "why": "解决了 Agent 开发中最头疼的上下文长度限制问题。",
    "source": "@googledevs",
    "uses": [
     "工作流"
@@ -273,46 +407,52 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "就算你给 AI 挂了几百个外部工具，它也能按需只读取需要的部分，不会因此变笨或卡顿。",
+   "relevance": "如果你想做一个集成了很多功能的超级助手，这个更新能帮你省下大量的算力成本。",
+   "level": "开发者",
    "ts": "2026-11-19T19:06:00+00:00",
    "score": 1065.801,
    "day": ""
   },
   {
    "kind": "update",
-   "title": "OpenAI Responses API 优化多轮推理缓存",
-   "summary": "GPT-6.2 的每个推理项现在都与之前的对话历史绑定，保持历史不变可大幅减少 Token 消耗。",
-   "how": "在构建 Agent 时，不要修改早期的消息记录，而是不断追加新的 turn，以命中前缀缓存。",
+   "title": "Claude Code 增强安全信任弹窗",
+   "summary": "Claude Code v2.1.329 版本新增了信任对话框，会在执行文件夹级别的 Hooks 之前警告用户其声明位置。",
+   "how": "升级至最新版后，首次在新目录运行带有自定义 Hook 的项目时会自动弹出提示。",
    "endorsement": "",
-   "why": "降低长文本剧本生成或复杂代码库分析的 API 成本",
-   "source": "@OpenAIDevs",
+   "why": "对于重度依赖本地 AI 代理的用户，这是必不可少的安全屏障。",
+   "source": "Claude Code Releases",
    "uses": [
     "工作流"
    ],
-   "models": [
-    "GPT"
+   "models": [],
+   "agents": [
+    "Claude Code"
    ],
-   "agents": [],
    "links": [
     {
-     "label": "原文",
-     "url": "https://x.com/OpenAIDevs/status/2123566018866151579"
+     "label": "GitHub",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
     }
    ],
    "top": false,
    "category": "",
    "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-19T23:56:00+00:00",
-   "score": 1299.91,
+   "platform": "GitHub",
+   "plain": "当你让 Claude 运行一些自动化脚本时，它会先明确告诉你这些规则是从哪里来的，防止被恶意篡改。",
+   "relevance": "保护你在用 AI 批量处理文件或改代码时的数据绝对安全。",
+   "level": "开发者",
+   "ts": "2026-11-19T22:14:00+00:00",
+   "score": 0.0,
    "day": ""
   },
   {
    "kind": "tip",
-   "title": "Antigravity 高效组合：Orchestrator + /swarm",
-   "summary": "实测发现 Antigravity 中直接使用 Orchestrator (Neon) 配合 /swarm 命令可以省去大量摸索时间。",
-   "how": "在 Antigravity 界面选择 Neon 作为编排器，然后使用 /swarm 启动多智能体协作。",
+   "title": "Antigravity 无脑配置公式",
+   "summary": "经过一天的重度测试，博主总结出在 Antigravity 中最高效的配置方案：选择 Orchestrator (Neon) 并加上 /swarm 后缀。",
+   "how": "在 Antigravity 的输入框末尾添加 `/swarm`，并确保后台调度器设置为 `Orchestrator (Neon)`。",
    "endorsement": "",
-   "why": "直接抄作业，提升日常 AI 编程工具的出码率",
+   "why": "极具实操价值的避坑指南，能立刻改善你的 AI 编程体验。",
    "source": "@hylarucoder",
    "uses": [
     "工作流"
@@ -333,138 +473,24 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "别纠结选什么模式了，直接用 Orchestrator 搭配 /swarm 命令，是目前公认最省心高效的组合。",
+   "relevance": "帮你跳过漫长的摸索期，直接用上最强的多智能体协作能力。",
+   "level": "进阶",
    "ts": "2026-11-20T02:34:00+00:00",
    "score": 518.1615,
    "day": ""
   },
   {
-   "kind": "tip",
-   "title": "Gemini 4 Neon 镭射塔罗牌动图生成提示词",
-   "summary": "分享了一段能让 Gemini 4 Neon 编写 Python 代码，将任意图片转为 3D 悬浮循环 GIF 的提示词。",
-   "how": "上传原图并输入指定 Prompt，要求模型使用 OpenCV、NumPy 等库生成带有鎏金质感和虹彩箔效果的代码。",
-   "endorsement": "",
-   "why": "可直接用于设计具有高级感的动态海报或视频素材",
-   "source": "@liyue_ai",
-   "uses": [
-    "小工具",
-    "动画视频"
-   ],
-   "models": [
-    "Gemini"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/liyue_ai/status/2123718495275807182"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-20T10:02:00+00:00",
-   "score": 227.596,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "Claude Code v2.1.329 增加 Hooks 安全警告",
-   "summary": "新版本在托管设置中的 hooks 加载失败时，会在对话和非交互式主机中发出警告。",
-   "how": "升级至最新版即可生效，有助于排查自定义工作流中的静默错误。",
-   "endorsement": "",
-   "why": "保障自动化脚本和插件的稳定运行",
-   "source": "Claude Code Releases",
-   "uses": [
-    "工作流"
-   ],
-   "models": [],
-   "agents": [
-    "Claude Code"
-   ],
-   "links": [
-    {
-     "label": "GitHub",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "GitHub",
-   "ts": "2026-11-19T22:14:00+00:00",
-   "score": 0.0,
-   "day": ""
-  },
-  {
-   "kind": "update",
-   "title": "腾讯 Hy4 开源多模态旗舰模型",
-   "summary": "Hy4 开放权重，拥有 770B 总参数量，支持 1M 上下文窗口及文本、图像、视频理解。",
-   "how": "已在 Hugging Face 和 vLLM 等平台上线，支持本地部署和 API 调用。",
-   "endorsement": "",
-   "why": "强大的开源底座，适合做私有化部署的视频分析或长文档处理",
-   "source": "@TencentHunyuan",
-   "uses": [
-    "趋势"
-   ],
-   "models": [
-    "Hunyuan"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/TencentHunyuan/status/2123625549147070538"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-20T03:52:00+00:00",
-   "score": 1878.1615,
-   "day": ""
-  },
-  {
    "kind": "opinion",
-   "title": "GPT-6.2 Sol 复杂编码表现不及 Opus 5.5",
-   "summary": "重度测试表明，在处理复杂代码任务时，GPT-6.2 Sol 的结果仍需 Opus 5.5 来修复。",
-   "how": "建议简单任务用 Sol，复杂架构和代码编写仍首选 Opus 5.5。",
+   "title": "AI 时代的自动化思维转变",
+   "summary": "博主分享了不同于传统“手把手教 Bot”的理念，提倡建立“目标 → 验收标准 → 改进”的循环，让 AI 自主探索路径。",
+   "how": "在 Prompt 中弱化具体操作步骤，强化最终交付物的质量标准和自检要求。",
    "endorsement": "",
-   "why": "帮助你在不同编程任务中合理分配模型额度",
+   "why": "直击当前 AI 提示词工程的痛点，提供了更高维度的驾驭方法。",
    "source": "@dotey",
    "uses": [
+    "工作流",
     "趋势"
-   ],
-   "models": [
-    "GPT",
-    "Claude"
-   ],
-   "agents": [],
-   "links": [
-    {
-     "label": "原文",
-     "url": "https://x.com/dotey/status/2123676175021281770"
-    }
-   ],
-   "top": false,
-   "category": "",
-   "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-20T07:13:00+00:00",
-   "score": 265.6315,
-   "day": ""
-  },
-  {
-   "kind": "opinion",
-   "title": "Lauren Tan 的 Agent 自动化入门指南",
-   "summary": "分享了关于如何与 AI 协作的新思路：强调目标设定和验收标准，而非干涉中间步骤。",
-   "how": "采用“目标 → 验收 → 改进”的循环模式，让 AI 自主规划执行路径。",
-   "endorsement": "",
-   "why": "提升你指挥 AI 完成复杂项目的工作流思维",
-   "source": "@dotey",
-   "uses": [
-    "工作流"
    ],
    "models": [],
    "agents": [],
@@ -478,45 +504,51 @@
    "category": "",
    "pipeline": [],
    "platform": "X",
+   "plain": "不要教 AI 每一步怎么走，而是告诉它你要什么结果，让它自己去想办法达成。",
+   "relevance": "这种思路特别适合用来指导 AI 帮你写长篇剧本或策划复杂的视频分镜。",
+   "level": "进阶",
    "ts": "2026-11-20T06:41:00+00:00",
    "score": 566.964,
    "day": ""
   },
   {
-   "kind": "work",
-   "title": "@itssotsot: I asked GPT 6.2 Astra to create a video of a POV",
-   "summary": "I asked GPT 6.2 Astra to create a video of a POV of a spider. Even though the whole thing is perfect. I expected that it would make it how a spider actually see",
-   "how": "",
+   "kind": "opinion",
+   "title": "程序员的本质从未改变",
+   "summary": "探讨 AI 时代编程的本质，认为从打孔卡到汇编再到现在的 LLM，人与机器沟通的抽象层级变了，但解决问题的内核没变。",
+   "how": "无需动手，阅读思考即可。",
    "endorsement": "",
-   "why": "",
-   "source": "官方点名的社区作品",
+   "why": "缓解技术焦虑，帮助非科班出身的创作者建立使用 AI 的信心。",
+   "source": "@dotey",
    "uses": [
-    "小工具"
+    "趋势"
    ],
    "models": [],
    "agents": [],
    "links": [
     {
-     "label": "作品",
-     "url": "https://x.com/itssotsot/status/2123752414679334944"
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2123490519930024397"
     }
    ],
    "top": false,
-   "category": "其他",
+   "category": "",
    "pipeline": [],
    "platform": "X",
-   "ts": "2026-11-20T15:59:00+00:00",
-   "score": 248.594,
+   "plain": "虽然现在是自然语言指挥电脑，但核心依然是把模糊的想法变成精确的逻辑规则。",
+   "relevance": "提醒我们在使用 AI 时，依然要重视逻辑梳理和需求定义的清晰度。",
+   "level": "入门",
+   "ts": "2026-11-19T18:56:00+00:00",
+   "score": 742.4575,
    "day": ""
   },
   {
    "kind": "work",
-   "title": "@diegocabezas01: GPT-6.2 Astra Max: Build a fully interactiv",
-   "summary": "GPT-6.2 Astra Max: Build a fully interactive, procedurally generated 3D city that runs in a web browser.... 官方点名: @OpenAIDevs（转发） · 官方原帖",
+   "title": "AI Model Market Daily (VIDraft/AI-Model-Market)",
+   "summary": "Daily market board for AI models, AMM 100 and security",
    "how": "",
    "endorsement": "",
    "why": "",
-   "source": "官方点名的社区作品",
+   "source": "Hugging Face Spaces",
    "uses": [
     "小工具"
    ],
@@ -525,77 +557,76 @@
    "links": [
     {
      "label": "作品",
-     "url": "https://x.com/diegocabezas01/status/2123457271892181479"
+     "url": "https://huggingface.co/spaces/VIDraft/AI-Model-Market"
     }
    ],
    "top": false,
-   "category": "其他",
+   "category": "工具应用",
    "pipeline": [],
-   "platform": "X",
-   "ts": "2026-11-20T15:59:00+00:00",
-   "score": 132.9605,
+   "platform": "Hugging Face",
+   "plain": "",
+   "relevance": "",
+   "level": "",
+   "ts": "2026-11-20T03:17:00+00:00",
+   "score": 27.0,
    "day": ""
   }
  ],
  "agent_cards": [
   {
-   "agent": "Antigravity",
-   "change": "桌面端新增原生 SSH 支持；社区推荐无脑使用 Orchestrator (Neon) + /swarm 组合。",
-   "tip": "尝试在 Antigravity 中配置 SSH 直连你的云端算力节点，或使用 /swarm 启动多智能体协作。",
-   "links": [
-    {
-     "label": "SSH 更新",
-     "url": "https://x.com/antigravity/status/2123476398601908551"
-    },
-    {
-     "label": "Swarm 技巧",
-     "url": "https://x.com/hylarucoder/status/2123605956240216185"
-    }
-   ]
-  },
-  {
    "agent": "Claude Code",
-   "change": "v2.1.329 版本增加了针对 Hooks 声明位置和加载失败的显式警告。",
-   "tip": "如果你依赖复杂的自定义 Hooks 工作流，升级后可更快定位静默失效的配置问题。",
+   "change": "v2.1.329 增加了针对文件夹 Hooks 的信任警告，并在非交互式环境中显示加载失败的提示。",
+   "tip": "在处理新项目时，注意观察弹出的信任对话框，确认自动化脚本的来源是否安全。",
    "links": [
     {
-     "label": "Release Notes",
+     "label": "原文",
      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
     }
    ]
   },
   {
    "agent": "Codex",
-   "change": "被 OpenAI 内部用于 Performance Factory，自动化追踪和调查代码性能回归。",
-   "tip": "可以参考其“perf-forensics”技能的设计思路，为你的 Agent 编写标准化的排障 Skill。",
+   "change": "移动端界面优化，支持更灵活的标签页管理和快捷操作。",
+   "tip": "双击 Home 键快速新建对话；长按底部标签栏可自定义常用功能的顺序。",
    "links": [
     {
      "label": "原文",
-     "url": "https://x.com/OpenAIDevs/status/2123471880292299171"
+     "url": "https://x.com/thsottiaux/status/2123626421138702627"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "桌面端正式加入原生 SSH 支持，可直接连接远程服务器。",
+   "tip": "推荐使用 Orchestrator (Neon) + /swarm 的组合，以获得最佳的多智能体协作性能。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2123476398601908551"
     }
    ]
   }
  ],
  "actions": [
   {
-   "title": "测试 Tripo 发丝级 3D 编辑工具",
-   "use": "3D",
-   "direction": "了解趋势 / 改进工作流",
+   "title": "复刻一个带镜面反射的网页小游戏",
+   "use": "游戏",
+   "direction": "内容选题 / 做小工具",
    "time": "半天",
-   "first_step": "访问 @LidaMidorin 的原帖链接，下载或试用 Kanzashi 工具，看看能否解决你之前做 3D 角色时的毛发痛点。",
+   "first_step": "打开 ChatGPT 或 Claude，输入：“帮我用 Three.js 写一个单文件的 HTML 页面，实现一个平静的湖面，点击水面会有波纹扩散，背景是星空。”",
    "links": [
     {
      "label": "基于",
-     "url": "https://x.com/LidaMidorin/status/2123724421647179850"
+     "url": "https://x.com/vib3coded/status/2123475293575037089"
     }
    ]
   },
   {
-   "title": "用 Gemini 4 Neon 批量生成高级感动图",
-   "use": "动画视频",
-   "direction": "内容选题 / 做小工具",
+   "title": "尝试用 AI 自动生成高级感海报动图",
+   "use": "小工具",
+   "direction": "改进工作流",
    "time": "30 分钟",
-   "first_step": "复制 @liyue_ai 分享的“镭射塔罗牌”提示词，上传几张你的静态设计稿给 Gemini 4 Neon，让它直接吐出 Python 代码并生成 GIF。",
+   "first_step": "找一张喜欢的图片，发给 Gemini 4 Neon，附上那条“生成鎏金塔罗牌质感 GIF”的提示词，看看它写出的 Python 代码效果如何。",
    "links": [
     {
      "label": "基于",
@@ -604,24 +635,11 @@
    ]
   },
   {
-   "title": "优化你的多轮对话 API 成本",
+   "title": "优化你的 AI 编程工具配置",
    "use": "工作流",
    "direction": "改进工作流",
-   "time": "30 分钟",
-   "first_step": "检查你正在使用的 Agent 框架（如 LangChain 或自研脚本），确保在调用 GPT-6.2 时只追加新消息，绝不修改历史数组，以吃满前缀缓存。",
-   "links": [
-    {
-     "label": "基于",
-     "url": "https://x.com/OpenAIDevs/status/2123566018866151579"
-    }
-   ]
-  },
-  {
-   "title": "体验 Antigravity 的 Swarm 模式",
-   "use": "工作流",
-   "direction": "改进工作流",
-   "time": "一个周末",
-   "first_step": "打开 Antigravity 桌面端，切换到 Orchestrator (Neon) 模式，尝试用 /swarm 命令让它同时处理前端 UI 和后端逻辑的拆分任务。",
+   "time": "10 分钟",
+   "first_step": "打开 Antigravity，在设置里检查是否可以连接你的云服务器；或者在手机 Codex 上试试双击 Home 键新建对话的手感。",
    "links": [
     {
      "label": "基于",
@@ -632,25 +650,24 @@
  ],
  "summaries": {
   "works": [
-   "GPT-6.2 Astra 生成单文件 Three.js 游戏与 3D 城市",
-   "Tripo 联合发布发丝级 3D 编辑工具 Kanzashi 与 VRM 角色工作室",
-   "Apple Depth Pro 2 支持任意分辨率照片视频深度估计"
+   "Astra 6.2 花 $18.21 写出单文件 Three.js 镜面海洋游戏",
+   "Tripo 推出 Agentic Canvas，用自然语言规划 3D 工作流",
+   "LidaMidorin 结合 Tripo 制作毛发自动分割与变形工具"
   ],
   "tips": [
-   "Antigravity 桌面端原生支持 SSH 远程连接",
-   "Gemini API 推出 Tool Retrieval 解决上下文膨胀问题",
-   "OpenAI Responses API 优化多轮对话推理缓存机制"
+   "Antigravity 桌面端原生支持 SSH 连接远程服务器",
+   "Codex App 可通过长按快速自定义底部标签栏",
+   "Gemini API 新增 Tool Retrieval，按需加载参数减少 Token 消耗"
   ],
   "agents": [
-   "Claude Code v2.1.329 增加 Hooks 加载失败警告",
-   "Codex 在 OpenAI 内部用于自动化性能回归调查",
-   "Antigravity 推荐无脑使用 Orchestrator (Neon) + /swarm 模式"
+   "Claude Code v2.1.329 增加针对文件夹 Hooks 声明位置的信任警告",
+   "Codex 移动端更新：按 Home 键即可快速新建对话",
+   "OpenAI Responses API 优化推理缓存机制，编辑历史消息不再导致前缀失效"
   ]
  },
  "routes": [
-  "Tripo 生成/编辑 3D 资产 → GPT-6.2 Astra 编写交互逻辑 → Three.js 渲染场景",
-  "Kling Image 4.0 生成 8K 高清底图 → Kling 4.0 驱动 4K HDR 视频生成",
-  "ML-SHARP 将照片转为 3D 场景 → Tripo 补充细节 → GPT-6.2 Astra 编写 Vision Pro 交互代码"
+  "GPT-6.2 Astra 编写逻辑 → three.js 渲染场景 → 单 HTML 文件发布",
+  "Tripo AI 生成基础模型 → Blender MCP 绑定骨骼 → Vision Pro 空间交互"
  ],
  "check_summary": "出处与数字均能在原始素材中找到",
  "removed": [],
