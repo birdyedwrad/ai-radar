@@ -1,15 +1,15 @@
 {
   "run_date": "2026-12-01",
-  "generated_at": "2026-12-01T04:45:09.475057+00:00",
+  "generated_at": "2026-12-01T06:39:58.228905+00:00",
   "totals": {
     "sources": 32,
     "ok": 31,
     "warn": 0,
     "error": 0,
     "disabled": 1,
-    "fetched_count": 1495,
-    "filtered_count": 186,
-    "new_count": 145
+    "fetched_count": 1466,
+    "filtered_count": 126,
+    "new_count": 164
   },
   "results": [
     {
@@ -20,7 +20,7 @@
       "fetched_count": 10,
       "filtered_count": 1,
       "new_count": 1,
-      "elapsed_ms": 68,
+      "elapsed_ms": 214,
       "error": "",
       "note": ""
     },
@@ -30,9 +30,9 @@
       "section": "tools",
       "status": "ok",
       "fetched_count": 10,
-      "filtered_count": 5,
-      "new_count": 5,
-      "elapsed_ms": 37,
+      "filtered_count": 6,
+      "new_count": 6,
+      "elapsed_ms": 108,
       "error": "",
       "note": ""
     },
@@ -44,7 +44,7 @@
       "fetched_count": 10,
       "filtered_count": 2,
       "new_count": 2,
-      "elapsed_ms": 401,
+      "elapsed_ms": 175,
       "error": "",
       "note": ""
     },
@@ -56,7 +56,7 @@
       "fetched_count": 9,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 34,
+      "elapsed_ms": 108,
       "error": "",
       "note": ""
     },
@@ -68,7 +68,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 510,
+      "elapsed_ms": 171,
       "error": "",
       "note": ""
     },
@@ -80,7 +80,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 433,
+      "elapsed_ms": 131,
       "error": "",
       "note": ""
     },
@@ -92,7 +92,7 @@
       "fetched_count": 36,
       "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 187,
+      "elapsed_ms": 185,
       "error": "",
       "note": ""
     },
@@ -104,7 +104,7 @@
       "fetched_count": 137,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 345,
+      "elapsed_ms": 466,
       "error": "",
       "note": ""
     },
@@ -116,7 +116,7 @@
       "fetched_count": 152,
       "filtered_count": 1,
       "new_count": 1,
-      "elapsed_ms": 363,
+      "elapsed_ms": 345,
       "error": "",
       "note": ""
     },
@@ -128,7 +128,7 @@
       "fetched_count": 168,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 299,
+      "elapsed_ms": 314,
       "error": "",
       "note": ""
     },
@@ -140,7 +140,7 @@
       "fetched_count": 20,
       "filtered_count": 5,
       "new_count": 2,
-      "elapsed_ms": 180,
+      "elapsed_ms": 271,
       "error": "",
       "note": ""
     },
@@ -152,7 +152,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 34,
+      "elapsed_ms": 314,
       "error": "",
       "note": ""
     },
@@ -164,7 +164,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 17,
+      "elapsed_ms": 183,
       "error": "",
       "note": ""
     },
@@ -176,7 +176,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 256,
+      "elapsed_ms": 280,
       "error": "",
       "note": ""
     },
@@ -188,7 +188,7 @@
       "fetched_count": 15,
       "filtered_count": 3,
       "new_count": 1,
-      "elapsed_ms": 157,
+      "elapsed_ms": 49,
       "error": "",
       "note": ""
     },
@@ -200,7 +200,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 361,
+      "elapsed_ms": 233,
       "error": "",
       "note": ""
     },
@@ -212,7 +212,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 289,
+      "elapsed_ms": 185,
       "error": "",
       "note": ""
     },
@@ -224,7 +224,7 @@
       "fetched_count": 15,
       "filtered_count": 5,
       "new_count": 1,
-      "elapsed_ms": 257,
+      "elapsed_ms": 99,
       "error": "",
       "note": ""
     },
@@ -236,7 +236,7 @@
       "fetched_count": 15,
       "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 32,
+      "elapsed_ms": 254,
       "error": "",
       "note": ""
     },
@@ -248,7 +248,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 230,
+      "elapsed_ms": 209,
       "error": "",
       "note": ""
     },
@@ -272,7 +272,7 @@
       "fetched_count": 30,
       "filtered_count": 12,
       "new_count": 12,
-      "elapsed_ms": 74,
+      "elapsed_ms": 102,
       "error": "",
       "note": ""
     },
@@ -284,7 +284,7 @@
       "fetched_count": 50,
       "filtered_count": 7,
       "new_count": 7,
-      "elapsed_ms": 69,
+      "elapsed_ms": 140,
       "error": "",
       "note": ""
     },
@@ -296,7 +296,7 @@
       "fetched_count": 21,
       "filtered_count": 21,
       "new_count": 21,
-      "elapsed_ms": 1245,
+      "elapsed_ms": 1163,
       "error": "",
       "note": ""
     },
@@ -308,7 +308,7 @@
       "fetched_count": 108,
       "filtered_count": 3,
       "new_count": 1,
-      "elapsed_ms": 1471,
+      "elapsed_ms": 1372,
       "error": "",
       "note": ""
     },
@@ -320,7 +320,7 @@
       "fetched_count": 0,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 22453,
+      "elapsed_ms": 22104,
       "error": "",
       "note": ""
     },
@@ -332,7 +332,7 @@
       "fetched_count": 16,
       "filtered_count": 13,
       "new_count": 0,
-      "elapsed_ms": 3852,
+      "elapsed_ms": 5130,
       "error": "",
       "note": ""
     },
@@ -344,7 +344,7 @@
       "fetched_count": 15,
       "filtered_count": 12,
       "new_count": 3,
-      "elapsed_ms": 597,
+      "elapsed_ms": 639,
       "error": "",
       "note": "已过滤可疑仓库: thakordipak8347/antigravity-skills-engine (212 stars but 0 forks (likely star-farmed)); Godswill1234-ux/pursr-qa-tool (212 stars but 0 forks (likely star-farmed)); demir02dz/claude-code-cli (211 stars but 0 forks (likely star-farmed))"
     },
@@ -353,10 +353,10 @@
       "source_name": "Hacker News Front Page",
       "section": "community",
       "status": "ok",
-      "fetched_count": 9,
-      "filtered_count": 9,
-      "new_count": 8,
-      "elapsed_ms": 246,
+      "fetched_count": 8,
+      "filtered_count": 8,
+      "new_count": 9,
+      "elapsed_ms": 1613,
       "error": "",
       "note": ""
     },
@@ -368,7 +368,7 @@
       "fetched_count": 18,
       "filtered_count": 2,
       "new_count": 2,
-      "elapsed_ms": 304,
+      "elapsed_ms": 2999,
       "error": "",
       "note": ""
     },
@@ -377,24 +377,24 @@
       "source_name": "X (twitterapi.io)",
       "section": "x",
       "status": "ok",
-      "fetched_count": 41,
-      "filtered_count": 35,
-      "new_count": 35,
-      "elapsed_ms": 4692,
+      "fetched_count": 15,
+      "filtered_count": 13,
+      "new_count": 46,
+      "elapsed_ms": 3301,
       "error": "",
-      "note": "已过滤 6 条闲聊 / 纯链接 / 低互动推文"
+      "note": "已过滤 2 条闲聊 / 纯链接 / 低互动推文"
     },
     {
       "source_id": "x_official",
       "source_name": "X 官方号点名",
       "section": "official_picks",
       "status": "ok",
-      "fetched_count": 480,
-      "filtered_count": 44,
-      "new_count": 43,
-      "elapsed_ms": 48324,
+      "fetched_count": 478,
+      "filtered_count": 6,
+      "new_count": 49,
+      "elapsed_ms": 49437,
       "error": "",
-      "note": "社区作品 22 条，官方动态 22 条"
+      "note": "社区作品 3 条，官方动态 3 条"
     }
   ]
 }
