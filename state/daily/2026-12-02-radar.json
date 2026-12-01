@@ -1,0 +1,869 @@
+{
+ "date": "2026-12-02",
+ "overview": "Seed Audio 1.5 爆发：漫剧与视频配音工作流被重塑，多款 3D 与 SVG 工具可试。",
+ "window_text": "最近 48 小时（截止 2026-12-01 23:19 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "用日常环境音和 Gemini 4 Carbon 做出交互式音乐原型",
+   "summary": "作者使用 Gemini 4 Carbon 将日常环境音制作成音乐原型 Everytone，并在推文中分享了原型链接与制作过程。",
+   "how": "基于 Gemini 4 Carbon 处理日常声音素材生成交互音乐原型。",
+   "endorsement": "@antigravity（引用点评）：Alexander Chen 制作的 Everytone",
+   "why": "声音交互创意强，适合拆解成 B 站趣味选题。",
+   "source": "@alexanderchen",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/alexanderchen/status/2120273077707985018"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/antigravity/status/2127893306587676820"
+    }
+   ],
+   "top": true,
+   "category": "音乐",
+   "pipeline": [
+    "采集日常环境音",
+    "Gemini 4 Carbon 编曲"
+   ],
+   "platform": "X",
+   "plain": "用身边常见的声音当乐器，让 Google 的新模型帮你编成曲子，还能直接在线试玩。",
+   "relevance": "适合做 B 站创意短片配乐或声音设计选题。",
+   "level": "入门",
+   "ts": "2026-12-01T22:31:00+00:00",
+   "score": 92.084,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Vision Pro 隔空投送：捏取手机照片直接走进 3D 场景",
+   "summary": "作者在 Apple Vision Pro 上实现了一个酷炫的隔空投送交互，把 iPhone 照片直接变成可走入的 3D 银杏场景。",
+   "how": "用 GPT 6.2 Astra 编写交互逻辑，ML-SHARP 将单张照片转为 3D 场景，Tripo 生成银杏叶模型。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "3D 空间交互惊艳，结合 Tripo 的流程可借鉴。",
+   "source": "@xbh_artist",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xbh_artist/status/2123045064280571987"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2127813859918672231"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "GPT 6.2 Astra 写交互",
+    "ML-SHARP 照片转 3D 场景",
+    "Tripo 生成银杏叶资产"
+   ],
+   "platform": "X",
+   "plain": "用手指从 iPhone 捏一张照片拖到头显里，张开手就能直接走进去看立体场景。",
+   "relevance": "展示照片转 3D 与空间交互的新玩法，了解即可。",
+   "level": "入门",
+   "ts": "2026-12-01T17:15:00+00:00",
+   "score": 4748.8555,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "让 GPT 6.2 Astra 在 Blender 里 30 分钟建出纽约卧室",
+   "summary": "作者使用 GPT 6.2 Astra 在约 30 分钟内于 Blender 中完成了自己的纽约卧室 3D 建模。",
+   "how": "通过 GPT 6.2 Astra 在 Blender 中自动建模，耗时约 30 分钟。",
+   "endorsement": "@OpenAIDevs（回复）：@kaanaricioglu 现在去把建出来的电脑屏幕里的卧室也建出来吧",
+   "why": "30 分钟出完整室内场景，适合 3D 自动化参考。",
+   "source": "@kaanaricioglu",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kaanaricioglu/status/2126248462538719409"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2127873822799904960"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "GPT 6.2 Astra 控制建模",
+    "Blender 输出卧室场景"
+   ],
+   "platform": "X",
+   "plain": "不用自己手动拉模型，让 AI 花半小时直接在 Blender 里搭出一间细节满满的卧室。",
+   "relevance": "做 3D 动画背景或场景概念图时能大幅省时间。",
+   "level": "进阶",
+   "ts": "2026-12-01T21:13:00+00:00",
+   "score": 4.194,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 Fable 5.2 和 fal MCP 做出可在线试玩的特效 Demo",
+   "summary": "作者使用 Fable 5.2 与 fal MCP 制作了一个可在线试玩的 VFX 视觉特效 Demo。",
+   "how": "结合 Fable 5.2 与 fal MCP 构建可交互特效演示。",
+   "endorsement": "",
+   "why": "可在线试玩的 AI 游戏特效，直观感受新工作流。",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2127801225836130765"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Fable 5.2 生成逻辑",
+    "fal MCP 调用视觉特效"
+   ],
+   "platform": "X",
+   "plain": "一个可以直接在网页里点开试玩的游戏视觉特效演示，背后是新模型加插件拼出来的。",
+   "relevance": "想用 AI 做游戏特效或小游戏原型时能直接参考。",
+   "level": "入门",
+   "ts": "2026-12-01T16:25:00+00:00",
+   "score": 193.2885,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "指挥 Claude 在虚幻引擎 5.8 重建《银翼杀手》街道",
+   "summary": "作者指挥 Claude 通过 Blender MCP 建模、Tripo 生成资产，并在 Unreal Engine 5.8 中配合自定义雨景着色器重建了《银翼杀手》Bradbury 街道。",
+   "how": "Claude 通过 Blender MCP 控制建模 + Tripo 生成资产 + UE 5.8 自定义雨景系统与着色器。",
+   "endorsement": "",
+   "why": "完整展示了 Claude + Blender MCP + Tripo 的 3D 管线。",
+   "source": "@echtzeittokyo",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Claude",
+    "Tripo"
+   ],
+   "agents": [
+    "Blender MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2127871736582660212"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Claude 控 Blender MCP 建模",
+    "Tripo 生成 3D 资产",
+    "UE 5.8 渲染雨夜着色器"
+   ],
+   "platform": "X",
+   "plain": "让 Claude 遥控 Blender 建模，再配合 Tripo 生成物件，最后在虚幻引擎里做出赛博朋克雨夜。",
+   "relevance": "做高精度 3D 短片或赛博朋克场景的现成流水线。",
+   "level": "开发者",
+   "ts": "2026-12-01T21:05:00+00:00",
+   "score": 19.774,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "一键直出《疯狂山脉》广播漫剧：只用图音模型+代码动态",
+   "summary": "作者用 Gemini 4 Neon + Seed Audio 1.5 + Seedream 5.5 及自定义 Skill 一键直出克苏鲁神话《疯狂山脉》广播漫剧，所有动态由 Neon 写代码完成。",
+   "how": "Seedream 5.5 出图 + Seed Audio 1.5 一次输出音效/音乐/多人音色 + Gemini 4 Neon 编写动态代码。",
+   "endorsement": "",
+   "why": "代码驱动动态+多模态音频，极契合你的创作流。",
+   "source": "@op7418",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Gemini",
+    "Seedance"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/op7418/status/2127721859643003234"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Seedream 5.5 生成画面",
+    "Seed Audio 1.5 生成音效配音",
+    "Gemini 4 Neon 写代码做动态"
+   ],
+   "platform": "X",
+   "plain": "不用视频生成模型，而是让 AI 画图、配多人广播剧声音，再用代码让画面动起来。",
+   "relevance": "和你做 B 站短片、SVG/代码动画的思路高度契合。",
+   "level": "进阶",
+   "ts": "2026-12-01T11:09:00+00:00",
+   "score": 78.033,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "选中任意文字按快捷键，一键生成 AI 设计海报的 Mac 工具",
+   "summary": "作者首次使用 Mygo 开发了一款 Mac 应用，支持选中任意文本按快捷键，由 AI 结合开源字体自动设计海报，预计周末开源。",
+   "how": "使用 Mygo 开发 Mac App，调用 AI 进行海报视觉设计与开源字体排版。",
+   "endorsement": "",
+   "why": "直接对应你的视觉设计与海报排版需求，可等开源。",
+   "source": "@vista8",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/vista8/status/2127884888040944053"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Mygo 开发 Mac 应用",
+    "AI 设计排版海报",
+    "套用开源字体"
+   ],
+   "platform": "X",
+   "plain": "在电脑上选中一段话按快捷键，AI 就会挑好开源字体并帮你排版出一张好看的海报。",
+   "relevance": "和你做海报、视觉设计与开源字体工具的兴趣一致。",
+   "level": "入门",
+   "ts": "2026-12-01T21:57:00+00:00",
+   "score": 3.5275,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "百度开源 Unlimited-SVG：把图片变成可编辑的分层矢量图",
+   "summary": "百度开源 ERNIE Unlimited SVG 并在 Hugging Face Spaces 上线演示，能识别图像物体与颜色关系，逐笔生成坐标精确、图层分离的 SVG。",
+   "how": "通过 ERNIE Unlimited SVG 先理解图像结构再逐笔生成分层 SVG。",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "可直接在线试的矢量图生成工具，SVG 动画利器。",
+   "source": "baidu/Unlimited-SVG",
+   "uses": [
+    "小工具",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/huggingface/status/2127797327775854656"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "识别图像物体与轮廓",
+    "逐笔生成分层 SVG 矢量代码"
+   ],
+   "platform": "Hugging Face",
+   "plain": "上传一张图片，它不是简单描边，而是看懂画面后一笔一笔画出干净的矢量图，免费可试。",
+   "relevance": "做网页插画、SVG 动画前，能直接拿它把参考图转矢量。",
+   "level": "入门",
+   "ts": "2026-12-01T05:59:00+00:00",
+   "score": 48.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "LumReels：用代码生成 100 多种风格的竖屏短视频",
+   "summary": "GitHub 新兴开源项目，支持将文本转为 100 多种风格的竖屏视频，由 AI 编写 HTML/SVG/WebGL 场景代码并渲染带配乐与配音的 9:16 MP4，提供 MCP 与 CLI。",
+   "how": "AI 为每个分镜编写 HTML/SVG/WebGL 代码，渲染为 9:16 MP4 并合成音乐与语音。",
+   "endorsement": "",
+   "why": "纯代码渲染 SVG/WebGL 视频，支持 MCP，极适合二次开发。",
+   "source": "lumtekvn/lumreels",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/lumtekvn/lumreels"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "AI 编写 HTML/SVG/WebGL 场景",
+    "渲染 9:16 竖屏 MP4 配乐配音"
+   ],
+   "platform": "GitHub",
+   "plain": "输入一段文字，AI 会用网页和矢量动画代码画出每个镜头，自动配上音乐和旁白导出竖屏视频。",
+   "relevance": "开源的动画视频生成框架，适合拿来改造做 B 站短片。",
+   "level": "开发者",
+   "ts": "2026-11-27T17:34:00+00:00",
+   "score": 11.100000000000001,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.334：/model 支持搜索，可调自动压缩窗口",
+   "summary": "Claude Code 发布 v2.1.334，为 /model 菜单新增搜索框，Windows Arm 电脑新增 /desktop 支持，并在 /config 中新增 Auto-compact 窗口设置行。",
+   "how": "",
+   "endorsement": "",
+   "why": "高频使用的编程助手更新，搜索模型很实用。",
+   "source": "Claude Code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "模型列表超过 25 个时终于能直接打字搜索了，还能在设置里看到并调整上下文自动压缩的大小。",
+   "relevance": "日常用 Claude Code 切模型和控长对话更顺手。",
+   "level": "开发者",
+   "ts": "2026-12-01T22:12:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Codex 更新至 0.174.0-alpha.17，云端浏览器支持人工接管",
+   "summary": "Codex CLI 发布 0.174.0-alpha.15 至 alpha.17；同时社区反馈 Codex Cloud 浏览器端已支持启动 3000 端口预览并在 Agent 迷路时人工接管鼠标。",
+   "how": "",
+   "endorsement": "",
+   "why": "云端浏览器可接管鼠标，大幅提升调试前端的体验。",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.17"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2127837714326409236"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的编程助手连发三个测试版，现在在云端跑网页时如果 AI 迷路了，你可以直接抢过鼠标自己点。",
+   "relevance": "用 Codex 调试网页预览时，交互体验更像本地电脑。",
+   "level": "开发者",
+   "ts": "2026-12-01T22:06:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini CLI 推新预览版，Gemini 2.5 Pro 正式退役自动切流",
+   "summary": "Gemini CLI 发布 v0.72.0-preview.1 修复补丁；同日 Gemini API 宣布 gemini-2.5-pro 正式退役，请求将自动路由至 gemini-3.8-flash 并按其费率计费。",
+   "how": "",
+   "endorsement": "",
+   "why": "模型退役与自动路由通知，避免旧项目悄悄切错模型。",
+   "source": "Gemini CLI / Gemini API",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1"
+    },
+    {
+     "label": "原文",
+     "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-01"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "旧版 Gemini 2.5 Pro 今天起停用，旧请求会自动转给更快的 Gemini 3.8 Flash 处理。",
+   "relevance": "如果你有旧脚本还在调 2.5 Pro，记得检查账单和效果。",
+   "level": "开发者",
+   "ts": "2026-12-01T20:12:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google Antigravity 一周年全新改版，强化代码维护与修 Bug",
+   "summary": "Antigravity 发布一周年第 10 期任务报告，宣布 Google Antigravity 全新改版，并展示 Gemini 4 Hydrogen 与 Carbon 用于 Bug 分类和代码维护。",
+   "how": "",
+   "endorsement": "",
+   "why": "主力工具一周年改版，直接关系到你的日常使用。",
+   "source": "@antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2127893291878293581"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 的编程工具 Antigravity 迎来一周年大改版，并演示了用新模型修 Bug 和做代码维护。",
+   "relevance": "你平时也在用 Antigravity，可以关注新版界面和工作流。",
+   "level": "进阶",
+   "ts": "2026-12-01T22:31:00+00:00",
+   "score": 290.1405,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude 开放 MCP 插件自动连接：登录即可用，无需逐个授权",
+   "summary": "Anthropic 宣布在 Team 和 Enterprise 计划中全面开放以 Claude 作为可信签发方的 Auto-connect（企业托管认证 EMA），这是官方 MCP 扩展。",
+   "how": "",
+   "endorsement": "",
+   "why": "MCP 生态的企业级认证标准落地，了解插件新能力。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2127839008151736748"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "团队版和企业版用户以后登录 Claude 就能自动连上公司配置的外部工具插件，省去反复授权。",
+   "relevance": "了解即可，主要是团队和企业管理员配置插件更省事。",
+   "level": "开发者",
+   "ts": "2026-12-01T18:55:00+00:00",
+   "score": 1390.017,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "可灵 AI 牵手杜比，把杜比视界带进 AI 视频生成",
+   "summary": "Kling AI 宣布与 Dolby 达成合作，首次将 Dolby Vision（杜比视界）引入 AI 视频生成工作流，提升高光、暗部与色彩表现。",
+   "how": "",
+   "endorsement": "",
+   "why": "AI 视频画质向影视级标准靠拢，做短片值得留意。",
+   "source": "@Kling_ai",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Kling_ai/status/2127798506748334341"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "可灵 AI 和杜比合作，以后生成的 AI 视频能支持杜比视界，高光更亮、暗部更深、色彩更饱满。",
+   "relevance": "做高质量 AI 短片或视觉展示时，画质上限又提高了一档。",
+   "level": "入门",
+   "ts": "2026-12-01T16:14:00+00:00",
+   "score": 587.545,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "多 Agent 编排器怎么搭：让 Claude Code 和 Codex 协同干活",
+   "summary": "宝玉拆解 T3 Code 与 Orca 两个开源多 Agent 编排工具，总结出四层架构：调用机制、消息传递、事务性崩溃恢复、跨模型记忆同步。",
+   "how": "通过 MCP/CLI 发现队友、信箱/函数传话、事务性发件箱防崩、总账加书签防失忆。",
+   "endorsement": "",
+   "why": "解决多 AI 助手协同干活的核心架构问题。",
+   "source": "@dotey",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2127694846206861746"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "拆解了开源工具如何让两个不同的 AI 编程助手配合写前后端，解决传话、崩溃恢复和记忆同步。",
+   "relevance": "如果你想同时用多个 AI 工具协作做项目，这套思路很实用。",
+   "level": "开发者",
+   "ts": "2026-12-01T09:22:00+00:00",
+   "score": 360.0655,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用两句提示词让 Gemini 4 Neon 当你的性能优化工程师",
+   "summary": "swyx 实测 Gemini 4 Neon 在性能优化上表现极佳，只需两句提示词（find speed issues / fix for perf and perceived perf）即可快速定位并修复性能问题。",
+   "how": "使用两段式提示词让 Gemini 4 Neon 诊断并修复实际性能与体感性能。",
+   "endorsement": "",
+   "why": "两句提示词就能搞定网页/应用卡顿优化，立即可用。",
+   "source": "@swyx",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/swyx/status/2127851987467444559"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "只要对 Gemini 4 Neon 说“找速度问题”和“修性能与体感速度”，它就能又快又全面地帮你优化。",
+   "relevance": "以后用 AI 做网页或动画卡顿时，可以直接抄这两句提示词。",
+   "level": "进阶",
+   "ts": "2026-12-01T19:47:00+00:00",
+   "score": 233.0285,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "用 Agent 要更大胆：简单小事常犯蠢，复杂大任务反而更靠谱",
+   "summary": "宝玉分享从工业聚推文中总结的洞察：资深开发者常只让 Agent 做小事并反复校验，而直接把完整复杂需求交给 Agent 一次性完成反而更靠谱。",
+   "how": "",
+   "endorsement": "",
+   "why": "改变使用习惯：给 Agent 更完整的大任务往往效果更好。",
+   "source": "@dotey",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2127850035110912220"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "别只让 AI 做零碎小活，把完整的大需求一次性扔给它，它往往能发挥得更好。",
+   "relevance": "用 Claude Code 做网页或动画时，试着一次给足完整目标。",
+   "level": "入门",
+   "ts": "2026-12-01T19:39:00+00:00",
+   "score": 80.8525,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Seed Audio 1.5 与 TTS 3.0 正在重塑影视与视频配音工作流",
+   "summary": "作者用 Seed Audio 1.5 为 104 年前的中国默片自动配音并直出 6 分钟《空城计》广播剧，认为其看懂画面同步输出对白音效配乐的能力正在重塑视频制作流。",
+   "how": "",
+   "endorsement": "",
+   "why": "视频配音与音效制作的新范式，极适合 B 站内容创作。",
+   "source": "@AlchainHust",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [
+    "Seedance"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/AlchainHust/status/2127694905921110376"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "把老默片丢给 AI，它能自己看懂画面，一次性把对白、音效和配乐全配出来，成本还比海外工具低。",
+   "relevance": "你做 B 站短片和广播剧时，声音制作环节能大幅提效。",
+   "level": "入门",
+   "ts": "2026-12-01T09:22:00+00:00",
+   "score": 21.6805,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "HN 热议：Claude 5 分钟缓存 vs GPT 30 分钟缓存的停顿成本",
+   "summary": "Hacker News 热议一篇对比文章：探讨 Claude 5 分钟 Prompt 缓存与 GPT 30 分钟缓存在日常交互停顿时的成本差异。",
+   "how": "",
+   "endorsement": "",
+   "why": "理解模型缓存机制对日常开发成本的影响。",
+   "source": "Hacker News",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "Claude",
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50717029"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "聊 AI 编程时中间停下来喝口水，Claude 5 分钟后缓存就失效要重新计费，而 GPT 能撑 30 分钟。",
+   "relevance": "了解长对话停顿时的隐性成本，平时用 Claude Code 可留意。",
+   "level": "开发者",
+   "ts": "2026-12-01T16:27:00+00:00",
+   "score": 921.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.334：/model 超过 25 个模型时新增搜索框，/config 新增 Auto-compact 窗口大小设置，Windows Arm 支持 /desktop。",
+   "tip": "模型列表太长时，直接在 /model 菜单里打字搜索名称或 ID。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "发布 0.174.0-alpha.15 至 alpha.17；云端浏览器支持启动 3000 端口预览并人工接管鼠标。",
+   "tip": "在 Codex Cloud 跑前端时，Agent 卡住可以直接接管鼠标手动点两下。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.17"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "一周年推出全新改版界面，并结合 Gemini 4 Hydrogen/Carbon 强化 Bug 分类与代码维护。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2127893291878293581"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.72.0-preview.1 补丁版；同时 Gemini API 退役 gemini-2.5-pro 并自动路由至 gemini-3.8-flash。",
+   "tip": "检查本地脚本或配置文件，把旧的 gemini-2.5-pro 显式更新为 gemini-3.8-flash。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Claude 正式开放以 Claude 为可信签发方的 Auto-connect（企业托管认证 EMA）扩展。",
+   "tip": "构建多 Agent 编排时，可用 MCP 或命令行加 Skill 让不同 Agent 互相发现。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2127839008151736748"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 Seed Audio 1.5 + 代码动态，试做一期 1 分钟 B 站广播漫剧",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开 @op7418 的推文参考他的分镜与代码动态思路，准备一段中文剧本丢给 Seed Audio 1.5 生成带音效的多人配音。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/op7418/status/2127721859643003234"
+    }
+   ]
+  },
+  {
+   "title": "在线试用 Unlimited-SVG，把参考图转成分层矢量图喂给 motion-studio",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Hugging Face Spaces 的 baidu/Unlimited-SVG，上传一张插画或图标，导出分层 SVG 后用 Claude Code 写动画。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG"
+    }
+   ]
+  },
+  {
+   "title": "研究 LumReels 源码，给自己的视频生成工作流加上 WebGL/SVG 渲染",
+   "use": "动画视频",
+   "direction": "做小工具",
+   "time": "一个周末",
+   "first_step": "克隆 lumtekvn/lumreels 仓库，让 Claude Code 帮你拆解它是如何把 HTML/SVG/WebGL 场景渲染成 9:16 MP4 的。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/lumtekvn/lumreels"
+    }
+   ]
+  },
+  {
+   "title": "用两句性能优化提示词，给手头的网页或交互 Demo 提速",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开你正在做的网页项目，对 AI 依次发送“find speed issues”和“fix for perf and perceived perf”。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/swyx/status/2127851987467444559"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "今天多个视频与漫剧作品用 Seed Audio 1.5 一次直出音效、配乐与多人配音",
+   "3D 场景流行 Claude/Astra 配合 Blender MCP 与 Tripo 生成资产",
+   "百度开源 Unlimited-SVG 上线 HF Spaces，可直接把图片转成干净矢量图"
+  ],
+  "tips": [
+   "Claude Code v2.1.334 为 /model 新增搜索框，/config 可调自动压缩窗口",
+   "Gemini 4 Neon 可用两句提示词做性能工程排查与优化",
+   "多 Agent 编排器可用四层架构打通 Claude Code 写后端与 Codex 写前端"
+  ],
+  "agents": [
+   "Claude Code v2.1.334 新增模型搜索与 Windows Arm 桌面端支持",
+   "Codex 更新至 0.174.0-alpha.17，云端浏览器支持人工接管鼠标",
+   "Antigravity 迎来一周年改版，Gemini CLI 发布 v0.72.0-preview.1"
+  ]
+ },
+ "routes": [
+  "Gemini 4 Neon 写动态代码 → Seed Audio 1.5 配音 → Seedream 5.5 出图",
+  "Claude 控场 → Blender MCP 建模 → Tripo 生成 3D 资产",
+  "GPT 6.2 Astra 写交互 → ML-SHARP 照片转 3D → Tripo 补细节"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 25070,
+  "completion_tokens": 8831,
+  "total_tokens": 35397,
+  "est_usd": 0.1151
+ }
+}
