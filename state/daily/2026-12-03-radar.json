@@ -1,0 +1,907 @@
+{
+ "date": "2026-12-03",
+ "overview": "Claude+Tripo 重建银翼杀手街景，Gemini 4 Live 语音大提速，字节发 3D 空间模型。",
+ "window_text": "最近 48 小时（截止 2026-12-02 23:17 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "用 Claude 和 Tripo 在 UE5.8 重建《银翼杀手》雨夜街景",
+   "summary": "作者让 Claude 通过 MCP 控制 Blender 建模，配合 Tripo 生成资产，并在 Unreal Engine 5.8 中加入自定义雨水和着色器重建 Bradbury 街景。",
+   "how": "Claude (via MCP) 控制 Blender + Tripo 生成 3D 资产 + Unreal Engine 5.8 自定义雨水系统",
+   "endorsement": "@tripoai（回复）：Tripo 的资产在这个雨夜世界里显得浑然天成。令人惊叹的作品！",
+   "why": "3D 场景与动画短片美术的典型 AI 工作流",
+   "source": "@echtzeittokyo",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Claude",
+    "Tripo"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/echtzeittokyo/status/2127086575121043602"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2128026103277388134"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Claude 通过 MCP 控制 Blender 建模",
+    "Tripo 生成 3D 素材",
+    "UE5.8 搭建雨夜场景与着色器"
+   ],
+   "platform": "X",
+   "plain": "创作者指挥 AI 控制建模软件并生成 3D 道具，在虚幻引擎里还原了电影经典雨夜街道。",
+   "relevance": "做 3D 场景或短片美术时，可直接复用这套 AI 协同建模流程。",
+   "level": "进阶",
+   "ts": "2026-12-02T07:18:00+00:00",
+   "score": 1529.034,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Fable 5.2 + fal MCP 做出浏览器可玩 3D 动作游戏",
+   "summary": "作者仅用 Three.js 作为运行时依赖，结合 Fable 5.2 和 fal MCP 生成模型、贴图与音效，并编写自定义 GLSL 实现雨水、景深和法术特效。",
+   "how": "Fable 5.2 + fal MCP + Three.js + 自定义 GLSL",
+   "endorsement": "",
+   "why": "轻量化 AI 做网页 3D 游戏的完整参考",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2127927131779068262"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Fable 5.2 编写游戏与自定义 GLSL 特效",
+    "fal MCP 生成 3D 模型、贴图与音效",
+    "Three.js 浏览器运行"
+   ],
+   "platform": "X",
+   "plain": "不用下载安装，打开浏览器就能玩的 3D 动作小游戏，连雨景和法术特效都是 AI 写的。",
+   "relevance": "想做一个周末就能上线的网页小游戏，这套方案零依赖很轻量。",
+   "level": "入门",
+   "ts": "2026-12-02T00:45:00+00:00",
+   "score": 243.2985,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "forma：专为 AI Agent 打造的 1.2MB 纯 Rust 3D 建模引擎",
+   "summary": "GitHub 新兴项目（★532），用纯 Rust 重写无头 Blender，提供 3D B-rep 建模引擎、CLI 和 MCP Server。",
+   "how": "Rust + 3D B-rep 建模 + CLI + MCP Server",
+   "endorsement": "",
+   "why": "3D 自动化与 Blender 替代方案的轻量新工具",
+   "source": "wrong-nebula/forma",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/wrong-nebula/forma"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "纯 Rust 重写无头 Blender 核心",
+    "提供 3D B-rep 建模引擎与 CLI",
+    "内置 MCP Server 供 Agent 调用"
+   ],
+   "platform": "GitHub",
+   "plain": "一个只有 1.2MB 的超轻量 3D 建模工具，专门让 AI 编程助手直接调用来画 3D 模型。",
+   "relevance": "比装完整的 Blender 轻便得多，适合给 Agent 挂 3D 建模能力。",
+   "level": "开发者",
+   "ts": "2026-12-02T18:09:00+00:00",
+   "score": 26.6,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "make-the-film：让编程 Agent 制作音画同步短片的 Skill",
+   "summary": "GitHub 开源 Agent Skill（★322），让 Claude Code、Codex 等编程 Agent 根据开放式简报制作音画同步的短片与动态作品。",
+   "how": "Agent Skill + 创意编程",
+   "endorsement": "",
+   "why": "直接契合 B 站内容创作与动态视觉工作流",
+   "source": "JamesDimachkie/make-the-film",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/JamesDimachkie/make-the-film"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "提供开放式创意简报",
+    "调用 make-the-film Skill",
+    "编程 Agent 生成音画同步短片"
+   ],
+   "platform": "GitHub",
+   "plain": "给 AI 编程助手装上这个技能包后，只需给个创意简报，它就能帮你做出音画同步的短片。",
+   "relevance": "非常适合你的 B 站短片和动态视觉创作，能直接接进 Claude Code。",
+   "level": "进阶",
+   "ts": "2026-11-29T06:56:00+00:00",
+   "score": 16.1,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Mustache Protocol：用 Antigravity 做的 16-bit 横版动作游戏",
+   "summary": "Google Antigravity 官方展示的 16-bit 横版过关游戏 Mustache Protocol，并公开了对应的游戏开发提示词。",
+   "how": "Google Antigravity",
+   "endorsement": "",
+   "why": "可试玩 AI 游戏且附带官方提示词",
+   "source": "@antigravity",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/antigravity/status/2128243099235168279"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/antigravity/status/2128243101974040810"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Henry Cavill 联合 Googlebook 策划",
+    "使用 Google Antigravity 开发 16-bit 横版游戏"
+   ],
+   "platform": "X",
+   "plain": "演员 Henry Cavill 合作开发的复古像素横版小游戏，玩家要击败失控的 CGI 画师，官方放出了提示词。",
+   "relevance": "可直接试玩，还能领官方游戏开发提示词学怎么用 AI 做复古游戏。",
+   "level": "入门",
+   "ts": "2026-12-02T21:41:00+00:00",
+   "score": 300.6015,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "CellGemma Perturbation Studio：单细胞药物预测在线工具",
+   "summary": "Google 发布的 Hugging Face Space（71 likes），基于 CellGemma 模型提供单细胞药物与 CRISPR 扰动预测。",
+   "how": "CellGemma + Gradio",
+   "endorsement": "",
+   "why": "Hugging Face Spaces 热门生物医学 AI 应用",
+   "source": "google/cellgemma",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/google/cellgemma"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "在浏览器端运行",
+    "使用 CellGemma 模型预测单细胞药物与 CRISPR 效果"
+   ],
+   "platform": "Hugging Face",
+   "plain": "Google 在 Hugging Face 上线的小工具，可以在网页里预测单细胞药物和基因编辑的效果。",
+   "relevance": "生物医疗领域的专业演示，了解即可。",
+   "level": "入门",
+   "ts": "2026-12-01T14:58:00+00:00",
+   "score": 71.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Friday：Claude Code 写代码、Codex 来审查的协作应用",
+   "summary": "Product Hunt 上线新品，主打“Claude Code 负责编写，Codex 负责审查，你负责发布”的双 Agent 开发流。",
+   "how": "Claude Code + Codex",
+   "endorsement": "",
+   "why": "多 Agent 协同编程的现成工具",
+   "source": "Product Hunt / Arun Dass",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/friday-work"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Claude Code 编写代码",
+    "Codex 进行代码审查"
+   ],
+   "platform": "Product Hunt",
+   "plain": "一个把两个顶级 AI 编程助手拼在一起的工具，一个负责写，另一个负责挑毛病。",
+   "relevance": "双 Agent 分工协作的现成产品形态，可参考其工作流。",
+   "level": "入门",
+   "ts": "2026-12-02T01:25:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "阶跃 Step 5 纯代码直出可交互 3D 树脂微缩岛屿",
+   "summary": "阶跃内测模型 Step 5（总规模 600B、激活 27B）仅靠纯代码零外部素材，直接生成可交互 3D 树脂微缩岛屿。",
+   "how": "Step 5 纯代码生成",
+   "endorsement": "",
+   "why": "低成本纯代码生成 3D 交互场景的新选择",
+   "source": "@xiaohu",
+   "uses": [
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xiaohu/status/2128093092796580240"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "阶跃 Step 5 模型纯代码生成",
+    "无需外部素材或专业建模工具"
+   ],
+   "platform": "X",
+   "plain": "不用任何现成素材和建模软件，只靠 AI 写代码就生成了一个能交互的 3D 微缩海岛。",
+   "relevance": "做网页互动视觉或 3D 展示时，纯代码直出成本极低。",
+   "level": "入门",
+   "ts": "2026-12-02T11:45:00+00:00",
+   "score": 30.969,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "开车时用 CarPlay 语音遥控 Dots 启动 Mac 上的 Codex",
+   "summary": "作者在驾驶途中通过 CarPlay 语音指示 Dots 使用 MacRemote 和 @trycua 接入 Mac Studio，成功远程开启 Codex 会话。",
+   "how": "Dots + CarPlay 语音 + MacRemote + @trycua + Codex",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "远程语音调度编程 Agent 的创意玩法",
+   "source": "@viticci",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/viticci/status/2128208177141518368"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2128247148169089024"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "在车载 CarPlay 语音唤醒 Dots",
+    "调用 MacRemote 与 @trycua 连接 Mac Studio",
+    "远程启动 Codex 会话修项目"
+   ],
+   "platform": "X",
+   "plain": "作者开车时突发奇想，用车载语音让 AI 助手远程连上家里的电脑，启动编程工具修好了项目。",
+   "relevance": "展示语音 + 远程桌面 + 编程 Agent 的极致移动办公玩法。",
+   "level": "进阶",
+   "ts": "2026-12-02T21:57:00+00:00",
+   "score": 360.9615,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "DesignWorld：开源 3,000 小时平面设计电脑操作环境",
+   "summary": "开源目前最大的平面设计电脑操作强化学习环境与数据集 DesignWorld，涵盖 14+ 设计应用、3,000+ 小时操作数据。",
+   "how": "强化学习环境 + 鼠标键盘逐层还原设计",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "与视觉设计、自动作图高度相关的底层开源项目",
+   "source": "@adithya_s_k",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/adithya_s_k/status/2127825084417212705"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/huggingface/status/2128059565254054209"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "开源 3,000+ 小时平面设计操作数据",
+    "跨 14+ 款设计软件从空白画布逐层复现"
+   ],
+   "platform": "X",
+   "plain": "一个专门训练 AI 用鼠标键盘操作设计软件的开源数据集，包含 3,000 多小时的真实作图过程。",
+   "relevance": "未来 AI 直接帮你操作 PS/Figma 逐层做图的基础设施。",
+   "level": "开发者",
+   "ts": "2026-12-02T09:31:00+00:00",
+   "score": 468.658,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code 默认自动压缩上限调至 400k，可手动改回 1M",
+   "summary": "Claude Code 为多数 1M 模型推出了默认的 400k 自动压缩上限以节省用量，运行 /autocompact 1m 或在 /config 中可恢复完整 1M 窗口。",
+   "how": "输入 /autocompact 1m 或在 /config 中调整",
+   "endorsement": "",
+   "why": "高频使用的 Claude Code 实用省额度技巧",
+   "source": "@dotey",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2127946475652968733"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Claude Code 现在默认在对话达到 40 万字左右时自动精简记忆，帮你省额度；想保留完整记忆可输命令改回。",
+   "relevance": "日常用 Claude Code 做长任务时能省不少额度，建议记住恢复命令。",
+   "level": "进阶",
+   "ts": "2026-12-02T02:02:00+00:00",
+   "score": 111.1675,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini 4 Live 与 Live Translate 发布：首音延迟降 3 倍",
+   "summary": "Gemini 4 Live 首音时间比 3.8 Live 快 3 倍以上，新增自定义声音复刻与主动视频预览；Live Translate 支持 70+ 语言，翻译启动时间减半。",
+   "how": "在 Google AI Studio、Gemini Live API 或 Antigravity 语音模式中体验",
+   "endorsement": "",
+   "why": "语音合成与实时翻译的重大模型更新",
+   "source": "@googledevs",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2128176262900527321"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 新发布的实时语音和翻译模型，开口响应快了 3 倍多，支持 2,000 多种声音，还能看着画面主动插话。",
+   "relevance": "做双语视频、实时配音或语音交互应用时延迟更低、声音更自然。",
+   "level": "进阶",
+   "ts": "2026-12-02T17:15:00+00:00",
+   "score": 3.0170000000000003,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Codex 新手指南：用 SVG & 3D Design 插件做可编辑矢量图",
+   "summary": "OpenAI 官方分享 @craigsdennis 的分步教程，演示如何通过 Codex 中的 SVG & 3D Design 插件制作可编辑插画与 3D 模型。",
+   "how": "在 Codex 中使用 SVG & 3D Design 插件",
+   "endorsement": "",
+   "why": "直接服务于 SVG 动画与视觉设计工作流",
+   "source": "@OpenAIDevs",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2127908766104621540"
+    },
+    {
+     "label": "教程",
+     "url": "https://x.com/OpenAIDevs/status/2127908778163179922"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "就算没用过矢量软件或 Blender，也能在 Codex 里用新插件直接生成可编辑的插画、交互图形和 3D 模型。",
+   "relevance": "直接对应你的 SVG 动画和网页视觉设计需求，可马上试。",
+   "level": "入门",
+   "ts": "2026-12-01T23:32:00+00:00",
+   "score": 2083.3735,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Tripo Studio MCP 更新：支持 Antigravity 与 Gemini CLI",
+   "summary": "Tripo Studio MCP 宣布新增对 @antigravity、Gemini CLI 以及 H3.5 Preview 的支持。",
+   "how": "配置 Tripo Studio MCP",
+   "endorsement": "",
+   "why": "打通 3D 生成与你常用的 Antigravity 工具",
+   "source": "@tripoai",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [
+    "Antigravity",
+    "Gemini CLI",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2128022178453176743"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Tripo 的 3D 生成插件更新了，现在可以直接在 Google 的 Antigravity 和 Gemini CLI 里调用它做 3D 模型。",
+   "relevance": "如果你用 Antigravity 做项目，现在能直接用嘴让它调用 Tripo 建模。",
+   "level": "进阶",
+   "ts": "2026-12-02T07:03:00+00:00",
+   "score": 109.938,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code 与 Codex 同改一个项目不打架的四关编排法",
+   "summary": "总结 Erwin 文章：通过 ACP 驱动、git worktree 隔离、流程关卡与权限控制，让 Claude Code 写后端与 Codex 写前端互不冲突。",
+   "how": "ACP 驱动 + worktree 隔离 + 流程关卡",
+   "endorsement": "",
+   "why": "多 Agent 并行开发的防冲突实操指南",
+   "source": "@dotey",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2128218433359606181"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "同时让两个 AI 改同一个代码库容易抢文件或端口冲突，可以用任务隔离和流程关卡把它们管起来。",
+   "relevance": "当你同时开 Claude Code 和 Codex 干活时，这套隔离思路能防踩坑。",
+   "level": "开发者",
+   "ts": "2026-12-02T20:03:00+00:00",
+   "score": 38.69,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Advent of Claude 2026 回归：31 天 93 则 Claude 实战技巧",
+   "summary": "Anthropic 团队 Ado Kukic 的「Advent of Claude」2026 版启动，分三条线连续 31 天分享共 93 则 Claude 生态与 Claude Code 技巧。",
+   "how": "将循环和编排从模型上下文里搬出去，对话中只保留最终答案",
+   "endorsement": "",
+   "why": "官方团队成员系统性分享 Claude Code 技巧",
+   "source": "@shao__meng",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2128117872950157731"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Anthropic 官方团队成员开启年度日更系列，每天三条技巧，核心思路是把循环和调度移出对话窗口。",
+   "relevance": "持续跟进能学到很多 Claude Code 隐藏用法和省上下文技巧。",
+   "level": "进阶",
+   "ts": "2026-12-02T13:23:00+00:00",
+   "score": 7.523,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "AI 视频字幕翻译对齐方案对比：Baocut 与 VideoCaptioner",
+   "summary": "@vista8 调研了 VideoCaptioner 的插入式分句与三段反思翻译；@dotey 分享 Baocut 采用 Qwen-asr/Moss 做词级二次对齐以解决 Whisper 时间轴不准。",
+   "how": "Qwen-asr / Moss 词级二次对齐 + 错别字修正断句",
+   "endorsement": "",
+   "why": "B 站视频制作中字幕翻译与对齐的实用技巧",
+   "source": "@dotey / @vista8",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2128196006265164000"
+    },
+    {
+     "label": "调研",
+     "url": "https://x.com/vista8/status/2128152131916255572"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "做双语视频字幕最怕时间轴错位，文章对比了词级二次对齐和三段反思翻译两种主流做法。",
+   "relevance": "做 B 站双语讲解视频或翻译国外素材时，能直接改善字幕质量。",
+   "level": "进阶",
+   "ts": "2026-12-02T18:34:00+00:00",
+   "score": 41.115,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "字节跳动发布 Seedance Space VR 3D 空间模型",
+   "summary": "字节跳动发布 Seedance Space VR 3D 空间模型，支持生成可交互的 3D 360 度环绕世界。",
+   "how": "",
+   "endorsement": "",
+   "why": "3D 空间生成领域的重要新模型发布",
+   "source": "@xiaohu",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Seedance"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2128033764140044586"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "字节新发布的 3D 空间模型，可以直接生成能 360 度环绕交互的 3D 世界。",
+   "relevance": "做 3D 场景或沉浸式视觉短片时值得关注的新模型。",
+   "level": "入门",
+   "ts": "2026-12-02T07:49:00+00:00",
+   "score": 1101.892,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Claude Code 团队 Addy Osmani：野心才是 Agent 真正的瓶颈",
+   "summary": "Addy Osmani 发文提出 2x -> 100x 阶梯，认为模型已足够强，团队真正的瓶颈在于核验结果、决策以及做砸了敢于叫停。",
+   "how": "",
+   "endorsement": "",
+   "why": "启发用 Agent 挑战更大体量创意项目",
+   "source": "@shao__meng",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2128045607621410908"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "现在的模型能力其实比多数人想象的强，卡住我们的往往不是模型做不到，而是敢不敢把目标放大 10 倍。",
+   "relevance": "做个人项目或 B 站选题时，可以试着把原本觉得太复杂的点子交给 Agent。",
+   "level": "入门",
+   "ts": "2026-12-02T08:36:00+00:00",
+   "score": 9.6175,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "GameMaker 采纳 Godot 的 AI 政策，寻求行业一致性",
+   "summary": "GameMaker 官方宣布采纳 Godot 的 AI 政策（HN 184 pts / 186 comments），希望在游戏开发社区建立一致的 AI 贡献规范。",
+   "how": "",
+   "endorsement": "",
+   "why": "关注 AI 游戏开发生态的社区规则变化",
+   "source": "Hacker News",
+   "uses": [
+    "游戏",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50729675"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "又一家主流游戏引擎表态，GameMaker 决定采用和 Godot 一样的 AI 贡献规范，让开发者有章可循。",
+   "relevance": "用 AI 做游戏或开源项目时，可以留意引擎社区对 AI 生成内容的合规态度。",
+   "level": "入门",
+   "ts": "2026-12-02T14:48:00+00:00",
+   "score": 552.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "为什么我现在已经不用 AI 只“看”不跑地审查代码了",
+   "summary": "作者认为无运行环境的静态 AI Code Review 收益很低，容易浪费 Token，好的审查必须结合实际运行与测试。",
+   "how": "",
+   "endorsement": "",
+   "why": "改进个人用 AI 写代码时的验收习惯",
+   "source": "@dotey",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2128204210994925990"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "不带运行环境的 AI 代码审查只能挑些鸡毛蒜皮的小毛病，真正的问题还是得跑起来测试才能发现。",
+   "relevance": "用 AI 写小工具时，与其让它干看代码，不如让它直接跑测试。",
+   "level": "开发者",
+   "ts": "2026-12-02T19:06:00+00:00",
+   "score": 117.19,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "多数 1M 模型默认上下文自动压缩上限调至 400k；Advent of Claude 2026 开启日更。",
+   "tip": "需要完整 1M 窗口时，可运行 `/autocompact 1m` 或在 `/config` 中修改。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2127946475652968733"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "CLI 迭代至 0.175.0-alpha.12；OpenAI Developers 插件新增 Responses API 迁移技能与 SVG & 3D Design 插件。",
+   "tip": "安装插件后可直接让 Codex 创建可编辑 SVG 插画与 3D 模型，或迁移旧版 Agent。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2127908766104621540"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "接入 Gemini 4 Live 语音模式，并获得 Tripo Studio MCP 支持；官方公开 16-bit 游戏提示词。",
+   "tip": "可在 Antigravity 语音模式中体验 Gemini 4 Live，或搭配 Tripo MCP 做 3D 资产。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2128176262900527321"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.72.0 与 v0.73.0-preview.2，修复 Windows 路径与 .gitignore 处理；新增 Tripo Studio MCP 支持。",
+   "tip": "更新至最新版后可搭配 Tripo Studio MCP 在终端调用 3D 生成。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Tripo Studio MCP 扩展支持 Antigravity 与 Gemini CLI；开源出现纯 Rust 无头 Blender 引擎 forma MCP。",
+   "tip": "不想装完整 Blender 时，可试用 1.2MB 的 wrong-nebula/forma 作为 Agent 的 3D 建模后端。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/wrong-nebula/forma"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 Codex SVG & 3D 插件做一套网页动效素材",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开教程链接 https://x.com/OpenAIDevs/status/2127908778163179922 ，在 Codex 中安装 SVG & 3D Design 插件并生成第一个可编辑 SVG。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/OpenAIDevs/status/2127908766104621540"
+    }
+   ]
+  },
+  {
+   "title": "把 make-the-film Skill 装进 Claude Code 试做音画同步短片",
+   "use": "动画视频",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "打开 https://github.com/JamesDimachkie/make-the-film ，按 README 把 Skill 放进 Claude Code，给它一个 15 秒短片简报跑通一次。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/JamesDimachkie/make-the-film"
+    }
+   ]
+  },
+  {
+   "title": "用「AI 控 Blender + Tripo 造 3D 街景」做一期 B 站拆解视频",
+   "use": "3D",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "先看原推 https://x.com/echtzeittokyo/status/2127086575121043602 里的成片效果，写好开头钩子：“不碰鼠标，只用对话让 AI 在虚幻 5 里重建《银翼杀手》”。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/echtzeittokyo/status/2127086575121043602"
+    }
+   ]
+  },
+  {
+   "title": "试玩 Mustache Protocol 并研究官方放出的游戏提示词",
+   "use": "游戏",
+   "direction": "了解趋势",
+   "time": "30 分钟",
+   "first_step": "打开 https://x.com/antigravity/status/2128243101974040810 ，先试玩游戏再对照官方提示词，记录 16-bit 像素游戏的提示词结构。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/antigravity/status/2128243101974040810"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Claude 控 Blender 配 Tripo 素材在 UE5.8 重建《银翼杀手》街景",
+   "Fable 5.2 配 fal MCP 做出纯浏览器可玩 3D 动作游戏",
+   "GitHub 出现纯 Rust 轻量版无头 Blender 引擎 forma，专为 Agent 设计"
+  ],
+  "tips": [
+   "Claude Code 默认自动压缩上限调至 400k，可用 /autocompact 1m 恢复",
+   "Codex 新增 SVG 与 3D 设计插件及 Responses API 迁移技能",
+   "Advent of Claude 2026 回归：31 天 93 则实战技巧"
+  ],
+  "agents": [
+   "Claude Code：默认 400k 自动压缩，Advent of Claude 2026 开更",
+   "Codex：CLI 迭代至 0.175.0-alpha.12，上线 SVG/3D 与迁移插件",
+   "Antigravity & Gemini CLI：支持 Gemini 4 Live 语音及 Tripo Studio MCP"
+  ]
+ },
+ "routes": [
+  "Claude 控制 Blender (MCP) → Tripo 生成 3D 素材 → UE5.8 搭场景",
+  "Fable 5.2 写逻辑 → fal MCP 生成模型/贴图/音效 → Three.js 浏览器运行",
+  "Coder Agent + make-the-film Skill → 自动生成音画同步短片"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 27527,
+  "completion_tokens": 8515,
+  "total_tokens": 36649,
+  "est_usd": 0.1097
+ }
+}

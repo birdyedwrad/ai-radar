@@ -1,0 +1,12 @@
+{
+  "summary": "出处与数字均能在原始素材中找到",
+  "removed_items": [],
+  "number_warnings": [],
+  "model": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 27527,
+    "completion_tokens": 8515,
+    "total_tokens": 36649,
+    "est_usd": 0.1097
+  }
+}
