@@ -1,0 +1,807 @@
+{
+ "date": "2026-12-04",
+ "overview": "MiniMax M4 正式发布，3D 与视频生成工作流迎新工具",
+ "window_text": "最近 48 小时（截止 2026-12-03 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "OpenArt 接入 MiniMax M4：草图一键变游戏或动画",
+   "summary": "OpenArt 上线 MiniMax M4，支持在导演模式和对话模式中将草图、想法或参考图直接转化为可玩游戏、交互网站与动画，并可继续微调玩法和生成演示视频。",
+   "how": "在 OpenArt 的 Director mode 或 Chat mode 中调用 MiniMax M4。",
+   "endorsement": "@MiniMax_AI（引用点评）：M4 现已上线 @openart_ai，支持草图一键变可玩游戏、交互网站或动画。",
+   "why": "兼顾游戏与动画制作，零代码即可出成品",
+   "source": "@openart_ai",
+   "uses": [
+    "游戏",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/openart_ai/status/2128580385726677045"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/MiniMax_AI/status/2128626728973271071"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "草图或参考图输入",
+    "OpenArt 导演模式调用 MiniMax M4",
+    "生成可玩游戏或动画"
+   ],
+   "platform": "X",
+   "plain": "画张草图或写个想法，就能在网页里直接变成能玩的游戏、互动网站或动画。",
+   "relevance": "适合你快速把视觉脑洞变成可交互演示或短片。",
+   "level": "入门",
+   "ts": "2026-12-03T23:05:00+00:00",
+   "score": 26.6915,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Scenario 插件登陆 ChatGPT：剧本转分镜与 3D 角色",
+   "summary": "Scenario 插件正式上线 ChatGPT，支持将一段剧本直接转为带配音和配乐的分镜画面，或将一张草图生成可走、跑、跳舞的绑定 3D 角色。",
+   "how": "在 ChatGPT 中启用 Scenario 插件，输入剧本或草图。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "直接覆盖剧本转分镜与 3D 角色动画需求",
+   "source": "@Scenario_gg",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/Scenario_gg/status/2127781553312854507"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2128623719291773164"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "输入剧本或草图",
+    "ChatGPT 调用 Scenario 插件",
+    "生成分镜配音或绑定 3D 角色"
+   ],
+   "platform": "X",
+   "plain": "在 ChatGPT 里聊天就能直接做视频、画分镜、配音，还能把草图变成会走会跳的 3D 角色。",
+   "relevance": "能直接用于你的剧本分镜、配音和角色动画流程。",
+   "level": "入门",
+   "ts": "2026-12-03T22:53:00+00:00",
+   "score": 156.949,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "圣地亚哥 Codex 8 小时游戏黑客松作品展上线",
+   "summary": "圣地亚哥 Codex 黑客松作品展已开放浏览，包含 20 支队伍在 8 小时内完成的游戏项目演示视频，以及其中 13 支队伍的开源代码仓库。",
+   "how": "使用 Codex 在 8 小时内完成游戏开发。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "适合寻找 AI 游戏选题与参考源码",
+   "source": "@aastroza",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/aastroza/status/2128592062346121572"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2128603541279318474"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "20 支队伍限时 8 小时",
+    "使用 Codex 编写游戏"
+   ],
+   "platform": "X",
+   "plain": "20 支队伍用 8 小时靠 AI 写出了各自的游戏，现在可以直接看实机视频和源码。",
+   "relevance": "能看到别人用 Codex 做游戏时的真实玩法和代码结构。",
+   "level": "入门",
+   "ts": "2026-12-03T21:33:00+00:00",
+   "score": 16.905,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "MiniMax M4 纯 HTML 一次生成可交互 3D 磁带机",
+   "summary": "博主实测使用 MiniMax M4 一次生成纯 HTML 单文件作品，不依赖任何外部图片、字体或模型资源，即可运行完全可交互的 3D 磁带录音机，视频末尾附有提示词。",
+   "how": "使用 MiniMax M4 配合提示词一次生成纯 HTML 单文件。",
+   "endorsement": "",
+   "why": "纯前端单文件 3D 效果很适合做视觉参考",
+   "source": "@op7418",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/op7418/status/2128547768339996894"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "输入提示词",
+    "MiniMax M4 一次生成单文件 HTML"
+   ],
+   "platform": "X",
+   "plain": "不用任何外部图片或模型文件，AI 一次写出一个网页，打开就是能点能玩的 3D 磁带录音机。",
+   "relevance": "做互动网页或视觉演示时，单文件方案极易分享和展示。",
+   "level": "入门",
+   "ts": "2026-12-03T17:51:00+00:00",
+   "score": 56.2315,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Inkling 2：一句话生成可交互 Three.js 3D 场景",
+   "summary": "Hugging Face 热门 Space 项目，支持通过文本直接生成可交互的 Three.js 3D 场景，并带有 MCP 服务标签。",
+   "how": "基于 Gradio 部署并支持 MCP 服务。",
+   "endorsement": "",
+   "why": "在线即用的文本转 3D 网页场景工具",
+   "source": "hugging-apps/inkling-2-mini-3d-coder",
+   "uses": [
+    "3D"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/hugging-apps/inkling-2-mini-3d-coder"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "输入文本描述",
+    "Inkling 2 Mini-3D-Coder 生成 Three.js 场景"
+   ],
+   "platform": "Hugging Face",
+   "plain": "在网页里输入一段文字描述，就能直接生成可以旋转缩放的 3D 网页场景。",
+   "relevance": "做网页视觉或 3D 场景原型时可以直接在线试效果。",
+   "level": "入门",
+   "ts": "2026-11-29T04:19:00+00:00",
+   "score": 33.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "CLIPZO：用一句话让任何画面动起来",
+   "summary": "Product Hunt 新上架的 AI 动画工具，主打用一句话驱动生成各类动画效果。",
+   "how": "",
+   "endorsement": "",
+   "why": "轻量级一句话生成动画工具，适合快速试错",
+   "source": "Siddhesh Kulthe",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/clipzo"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "输入一句话",
+    "CLIPZO 生成动画"
+   ],
+   "platform": "Product Hunt",
+   "plain": "只要输入一句话，就能把静态内容或想法变成动画。",
+   "relevance": "做短视频或动态视觉素材时可以试着快速出片。",
+   "level": "入门",
+   "ts": "2026-12-03T06:56:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Dark Studio：让 AI 助手化身熟练视频剪辑师",
+   "summary": "Product Hunt 上架的 AI 视频工具，定位为将 AI Agent 转化为具备剪辑能力的视频编辑助手。",
+   "how": "",
+   "endorsement": "",
+   "why": "探索 AI 自动剪辑工作流的新工具",
+   "source": "John Judeh",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/dark-studio"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "接入 AI Agent",
+    "Dark Studio 执行视频剪辑"
+   ],
+   "platform": "Product Hunt",
+   "plain": "把 AI 助手变成会剪辑的搭档，帮你处理视频剪辑工作。",
+   "relevance": "和你的 B 站视频创作与自动剪辑需求高度契合。",
+   "level": "入门",
+   "ts": "2026-12-02T16:13:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "乔木 UI 学习 Antigravity 插件：自带 1.3 万设计图库",
+   "summary": "开源的 Antigravity 插件与 MCP 应用，内置 13,500+ 真实设计图库、62 个交互组件词典、44 种视觉风格预设及 Vibe Coding 复刻工作台。",
+   "how": "基于 TypeScript 开发的 Antigravity 插件。",
+   "endorsement": "",
+   "why": "直接增强网页视觉设计与风格复刻能力",
+   "source": "joeseesun/qiaomu-ui-learn-agy",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "安装 Antigravity 插件",
+    "调用 1.3 万+ 设计图库与 44 种风格预设"
+   ],
+   "platform": "GitHub",
+   "plain": "给 Google Antigravity 装上这个插件，就能直接查 1.3 万张真实设计图和 44 种视觉风格来复刻网页。",
+   "relevance": "和你做 ai-design 网页视觉风格与设计拆解完全对口。",
+   "level": "进阶",
+   "ts": "2026-11-30T06:12:00+00:00",
+   "score": 9.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Antigravity + Gemini 4 Neon 全自动查资料剪视频",
+   "summary": "实测使用 Antigravity 搭配 Gemini 4 Neon，在未提供任何现成素材、未打开剪映或 AE 的情况下，由 AI 自行查资料、找素材并写代码完成画面、配音、新闻原声与鼓点踩点剪辑。",
+   "how": "纯提示词驱动 Antigravity + Gemini 4 Neon 自动执行。",
+   "endorsement": "",
+   "why": "高度契合你的 B 站视频与代码视频工作流",
+   "source": "@liyue_ai / @SUOHA_AI",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2128394443883675669"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "不用自己找素材也不开剪映，让 Google 的编程工具自己查资料、写代码把视频剪出来。",
+   "relevance": "能直接用来做 B 站讲解视频或代码视频的自动化生产。",
+   "level": "进阶",
+   "ts": "2026-12-03T07:42:00+00:00",
+   "score": 36.446,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "星月写作 × Cola 联名网文小说 Skill 开源",
+   "summary": "从星月写作 CEO 处获取核心提示词制成的网文小说 Skill，公开了 150 章完整大纲、番茄风黄金开篇、单章续写和审稿去 AI 味四组常用提示词。",
+   "how": "将四组核心网文提示词封装为 Skill。",
+   "endorsement": "",
+   "why": "对中文剧本创作和台词去 AI 味很有参考价值",
+   "source": "@oran_ge",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/oran_ge/status/2128481533291794521"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一套现成的写小说提示词包，包含 150 章大纲、黄金开篇、续写和专门“去 AI 味”的审稿指令。",
+   "relevance": "写中文剧本或台词时，可以直接借鉴它的“去 AI 味”思路。",
+   "level": "进阶",
+   "ts": "2026-12-03T13:28:00+00:00",
+   "score": 79.7195,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Kling Image 4.0 单提示词保持多场景角色一致",
+   "summary": "可灵官方展示多位创作者使用 Kling Image 4.0 的案例，通过单条提示词即可生成同一角色跨多场景的连贯系列图像。",
+   "how": "在 Kling Image 4.0 中使用单条提示词生成系列图。",
+   "endorsement": "",
+   "why": "解决动画短片制作中最头疼的角色一致性问题",
+   "source": "@Kling_ai",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Kling_ai/status/2128325305622499674"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "可灵图像 4.0 可以只用一句提示词，让同一个角色在不同场景里保持长相和画风一致。",
+   "relevance": "做定格动画或短片分镜时，角色不再容易画风跑偏。",
+   "level": "入门",
+   "ts": "2026-12-03T03:07:00+00:00",
+   "score": 425.9095,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 上线设置搜索并登陆 Eclipse IDE",
+   "summary": "Antigravity 新增 Settings Search 功能，输入关键词即可直达对应设置项；同时发布 Eclipse Marketplace 扩展，将 Gemini 驱动的 AI Agent 引入 Eclipse。",
+   "how": "",
+   "endorsement": "",
+   "why": "常用工具的实用体验改进",
+   "source": "@antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2128617488246071456"
+    },
+    {
+     "label": "原文",
+     "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 的 AI 编程工具现在可以直接搜设置项，还能装进老牌开发软件 Eclipse 里用。",
+   "relevance": "用 Antigravity 调配置时不用再一层层翻菜单。",
+   "level": "入门",
+   "ts": "2026-12-03T22:28:00+00:00",
+   "score": 485.8205,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.335/336：终端一键加网页 MCP",
+   "summary": "v2.1.335 新增 `claude mcp add --web` 命令以从终端添加远程 MCP 服务器至 claude.ai 连接器，并为 `/model`、`/mcp` 等命令增加 Tab 补全；v2.1.336 新增企业控制台 hooks 与状态栏同步。",
+   "how": "",
+   "endorsement": "",
+   "why": "主力编程工具的新命令与补全优化",
+   "source": "Claude Code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+    },
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "在命令行里输一行命令，就能把远程工具连进 Claude 网页版，还新增了命令自动补全。",
+   "relevance": "你用 Claude Code 配外部工具和 Skill 时操作更顺手。",
+   "level": "开发者",
+   "ts": "2026-12-03T00:17:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini API 支持对话中途改指令且不失效缓存",
+   "summary": "Gemini API 在 Interactions API (v1beta) 中推出 `system_input` 步骤，允许在对话中途追加系统指令或动态增删函数工具，同时保持 prompt cache 不失效。",
+   "how": "",
+   "endorsement": "",
+   "why": "长上下文 Agent 开发中的关键降本特性",
+   "source": "@googledevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2128581479903154540"
+    },
+    {
+     "label": "原文",
+     "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-03"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "和 Gemini 聊到一半时可以临时加新规矩或换工具，而且不会浪费之前攒下的缓存额度。",
+   "relevance": "做长对话工具或复杂工作流时能省不少响应时间和成本。",
+   "level": "开发者",
+   "ts": "2026-12-03T20:05:00+00:00",
+   "score": 124.662,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex CLI 密集迭代至 0.175.0-alpha.28",
+   "summary": "OpenAI Codex CLI 在 2026-12-03 连续发布多个 alpha 版本，最新已推进至 rust-v0.175.0-alpha.28。",
+   "how": "",
+   "endorsement": "",
+   "why": "高频使用的编程 Agent 工具保持高强度更新",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的命令行编程工具过去一天连续发了十个测试版，更新节奏非常快。",
+   "relevance": "了解即可，用 Codex CLI 时留意版本更新。",
+   "level": "开发者",
+   "ts": "2026-12-03T23:12:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini CLI v0.73.0-nightly 修复网页搜索超时问题",
+   "summary": "Gemini CLI 发布 v0.73.0-nightly.20261203.gd2d10b90a，为网页搜索增加时间限制，并在任务中止时停止重试。",
+   "how": "",
+   "endorsement": "",
+   "why": "提升命令行联网搜索的稳定性",
+   "source": "Gemini CLI",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Google 的命令行工具给网页搜索加了时间限制，手动取消时也不会再傻傻重试了。",
+   "relevance": "了解即可，用 Gemini CLI 搜资料时更不容易卡死。",
+   "level": "开发者",
+   "ts": "2026-12-03T01:23:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "200 美元包月 AI 会员按 API 算能用出 1 万多美元",
+   "summary": "SemiAnalysis 测算显示，每月 200 美元的 Claude Ultra 和 Google AI Ultra 若每周用完额度，按 API 标价折算每月分别值 11,726 美元和 10,436 美元，达月费的 58.6 倍和 52.2 倍。",
+   "how": "",
+   "endorsement": "",
+   "why": "帮你评估工具订阅与 API 成本的性价比",
+   "source": "@dotey",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2128325059513131057"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "研究机构测算，每月 200 美元的 Claude 和 Google 会员如果用满额度，相当于白嫖 50 多倍的按量计费。",
+   "relevance": "重度用 AI 写代码或做视频时，包月订阅比按量付费划算得多。",
+   "level": "入门",
+   "ts": "2026-12-03T03:06:00+00:00",
+   "score": 287.0195,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "为什么 AI 懂大白话，做产品还是要学专业术语",
+   "summary": "宝玉拆解了 coyote time、hitstop、渐进披露等 12 个游戏与界面术语，指出好体验多半早有命名，叫得出名字才能向 AI 准确提出需求。",
+   "how": "",
+   "endorsement": "",
+   "why": "提升向 AI 描述游戏手感与界面交互的准确度",
+   "source": "@dotey",
+   "uses": [
+    "游戏",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2128597439124746602"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "好体验早就有了名字，比如游戏手感的“顿帧”，只有叫得出名字，AI 才能帮你精准做出来。",
+   "relevance": "向 AI 提游戏手感或界面动效需求时，用准词效果翻倍。",
+   "level": "入门",
+   "ts": "2026-12-03T21:09:00+00:00",
+   "score": 88.0935,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "编程 Agent 配上云端显卡，开始顺手吃掉游戏开发",
+   "summary": "Cognition 为 Devin 虚拟机配备英伟达 T4 显卡，支持在云端直接运行 Unity、Unreal、Godot 等游戏渲染与试玩任务。",
+   "how": "",
+   "endorsement": "",
+   "why": "留意 AI 编程工具向游戏开发闭环延伸的趋势",
+   "source": "@op7418",
+   "uses": [
+    "游戏",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/op7418/status/2128328625082810721"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Devin 给云端虚拟机加了显卡，以后 AI 写完游戏代码还能直接在云端渲染试玩。",
+   "relevance": "用 AI 做 3D 或游戏开发时，云端直接跑渲染会越来越普遍。",
+   "level": "入门",
+   "ts": "2026-12-03T03:21:00+00:00",
+   "score": 35.6165,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.335/336 新增 `claude mcp add --web` 终端添加网页端远程 MCP，支持 `/model` 等命令 Tab 补全及企业控制台 hooks 同步。",
+   "tip": "在终端运行 `claude mcp add --web` 可直接把远程 MCP 服务器连到 claude.ai。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "CLI 连续发布多个测试版至 rust-v0.175.0-alpha.28，同时社区用 Codex 在 8 小时黑客松产出 20 款游戏。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "上线 Settings Search 设置搜索功能，并正式上架 Eclipse Marketplace。",
+   "tip": "搭配 Gemini 4 Neon 可用纯提示词自动查资料、找素材并写代码剪辑成片。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2128617488246071456"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "v0.73.0-nightly.20261203 为网页搜索增加时间限制，并在中止时停止重试。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "OpenAI 开源 Rust 编写的 MCP 文件系统工具 `openai/mcpfs`，社区新出多款 UI 设计与手机清理 MCP Skill。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/mcpfs"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 Antigravity + Gemini 4 Neon 跑通一次全自动视频剪辑",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开 @liyue_ai 转发的教程贴，参考其纯提示词让 Antigravity 查资料写代码生成一段 30 秒 B 站讲解短片。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/liyue_ai/status/2128394443883675669"
+    }
+   ]
+  },
+  {
+   "title": "把星月写作的“去 AI 味”提示词吸收到中文剧本工作流",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "点开 @oran_ge 分享的星月写作 × Cola 联名 Skill 链接，提取其中的审稿去 AI 味提示词用于润色台词。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/oran_ge/status/2128481533291794521"
+    }
+   ]
+  },
+  {
+   "title": "给 Antigravity 装上乔木 UI 学习插件丰富视觉风格库",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "30 分钟",
+   "first_step": "打开 GitHub 仓库 joeseesun/qiaomu-ui-learn-agy，按说明安装插件并浏览其中的 44 种视觉风格预设。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy"
+    }
+   ]
+  },
+  {
+   "title": "用 OpenArt 上的 MiniMax M4 试做一张草图转可玩小游戏",
+   "use": "游戏",
+   "direction": "了解趋势",
+   "time": "30 分钟",
+   "first_step": "打开 @openart_ai 的帖子链接进入 OpenArt Director mode，上传一张手绘草图测试生成小游戏或动画。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/openart_ai/status/2128580385726677045"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "MiniMax M4 落地 OpenArt 与单文件 3D 网页生成",
+   "ChatGPT 接入 Scenario 插件，支持剧本转分镜与 3D 角色",
+   "Antigravity UI 学习插件上线，内置 1.3 万+ 设计图库"
+  ],
+  "tips": [
+   "Antigravity 配 Gemini 4 Neon 可全自动写代码剪辑视频",
+   "星月写作联名网文 Skill 开源，含去 AI 味与大纲提示词",
+   "Kling Image 4.0 支持单提示词保持多场景角色一致"
+  ],
+  "agents": [
+   "Claude Code 支持终端一键添加网页端远程 MCP",
+   "Antigravity 上线设置搜索并登陆 Eclipse IDE",
+   "Codex CLI 密集迭代至 0.175.0-alpha.28"
+  ]
+ },
+ "routes": [
+  "草图/剧本 → OpenArt / Scenario → 可玩游戏与绑定 3D 角色",
+  "纯提示词 → Antigravity + Gemini 4 Neon → 自动找素材写代码剪辑成片",
+  "单句文本 → Inkling 2 Mini-3D-Coder → 可交互 Three.js 3D 场景"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 26413,
+  "completion_tokens": 8143,
+  "total_tokens": 36049,
+  "est_usd": 0.1119
+ }
+}
