@@ -17,7 +17,7 @@ import re
 from typing import Any
 
 from ai_radar.html_minimal import CSS as BASE_CSS, _inline, _render_raw
-from ai_radar.radar_schema import WORK_CATEGORIES, RadarDoc, RadarEntry
+from ai_radar.radar_schema import WORK_CATEGORIES, RadarDoc, RadarEntry, reading_minutes
 from ai_radar.renderer import media_key
 
 _AIHOT_LINKS = (
@@ -119,6 +119,9 @@ abbr.gl{text-decoration:none;border-bottom:1px dashed var(--note);cursor:help}
 .routes li{padding:10px 0;border-top:1px solid var(--line)}
 .agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2);list-style:none;margin:0;padding:0}
 .agent{border:1px solid var(--line);padding:var(--s2)}
+.copy{float:right;margin:0 0 0 var(--s1);padding:0 2px;border:0;background:none;font:inherit;font-size:var(--fs-note);
+  letter-spacing:0;color:var(--note);cursor:pointer;border-bottom:1px dotted var(--note)}
+.copy:hover{color:var(--ink);border-bottom-color:var(--ink)}.copy.ok{color:var(--agent-ink);border-bottom-color:transparent}
 .agent h3{font-size:var(--fs-body);font-weight:500;margin:0 0 4px}
 .agent p{margin:0 0 6px;font-size:14px;line-height:1.65}
 .agent .tip{color:var(--note)}
@@ -202,6 +205,19 @@ SCRIPT = """
     });
   });});
   apply();
+  function copyText(t){
+    if(navigator.clipboard&&window.isSecureContext) return navigator.clipboard.writeText(t);
+    return new Promise(function(ok,fail){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');
+      ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy')?ok():fail();}catch(e){fail(e);}document.body.removeChild(ta);});
+  }
+  document.addEventListener('click',function(ev){
+    var b=ev.target.closest&&ev.target.closest('.copy'); if(!b) return;
+    ev.preventDefault();
+    copyText(b.getAttribute('data-copy')).then(function(){b.textContent='已复制 ✓';b.classList.add('ok');},
+      function(){b.textContent='复制失败';})
+    .then(function(){setTimeout(function(){b.textContent='复制';b.classList.remove('ok');},1500);});
+  });
 })();
 """
 
@@ -272,6 +288,21 @@ def _links(links: list[Any]) -> str:
     return f'<div class="links">{inner}</div>' if inner else ""
 
 
+_MD_MARKS = re.compile(r"[*`]+")
+
+
+def copy_text(title: str, links: list[Any]) -> str:
+    """Plain text for the 复制 button: title, then one 'label：url' line per link."""
+    lines = [_MD_MARKS.sub("", title).strip()]
+    lines += [f"{lk.label or '原文'}：{lk.url}" for lk in links if lk.url]
+    return "\n".join(lines)
+
+
+def _copy_btn(title: str, links: list[Any]) -> str:
+    return (f'<button class="copy" type="button" data-copy="{_esc(copy_text(title, links))}"'
+            f' aria-label="复制标题和链接">复制</button>')
+
+
 def _thumb(e: RadarEntry, media: dict[str, str]) -> str:
     for lk in e.links:
         t = media.get(media_key(lk.url))
@@ -294,7 +325,7 @@ def _tagline(e: RadarEntry, prefix: str = "") -> str:
     _, when = _when(e)
     date = f' · <time class="when">{when}</time>' if when else ""
     return (
-        f'<p class="tagline">{prefix}<span class="tg tg-plat">{_esc(e.platform or "网站")}</span>'
+        f'<p class="tagline">{_copy_btn(e.title, e.links)}{prefix}<span class="tg tg-plat">{_esc(e.platform or "网站")}</span>'
         f"{_esc(e.source)}{date}{_level_badge(e)}</p>"
     )
 
@@ -489,7 +520,7 @@ def render_radar_page(
         return out
 
     agent_html = "".join(
-        f'<li class="agent"><h3><span class="tg tg-agent">{_esc(c.agent)}</span></h3><p>{_txt(c.change)}</p>'
+        f'<li class="agent"><h3>{_copy_btn(c.agent + "：" + c.change, c.links)}<span class="tg tg-agent">{_esc(c.agent)}</span></h3><p>{_txt(c.change)}</p>'
         + (f'<p class="tip">技巧：{_txt(c.tip)}</p>' if c.tip else "")
         + _links(c.links)
         + "</li>"
@@ -498,7 +529,7 @@ def render_radar_page(
 
     action_html = "".join(
         f'<li class="item" data-f data-use="{_esc(a.use)}" data-model="" data-agent="" data-plat="">'
-        f'<p class="tagline"><span class="idx">{i:02d}</span>'
+        f'<p class="tagline">{_copy_btn(a.title, a.links)}<span class="idx">{i:02d}</span>'
         + (f' · <span class="tg tg-use">{_esc(use_labels.get(a.use, a.use))}</span>' if a.use else " · ")
         + f'{_esc(a.direction)}{(" · " + _esc(a.time)) if a.time else ""}</p>'
         f"<h3>{_inline(a.title)}</h3>"
@@ -564,6 +595,7 @@ def render_radar_page(
         nav.append(f'<a href="{_esc(backfill_href)}">{int(m.group(2)) if m else ""} 月回溯</a>')
     if month_days:
         nav.insert(0, '<a href="#sec-days">每日一期</a>')
+    nav.append('<a class="ext" href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot ↗</a>')
 
     month_day = doc.date[5:].replace("-", ".") if len(doc.date) >= 10 else doc.date
     window = doc.window_text.split("（")[0] if doc.window_text else ""
@@ -575,7 +607,8 @@ def render_radar_page(
         pager = f'<div class="pager">{left}{right}</div>'
     aihot = "".join(f'<a href="{u}" target="_blank" rel="noopener noreferrer">{t} ↗</a>' for t, u in _AIHOT_LINKS)
     stats = (
-        f"<li>作品 <b>{len(works)}</b></li><li>技巧与信息差 <b>{len(tips)}</b></li>"
+        ("" if month_days else f"<li>约 <b>{reading_minutes(doc)}</b> 分钟读完</li>")
+        + f"<li>作品 <b>{len(works)}</b></li><li>技巧与信息差 <b>{len(tips)}</b></li>"
         + (f'<li><a href="{_esc(raw_page_href)}">原始 <b>{raw_count if raw_count is not None else len(raw_items)}</b> 条 ›</a></li>'
            if raw_page_href else f"<li>原始 <b>{raw_count if raw_count is not None else len(raw_items)}</b> 条</li>")
         + f"<li>核验 <b>{_esc(doc.check_summary)}</b></li>"
@@ -598,7 +631,7 @@ def render_radar_page(
 <main class="wrap">
   <div class="head">
     {pager}
-    <p class="kicker">{_esc(kicker) if kicker else "每日情报 · " + _esc(doc.date[:4]) + ((" · " + _esc(window)) if window else "") + " · 和 aihot 互补"}</p>
+    <p class="kicker">{_esc(kicker) if kicker else "每日情报 · " + _esc(doc.date[:4]) + ((" · " + _esc(window)) if window else "") + ' · 和 <a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot ↗</a> 互补'}</p>
     <p class="date">{_esc(date_label or month_day)}</p>
     <p class="overview narrow">{_inline(doc.overview)}</p>
     <ul class="stats">{stats}</ul>

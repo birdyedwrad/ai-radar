@@ -58,6 +58,12 @@ class TestRadarV3(unittest.TestCase):
         self.assertEqual(doc.number_warnings, [])
         self.assertIn("赛博朋克驾驶游戏", to_markdown(doc))
 
+    def test_copy_text_has_title_and_links(self) -> None:
+        from ai_radar.html_radar import copy_text
+        from ai_radar.radar_schema import Link
+        text = copy_text("**用 Claude** 做 `3D` 游戏", [Link("作品", "https://x.com/a/1"), Link("", "https://b.com")])
+        self.assertEqual(text, "用 Claude 做 3D 游戏\n作品：https://x.com/a/1\n原文：https://b.com")
+
     def test_page_has_tabs_filters_wall_and_aihot_links(self) -> None:
         doc = self._doc()
         page = render_radar_page(doc, taxonomy=load_taxonomy(PROFILE),
@@ -69,6 +75,11 @@ class TestRadarV3(unittest.TestCase):
         self.assertIn('class="wall"', page)
         self.assertIn('src="https://pbs.twimg.com/a.jpg"', page)
         self.assertIn("https://aihot.news/resets", page)
+        self.assertIn('class="ext" href="https://aihot.news/"', page)
+        self.assertRegex(page, r"约 <b>\d+</b> 分钟读完")
+        self.assertIn('class="copy"', page)
+        self.assertIn("navigator.clipboard", page)
+
         self.assertIn("今天先看这 3 条", page)
         self.assertNotIn("编造", page)
         self.assertIn('class="tg tg-use"', page)

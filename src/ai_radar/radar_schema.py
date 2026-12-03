@@ -143,6 +143,19 @@ class RadarDoc:
         )
 
 
+READ_CHARS_PER_MIN = 400  # 中文浏览速度，按字数估算阅读时长
+
+
+def reading_minutes(doc: RadarDoc) -> int:
+    """Estimated minutes to read one day's page: visible text of entries, agent cards and actions."""
+    fields = ("title", "summary", "how", "endorsement", "why", "plain", "relevance")
+    chars = len(doc.overview)
+    chars += sum(len(getattr(e, f, "") or "") for e in doc.entries for f in fields)
+    chars += sum(len(c.change) + len(c.tip) for c in doc.agent_cards)
+    chars += sum(len(a.title) + len(a.direction) + len(a.first_step) for a in doc.actions)
+    return max(3, min(60, round(chars / READ_CHARS_PER_MIN)))
+
+
 def load_taxonomy(profile_path: Path) -> dict[str, Any]:
     tax = dict(_DEFAULT_TAXONOMY)
     if profile_path.is_file():

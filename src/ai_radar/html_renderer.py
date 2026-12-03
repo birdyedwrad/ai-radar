@@ -648,6 +648,21 @@ def _load_radar_for_date(daily_dir: Path, date_str: str):
         return None
 
 
+def _apply_radar_stats(doc: BriefingDocument, daily_dir: Path) -> None:
+    """Take item count and reading time from the structured radar JSON when the day has one.
+
+    The Markdown briefing uses unnumbered headings (## 作品墙), which the Markdown parser
+    does not split into sections, so its own counts come out as 0.
+    """
+    from ai_radar.radar_schema import reading_minutes
+
+    radar = _load_radar_for_date(daily_dir, doc.date)
+    if radar is None:
+        return
+    doc.curated_count = len(radar.entries)
+    doc.reading_minutes = reading_minutes(radar)
+
+
 def _latest_backfill(daily_dir: Path) -> Path | None:
     """Most recent month backfill folder next to the daily folder (state/backfill/YYYY-MM)."""
     root = daily_dir.parent / "backfill"
@@ -754,6 +769,7 @@ def build_daily_html(
         except (json.JSONDecodeError, OSError):
             pass
 
+    _apply_radar_stats(doc, target_dir)
     json_path = target_dir / f"{doc.date}-briefing.json"
     _atomic_write_text(json_path, json.dumps(doc.to_dict(), ensure_ascii=False, indent=2) + "\n")
 
