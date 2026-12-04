@@ -1,0 +1,848 @@
+{
+ "date": "2026-12-05",
+ "overview": "抖音开放官方 CLI 供 Agent 调用；pixelcore 等像素动画 Skill 和 Claude Code 桌面版更新值得试。",
+ "window_text": "最近 48 小时（截止 2026-12-04 23:19 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "Vision Pro 掌上街景：球体展开的海岸日落",
+   "summary": "作者在 Apple Vision Pro 上实现将整条海岸街道收纳于掌心，使用 Marble 生成海岸场景，并用 Astra 6.2 制作从微小球体展开并消散的动画，获 12.2 万浏览。",
+   "how": "Marble 生成海岸 3D 场景 + Astra 6.2 制作展开与消散动画。",
+   "endorsement": "@tripoai（回复）：很高兴看到 Tripo 被这样用于空间计算！",
+   "why": "3D 场景与动效结合，契合视觉设计与动画兴趣。",
+   "source": "@tommy_duval_",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/tommy_duval_/status/2127699365389275305"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2128761907742134351"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Marble 生成海岸街景",
+    "Astra 6.2 做球体展开动画",
+    "Vision Pro 空间展示"
+   ],
+   "platform": "X",
+   "plain": "作者用 AI 生成整条海岸街道的 3D 场景，并做成从掌心小球体展开的特效，戴上头显就能在手里看。",
+   "relevance": "适合做空间视觉和短片创意的灵感参考。",
+   "level": "入门",
+   "ts": "2026-12-04T08:02:00+00:00",
+   "score": 7450.092,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "pixelcore：零依赖生成浏览器像素游戏与动画",
+   "summary": "开源 Agent Skill，基于纯 WebGL2 着色器、零外部依赖在浏览器中构建实时像素动画和游戏；@kevin_t_ngo 实测用 Claude Fable 5.2 配合该 Skill 纯 JS 生成了像素动画。",
+   "how": "运行 npx skills add xikhar/pixelcore 安装，搭配 Claude Fable 5.2 生成纯 JavaScript 代码。",
+   "endorsement": "",
+   "why": "代码生成像素动画，可直接用于 B 站视觉短片。",
+   "source": "xikhar/pixelcore",
+   "uses": [
+    "动画视频",
+    "游戏"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2128693276610097267"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "安装 xikhar/pixelcore Skill",
+    "Claude Fable 5.2 写纯 JS",
+    "WebGL2 着色器渲染动画"
+   ],
+   "platform": "GitHub",
+   "plain": "一个专门教 AI 画像素风动画的扩展包，装上后就能让 AI 直接在网页里写出流畅的像素小游戏或动画。",
+   "relevance": "可直接配合 motion-studio 做复古像素风 B 站短片。",
+   "level": "进阶",
+   "ts": "2026-12-04T00:52:00+00:00",
+   "score": 12.100000000000001,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 ChatGPT Astra 从零设计 3D 打印桌面相机",
+   "summary": "作者基于 ESP32 摄像头模块，让 ChatGPT Astra 根据灵感图设计 3D 可打印桌面相机；主板未到货前先做整体设计，到货后拍照让 Astra 确认细节完成头部结构。",
+   "how": "向 ChatGPT Astra 提供灵感图与需求，分阶段设计并在硬件到货后拍照校准。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "3D 打印与 AI 结合的硬核创意，适合拓展选题。",
+   "source": "@rameadows",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/rameadows/status/2128697151450726522"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2128871029225238701"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "ChatGPT Astra 设计电路板与外壳",
+    "实拍到货主板",
+    "3D 打印组装桌面相机"
+   ],
+   "platform": "X",
+   "plain": "作者让 AI 帮忙设计了一个基于小开发板的桌面相机外壳，主板寄到后拍照发给 AI 核对尺寸并最终打印出来。",
+   "relevance": "展示 AI 辅助硬件与 3D 打印的完整流程，了解即可。",
+   "level": "进阶",
+   "ts": "2026-12-04T15:16:00+00:00",
+   "score": 439.1775,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "零成本搭建《绝区零》攻略 NotebookLM 知识库",
+   "summary": "作者在 opencode 上调用 Hy4 flash 搭建《绝区零》攻略知识库，单日消耗 3160 万 token、累计约 5370 万 token 且花费为 0 美元，目前为繁体中文版。",
+   "how": "在 @opencode 上使用 Hy4 flash 构建类 NotebookLM 知识库。",
+   "endorsement": "@TencentHunyuan（回复）：很喜欢你用 Hy4 flash 做的分享，方便发下邮箱或私信我们做个简单回访吗？",
+   "why": "低成本搭建垂直知识库，适合整理剧本与游戏资料。",
+   "source": "@erisiss0",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "Hunyuan"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/erisiss0/status/2127704866307150268"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/TencentHunyuan/status/2128785148896596338"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Hy4 flash 接入 opencode",
+    "构建繁中游戏攻略知识库"
+   ],
+   "platform": "X",
+   "plain": "玩家用开源模型免费处理了上千万字的《绝区零》攻略，搭了一个专属的游戏问答知识库。",
+   "relevance": "做游戏攻略或剧本资料库时可参考这套低成本方案。",
+   "level": "进阶",
+   "ts": "2026-12-04T09:35:00+00:00",
+   "score": 1.026,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "MiniMax M4 一句话生成《织物实验室》宣传片",
+   "summary": "作者仅提供《织物实验室》游戏主页链接和一句提示词，MiniMax M4 自行浏览操作并截图二创，生成了动感卡点的 Motion Video，但作者也提到生成速度较慢。",
+   "how": "向 MiniMax M4 提供网页链接与一句话提示词，让其自主浏览截图并制作视频。",
+   "endorsement": "",
+   "why": "一句话自动生成网页宣传片，极度契合 B 站内容创作。",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/liyue_ai/status/2128696215546257655"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "输入游戏主页链接",
+    "MiniMax M4 浏览并截图二创",
+    "生成卡点宣传视频"
+   ],
+   "platform": "X",
+   "plain": "只给 AI 发一个网页链接和一句话要求，它就自己打开网页操作截图，并剪出了一段带音乐卡点的宣传视频。",
+   "relevance": "做游戏或网页项目的 B 站展示视频时可直接借鉴。",
+   "level": "入门",
+   "ts": "2026-12-04T03:41:00+00:00",
+   "score": 70.423,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "HF Spaces 热门：MiniMax-H3 快速图生视频",
+   "summary": "Hugging Face Spaces 热门应用，基于 MiniMax-H3 Ref2VA，通过参考压缩技术实现极速的参考图转视频生成，已获 50 个点赞。",
+   "how": "基于 Gradio 部署在 Hugging Face Spaces，打开网页即可试用。",
+   "endorsement": "",
+   "why": "开箱即用的视频生成 Space，适合动画分镜测试。",
+   "source": "HikariDawn/CodecOPSD-H3-Ref2VA",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/HikariDawn/CodecOPSD-H3-Ref2VA"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "上传参考图与文本提示词",
+    "CodecOPSD-H3-Ref2VA 生成视频"
+   ],
+   "platform": "Hugging Face",
+   "plain": "一个可以直接在网页上免费试玩的图生视频工具，通过压缩参考信息大幅加快了生成速度。",
+   "relevance": "做动画短片测试时多一个快速图生视频的在线工具。",
+   "level": "入门",
+   "ts": "2026-12-02T05:36:00+00:00",
+   "score": 50.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Loupe：指着 Mac 应用就能让 AI 自动修 Bug",
+   "summary": "Product Hunt 新上架 AI 工具，支持用户直接在 Mac 应用界面上指向需要修改的位置，由 Agent 自动完成修复。",
+   "how": "",
+   "endorsement": "",
+   "why": "所见即所得的界面调试方式，降低改应用门槛。",
+   "source": "Brent Ritchie",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/loupe-7"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "指向 Mac 应用界面",
+    "Agent 自动定位并修复问题"
+   ],
+   "platform": "Product Hunt",
+   "plain": "在 Mac 上用鼠标点一下出问题的软件界面，AI 助手就会自己去排查并把问题修好。",
+   "relevance": "日常用 AI 写桌面小工具时，能省去大量描述报错的功夫。",
+   "level": "入门",
+   "ts": "2026-12-04T02:31:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Propello：把 Claude/Codex 订阅变成建站工具",
+   "summary": "Product Hunt 新品，将用户现有的 Claude 或 Codex 订阅转化为类似 Lovable 的可视化应用构建器。",
+   "how": "",
+   "endorsement": "",
+   "why": "复用现有 AI 订阅做应用，适合周末快速出原型。",
+   "source": "Ankur R",
+   "uses": [
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/propello-2"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "接入 Claude 或 Codex 订阅",
+    "生成网页应用"
+   ],
+   "platform": "Product Hunt",
+   "plain": "不用另外买昂贵的建站会员，直接把你手头现有的 Claude 或 Codex 账号接进去，就能像搭积木一样做网页应用。",
+   "relevance": "手头有现成 AI 编程订阅的话，可以拿来快速做小项目。",
+   "level": "入门",
+   "ts": "2026-12-04T07:39:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "B站 AI 创造公开赛：在 B 站体验 10 种套娃操作系统",
+   "summary": "B站 AI 创造公开赛官方活动页精选作品，展示在 B 站内运行 10 种不同操作系统并支持互相套娃的创意交互。",
+   "how": "",
+   "endorsement": "",
+   "why": "B 站公开赛精选，具备很强的视频选题借鉴价值。",
+   "source": "B站 AI 创造公开赛精选",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.bilibili.com/video/BV1H5ytzkEC2"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "B站",
+   "plain": "UP 主用 AI 在网页里复刻了 10 种不同的电脑操作系统，而且还能在一个系统里套娃打开另一个系统。",
+   "relevance": "同为 B 站创作者，可直接参考这种高互动的整活选题。",
+   "level": "入门",
+   "ts": "2026-11-21T02:40:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "抖音推出官方 CLI：AI 扫码即可代发视频与回评论",
+   "summary": "抖音开放平台推出官方 CLI，扫码登录后支持投稿、查数据、读回评论、以图搜图，还内置 AI 分身克隆音色回复，输出全为 JSON；@op7418 实测将其接入 Neon 用于账号维护。",
+   "how": "将安装链接发给 Agent 安装，使用抖音扫码登录即可调用。",
+   "endorsement": "",
+   "why": "国内头部平台首次官方开放 Agent 接口，实用性极高。",
+   "source": "@vista8 / @op7418",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2128710878996652508"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/op7418/status/2128709448449610115"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "抖音官方出了一个命令行工具，扫码授权后就能让 AI 帮你自动发视频、查数据、读评论，甚至克隆你的声音在评论区代回。",
+   "relevance": "做短视频或 B 站同步分发时，能省下大量后台导数据和维护精力。",
+   "level": "进阶",
+   "ts": "2026-12-04T04:39:00+00:00",
+   "score": 537.9875,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 桌面端大更新：无文件夹也能直接预览页面",
+   "summary": "Claude Code 桌面端支持无文件夹会话预览网页/图片/PDF，Changes 面板支持图片修改前后滑动/高亮对比，可自动起草 CLAUDE.md，且支持快捷键重映射与 /goal 进度卡片。",
+   "how": "更新 Claude Code 桌面应用即可使用，按 Cmd+/ 查看快捷键。",
+   "endorsement": "",
+   "why": "高频主力工具的核心体验升级，直接提升设计预览效率。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2128934718662172914"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2128934725549224160"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "现在打开 Claude Code 桌面版不用先建项目文件夹了，它做出来的网页、图片和表格都能直接预览，还能一键对比改图前后的像素变化。",
+   "relevance": "日常用 Claude Code 写网页或做视觉图时，预览和改图更顺手。",
+   "level": "入门",
+   "ts": "2026-12-04T19:29:00+00:00",
+   "score": 3395.3135,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.337 发布：终端支持一键安装 Git 插件",
+   "summary": "v2.1.337 新增终端命令 `/plugin install <git address>`，支持直接粘贴 git@、https:// 或 owner/repo 安装插件；同时优化了弹窗滚动条、进度条旋转动画及 Markdown 可点击文件路径。",
+   "how": "在终端运行 `/plugin install <git address>`。",
+   "endorsement": "",
+   "why": "简化插件安装流程，适合折腾新 Skill。",
+   "source": "anthropics/claude-code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Claude Code 终端版现在可以直接粘贴 Git 仓库地址来安装插件，不用再手动折腾配置。",
+   "relevance": "装各种社区 Skill 和插件时更省事。",
+   "level": "开发者",
+   "ts": "2026-12-04T19:25:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 上线多 Agent 并行控制面板",
+   "summary": "Antigravity 推出新 UI，支持在 composer 中快速启动云端或 Git worktree 并行 Agent，侧边栏可调整优先级、实时查看浏览器操作并随时接管光标；另新增 Chrome DevTools 性能诊断功能。",
+   "how": "",
+   "endorsement": "",
+   "why": "读者常用工具之一，多任务并行与网页性能诊断很实用。",
+   "source": "@googledevs / @antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2128897128894447825"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2128950191965266342"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 的编程助手新增了多任务管理界面，你可以同时派出好几个 AI 干活，还能随时接管它们的浏览器鼠标。",
+   "relevance": "用 Antigravity 同时跑网页设计和代码任务时更好掌控进度。",
+   "level": "进阶",
+   "ts": "2026-12-04T17:00:00+00:00",
+   "score": 334.377,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Codex CLI 新增云端启动命令，持续高频迭代",
+   "summary": "Codex CLI 现已支持云端模式，运行 `codex --cloud` 即可开启新的云端对话；同时 GitHub 仓库在过去 24 小时内连续发布了 0.176.0-alpha.4 至 alpha.13 多个测试版本。",
+   "how": "在终端执行 `codex --cloud`。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "读者常用工具的新命令，适合长任务场景。",
+   "source": "@yankatch / openai/codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/yankatch/status/2128725200699314321"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.13"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "OpenAI 的命令行编程工具现在加了一条新指令，输入后就能直接把任务放到云端去跑，不占本地电脑资源。",
+   "relevance": "用 Codex 跑耗时长的项目时可以试试云端模式。",
+   "level": "开发者",
+   "ts": "2026-12-04T19:21:00+00:00",
+   "score": 91.704,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "OpenAI Dots 技巧：连上本地电脑调用已登录浏览器",
+   "summary": "默认情况下 OpenAI Dots 使用云端浏览器，但若将其连接到任意一台运行中的本地电脑，Dots 即可访问本地已登录的浏览器会话及本地工具。",
+   "how": "将运行中的本地电脑连接到 OpenAI Dots。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "打通本地已登录环境的实用技巧。",
+   "source": "@mark_k",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/mark_k/status/2128787737448738907"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2128871881822364154"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "OpenAI 的 Dots 助手默认用云端浏览器，但只要连上你自己的电脑，它就能直接用你本地已经登录好账号的浏览器和软件干活。",
+   "relevance": "需要 AI 操作已登录网站时非常有用，不用反复输密码。",
+   "level": "进阶",
+   "ts": "2026-12-04T15:19:00+00:00",
+   "score": 366.9935,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "提示词野心测试：直接要求提速 100 倍，Neon 跑出 81 倍",
+   "summary": "受“提示词野心不足”观点启发，有开发者直接向 Gemini Neon 下达“让 xxx 快 100 倍”的指令，Neon 自主运行两小时后将性能最高提升了 81 倍。",
+   "how": "不必解释细节，直接对 Agent 提出“让 xxx 快 100 倍”的极高目标。",
+   "endorsement": "",
+   "why": "零门槛就能立刻套用的提示词思路。",
+   "source": "@hylarucoder",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/hylarucoder/status/2128735363103633777"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "别对 AI 太客气，有人直接下死命令让代码“快 100 倍”，结果 Gemini Neon 自己摸索了两小时，真把性能提升了 81 倍。",
+   "relevance": "以后让 AI 优化网页动效或脚本时，试着把目标定得更激进。",
+   "level": "进阶",
+   "ts": "2026-12-04T06:17:00+00:00",
+   "score": 13.2845,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "先锋暗调电影剪影海报提示词，上传人像直接出图",
+   "summary": "分享了一套适合生成暗调电影剪影艺术海报的中文提示词，强调严格保留上传人像的身份特征与五官比例，结合动态模糊与极简故障艺术风格。",
+   "how": "上传人像图片并粘贴原帖中的中文提示词。",
+   "endorsement": "",
+   "why": "直接可用于视觉海报与视频封面制作。",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2128648227042009415"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一套在抖音很火的暗调电影感海报提示词，只要上传任意一张人像照片，就能保留五官特征并生成高级剪影海报。",
+   "relevance": "做 B 站视频封面或视觉海报设计时可直接套用。",
+   "level": "入门",
+   "ts": "2026-12-04T00:31:00+00:00",
+   "score": 104.5205,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "腾讯 WorkBuddy 与字节抖音 CLI：两种截然不同的 Agent 路线",
+   "summary": "对比腾讯 WorkBuddy 上线屏幕模拟操控微信与抖音开放平台推出官方 CLI，指出腾讯旨在守住入口“往里收”，字节则选择开放接口“往外放”成为被调用的基础设施。",
+   "how": "",
+   "endorsement": "",
+   "why": "看清国内内容平台与 Agent 结合的两种趋势。",
+   "source": "@liyue_ai",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2128865394878496940"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "腾讯让 AI 模拟人手去点电脑上的微信，想把微信变成唯一入口；字节则直接开放抖音接口，欢迎外部任何 AI 来调用。",
+   "relevance": "了解国内大厂对 AI 生态的态度，选工具时心里有数。",
+   "level": "入门",
+   "ts": "2026-12-04T14:53:00+00:00",
+   "score": 32.464,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "16G 内存 Mac 可本地跑 Qwen4-35B-A3B，适合做隐私助手",
+   "summary": "阿里开源 Qwen4-35B-A3B（激活仅 3B），原生支持 1M 上下文与多模态；Unsloth 提供的 GGUF 量化版可在 18G 内存运行，16G 以上 macOS 可本地部署作隐私个人助手。",
+   "how": "",
+   "endorsement": "",
+   "why": "本地多模态长上下文模型，适合处理隐私剧本资料。",
+   "source": "@op7418",
+   "uses": [
+    "趋势",
+    "小工具"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/op7418/status/2128703535592394812"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "阿里新开源的千问 4 小模型支持 100 万字超长上下文还能看图看视频，量化后 16G 内存的 Mac 就能本地流畅运行。",
+   "relevance": "如果不想把私人剧本或资料传到云端，可以试试本地部署。",
+   "level": "进阶",
+   "ts": "2026-12-04T04:10:00+00:00",
+   "score": 63.259,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "HN 热议：手写代码与“氛围编程”之间的光谱",
+   "summary": "文章探讨 2026 年在传统手写编码与完全依赖 AI 的“Vibe Coding”之间存在的不同实践光谱，在 HN 获 119 赞与 78 条讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "适合作为 B 站 AI 编程话题的讨论切入点。",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50763084"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Hacker News 上大家在讨论 2026 年的编程方式：从逐行手写到全靠自然语言指挥 AI 干活，中间其实有很多不同的掌控程度。",
+   "relevance": "了解技术社区对 AI 编程边界的讨论，作为内容选题参考。",
+   "level": "入门",
+   "ts": "2026-12-04T16:33:00+00:00",
+   "score": 357.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.337 新增终端 `/plugin install <git address>` 一键装插件；桌面端支持无文件夹预览网页/图片/PDF 及改图前后对比。",
+   "tip": "更新桌面端后，直接在 Changes 面板滑动对比 AI 改图前后的像素差异，或按 Cmd+/ 自定义快捷键。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "连续发布 rust-v0.176.0-alpha.4 至 alpha.13，并正式支持在 CLI 中启动云端会话。",
+   "tip": "在终端输入 `codex --cloud` 即可开启云端对话，不占用本地电脑资源。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/yankatch/status/2128725200699314321"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "上线多 Agent 并行控制面板，新增 Chrome DevTools 性能诊断与科学文献表格提取。",
+   "tip": "在 composer 中同时启动多个并行 Agent，并在侧边栏实时查看浏览器画面、随时接管光标。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2128897128894447825"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.73.0-nightly.20261204.gd2d10b90a 夜间构建版本。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 pixelcore Skill 做一个像素风 B 站片头或小动画",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "在终端运行 `npx skills add xikhar/pixelcore`，然后让 Claude Code 用纯 WebGL2 生成一段带灯笼或黑猫元素的像素动画。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/xikhar/pixelcore"
+    }
+   ]
+  },
+  {
+   "title": "给 Agent 装上抖音官方 CLI，测试自动读数据与评论",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 @vista8 的推文获取抖音 CLI 安装链接发给你的 Agent，用抖音扫码登录后先试着让它读取近期作品数据与评论。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/vista8/status/2128710878996652508"
+    }
+   ]
+  },
+  {
+   "title": "体验 Claude Code 桌面端无文件夹预览与改图对比",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "更新 Claude Code 桌面端，不选任何文件夹直接让它用 ai-design 风格画一张海报，在 Changes 面板滑动对比修改前后的效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/ClaudeDevs/status/2128934721996681334"
+    }
+   ]
+  },
+  {
+   "title": "用“100 倍目标”提示词压榨一次 Agent 的优化极限",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "半天",
+   "first_step": "找一个你之前做过的网页动画或小工具，对 Claude Code 或 Gemini 说一句：“把这个页面的加载和动画性能提升 100 倍”。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/hylarucoder/status/2128735363103633777"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Tripo 与 Astra 6.2 联动，在 Vision Pro 上做出球体展开海岸街景空间作品",
+   "xikhar/pixelcore 开源，用纯 WebGL2 着色器在浏览器生成像素游戏与动画",
+   "HF Spaces 上线 Wan2.2 14B 与 MiniMax-H3 参考压缩图生视频工具"
+  ],
+  "tips": [
+   "抖音开放官方 CLI，Agent 扫码即可投稿、读评论及克隆音色回复",
+   "OpenAI Dots 可连本地电脑，直接调用已登录浏览器与本地工具",
+   "给 Agent 提更高要求（如提速 100 倍），Neon 实测最高提速 81 倍"
+  ],
+  "agents": [
+   "Claude Code 桌面端支持无文件夹预览，v2.1.337 新增终端一键装插件",
+   "Codex CLI 新增 codex --cloud 命令启动云端会话，持续迭代 alpha 版",
+   "Antigravity 推出多 Agent 并行控制面板，支持直接接管浏览器光标"
+  ]
+ },
+ "routes": [
+  "Marble 生成 3D 场景 → Astra 6.2 制作球体展开与消散动画 → Vision Pro 展示",
+  "安装 pixelcore Skill → Claude Fable 5.2 生成纯 JS 与 WebGL2 像素动画",
+  "抖音官方 CLI 扫码授权 → Agent 读取数据或自动投稿与回复评论"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 27405,
+  "completion_tokens": 9009,
+  "total_tokens": 36414,
+  "est_usd": 0.1087
+ }
+}
