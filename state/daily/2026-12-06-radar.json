@@ -1,0 +1,845 @@
+{
+ "date": "2026-12-06",
+ "overview": "Antigravity 与 Claude Code 桌面版迎来重磅更新，3D 交互网页与极简 Blender 技能亮眼。",
+ "window_text": "最近 48 小时（截止 2026-12-05 23:17 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "全代码打造的 3D 机器人交互网页，带液态玻璃雨滴特效",
+   "summary": "作者使用 Astra 6.2 在 xHigh 上纯代码做出了可交互的 3D 主视觉，机器人会跟随鼠标并扫描界面，液态玻璃按钮上的雨滴会聚集并滑落，相关技能已开源。",
+   "how": "使用 Astra 6.2 on xHigh 编写全部代码，并开源了 UI 雨雪、液态玻璃、扫描等技能。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "极佳的网页视觉与动效参考，且作者开源了相关技能。",
+   "source": "@MengTo",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/MengTo/status/2129137723466539450"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2129285692845064503"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Astra 6.2 生成代码",
+    "Liquid Glass 雨滴特效",
+    "开源 3D 交互网页"
+   ],
+   "platform": "X",
+   "plain": "一个能跟着鼠标转动的 3D 机器人网页，按钮上还有逼真的水滴效果。",
+   "relevance": "你的网页设计和视觉动画项目可直接借鉴这套开源特效。",
+   "level": "入门",
+   "ts": "2026-12-05T18:44:00+00:00",
+   "score": 875.6185,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 MiniMax-M4 做出 3D 雪景球，渲染提速 2.5 倍",
+   "summary": "作者通过修复工具链，让 MiniMax-M4 的渲染速度提升 2.5 倍、错误减少 75%，并用 /design 指令花费 1.59 美元做出了一个 3D 雪景球。",
+   "how": "使用 MiniMax-M4 配合 /design 指令生成。",
+   "endorsement": "@MiniMax_AI（回复）：@CommandCodeAI 🎄",
+   "why": "展示了国产模型在 3D 网页生成上的性价比与速度。",
+   "source": "@CommandCodeAI",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/CommandCodeAI/status/2128615551941652583"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/MiniMax_AI/status/2129125385434743033"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "MiniMax-M4 驱动",
+    "/design 指令生成雪景球"
+   ],
+   "platform": "X",
+   "plain": "用国产大模型快速生成了一个会下雪的 3D 玻璃球网页。",
+   "relevance": "做节日主题海报或网页互动时，可参考这种低成本方案。",
+   "level": "入门",
+   "ts": "2026-12-05T08:06:00+00:00",
+   "score": 176.4525,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "GPT-6.2-Astra Ultra 生成新加坡金沙酒店屋顶泳池 3D 剖面",
+   "summary": "作者用 GPT-6.2-Astra Ultra 构建了一个电影级写实的 3D 微缩景观，展示黄昏时分新加坡滨海湾金沙酒店屋顶的无边泳池剖面。",
+   "how": "使用 GPT-6.2-Astra Ultra 配合详细的俯视三分之二视角提示词生成。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "3D 场景与光影提示词的直观范例。",
+   "source": "@diegocabezas01",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/diegocabezas01/status/2129199610413388192"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2129263294829740449"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "GPT-6.2-Astra Ultra 生成 3D 立体微缩景观"
+   ],
+   "platform": "X",
+   "plain": "用提示词直接生成一个逼真的黄昏屋顶无边泳池 3D 微缩模型。",
+   "relevance": "写视觉提示词做 3D 概念图或定格动画背景时可参考。",
+   "level": "入门",
+   "ts": "2026-12-05T17:15:00+00:00",
+   "score": 103.844,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "30 美元自制带 AMOLED 屏幕的 OpenAI Dot 掌机",
+   "summary": "作者在配备 2.06 英寸 AMOLED 屏幕的 Waveshare ESP32-S3 开发板上运行了自己的 OpenAI Dot，总硬件成本仅 30 美元。",
+   "how": "基于 Waveshare ESP32-S3（2.06 英寸 AMOLED 屏）构建。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "低成本 AI 硬件 DIY 案例，很适合拍成视频。",
+   "source": "@vigyso",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/vigyso/status/2129084901173625239"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2129263274537754626"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Waveshare ESP32-S3 硬件",
+    "部署 OpenAI Dot"
+   ],
+   "platform": "X",
+   "plain": "花 30 美元买块带屏幕的小电路板，就能把 AI 助手装进口袋。",
+   "relevance": "适合作为 B 站科技手工或 AI 硬件选题。",
+   "level": "进阶",
+   "ts": "2026-12-05T17:14:00+00:00",
+   "score": 297.602,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "5 个 4 分钟内上手的 ChatGPT Sites 建站与小游戏教程",
+   "summary": "作者整理了 5 个适合零基础的 ChatGPT Sites 教程，每个不到 4 分钟，教大家周末用它给团队做实用工具或和朋友玩的小游戏。",
+   "how": "使用 ChatGPT Sites 功能制作。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "零门槛做小工具和网页游戏的实用教程。",
+   "source": "@gabrielchua",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/gabrielchua/status/2128790705866997958"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2129284361673474541"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "ChatGPT Sites 快速建站"
+   ],
+   "platform": "X",
+   "plain": "不用写代码，跟着 4 分钟小教程就能做出给家人或朋友玩的小网页。",
+   "relevance": "想快速做个小游戏或互动网页时，可直接照着学。",
+   "level": "入门",
+   "ts": "2026-12-05T18:38:00+00:00",
+   "score": 91.9395,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Magnific 联合可灵发起 5 万美元“圣诞老人试镜”AI 视频大赛",
+   "summary": "Magnific 与可灵 AI 联合举办比赛，征集用 Kling 4.0 制作的“取代圣诞老人”AI 试镜视频，总奖金 5 万美元，评委精选第一名可得 2.5 万美元。",
+   "how": "在 Magnific 上使用 Kling 4.0 生成视频参赛。",
+   "endorsement": "@Kling_ai（引用点评）：希望你有这个实力。祝试镜顺利！",
+   "why": "AI 视频创作实战练兵与奖金机会。",
+   "source": "@magnific",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/magnific/status/2128856281662521511"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/Kling_ai/status/2129078880468443179"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Kling 4.0 生成视频"
+   ],
+   "platform": "X",
+   "plain": "用可灵 4.0 拍一段“圣诞老人试镜”短片，第一名奖金 2.5 万美元。",
+   "relevance": "既能练手 AI 短片制作，也有机会顺便参加比赛。",
+   "level": "入门",
+   "ts": "2026-12-05T05:02:00+00:00",
+   "score": 101.588,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Personae：同时运行多个 Claude 账号的桌面工具",
+   "summary": "登上 Product Hunt 的 AI 工具，支持同时运行和管理多个 Claude 账号。",
+   "how": "",
+   "endorsement": "",
+   "why": "多账号用户的效率小工具。",
+   "source": "Product Hunt / Quyền Nguyễn Đức",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/personae-4"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "一个能让你同时登录和切换多个 Claude 账号的小工具。",
+   "relevance": "如果你有多个 Claude 账号，用它管理会省事很多。",
+   "level": "入门",
+   "ts": "2026-12-04T07:59:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Molmo 3：支持 3D 空间定位的开源 4B/8B 视觉语言模型",
+   "summary": "艾伦人工智能研究所发布的开源 4B/8B 视觉语言模型，具备 3D 空间定位（3D grounding）能力。",
+   "how": "",
+   "endorsement": "",
+   "why": "开源轻量级 3D 视觉理解模型。",
+   "source": "Product Hunt / Zac Zuo",
+   "uses": [
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "艾伦人工智能研究所开源的新视觉模型，能看懂图片里的 3D 空间位置。",
+   "relevance": "了解即可，未来可用于 3D 场景理解与自动化。",
+   "level": "开发者",
+   "ts": "2026-12-04T06:31:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "blender-ai-mcp-addon：获 915 星的 Blender AI 助手插件",
+   "summary": "一个集成了可视化聊天、场景工具与多智能体工作流的 Blender AI 插件，支持 ChatGPT、Claude、Gemini 等模型及 Python 脚本控制。",
+   "how": "通过 Blender 插件和连接外部大模型的协议，用自然语言驱动 bpy 脚本。",
+   "endorsement": "",
+   "why": "直接契合你对 3D 与 Blender 自动化的兴趣。",
+   "source": "okimesem1983/blender-ai-mcp-addon",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [
+    "GPT",
+    "Claude",
+    "Gemini"
+   ],
+   "agents": [
+    "Blender MCP",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Blender 插件",
+    "连接大模型执行 bpy 脚本"
+   ],
+   "platform": "GitHub",
+   "plain": "装进 Blender 里的 AI 副驾，支持用聊天方式自动生成和修改 3D 场景。",
+   "relevance": "你对 3D 建模和 Blender 自动化感兴趣，这个插件值得试。",
+   "level": "进阶",
+   "ts": "2026-12-04T15:18:00+00:00",
+   "score": 45.75,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Antigravity 大更新：/swarm 并行协作、定时任务且支持港澳",
+   "summary": "Antigravity 推出多项更新：/swarm 可在共享看板上拉起并行云端智能体分工写代码、测试和验证；支持定时后台自动化、内置浏览器自测 UI、上传个人技能文件夹及 80+ 新插件，并正式支持香港和澳门。",
+   "how": "在 Antigravity 中使用 /swarm 指令、Customizations > Skills 上传技能，或配置定时任务。",
+   "endorsement": "",
+   "why": "你的主力编程工具迎来重要功能升级且开放港澳支持。",
+   "source": "@antigravity",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2129018695574077667"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/op7418/status/2129035451457794543"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 的 AI 编程工具现在能派出一队云端助手分工干活，合上电脑也能定时跑任务。",
+   "relevance": "你日常用 Antigravity 做项目，这些新功能能大幅提升效率。",
+   "level": "进阶",
+   "ts": "2026-12-05T01:03:00+00:00",
+   "score": 3719.533,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 桌面版大更新：应用内改配置、/goal 与改图对比",
+   "summary": "Claude Code 桌面版更新：可直接帮忙撰写并在应用内修改 CLAUDE.md、memory 和 settings.json；新增 /goal 目标卡片、子任务运行中发消息纠偏、改图左右对比/叠化/标出像素变化、截图拖入侧边对话及角落小窗模式。",
+   "how": "更新 Claude Code 桌面版，使用 Cmd+Shift+J 切换待处理会话，Cmd+/ 查看快捷键。",
+   "endorsement": "",
+   "why": "核心主力工具更新，改图对比和拖图提问非常贴合你的工作流。",
+   "source": "@xiaohu",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2129030914126782838"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Claude Code 桌面版现在能帮你写好项目说明书，还能在改图后左右对比变化。",
+   "relevance": "你日常用 Claude Code 做视觉和网页，改图对比和侧边拖图很实用。",
+   "level": "进阶",
+   "ts": "2026-12-05T01:51:00+00:00",
+   "score": 57.1635,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "把 Blender 压缩到 1MB 多并打包成 Skill，一键生成 3D 模型",
+   "summary": "博主将开源的 1MB 精简版 Blender 项目打包成了一个 Skill，方便 AI 工具直接调用生成各类 3D 模型。",
+   "how": "在终端运行安装指令：npx skills add joeseesun/qiaomu-3d。",
+   "endorsement": "",
+   "why": "极简的 3D 生成 Skill，安装即用，适合做小项目。",
+   "source": "@vista8",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2129212343330738189"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "有人把庞大的 3D 软件精简到了 1MB 多，装成小技能就能让 AI 帮你生成 3D 模型。",
+   "relevance": "想在现有工作流里快速加入 3D 素材生成，这条命令可直接拿来用。",
+   "level": "进阶",
+   "ts": "2026-12-05T13:52:00+00:00",
+   "score": 74.509,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用 Gemini Carbon 开 swarm 并发 7 个工作区设计截图工具",
+   "summary": "博主用 Gemini Carbon 开启 swarm 并行 7 个 worktree 来设计 CleanShot X 平替，模型不仅给出了更强的功能设计，还指出传统截图工具停留在“静态位图”的软肋。",
+   "how": "使用 Gemini Carbon 开启 swarm 并发多个 worktree 进行产品规划与开发。",
+   "endorsement": "",
+   "why": "展示了多智能体并发在产品设计上的实战效果。",
+   "source": "@vista8",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2129264348757647372"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "让 AI 同时开 7 个分身去优化产品方案，它甚至会反过来指出你原本目标的问题。",
+   "relevance": "用多智能体做产品设计或拆解竞品时，可以试试这种并发思路。",
+   "level": "进阶",
+   "ts": "2026-12-05T17:19:00+00:00",
+   "score": 20.1655,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Anthropic 工程经理五步写作法：先写脏稿，再让 AI 当编辑",
+   "summary": "Anthropic 工程经理 Felix Rieseberg 指出纯模型写的长文像“电梯背景音乐”，建议人类先自己写出有棱角的脏稿，再把 AI 当作文字编辑来打磨。",
+   "how": "先自己写出核心观点与粗糙草稿，再让 AI 负责结构梳理与文字编辑。",
+   "endorsement": "",
+   "why": "直接解决写中文剧本与长文时的“AI 味”痛点。",
+   "source": "@shao__meng",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2129030338496307392"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "别让 AI 从零帮你写文章，自己先写一版粗糙的草稿，再让它帮你修改润色。",
+   "relevance": "你写 B 站脚本和中文台词时，用这个方法能保留个人风格不显 AI 味。",
+   "level": "入门",
+   "ts": "2026-12-05T01:49:00+00:00",
+   "score": 29.0635,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "在 Claude 里通过 Topview MCP 调用数字人，自动理解台词配手势",
+   "summary": "Topview Avatar 5 上线，支持通过 Topview MCP 直接在 Claude 中运行，能根据剧本语义自动做出对应手势（如说到“three”比三、说到“huge”张开双臂）。",
+   "how": "在 Claude 中配置 Topview MCP 后直接输入台词脚本。",
+   "endorsement": "",
+   "why": "把写剧本和数字人出镜合成一步打通，适合内容创作。",
+   "source": "@xiaohu",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2129026410560016580"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "在 Claude 里接上数字人工具，台词写到“三”它就会自动比出三根手指，不用写动作提示词。",
+   "relevance": "做 B 站口播或讲解视频时，能省去大量调整数字人动作的时间。",
+   "level": "进阶",
+   "ts": "2026-12-05T01:33:00+00:00",
+   "score": 3.854,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "把带动图的 X 帖子链接发给 Grok Bot，可直接下载 GIF 格式",
+   "summary": "很多网站下载 X 上的动图会变成视频格式，而直接把包含 GIF 的帖子链接发给 Grok Bot，它就能直接返回 GIF 格式文件。",
+   "how": "复制带 GIF 的 X 帖子链接发送给 Grok Bot。",
+   "endorsement": "",
+   "why": "收集视觉与动效素材时的实用小技巧。",
+   "source": "@liyue_ai",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2129103802452361405"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "想保存 X 上的动图不用找第三方网站转换，直接把帖子链接丢给 Grok Bot 就行。",
+   "relevance": "收集动效参考或视频素材时，能省去格式转换的麻烦。",
+   "level": "入门",
+   "ts": "2026-12-05T06:41:00+00:00",
+   "score": 12.133,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Codex CLI 连续迭代至 0.176.0-alpha.22，Gemini CLI 更新 Docker 运行时",
+   "summary": "OpenAI Codex CLI 在 24 小时内连续发布 rust-v0.176.0-alpha.14 至 alpha.22；Google Gemini CLI 发布 v0.73.0-nightly.20261205，将 Docker 镜像重构为多阶段 Node 22 运行时。",
+   "how": "",
+   "endorsement": "",
+   "why": "追踪主力命令行编程工具的常规版本迭代。",
+   "source": "openai/codex & google-gemini/gemini-cli",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex",
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 和 Google 的命令行编程工具都在密集更新底层版本。",
+   "relevance": "了解即可，保持本地工具更新即可享受稳定性修复。",
+   "level": "开发者",
+   "ts": "2026-12-05T23:11:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Google 产品负责人：软件正从基础设施迅速转向“娱乐化”",
+   "summary": "Google AI Studio 负责人 Logan Kilpatrick 认为，软件正快速从基础设施转向娱乐化，这很可能是 2027 年最大的转变之一。",
+   "how": "",
+   "endorsement": "",
+   "why": "指明了个人开发者与内容创作者做小项目的方向：重体验与趣味。",
+   "source": "@OfficialLoganK",
+   "uses": [
+    "趋势",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OfficialLoganK/status/2129323362438799700"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "软件正在变得像娱乐产品一样好玩，这将是 2027 年最大的趋势之一。",
+   "relevance": "做 B 站内容或小项目时，可以把“好玩、有审美”放在第一位。",
+   "level": "入门",
+   "ts": "2026-12-05T21:13:00+00:00",
+   "score": 2262.286,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 原生开发实践：写代码变便宜后，计划、设计与测试才是关键",
+   "summary": "宝玉推荐了 Anthropic 关于 AI 原生软件生命周期的两篇文章，指出随着 AI 编程能力突飞猛进，构建（编码）成本急剧缩短，但计划、设计、测试、部署和维护阶段的重要性更加凸显。",
+   "how": "",
+   "endorsement": "",
+   "why": "提醒我们在 AI 编程时代把精力放在需求拆解与设计上。",
+   "source": "@dotey",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2129327785533444505"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "AI 让写代码的时间大幅缩短，但前期的规划设计和后期的测试依然要人把关。",
+   "relevance": "做小工具或动画项目时，多花时间想清楚设计比盲目让 AI 写更重要。",
+   "level": "入门",
+   "ts": "2026-12-05T21:31:00+00:00",
+   "score": 57.3345,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "MiniMax M4 两天实测：视觉编程能力显著提升，开源榜位列第一",
+   "summary": "博主实测 MiniMax M4 两天后认为，其通用智能和视觉 Coding 能力显著提升，将 3T 级别模型打到了超低价格，在 Arena 的 Agent 和 Code 评分中均为开源第一。",
+   "how": "",
+   "endorsement": "",
+   "why": "国产高性价比视觉编程模型的新选择。",
+   "source": "@oran_ge",
+   "uses": [
+    "趋势",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/oran_ge/status/2129202188060971048"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "实测 MiniMax M4 在写代码和做界面上的能力很强，且价格做到了极低。",
+   "relevance": "做网页或视觉设计时，可以把 MiniMax M4 作为高性价比备选。",
+   "level": "入门",
+   "ts": "2026-12-05T13:12:00+00:00",
+   "score": 131.7855,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Antigravity",
+   "change": "上线 /swarm 并行云端协作、定时后台任务、内置浏览器自测 UI、80+ 新插件，并正式支持香港与澳门。",
+   "tip": "在 Customizations > Skills 上传个人技能文件夹，即可在每次云端会话中复用。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2129018695574077667"
+    }
+   ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "桌面版支持应用内编辑 CLAUDE.md、/goal 目标卡片、子任务中途纠偏、改图左右对比及角落小窗。",
+   "tip": "按 Cmd+Shift+J（Win 为 Ctrl+Shift+J）可一键跳转到下一个等你处理的会话。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2129030914126782838"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "连续发布 rust-v0.176.0-alpha.14 至 alpha.22。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.73.0-nightly.20261205，将 Docker 镜像重构为多阶段 Node 22 运行时。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29"
+    }
+   ]
+  },
+  {
+   "agent": "Blender MCP",
+   "change": "开源项目 blender-ai-mcp-addon 在 GitHub 获 915 星，支持多模型与 bpy 脚本控制。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "安装 1MB 精简版 Blender Skill 尝试生成 3D 素材",
+   "use": "3D",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "在终端运行命令：npx skills add joeseesun/qiaomu-3d，然后让 AI 帮你生成一个简单 3D 模型。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/vista8/status/2129212343330738189"
+    }
+   ]
+  },
+  {
+   "title": "在 Claude Code 桌面版体验改图对比与 /goal 功能",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Claude Code 桌面版，把一张设计稿截图拖进侧边对话，让它修改并用左右对比查看变化。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/xiaohu/status/2129030914126782838"
+    }
+   ]
+  },
+  {
+   "title": "用“先写脏稿 + AI 当编辑”五步法写下期 B 站脚本",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开文章链接记下五步法，先自己用大白话写一版带个人态度的粗糙脚本，再交给 Claude 润色。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/shao__meng/status/2129030338496307392"
+    }
+   ]
+  },
+  {
+   "title": "拆解 @MengTo 的 3D 交互网页与液态玻璃雨滴特效",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "一个周末",
+   "first_step": "打开 @MengTo 的原帖获取他开源的技能链接，用 Antigravity 或 Claude Code 复刻一个带雨滴特效的展示页。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/MengTo/status/2129137723466539450"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "@MengTo 用 Astra 6.2 做出带液态玻璃雨滴的 3D 交互网页",
+   "MiniMax-M4 结合 /design 指令以 2.5 倍速渲染出 3D 雪景球",
+   "GitHub 出现 915 星的 Blender AI 插件，支持多模型自动建模"
+  ],
+  "tips": [
+   "Anthropic 工程经理分享“先写脏稿再让 AI 当编辑”五步写作法",
+   "@vista8 将 Blender 压缩至 1MB 多并打包成 Skill 方便调用",
+   "把带动图的 X 帖子链接发给 Grok Bot 可直接下载 GIF"
+  ],
+  "agents": [
+   "Antigravity 上线 /swarm 并行协作、定时任务且支持港澳地区",
+   "Claude Code 桌面版支持应用内改 CLAUDE.md、/goal 与改图对比",
+   "Codex 连续迭代至 0.176.0-alpha.22，Gemini CLI 更新至 0.73.0"
+  ]
+ },
+ "routes": [
+  "Astra 6.2 生成代码 → 液态玻璃雨滴特效 → 3D 交互网页",
+  "精简版 Blender → 打包成 Skill → 一键生成 3D 模型"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 22660,
+  "completion_tokens": 8678,
+  "total_tokens": 33630,
+  "est_usd": 0.1163
+ }
+}
