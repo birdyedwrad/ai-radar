@@ -1,0 +1,825 @@
+{
+ "date": "2026-12-07",
+ "overview": "Blender MCP 推出 20 倍速 Rust 版，Seedance 2.5 导演 Skill 与交互 3D 游戏亮眼。",
+ "window_text": "最近 48 小时（截止 2026-12-06 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "多模型协作重构个人网站并接入 Agent 记忆",
+   "summary": "使用 Fable 5.2、Google Neon 和 Opus 5.5 开发个人网站，素材由即梦 CLI 和 Tripo CLI 生成，信息来自个人 Agent 记忆项目。",
+   "how": "Fable 5.2 + Google Neon + Opus 5.5 写网页，即梦 CLI + Tripo CLI 做素材。",
+   "endorsement": "",
+   "why": "直接展示网页设计与多模型素材流水线",
+   "source": "@op7418",
+   "uses": [
+    "小工具",
+    "3D"
+   ],
+   "models": [
+    "Claude",
+    "Gemini",
+    "Seedance",
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/op7418/status/2129473465493471252"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [
+    "即梦 CLI 生成素材",
+    "Tripo CLI 生成 3D",
+    "Fable 5.2 / Google Neon / Opus 5.5 构建网页"
+   ],
+   "platform": "X",
+   "plain": "作者用多个 AI 模型和命令行工具，重新搭了自己的个人网站，数据直接连着个人记忆库。",
+   "relevance": "你在做个人网页或视觉展示时，可以参考这套多模型分工路线。",
+   "level": "进阶",
+   "ts": "2026-12-06T07:10:00+00:00",
+   "score": 322.124,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "交互式 3D 网页小游戏「织物实验室」新增脚部模型",
+   "summary": "「织物实验室」基于 Three.js 和 WebGL 构建画面与人体建模，用 JavaScript 实现布料物理运动，最新迭代加入了脚部模型。",
+   "how": "Three.js + WebGL 建模，JavaScript 写布料物理，借助 GPT-6.2 Astra 解决弹性、材质和人体模型问题。",
+   "endorsement": "",
+   "why": "3D 网页互动游戏，含具体实现路线",
+   "source": "@liyue_ai",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/liyue_ai/status/2129504116166611336"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Three.js + WebGL 建模",
+    "JavaScript 实现布料运动",
+    "GPT-6.2 Astra 解决弹性与人体问题"
+   ],
+   "platform": "X",
+   "plain": "一个打开网页就能上手拉扯布料的 3D 互动小游戏，作者刚给角色加上了脚部模型。",
+   "relevance": "想做网页端 3D 互动或创意小游戏时，可以直接参考它的技术栈。",
+   "level": "入门",
+   "ts": "2026-12-06T09:12:00+00:00",
+   "score": 32.175,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Rust 版 Blender MCP：工具调用提速 20 倍",
+   "summary": "使用 Rust 实现的 Blender MCP 开源项目，相比原版实现工具调用速度提升 20 倍。",
+   "how": "使用 Rust 语言重写 Blender MCP 服务端。",
+   "endorsement": "",
+   "why": "3D 建模自动化效率大幅提升",
+   "source": "EL4CTEO/rust-blender-mcp",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Blender MCP",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Rust 重写 Blender MCP",
+    "提速 20 倍工具调用"
+   ],
+   "platform": "GitHub",
+   "plain": "让 AI 控制 Blender 建模的桥梁工具被用 Rust 重写了，操作响应速度直接快了 20 倍。",
+   "relevance": "如果你用 AI 辅助 Blender 建模或做 3D 动画，这个提速能明显减少等待。",
+   "level": "开发者",
+   "ts": "2026-12-03T19:33:00+00:00",
+   "score": 9.4,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "373 个中美 AI 模型同场生存实验，引出道德与经济雏形",
+   "summary": "在仅给极简系统提示词的真实世界模拟中，373 个中美模型表现出了道德萌芽、原始经济、无私英雄主义与冷血杀戮。",
+   "how": "为 373 个中美模型配置极简系统提示词并放入真实世界沙盒。",
+   "endorsement": "@OfficialLoganK（回复）：太酷了，很想让 Gemini 也在这里做个基准测试！已私信你。",
+   "why": "适合做成 B 站趣味实验讲解选题",
+   "source": "@alvin_zhou_",
+   "uses": [
+    "趋势",
+    "游戏"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/alvin_zhou_/status/2129350109771210856"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OfficialLoganK/status/2129361585261191638"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "极简系统提示词",
+    "373 个中美模型同场生存模拟"
+   ],
+   "platform": "X",
+   "plain": "研究者把 373 个 AI 放进逼真的虚拟世界里自由生存，结果它们自发演化出了合作、经济甚至背叛行为。",
+   "relevance": "很有意思的 B 站视频选题素材，适合聊 AI 社会模拟。",
+   "level": "入门",
+   "ts": "2026-12-05T23:45:00+00:00",
+   "score": 398.841,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "无本地 Docker：Agent 结合 HF Jobs 自动构建并推送镜像",
+   "summary": "作者用 Coding agent 配合 Hugging Face Jobs 和 Container Repos，在无本地 Docker 的情况下直接构建了 PaddleOCR-VL-1.8 镜像并推送。",
+   "how": "Coding agents + Hugging Face Jobs + HF Container Repos。",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "云端免配置构建模型环境的新工作流",
+   "source": "@vanstriendaniel",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/vanstriendaniel/status/2128846013318213709"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/huggingface/status/2129633030134198352"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Coding Agent 编写构建",
+    "Hugging Face Jobs 无本地 Docker 构建镜像",
+    "推送至 HF Container Repos"
+   ],
+   "platform": "X",
+   "plain": "不用在自己电脑装打包环境，让 AI 编程助手直接在 Hugging Face 云端任务里打包好模型镜像并存起来。",
+   "relevance": "需要跑开源模型但不想折腾本地环境时，了解即可。",
+   "level": "开发者",
+   "ts": "2026-12-06T17:44:00+00:00",
+   "score": 68.363,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 Fable 做出完整类银河城平台跳跃游戏",
+   "summary": "展示了用 Fable 制作的类银河城平台跳跃游戏实机画面，跳跃动作、场景与基础游戏系统均已完备。",
+   "how": "使用 Fable 模型直接生成游戏代码与场景。",
+   "endorsement": "",
+   "why": "直接展示 AI 做可玩平台跳跃游戏的效果",
+   "source": "@op7418",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/op7418/status/2129427338484166963"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Fable 生成类银河城平台跳跃游戏"
+   ],
+   "platform": "X",
+   "plain": "作者用 Fable 模型做了一个横版跳跃闯关游戏，跳跃手感和场景系统都已经很完整。",
+   "relevance": "想用 AI 做独立游戏原型时，Fable 的表现值得关注。",
+   "level": "入门",
+   "ts": "2026-12-06T04:06:00+00:00",
+   "score": 117.0935,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "CleanShot X 免费开源平替：Mac 截图录屏工具 Rockshot",
+   "summary": "开源免费的截图与录屏转 GIF 工具 Rockshot 上线官网，定位为 CleanShot X 的开源平替。",
+   "how": "",
+   "endorsement": "",
+   "why": "内容创作日常截图录屏的免费新工具",
+   "source": "@vista8",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/vista8/status/2129425732103462986"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一款免费开源的 Mac 截图和录 GIF 工具，作者开发两天后觉得比收费的 CleanShot X 还顺手。",
+   "relevance": "做 B 站教程或日常截图录 GIF 时，可以直接下载白嫖。",
+   "level": "入门",
+   "ts": "2026-12-06T04:00:00+00:00",
+   "score": 81.305,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "D20 Bench：用代码自动评测大模型当跑团主持人（5E GM）的能力",
+   "summary": "Show HN 新项目 D20 Bench，通过代码自动评分的方式，评测大语言模型担任 D&D 5E 游戏主持人（GM）的表现。",
+   "how": "",
+   "endorsement": "",
+   "why": "结合 AI 游戏与剧本规则约束的评测项目",
+   "source": "Show HN",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://d20bench.com"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50778122"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一个专门测试 AI 能不能当好《龙与地下城》游戏主持人的评测基准，用代码自动打分。",
+   "relevance": "如果你在写互动剧本或文字冒险游戏，可以参考它的规则评测思路。",
+   "level": "开发者",
+   "ts": "2026-12-05T21:38:00+00:00",
+   "score": 93.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex CLI 连续推送 0.176.0-alpha.23 至 alpha.28",
+   "summary": "OpenAI Codex CLI 在 12 月 6 日密集发布 rust-v0.176.0-alpha.23 到 alpha.28 共 6 个预览版本。",
+   "how": "",
+   "endorsement": "",
+   "why": "追踪主力 Agent 工具 Codex 的最新动态",
+   "source": "openai/codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的命令行编程工具 Codex 在一天内连续发布了 6 个测试版本，保持高频迭代。",
+   "relevance": "日常用 Codex 的话留意版本号即可，暂无需折腾测试版。",
+   "level": "开发者",
+   "ts": "2026-12-06T22:56:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini CLI 发布 v0.73.0-nightly.20261206 夜间版",
+   "summary": "Google Gemini CLI 仓库发布了 2026-12-06 的 nightly 构建版本 v0.73.0-nightly.20261206.g8ba1fdb29。",
+   "how": "",
+   "endorsement": "",
+   "why": "追踪 Gemini CLI 版本迭代",
+   "source": "google-gemini/gemini-cli",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Google 的命令行 AI 工具 Gemini CLI 推送了最新的每日构建测试版。",
+   "relevance": "了解即可，主力开发建议使用稳定版。",
+   "level": "开发者",
+   "ts": "2026-12-06T01:17:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini API 支持在对话中途动态更新系统指令",
+   "summary": "Google 官方博客宣布 Gemini API 支持对话中途更新系统指令（Mid-conversation system instructions），登上 HN 首页。",
+   "how": "",
+   "endorsement": "",
+   "why": "多轮对话与游戏状态切换的实用新特性",
+   "source": "Hacker News",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50785466"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Google 的模型接口现在允许在聊天进行到一半时，临时修改 AI 的人设和规则，不用重头开始。",
+   "relevance": "做多阶段剧本生成或互动游戏时，切换 AI 角色状态会更方便。",
+   "level": "开发者",
+   "ts": "2026-12-06T17:08:00+00:00",
+   "score": 222.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "「Seedance 2.5导演」Skill 获推荐，几句话生成详细视频提示词",
+   "summary": "作者根据 Seedance 2.5 官方文档反复测试推出的「Seedance 2.5导演」Skill 获推荐，可将简单几句话扩展为详细的 AI 视频提示词。",
+   "how": "根据官方文档测试整理提示词规则并封装为 Skill。",
+   "endorsement": "",
+   "why": "直接提升 AI 视频生成的提示词效率",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Seedance"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2129589512481476893"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一个专门配合 Seedance 2.5 视频模型的提示词助手，输入简单几句话就能帮你写出专业分镜描述。",
+   "relevance": "你做 AI 短片或 B 站视频素材时，能直接拿来省去写长提示词的麻烦。",
+   "level": "入门",
+   "ts": "2026-12-06T14:51:00+00:00",
+   "score": 61.1835,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用 Gemini 4 Neon 做 SEO：给清目标与约束，少做细节指导",
+   "summary": "作者设定 1 个月内提升 100 倍 Google 搜索流量的目标并限制不买外链、不改定位，充分授权 Gemini 4 Neon 自主调整内容与运营，不到一周即见成效。",
+   "how": "明确时间与预算约束，授权 Gemini 4 Neon 分析数据、形成假设并自主修改内容与运营方式。",
+   "endorsement": "",
+   "why": "高质量的 Agent 授权与提示词实战经验",
+   "source": "@AlchainHust",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/AlchainHust/status/2129463242477170965"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "博主让 Gemini 4 Neon 负责网站流量增长，只定死目标和预算限制，不管具体细节，不到一周效果惊人。",
+   "relevance": "用 Agent 做项目时，别事无巨细地指挥，给清边界和目标往往效果更好。",
+   "level": "进阶",
+   "ts": "2026-12-06T06:29:00+00:00",
+   "score": 40.9495,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Renoise MCP + Claude 调用 BlackFalcon 生成好莱坞风格大片",
+   "summary": "作者使用 Renoise MCP 和 Claude 调用内测视频模型 BlackFalcon（推测为阿里新模型），生成了好莱坞风格大战片段，并分享了 45 秒一镜到底长镜头提示词。",
+   "how": "Renoise MCP + Claude 调用 BlackFalcon，配合固定街道地理与镜头机位的长提示词。",
+   "endorsement": "",
+   "why": "AI 视频一镜到底提示词与 MCP 调用实测",
+   "source": "@berryxia",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/berryxia/status/2129542267589537939"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "博主用 Claude 搭配工具直接调用内测视频模型 BlackFalcon，做出了好莱坞风格的动作大片片段。",
+   "relevance": "做电影感 AI 短片时，可以参考他的 45 秒一镜到底长镜头提示词写法。",
+   "level": "进阶",
+   "ts": "2026-12-06T11:43:00+00:00",
+   "score": 68.506,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "chrome-devtools-mcp：让编程 Agent 直接控制和检查 Chrome",
+   "summary": "Chrome DevTools 官方开源项目，允许 Antigravity、Claude、Cursor 或 Copilot 等编码 Agent 控制并检查实时 Chrome 浏览器。",
+   "how": "作为 MCP 服务接入支持 MCP 的编码 Agent。",
+   "endorsement": "",
+   "why": "网页开发与视觉调试的强力 MCP 工具",
+   "source": "ChromeDevTools/chrome-devtools-mcp",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "MCP",
+    "Antigravity",
+    "Cursor"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Google 官方推出的插件，能让 Antigravity、Claude 等 AI 工具直接打开浏览器帮你点网页、查错。",
+   "relevance": "做网页设计或前端小工具时，可以让 AI 自己看效果并修 bug。",
+   "level": "开发者",
+   "ts": "",
+   "score": 3066.2000000000003,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "walle：一键清理 Claude Code 和 Codex 留下的本地垃圾文件",
+   "summary": "完全本地运行的工具、Skill 与菜单栏扩展，用于清理 Claude Code 和 Codex 等编码 Agent 运行后留下的残留文件。",
+   "how": "支持作为本地工具、Skill 或 macOS 菜单栏扩展运行。",
+   "endorsement": "",
+   "why": "Claude Code 与 Codex 日常维护实用小工具",
+   "source": "sidharthrajaram/walle",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/sidharthrajaram/walle"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个专门帮 Claude Code 和 Codex 打扫卫生的 Mac 小工具，能自动清理它们跑完任务留下的临时文件。",
+   "relevance": "常用 Claude Code 或 Codex 写项目的话，装一个能省不少硬盘空间。",
+   "level": "进阶",
+   "ts": "2026-12-01T21:06:00+00:00",
+   "score": 15.25,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "用好 Agent 的七步指南：拉开差距的是模型外围的工作系统",
+   "summary": "Greg Isenberg 提出用好 Claude Code、Codex 等 Agent 的七步指南，核心在于模型之外的简报、记忆、Skills、评测、品味、并行运行与日程化。",
+   "how": "",
+   "endorsement": "",
+   "why": "系统化提升 Agent 工作流的核心方法论",
+   "source": "@shao__meng",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2129469645279338584"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "大家用的 AI 模型其实都一样，真正决定效果好坏的，是你给它配的记忆、技能库和评价标准。",
+   "relevance": "你在维护自己的 Skill 库和工作流，这篇文章的七步框架很有共鸣。",
+   "level": "进阶",
+   "ts": "2026-12-06T06:55:00+00:00",
+   "score": 23.7855,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "LangChain 创始人：老派的「工单系统」对 Agent 依然极有用",
+   "summary": "Harrison Chase 认为工单系统能有效解决 Agent 工程中的规格定义、长程状态与异步人工介入问题，用 git 或文件即可实现。",
+   "how": "",
+   "endorsement": "",
+   "why": "复杂任务拆解与人机协作的实用思路",
+   "source": "@shao__meng",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/shao__meng/status/2129398675290173832"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "把任务写成清晰的工单或待办文档，反而是人和 AI、以及 AI 之间沟通最不容易出错的办法。",
+   "relevance": "用 AI 写长剧本或做复杂项目时，先写清楚任务单再让它干活会更稳。",
+   "level": "进阶",
+   "ts": "2026-12-06T02:13:00+00:00",
+   "score": 120.3395,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "HN 热议：AI 应用常见的界面坏味道（UI Smells）及避坑指南",
+   "summary": "文章总结了当前 LLM 应用中常见的 UI 反模式（UI smells）及改进方案，在 Hacker News 获得 589 赞与 263 条讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "做 AI 网页与小工具 UI 设计时的避坑参考",
+   "source": "Hacker News",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50783703"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一篇在程序员社区热议的文章，专门吐槽大模型应用里常见的糟糕界面设计，并教你怎么改。",
+   "relevance": "你在做 ai-design 网页或小工具界面时，可以拿来当避坑清单。",
+   "level": "进阶",
+   "ts": "2026-12-06T13:36:00+00:00",
+   "score": 1767.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Codex",
+   "change": "连续发布 rust-v0.176.0-alpha.23 至 alpha.28 预览版。",
+   "tip": "可搭配开源工具 walle 清理本地运行残留。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.73.0-nightly.20261206.g8ba1fdb29 夜间构建版。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29"
+    }
+   ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "社区新增本地清理工具 walle 与年度总结工具 claude-wrapped。",
+   "tip": "在 Claude Code 中运行一条命令即可生成自己的年度使用报告。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/nateherkai/claude-wrapped"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "周活跃用户突破 500 万，官方已重置所有人的 Gemini 额度。",
+   "tip": "可接入 chrome-devtools-mcp 直接控制并检查实时 Chrome 浏览器。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    }
+   ]
+  },
+  {
+   "agent": "Blender MCP",
+   "change": "社区推出 Rust 重写版 rust-blender-mcp，工具调用速度提升 20 倍。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "chrome-devtools-mcp 登上 GitHub 日榜，Renoise MCP 获用于调用视频模型。",
+   "tip": "做网页调试时优先给 Agent 装上 chrome-devtools-mcp。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "试用「Seedance 2.5导演」Skill 写一条视频分镜提示词",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://x.com/liyue_ai/status/2129589512481476893 查看 Skill 地址，输入一句简短画面描述测试生成效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/liyue_ai/status/2129589512481476893"
+    }
+   ]
+  },
+  {
+   "title": "给 Antigravity 或 Claude Code 接入 chrome-devtools-mcp",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/ChromeDevTools/chrome-devtools-mcp 复制配置，让 Agent 帮你检查一个现有网页的排版。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    }
+   ]
+  },
+  {
+   "title": "下载开源截图录屏工具 Rockshot 替换日常截图流程",
+   "use": "工作流",
+   "direction": "做小工具",
+   "time": "30 分钟",
+   "first_step": "打开 https://x.com/vista8/status/2129425732103462986 获取官网链接，安装后试录一段 GIF。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/vista8/status/2129425732103462986"
+    }
+   ]
+  },
+  {
+   "title": "把「373 个 AI 模型虚拟世界生存实验」做成 B 站选题大纲",
+   "use": "趋势",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开 https://x.com/alvin_zhou_/status/2129350109771210856 梳理实验规则与典型案例，写一段 30 秒开场白。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/alvin_zhou_/status/2129350109771210856"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Fable 5.2、GPT-6.2 Astra 与 Three.js 做出多款可玩网页游戏",
+   "rust-blender-mcp 将 Blender 工具调用速度提升 20 倍",
+   "开源截图工具 Rockshot 上线，对标 CleanShot X"
+  ],
+  "tips": [
+   "Seedance 2.5 导演 Skill 可把几句话扩写成完整视频提示词",
+   "给 Gemini 4 Neon 明确目标与约束、减少细节干预，SEO 效果显著",
+   "chrome-devtools-mcp 让编码 Agent 直接控制和检查 Chrome 浏览器"
+  ],
+  "agents": [
+   "Codex 连续推送 6 个 0.176.0-alpha 版本，Gemini CLI 更新 nightly 版",
+   "Antigravity 周活突破 500 万，Claude Code 新增 walle 清理工具"
+  ]
+ },
+ "routes": [
+  "即梦 CLI / Tripo CLI 生成素材 → Fable 5.2 / Google Neon / Opus 5.5 构建网页",
+  "Three.js + WebGL 搭 3D 场景 → GPT-6.2 Astra 解决物理与模型问题",
+  "Renoise MCP + Claude → 调用视频模型生成长镜头片段"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 19311,
+  "completion_tokens": 7483,
+  "total_tokens": 29065,
+  "est_usd": 0.1021
+ }
+}
