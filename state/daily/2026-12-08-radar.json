@@ -1,0 +1,793 @@
+{
+ "date": "2026-12-08",
+ "overview": "Codex 新增自动录屏插件 Capture；开源 3D/剪辑工具扎堆，Blender 迎来纯 Rust 无头引擎",
+ "window_text": "最近 48 小时（截止 2026-12-07 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "用 Codex 两个月把砍柴模拟器移植到安卓",
+   "summary": "作者花两个月用 Codex 将 iPhone 版的《Firewood Splitting Simulator》移植到 Android，并 3D 扫描了秋天的树桩加入新木材。",
+   "how": "使用 Codex 辅助移植 Android 代码，配合 3D 扫描制作树桩模型。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "AI 辅助独立游戏跨平台开发实例",
+   "source": "@shapiro500",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/shapiro500/status/2129964067670688119"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2130032415414559172"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Codex 移植安卓代码",
+    "3D 扫描树桩资产"
+   ],
+   "platform": "X",
+   "plain": "一款用手机玩砍柴的休闲 3D 游戏，作者用 AI 花两个月从苹果手机搬到了安卓。",
+   "relevance": "可参考 AI 跨平台做小游戏的思路",
+   "level": "入门",
+   "ts": "2026-12-07T20:11:00+00:00",
+   "score": 53.1335,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "微软开源高精度图生 3D 模型 TRELLIS.2",
+   "summary": "微软在 Hugging Face Spaces 上线的图生 3D 应用，支持从单张图片生成高保真 3D 资产，已获 2,489 次点赞。",
+   "how": "",
+   "endorsement": "",
+   "why": "高赞免费图生 3D 工具，适合快速做视觉素材",
+   "source": "microsoft/TRELLIS.2",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/microsoft/TRELLIS.2"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "plain": "上传一张图片就能在网页上直接生成高精度 3D 立体模型，免费在线试。",
+   "relevance": "做 3D 动画或游戏时能快速出素材",
+   "level": "入门",
+   "ts": "2026-12-02T14:44:00+00:00",
+   "score": 2489.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "英伟达发布仿真级 3D 资产库 SimReady Central",
+   "summary": "英伟达推出的 OpenUSD 仿真级 3D 资产查找、使用与贡献平台。",
+   "how": "",
+   "endorsement": "",
+   "why": "高质量 3D 资产来源",
+   "source": "nvidia/simready-central",
+   "uses": [
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/nvidia/simready-central"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "plain": "英伟达做的 3D 素材库，里面都是可以直接放进物理仿真环境里用的标准模型。",
+   "relevance": "做 3D 场景时可找现成物理资产",
+   "level": "入门",
+   "ts": "2026-12-04T15:28:00+00:00",
+   "score": 482.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Motn 2.0：在 Claude 里做视频广告并画布精修",
+   "summary": "支持在 Claude 和 ChatGPT 中生成视频广告，并在可视化画布上进行二次编辑的应用。",
+   "how": "",
+   "endorsement": "",
+   "why": "对话生成+画布编辑的视频工作流",
+   "source": "Product Hunt",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [
+    "Claude",
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/motn-ai"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "直接在聊天软件里让 AI 生成广告视频，然后像用剪辑软件一样在画布上微调。",
+   "relevance": "做 B 站短片或广告片时可参考这种交互",
+   "level": "入门",
+   "ts": "2026-12-06T02:20:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 Tripo3D + fal + Claude 制作魂系游戏拆解",
+   "summary": "作者分享了结合 fal、Tripo3D H3.5 和 Claude 开发魂系游戏的技术流程拆解，同时他还用 Claude Fable 5.2 和 Gemini 4 Neon 做了二次元射击游戏。",
+   "how": "使用 Tripo3D H3.5 生成 3D 资产，fal 处理相关生成任务，Claude 编写游戏代码。",
+   "endorsement": "",
+   "why": "完整 AI 游戏开发技术路线，适合选题与实操",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Claude",
+    "Tripo",
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2130059901988942275"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/kevin_t_ngo/status/2130000845865697423"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Tripo3D H3.5 生成 3D",
+    "fal 处理素材",
+    "Claude 写游戏逻辑"
+   ],
+   "platform": "X",
+   "plain": "作者公开了怎么用 AI 生成 3D 角色并配合编程工具，做出一款类魂动作游戏。",
+   "relevance": "想用 AI 做 3D 游戏或拍技术拆解视频必看",
+   "level": "进阶",
+   "ts": "2026-12-07T22:00:00+00:00",
+   "score": 88.5315,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "单月涨粉 6 万的 AI 剪辑 Skill 开源",
+   "summary": "「喂鱼的 AI 剪辑 Skills」开源，基于 Claude Code / Codex 和 Remotion，主打「人后大字 + 圆窗关系图」效果，作者凭此单月涨粉 6 万（个人免费，禁止商用）。",
+   "how": "使用 TypeScript 和 Remotion，适配 Claude Code 与 Codex 的 Skills 规范。",
+   "endorsement": "",
+   "why": "高度契合 B 站内容创作与视频包装需求",
+   "source": "sakuraoxo-clio/weiyu-vibevideo-skills",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Claude Code / Codex 写脚本",
+    "Remotion 渲染视频"
+   ],
+   "platform": "GitHub",
+   "plain": "一套能自动给视频加上「人物背后大字」和「圆窗关系图」的开源剪辑技能包。",
+   "relevance": "直接用于你的 B 站讲解视频包装，省去手动剪辑",
+   "level": "进阶",
+   "ts": "2026-12-05T17:10:00+00:00",
+   "score": 14.75,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Sculta：专为 AI 打造的 1.2MB 纯 Rust 无头 Blender",
+   "summary": "一个 1.2 MB 的纯 Rust 重写无头 Blender 项目，内置 3D B-rep 建模引擎、命令行工具及 MCP 服务器，GitHub 已获 12,664 星。",
+   "how": "使用 Rust 编写 3D 建模引擎并封装为 CLI 与 MCP Server。",
+   "endorsement": "",
+   "why": "极轻量 3D 建模底层工具，适合结合 Agent 使用",
+   "source": "wrong-nebula/sculta",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/wrong-nebula/sculta"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Rust 重写无头引擎",
+    "提供 CLI 与 MCP 接口"
+   ],
+   "platform": "GitHub",
+   "plain": "把庞大的 3D 建模软件 Blender 浓缩成 1.2MB 的小工具，让 AI 能直接用命令行建模。",
+   "relevance": "做 3D 自动化或小工具时比原版 Blender 轻快得多",
+   "level": "开发者",
+   "ts": "2026-12-02T18:09:00+00:00",
+   "score": 633.2,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "DesignTaste：给 AI Agent 用的网页设计灵感库",
+   "summary": "开源的精选网页设计灵感画廊，提供免鉴权的 MCP 服务器供 Claude Code、Codex 等 AI Agent 直接调用，并支持分享情绪板。",
+   "how": "使用 JavaScript 构建图库与零鉴权 MCP Server。",
+   "endorsement": "",
+   "why": "直接提升 AI 做网页和 UI 的视觉审美",
+   "source": "ethanplusai/designtaste",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/ethanplusai/designtaste"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "精选网页设计案例",
+    "封装零鉴权 MCP 服务"
+   ],
+   "platform": "GitHub",
+   "plain": "一个专门收集好看网页设计的图库，还自带接口让 AI 做网页时直接参考里面的审美。",
+   "relevance": "配合你的 ai-design 工作流，提升生成网页的颜值",
+   "level": "进阶",
+   "ts": "2026-12-03T08:39:00+00:00",
+   "score": 10.15,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Codex 推出 Capture 插件：一句话自动录屏剪辑演示视频",
+   "summary": "OpenAI 为 Codex 推出 Capture 插件，只需在对话中 @ Capture 并描述需求，Codex 就能自动控制交互、构图、把握时机并剪辑出可分享的演示视频。",
+   "how": "",
+   "endorsement": "",
+   "why": "极大简化产品演示和 B 站教程视频的录制流程",
+   "source": "@OpenAIDevs",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2130036423755780118"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2130036447692689726"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "只要用大白话告诉 Codex 想展示什么，它就会自动操作软件、录屏并剪成演示视频。",
+   "relevance": "做软件教程或展示作品时，不用自己手动录屏剪辑了",
+   "level": "入门",
+   "ts": "2026-12-07T20:27:00+00:00",
+   "score": 2781.246,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.339 新增 Haiku 5.5 与跨账号提醒",
+   "summary": "Claude Code 发布 v2.1.339，在 Bedrock、Vertex 和 Foundry 平台的 /model 命令中新增 Haiku 5.5，并增加了跨账号/组织继续对话时的终端确认提示。",
+   "how": "",
+   "endorsement": "",
+   "why": "主力编程工具实质功能更新",
+   "source": "Claude Code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Claude 编程工具更新，支持切换更轻快的 Haiku 5.5 模型，换账号登录前会弹窗提醒。",
+   "relevance": "日常用 Claude Code 时留意新模型和防串号提示",
+   "level": "开发者",
+   "ts": "2026-12-07T21:23:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Vidu S3 开源 1080p 实时数字人与视频换装大模型",
+   "summary": "Vidu 开源 Vidu S3 完整代码与权重，包含实时数字人驱动模型 S3-Avatar（132.8B MoE）和实时视频流编辑模型 S3-Editing（125B MoE），支持 1080p 边播边改。",
+   "how": "",
+   "endorsement": "",
+   "why": "开源实时视频交互与换装，适合视频创作选题",
+   "source": "@berryxia",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/berryxia/status/2129952911065276837"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Vidu 开源了一套能实时驱动数字人说话、还能边直播边换装换背景的高清视频模型。",
+   "relevance": "做 B 站虚拟形象或实时视频特效的新开源选择",
+   "level": "开发者",
+   "ts": "2026-12-07T14:55:00+00:00",
+   "score": 15.106,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Tripo × MakerWorld 开启 Xmas Universe 3D 创作赛",
+   "summary": "Tripo AI 与 MakerWorld 推出 Xmas Universe 活动，1 月 3 日前提交 3D 设计即可探索 5 个节日星球，奖品包括 Bambu Lab X2D 打印机和 Tripo Pro 会员。",
+   "how": "",
+   "endorsement": "",
+   "why": "免费参与且有 3D 打印机和 Pro 会员奖励",
+   "source": "@tripoai",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2129954095373148166"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Tripo 联合拓竹举办圣诞 3D 创作活动，做 3D 作品就能参与，奖池超过 6000 美元。",
+   "relevance": "做 3D 练手顺便赢打印机或会员额度的好机会",
+   "level": "入门",
+   "ts": "2026-12-07T15:00:00+00:00",
+   "score": 33.1545,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Gemini 4 Neon 7 个官方案例：零资产滑雪模拟与表格视觉",
+   "summary": "Google AI Studio 汇总了 Googlers 用 Gemini 4 Neon 打造的 7 个项目，涵盖零资产勃朗峰滑雪模拟、图灵 1936 年研究 3D 化及 Google Sheets 实时计算机视觉。",
+   "how": "",
+   "endorsement": "",
+   "why": "新模型高阶玩法示例，适合激发选题灵感",
+   "source": "@GoogleAIStudio",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleAIStudio/status/2129977447986663483"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "谷歌展示了 7 个用 Gemini 4 Neon 做出来的酷东西，包括纯代码滑雪游戏和表格里做视觉识别。",
+   "relevance": "可参考里面的创意方向，拍成 B 站新模型实测视频",
+   "level": "入门",
+   "ts": "2026-12-07T16:32:00+00:00",
+   "score": 810.264,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "「反转 X」开源插件上架：中英互译助力破圈",
+   "summary": "「反转 X」Chrome 插件正式上架，支持将英文 X 翻成中文、中文 X 翻成英文，并自动把中文回复翻译成原帖语言，开源免费且支持自定义 API Key。",
+   "how": "",
+   "endorsement": "",
+   "why": "降低英文圈信息获取与互动门槛",
+   "source": "@AlchainHust",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/AlchainHust/status/2129930943549018165"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://x.com/AlchainHust/status/2129931281635193272"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一个免费开源的浏览器插件，把英文帖子翻成中文看，把你的中文回复自动翻成英文发出去。",
+   "relevance": "刷 X 看英文一手 AI 情报并互动时非常顺手",
+   "level": "入门",
+   "ts": "2026-12-07T13:28:00+00:00",
+   "score": 14.4795,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "「时序残响」动态海报与 Q 版 3D 表情包提示词",
+   "summary": "上传任意人物图配合「时序残响」提示词可生成暗调电影动态残影海报；另一套 9:16 提示词可生成夸张表情的 Q 版 3D 动画角色写真。",
+   "how": "",
+   "endorsement": "",
+   "why": "开箱即用的视觉设计与海报提示词",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2129971758279352389"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2129945628742730146"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "分享了两套可直接套用的生图提示词，分别能做出电影级残影海报和 Q 版 3D 搞笑表情。",
+   "relevance": "做视觉海报设计或 B 站视频封面时能直接用",
+   "level": "入门",
+   "ts": "2026-12-07T16:10:00+00:00",
+   "score": 17.7865,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用 Codex/Claude Code 做出 App 后如何上架 App Store",
+   "summary": "作者撰写了 AI 时代首次提交 App 的完整指南，涵盖 TestFlight 找人试用、填写隐私信息、提交审核以及首次被拒后的修改方法。",
+   "how": "",
+   "endorsement": "",
+   "why": "补齐 AI 做小项目到正式发布的最后一公里",
+   "source": "@tinyfool",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex",
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tinyfool/status/2129857784300937367"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "手把手教你怎么把 AI 帮忙写出来的苹果手机软件，走完测试和审核流程正式上架商店。",
+   "relevance": "以后用 AI 做出小工具想发布时可当参考手册",
+   "level": "进阶",
+   "ts": "2026-12-07T08:37:00+00:00",
+   "score": 19.521,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 游戏大赛评委忠告：60 分就是新的 0 分",
+   "summary": "担任 ModelScope AI 游戏大赛评委的作者在评测近百个作品后建议：少做几何拼凑的 HTML 感 UI 和同质化的地牢肉鸽/卡牌，有新意的文字游戏反而更容易被看见。",
+   "how": "",
+   "endorsement": "",
+   "why": "AI 游戏创作避坑指南，直指当前同质化痛点",
+   "source": "@Nenlyonis",
+   "uses": [
+    "游戏",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Nenlyonis/status/2129841478457499906"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "评委一口气玩了近百个 AI 做的游戏，总结说套模板的肉鸽和卡牌已经很难出头了。",
+   "relevance": "想用 AI 做游戏或做游戏选题时，避开同质化雷区",
+   "level": "入门",
+   "ts": "2026-12-07T07:32:00+00:00",
+   "score": 300.79,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "为什么 Artifacts 比纯 Skill 更适合视频与写作协作",
+   "summary": "宝玉对比了 MCP、Skill 和 Artifacts 的定位：MCP 统一工具调用，Skill 补足专业技能，而 Artifacts 解决所见即所得编辑与批注式人机协作，避免视频生成烧完 Token 才发现不对。",
+   "how": "",
+   "endorsement": "",
+   "why": "厘清 Agent 协作模式，直接关联剧本与视频工作流",
+   "source": "@dotey",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2129962742786277793"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "做视频或写长文时，能边看效果边像 Word 批注那样让 AI 改，比干等半小时出片强得多。",
+   "relevance": "优化你平时用 AI 写剧本和做动画的协作方式",
+   "level": "入门",
+   "ts": "2026-12-07T15:34:00+00:00",
+   "score": 222.14,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "HN 热议：AI 时代还需要学习「AI 技巧」吗？",
+   "summary": "Hacker News 发起讨论：决定 AI 输出质量的究竟是所谓「AI Skill」，还是用户自身的领域知识与模型本身的能力。",
+   "how": "",
+   "endorsement": "",
+   "why": "反思 AI 工作流与个人核心竞争力的讨论",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50796504"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "网友讨论到底有没有所谓的「AI 提示词技巧」，还是只要专业知识够硬、模型够强就行。",
+   "relevance": "了解即可，帮自己判断该花时间学工具还是练内功",
+   "level": "入门",
+   "ts": "2026-12-07T15:39:00+00:00",
+   "score": 237.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.339：/model 新增 Haiku 5.5（Bedrock/Vertex/Foundry），跨账号/组织继续对话前增加终端确认提示",
+   "tip": "可搭配开源的 weiyu-vibevideo-skills 生成 B 站「人后大字+圆窗关系图」讲解视频",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "推出 Capture 插件，支持自动录屏与剪辑；CLI 迭代至 0.176.0-alpha.37",
+   "tip": "安装 Capture 插件后在对话中 @ Capture 并描述想展示的内容，即可自动录制项目演示视频",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2130036423755780118"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.72.1 补丁版及 v0.73.0-nightly",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "开源生态新增纯 Rust 无头 Blender 引擎 Sculta 与网页设计灵感库 DesignTaste",
+   "tip": "将 DesignTaste 的零鉴权 MCP 接入 Claude Code 或 Codex，做网页时直接参考精选设计",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/ethanplusai/designtaste"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "试跑开源的 B 站「人后大字+圆窗」AI 剪辑 Skill",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills，复制仓库链接让 Claude Code 或 Codex 帮你按 README 部署并测试一条短片",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills"
+    }
+   ]
+  },
+  {
+   "title": "给 ai-design 接入 DesignTaste 网页设计灵感 MCP",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/ethanplusai/designtaste 查看零鉴权 MCP 配置，将其添加到你的 Claude Code 中并在下次做网页时调用",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/ethanplusai/designtaste"
+    }
+   ]
+  },
+  {
+   "title": "用 Codex Capture 插件录制一条作品演示视频",
+   "use": "工作流",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "在 Codex 中安装 Capture 插件，打开你之前做好的一个网页或小工具项目，输入「@Capture 帮我录制一段展示核心交互的演示视频」",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/OpenAIDevs/status/2130036447692689726"
+    }
+   ]
+  },
+  {
+   "title": "用 TRELLIS.2 图生 3D 测试一个角色或道具模型",
+   "use": "3D",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "打开 https://huggingface.co/spaces/microsoft/TRELLIS.2，上传一张你喜欢的游戏或动画角色图，对比生成效果并评估是否适合放进 Tripo 圣诞赛",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/microsoft/TRELLIS.2"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "3D 建模与游戏作品爆发：Codex 移植安卓砍柴游戏、Tripo3D 结合 Claude 做魂系游戏",
+   "开源 B 站涨粉剪辑 Skill、网页设计灵感 MCP、纯 Rust 无头 Blender 引擎",
+   "HF Spaces 推出微软高精度图生 3D 模型 TRELLIS.2 与英伟达仿真资产库"
+  ],
+  "tips": [
+   "Codex 上线 Capture 插件，一句话自动录屏剪辑演示视频",
+   "开源「反转 X」插件实现中英双语破圈，Vidu S3 开源 1080p 实时换装视频模型",
+   "B 站/抖音热门「时序残响」海报与 Q 版 3D 表情包提示词公开"
+  ],
+  "agents": [
+   "Claude Code v2.1.339 新增 Haiku 5.5 模型支持与跨账号登录提醒",
+   "Codex 发布 Capture 录屏插件，CLI 连续迭代至 0.176.0-alpha.37",
+   "Gemini CLI 更新至 v0.72.1 补丁版，Google AI Studio 展示 Neon 7 个案例"
+  ]
+ },
+ "routes": [
+  "Tripo3D H3.5 生成角色 → fal 处理素材 → Claude 写游戏逻辑",
+  "Claude Fable 5.2 + Gemini 4 Neon + fal → 制作二次元射击游戏",
+  "Claude Code / Codex + Remotion → 自动生成「人后大字+圆窗关系图」短视频"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 25614,
+  "completion_tokens": 7933,
+  "total_tokens": 33547,
+  "est_usd": 0.0979
+ }
+}
