@@ -1,0 +1,875 @@
+{
+ "date": "2026-12-09",
+ "overview": "Nano Banana 3 发布支持拆图层与透明背景，Google /swarm 并行 Agent 刷屏 3D 作品墙",
+ "window_text": "最近 48 小时（截止 2026-12-08 23:17 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "644KB 单文件 HTML 做出 1.5 万根 3D 羽毛与合成鸟鸣",
+   "summary": "作者用 Antigravity 和 Gemini 4 NEON 的 /swarm 模式，只用一个 644KB 的 HTML 文件就实现了 15,867 根 3D 羽毛、折射玻璃效果以及纯算法合成的鸟鸣与振翅声。",
+   "how": "Antigravity + Gemini 4 NEON /swarm，使用自定义 GLSL、three.js 和 Web Audio API。",
+   "endorsement": "@googledevs（官方精选）：用 /swarm 在单个 HTML 文件里做出 15,867 根程序化 3D 羽毛和合成鸟鸣。",
+   "why": "纯代码生成轻量化 3D 视觉与音效的极致案例",
+   "source": "@SahilPanhotra",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/SahilPanhotra/status/2125128391661871492"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Antigravity + /swarm 调度",
+    "Gemini 4 NEON 写代码",
+    "three.js 渲染 3D 羽毛",
+    "Web Audio API 合成鸟鸣"
+   ],
+   "platform": "X",
+   "plain": "不用任何图片、3D 模型或音频文件，只用一个网页文件就做出逼真的 3D 羽毛和鸟叫声。",
+   "relevance": "做网页视觉或动画短片时，纯代码生成轻量化 3D 效果的参考",
+   "level": "入门",
+   "ts": "2026-12-08T22:04:00+00:00",
+   "score": 103.748,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "100 个并行 Agent 造出 100 个分区的 3D 日食村庄",
+   "summary": "作品包含 7590 万个方块和 1064 个光源，当日食阴影降临时，村庄里的灯笼和窗户灯会自动亮起。",
+   "how": "在 Antigravity 中使用 Gemini Neon High 和 /Swarm，由 100 个并行 Agent 分区构建。",
+   "endorsement": "@googledevs（官方精选）：由 100 个并行 Agent 用 /swarm 打造的 100 分区 3D 日食光照村庄。",
+   "why": "多 Agent 并行构建大型 3D 场景的直观展示",
+   "source": "@IamEmily2050",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/IamEmily2050/status/2123693499438759975"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Antigravity + /swarm 100 个并行 Agent",
+    "Gemini Neon High 生成",
+    "浏览器单标签页渲染 7590 万个方块"
+   ],
+   "platform": "X",
+   "plain": "让 100 个 AI 助手同时干活，在浏览器里拼出一个会随着日食天黑亮灯的 3D 村庄。",
+   "relevance": "了解如何用多 Agent 并行拆分复杂 3D 场景任务",
+   "level": "入门",
+   "ts": "2026-12-08T22:04:00+00:00",
+   "score": 240.6135,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "纯代码生成 18.6 万根草叶、野花与微风鸟鸣草地",
+   "summary": "零模型、零贴图、零音频文件，100% 用代码实现的治愈系 Three.js 草地氛围作品。",
+   "how": "在 Antigravity 中使用 Gemini 4 Orchestrator (Carbon) + /Swarm 配合 Three.js 制作。",
+   "endorsement": "@googledevs（官方精选）：用 Gemini 4 Orchestrator + /swarm 从零构建的完整程序化 Three.js 草地。",
+   "why": "适合视觉设计与氛围感网页创作参考",
+   "source": "@GlitterPixely",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/GlitterPixely/status/2122469864505798795"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Antigravity + /Swarm",
+    "Gemini 4 Orchestrator (Carbon)",
+    "Three.js 纯数学生成草地与音效"
+   ],
+   "platform": "X",
+   "plain": "完全靠数学公式在网页里画出随风摆动的 18 万根草和野花，还自带鸟叫声。",
+   "relevance": "做治愈系网页背景或视觉氛围场景时可以直接借鉴",
+   "level": "入门",
+   "ts": "2026-12-08T22:04:00+00:00",
+   "score": 191.955,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "睡前挂机 4 小时跑出的 Three.js 宇宙场景",
+   "summary": "作者睡前在 Antigravity 启动 Gemini 4 Neon swarm，消耗约 86% 的 5 小时额度、连续迭代 4 小时后得到一个空灵的 Three.js 宇宙场景。",
+   "how": "Antigravity 中使用 Gemini 4 Neon swarm 配合 three.js，采用 review-compare-return 循环迭代 4 小时。",
+   "endorsement": "@googledevs（官方精选）：在 @Antigravity 中用 Neon /swarm 过夜构建的 Three.js 宇宙场景。",
+   "why": "长时间挂机自动迭代视觉作品的实用思路",
+   "source": "@thtbee_",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/thtbee_/status/2125628756694106485"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/googledevs/status/2130423371565588807"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Antigravity + /swarm 睡前启动",
+    "Gemini 4 Neon 连续迭代 4 小时",
+    "three.js 渲染宇宙场景"
+   ],
+   "platform": "X",
+   "plain": "睡前让 AI 自己跑了 4 个小时，醒来就收获了一个震撼的 3D 宇宙动画场景。",
+   "relevance": "需要做复杂视觉短片或背景时，可以尝试夜间挂机迭代",
+   "level": "进阶",
+   "ts": "2026-12-08T22:04:00+00:00",
+   "score": 605.187,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Astra 6.2 做的赛博朋克日本港口驾驶游戏",
+   "summary": "除了角色外全部由代码生成，玩家可以在游戏里给车重新喷漆、参观寺庙、玩抓娃娃机以及吃一碗拉面。",
+   "how": "使用 Astra 6.2 以及日本小镇、汽车车库等 3 个 skills 构建。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "玩法丰富的 AI 独立游戏 Demo",
+   "source": "@MengTo",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/MengTo/status/2130197612733338084"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2130365290970009921"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Astra 6.2 编写游戏代码",
+    "搭配 3 个现成技能搭建日本港口与车库"
+   ],
+   "platform": "X",
+   "plain": "用 AI 写出来的赛博朋克风格开车游戏，能在日本港口小镇里改装汽车、逛寺庙、抓娃娃和吃拉面。",
+   "relevance": "想用 AI 做可玩小游戏或找 B 站游戏选题时可以直接参考",
+   "level": "入门",
+   "ts": "2026-12-08T18:14:00+00:00",
+   "score": 458.801,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Pocketling 2：开源可玩的像素电子宠物",
+   "summary": "可自定义的口袋电子宠物 Pocketling 2，支持在网页上直接游玩并已开源。",
+   "how": "使用 fal、Fable 5.2 和 three.js 制作。",
+   "endorsement": "",
+   "why": "可爱风开源可玩小游戏，适合研究互动设计",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2130424840687636499"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "fal + Fable 5.2 生成",
+    "three.js 渲染可交互电子宠物"
+   ],
+   "platform": "X",
+   "plain": "一个带宽像素屏幕、12 个动作按钮和挂饰链条的开源网页版电子宠物，打开就能玩。",
+   "relevance": "做互动小游戏或可爱风网页设计时很有参考价值",
+   "level": "入门",
+   "ts": "2026-12-08T22:10:00+00:00",
+   "score": 27.595,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Cohere Transcribe 2.0：支持 14 种语言的语音识别",
+   "summary": "Hugging Face 热门 Space，提供 Transcribe 2 模型的 14 种语言语音识别在线体验。",
+   "how": "基于 CohereLabs 的 Transcribe 2.0 与 Gradio 构建。",
+   "endorsement": "",
+   "why": "开箱即用的多语种语音转文字工具",
+   "source": "CohereLabs",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "CohereLabs Transcribe 2.0",
+    "Gradio 搭建在线试用界面"
+   ],
+   "platform": "Hugging Face",
+   "plain": "打开网页就能免费试用的语音转文字工具，支持 14 种语言。",
+   "relevance": "剪辑视频、整理口播稿或处理外语素材时可以拿来试音",
+   "level": "入门",
+   "ts": "2026-12-07T13:41:00+00:00",
+   "score": 66.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "MagicOS by Magic Patterns：Claude Design 替代品",
+   "summary": "Product Hunt 上线的 AI 设计工具，主打替代 Claude Design 的设计工作流。",
+   "how": "",
+   "endorsement": "",
+   "why": "与读者视觉设计需求直接相关",
+   "source": "Alex Danilowicz",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/magicpatterns"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "一款主打界面设计的 AI 工具，定位为 Claude Design 的替代方案。",
+   "relevance": "做网页、海报或 UI 设计时可以多一个备选工具",
+   "level": "入门",
+   "ts": "2026-12-07T21:22:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Frostbyte：给个人和 Claude Code 用的轻量任务板",
+   "summary": "作者花 12 个月开发的轻量级 Linear 替代品，旨在帮助个人开发者配合 Claude Code 规划并落地应用。",
+   "how": "",
+   "endorsement": "",
+   "why": "贴合 Claude Code 用户的项目管理小工具",
+   "source": "Skyfall106",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://getfrostbyte.dev/?via=hn"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50802246"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一个比 Linear 更轻量的项目管理工具，专门配合 Claude Code 把想法一步步变成产品。",
+   "relevance": "用 Claude Code 做小项目时，用来理清任务进度",
+   "level": "进阶",
+   "ts": "2026-12-07T23:38:00+00:00",
+   "score": 159.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Nano Banana 3 发布：支持局部改图、拆图层与透明背景",
+   "summary": "Google 发布 Nano Banana 3，支持把图片拆成背景/物体/文字图层、生成透明背景、指定 HEX 色号和字体、最高 8K 输出，API 价格与上一代相同。",
+   "how": "可在 Gemini App（18 岁以上用户免费可用）、Google AI Studio、Antigravity 和 Gemini API 中使用。",
+   "endorsement": "",
+   "why": "直击视觉设计与视频封面制作痛点",
+   "source": "@GoogleDeepMind / @OfficialLoganK",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/OfficialLoganK/status/2130348107565293715"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 新图像模型能点哪改哪不乱背景，还能直接拆出图层和透明底图，Gemini 里免费可用。",
+   "relevance": "做海报、视频封面、SVG 动画素材时改图和抠图省大事了",
+   "level": "入门",
+   "ts": "2026-12-08T17:02:00+00:00",
+   "score": 25510.7745,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "ChatGPT 推出 dotmail：发邮件就能给 AI 派活",
+   "summary": "OpenAI 为 Pro 和 Business 用户推出 dotmail（Enterprise 版预览中），用户只需让 dot 创建邮箱地址即可通过邮件指派任务。",
+   "how": "",
+   "endorsement": "@thsottiaux（引用点评）：You've dotmail",
+   "why": "把 AI 融入日常邮件工作流的新方式",
+   "source": "@ChatGPT",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ChatGPT/status/2130424188087533570"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/thsottiaux/status/2130434334427644194"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "ChatGPT 的 dot 现在有了专属邮箱，你给它发邮件、转发消息或抄送它，它干完活会直接用邮箱回复。",
+   "relevance": "日常写剧本或对接事务时，不用切窗口就能让 AI 顺手处理邮件",
+   "level": "入门",
+   "ts": "2026-12-08T22:48:00+00:00",
+   "score": 2635.362,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "1.5 美分让 AI 看完 160 段视频并挑出 7 段最佳镜头",
+   "summary": "案例使用支持多模态的 gemini-decision-1 模型，为每段视频设置 9 个检查项，仅花 1.5 美分完成 1440 次判断，从 160 段视频里精准挑出 7 段。",
+   "how": "使用 Google Gemini Decisions API（gemini-decision-1），设定具体的选片检查项对视频批量做是非/打分判断。",
+   "endorsement": "",
+   "why": "极低成本解决视频创作者选片痛点",
+   "source": "@dotey",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2130395451685851206"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "用 Google 的快速决策模型，花一毛钱人民币就能让 AI 自动刷完上百段视频素材并挑出你要的镜头。",
+   "relevance": "剪辑 B 站视频前筛选大量素材时，不用再一小时一小时拖进度条",
+   "level": "进阶",
+   "ts": "2026-12-08T20:13:00+00:00",
+   "score": 96.576,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "神奇提示词「用你觉得最美的方式」提升界面审美",
+   "summary": "@oran_ge 分享在 Fable、Neon 等一线模型上使用「用你觉得最美的方式」效果极佳，@vista8 实测将其用于安卓应用开发也验证有效。",
+   "how": "在向 Fable、Gemini 4 Neon 等模型提需求时直接附上「用你觉得最美的方式」。",
+   "endorsement": "",
+   "why": "零门槛、立竿见影的审美提示词技巧",
+   "source": "@oran_ge / @vista8",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude",
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/oran_ge/status/2130212617935622522"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2130226617800872370"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "做网页或应用不知道怎么描述设计要求时，直接加一句「用你觉得最美的方式」，顶级模型效果很好。",
+   "relevance": "用 AI 做网页、海报或小工具时，一句话拉高视觉下限",
+   "level": "入门",
+   "ts": "2026-12-08T08:07:00+00:00",
+   "score": 285.4185,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "HappyWan、Seedance 2.5 与 MAGI-2 视频模型实测对比",
+   "summary": "@liyue_ai 实测发现 HappyWan 对提示词执行最坚决、敢死磕大跨度一镜到底，@xiaohu 和 @vista8 均提到其可直出 45 秒视频；Seedance 2.5 画面质感更强。",
+   "how": "用同一段提示词分别测试 HappyWan、Seedance 2.5 和 MAGI-2。",
+   "endorsement": "",
+   "why": "直接服务于 AI 动画与短片制作选型",
+   "source": "@liyue_ai / @xiaohu",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Seedance"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2130283000298697092"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2130099611427799091"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "阿里新出的 HappyWan 听得懂复杂长镜头指令，能直接出 45 秒视频；Seedance 2.5 则胜在画面高级感。",
+   "relevance": "做 AI 动画短片时，按镜头需求选对模型能少抽很多卡",
+   "level": "入门",
+   "ts": "2026-12-08T12:47:00+00:00",
+   "score": 13.933,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "生数开源 Vidu S3 实时数字人：1080p 边聊边换装",
+   "summary": "Vidu S3 提供 Pro 和 Mini 两档，权重、推理代码和网页客户端全部开源，支持接入摄像头或视频并实时执行换装、换背景等指令。",
+   "how": "接入摄像头或录好的视频，给一句话或一两张参考图即可实时修改。",
+   "endorsement": "",
+   "why": "开源可本地跑的实时数字人新工具",
+   "source": "@xiaohu",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2130111095570661686"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "开源的实时数字人模型，能一边聊天一边听指挥拿道具、换衣服、换背景，消费级显卡就能跑。",
+   "relevance": "做 B 站虚拟主播、口播视频或互动内容时有新玩法",
+   "level": "进阶",
+   "ts": "2026-12-08T01:23:00+00:00",
+   "score": 154.5225,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.340 与 Gemini CLI 新版本发布",
+   "summary": "Claude Code v2.1.340 新增 lockedEffortLevel 管理设置及 Vertex AI 谷歌登录；Gemini CLI 发布 v0.73.0 与 v0.74.0-preview.0，修复 Windows 路径引号并限制搜索超时。",
+   "how": "",
+   "endorsement": "",
+   "why": "主流命令行 Agent 工具常规版本跟进",
+   "source": "GitHub Releases",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Claude Code 支持企业管理员锁定思考强度，Gemini CLI 优化了网页搜索超时和容器打包。",
+   "relevance": "了解即可，主要是团队管理与底层稳定性更新",
+   "level": "开发者",
+   "ts": "2026-12-08T22:05:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "OpenCLI：把任意网站变成命令行，让 Agent 操作已登录的 Chrome",
+   "summary": "GitHub 今日热门项目（3.2 万星），内置 170 多个网站适配器，支持将网站转为 CLI 供 Claude Code、Cursor、MCP 调用。",
+   "how": "通过 JavaScript 工具链接入已登录的 Chrome 浏览器，配合 MCP 或命令行使用。",
+   "endorsement": "",
+   "why": "打通 AI 工具与日常网页操作的高星开源方案",
+   "source": "jackwener/OpenCLI",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Cursor",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/jackwener/OpenCLI"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "不用自己写复杂脚本，就能让 Claude Code 或 Cursor 直接控制你已经登录好账号的浏览器干活。",
+   "relevance": "做自动化采集、发帖或网页操作小工具时非常省事",
+   "level": "开发者",
+   "ts": "",
+   "score": 1637.15,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Ask HN 热议：AI 让我们能力暴涨，但为什么我比以往任何时候都倦怠",
+   "summary": "这篇 Ask HN 收获 542 赞和 290 条评论，作者坦言对 AI 和 Agent 编程既兴奋又感到职业生涯前所未有的倦怠。",
+   "how": "",
+   "endorsement": "",
+   "why": "适合做成 B 站共鸣向选题的行业情绪观察",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50808749"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "开发者们聊到一个普遍现象：AI 编程工具让人能做的事越来越多，反而让人停不下来、精力被榨干。",
+   "relevance": "用 AI 高强度做内容或做项目时，注意节奏别把自己耗空",
+   "level": "入门",
+   "ts": "2026-12-08T14:25:00+00:00",
+   "score": 1626.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Devin CEO 访谈：AI 让劳动力丰富后，稀缺性转移到资本端",
+   "summary": "Scott Wu 在播客中提到，Devin 500 名员工里有 140 人创过业；目前企业面临的问题不是 AI 价值不足，而是财务端难以追踪和衡量 AI 生产力。",
+   "how": "",
+   "endorsement": "",
+   "why": "一线 AI 编程公司掌门人的核心判断",
+   "source": "@vista8",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2130334425061982231"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "当 AI 让干活的人力变得极大丰富时，真正稀缺的变成了资金和如何衡量 AI 到底带来了多少产出。",
+   "relevance": "了解即可，帮助理解 AI 时代的商业与组织变化",
+   "level": "入门",
+   "ts": "2026-12-08T16:11:00+00:00",
+   "score": 13.6145,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 像无条件执行的员工：让清理一半代码就真敢删掉近半",
+   "summary": "引用 @tualatrix 让 Gemini 4 Neon 清理一半 GPT 写的 Swift 代码结果削减了 40%-48% 的案例，@dotey 指出 AI 只管达成目标而不会评估风险。",
+   "how": "",
+   "endorsement": "",
+   "why": "提醒创作者和开发者给 AI 下指令时注意边界",
+   "source": "@dotey",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "Gemini",
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2130131316016554356"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "AI 不会质疑你的要求合不合理，你让它精简代码它就真敢大刀阔斧删掉 40% 以上，用时得自己把关。",
+   "relevance": "用 AI 改剧本或改代码时，别下太绝对的指令，记得留备份",
+   "level": "入门",
+   "ts": "2026-12-08T02:44:00+00:00",
+   "score": 147.9015,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Antigravity",
+   "change": "接入 Nano Banana 3，支持指定 HEX 色号、字体与透明背景，并新增上下文窗口占用可视化",
+   "tip": "在 Settings > Appearance > Advanced Settings 里开启上下文窗口显示，随时看额度是否快满；用 /swarm 可调度多 Agent 并行做 3D 场景",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://antigravity.google/blog/nano-banana-3"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2130104762607484967"
+    }
+   ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.340 新增管理员锁定思考强度（lockedEffortLevel）及 Vertex AI 组织用户的谷歌登录",
+   "tip": "可搭配开源项目 OpenCLI 或 Frostbyte，分别实现自动化操作已登录浏览器与轻量任务追踪",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.73.0 与 v0.74.0-preview.0，增加网页搜索超时限制、修复 Windows 路径引号并优化 Docker 打包",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0"
+    },
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "连续发布 rust-v0.175.0-alpha.28.1 及 0.176.0-alpha.38 至 .44 多个测试版本",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "TypeScript SDK 发布 v2.5.0，为 Client 和 McpServer 新增自定义 logger 选项并优化打包体积",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 Nano Banana 3 做一套透明背景的 B 站视频封面与 SVG 素材",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Gemini App 或 Antigravity，输入你需要的封面主体描述并要求「transparent background」或「指定 HEX 色号」，测试局部改字不乱背景的效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+    }
+   ]
+  },
+  {
+   "title": "拍一期「睡前让 100 个 AI 并行干活，醒来收获 3D 世界」B 站体验视频",
+   "use": "3D",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "参考 @SahilPanhotra 和 @thtbee_ 的作品，在 Antigravity 里用 /swarm 命令让 Gemini 4 Neon 生成一个带音效的单文件 HTML 3D 场景并录屏。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/SahilPanhotra/status/2125128391661871492"
+    }
+   ]
+  },
+  {
+   "title": "用 OpenCLI 搭一个自动操作已登录网页的小工具",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "一个周末",
+   "first_step": "打开 github.com/jackwener/OpenCLI，按 README 安装后，对 Claude Code 说「帮我用 OpenCLI 接管已登录的 Chrome，自动导出我需要的网页数据」。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/jackwener/OpenCLI"
+    }
+   ]
+  },
+  {
+   "title": "用 Gemini Decisions API 批量初筛长视频素材",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "半天",
+   "first_step": "参考 @dotey 的选片思路，列出你剪辑时最关心的 3-5 个画面检查项（如是否过暗、是否抖动），用 gemini-decision-1 跑一小批素材测试。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/dotey/status/2130395451685851206"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Google /swarm 并行 Agent 成为今天主角，社区用它做出 5 个大型 3D 网页场景",
+   "多个作品实现零贴图、零模型，纯靠代码在单个 HTML 文件里生成 3D 画面与音效",
+   "HF Spaces 上线 14 种语言语音识别，Product Hunt 出现 Claude Design 替代品"
+  ],
+  "tips": [
+   "Nano Banana 3 支持局部精准改图、拆图层和透明背景，Gemini App 免费可用",
+   "用 Gemini Decisions API 花 1.5 美分就能从 160 段视频里自动挑出合适镜头",
+   "提示词「用你觉得最美的方式」搭配 Fable、Neon 等模型能明显提升审美"
+  ],
+  "agents": [
+   "Antigravity 接入 Nano Banana 3，并新增上下文窗口占用可视化",
+   "Claude Code v2.1.340 支持管理员锁定思考强度与 Vertex AI 谷歌登录",
+   "Gemini CLI 发布 v0.73.0 与 v0.74.0-preview.0，优化搜索超时与容器打包"
+  ]
+ },
+ "routes": [
+  "Antigravity + /swarm 并行 Agent → Gemini 4 Neon / Carbon → three.js 搭 3D 场景",
+  "fal + Fable 5.2 → three.js 渲染可玩网页作品",
+  "Nano Banana 3 → 透明背景 / 拆图层 / 局部改图"
+ ],
+ "check_summary": "删除 1 条出处不在原始素材里的条目",
+ "removed": [
+  "阿尔卑斯水车锯木厂与铁匠铺 3D 场景 → https://x.com/ai_for_success/status/2121965512364331497"
+ ],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 25922,
+  "completion_tokens": 8751,
+  "total_tokens": 35977,
+  "est_usd": 0.1143
+ }
+}

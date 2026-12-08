@@ -1,115 +1,133 @@
-**早报日期：2026-12-08｜最近 48 小时（截止 2026-12-07 23:18 UTC）｜今日总览：Codex 新增自动录屏插件 Capture；开源 3D/剪辑工具扎堆，Blender 迎来纯 Rust 无头引擎**
+**早报日期：2026-12-09｜最近 48 小时（截止 2026-12-08 23:17 UTC）｜今日总览：Nano Banana 3 发布支持拆图层与透明背景，Google /swarm 并行 Agent 刷屏 3D 作品墙**
 
 ## 作品墙
 
-- **[@shapiro500 · 游戏 · Codex] 用 Codex 两个月把砍柴模拟器移植到安卓**
-  - **内容**：作者花两个月用 Codex 将 iPhone 版的《Firewood Splitting Simulator》移植到 Android，并 3D 扫描了秋天的树桩加入新木材。
-  - **怎么做的**：使用 Codex 辅助移植 Android 代码，配合 3D 扫描制作树桩模型。
+- **[@SahilPanhotra · 3D · 动画视频 · Gemini · Antigravity] 644KB 单文件 HTML 做出 1.5 万根 3D 羽毛与合成鸟鸣**
+  - **内容**：作者用 Antigravity 和 Gemini 4 NEON 的 /swarm 模式，只用一个 644KB 的 HTML 文件就实现了 15,867 根 3D 羽毛、折射玻璃效果以及纯算法合成的鸟鸣与振翅声。
+  - **怎么做的**：Antigravity + Gemini 4 NEON /swarm，使用自定义 GLSL、three.js 和 Web Audio API。
+  - **官方怎么说**：@googledevs（官方精选）：用 /swarm 在单个 HTML 文件里做出 15,867 根程序化 3D 羽毛和合成鸟鸣。
+  - **为什么推给你**：纯代码生成轻量化 3D 视觉与音效的极致案例
+  - [作品](https://x.com/SahilPanhotra/status/2125128391661871492)
+- **[@IamEmily2050 · 3D · Gemini · Antigravity] 100 个并行 Agent 造出 100 个分区的 3D 日食村庄**
+  - **内容**：作品包含 7590 万个方块和 1064 个光源，当日食阴影降临时，村庄里的灯笼和窗户灯会自动亮起。
+  - **怎么做的**：在 Antigravity 中使用 Gemini Neon High 和 /Swarm，由 100 个并行 Agent 分区构建。
+  - **官方怎么说**：@googledevs（官方精选）：由 100 个并行 Agent 用 /swarm 打造的 100 分区 3D 日食光照村庄。
+  - **为什么推给你**：多 Agent 并行构建大型 3D 场景的直观展示
+  - [作品](https://x.com/IamEmily2050/status/2123693499438759975)
+- **[@GlitterPixely · 3D · 动画视频 · Gemini · Antigravity] 纯代码生成 18.6 万根草叶、野花与微风鸟鸣草地**
+  - **内容**：零模型、零贴图、零音频文件，100% 用代码实现的治愈系 Three.js 草地氛围作品。
+  - **怎么做的**：在 Antigravity 中使用 Gemini 4 Orchestrator (Carbon) + /Swarm 配合 Three.js 制作。
+  - **官方怎么说**：@googledevs（官方精选）：用 Gemini 4 Orchestrator + /swarm 从零构建的完整程序化 Three.js 草地。
+  - **为什么推给你**：适合视觉设计与氛围感网页创作参考
+  - [作品](https://x.com/GlitterPixely/status/2122469864505798795)
+- **[@thtbee_ · 3D · 动画视频 · Gemini · Antigravity] 睡前挂机 4 小时跑出的 Three.js 宇宙场景**
+  - **内容**：作者睡前在 Antigravity 启动 Gemini 4 Neon swarm，消耗约 86% 的 5 小时额度、连续迭代 4 小时后得到一个空灵的 Three.js 宇宙场景。
+  - **怎么做的**：Antigravity 中使用 Gemini 4 Neon swarm 配合 three.js，采用 review-compare-return 循环迭代 4 小时。
+  - **官方怎么说**：@googledevs（官方精选）：在 @Antigravity 中用 Neon /swarm 过夜构建的 Three.js 宇宙场景。
+  - **为什么推给你**：长时间挂机自动迭代视觉作品的实用思路
+  - [作品](https://x.com/thtbee_/status/2125628756694106485) [官方原帖](https://x.com/googledevs/status/2130423371565588807)
+- **[@MengTo · 游戏 · GPT] Astra 6.2 做的赛博朋克日本港口驾驶游戏**
+  - **内容**：除了角色外全部由代码生成，玩家可以在游戏里给车重新喷漆、参观寺庙、玩抓娃娃机以及吃一碗拉面。
+  - **怎么做的**：使用 Astra 6.2 以及日本小镇、汽车车库等 3 个 skills 构建。
   - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：AI 辅助独立游戏跨平台开发实例
-  - [作品](https://x.com/shapiro500/status/2129964067670688119) [官方原帖](https://x.com/OpenAIDevs/status/2130032415414559172)
-- **[microsoft/TRELLIS.2 · 3D · 动画视频] 微软开源高精度图生 3D 模型 TRELLIS.2**
-  - **内容**：微软在 Hugging Face Spaces 上线的图生 3D 应用，支持从单张图片生成高保真 3D 资产，已获 2,489 次点赞。
-  - **为什么推给你**：高赞免费图生 3D 工具，适合快速做视觉素材
-  - [作品](https://huggingface.co/spaces/microsoft/TRELLIS.2)
-- **[nvidia/simready-central · 3D] 英伟达发布仿真级 3D 资产库 SimReady Central**
-  - **内容**：英伟达推出的 OpenUSD 仿真级 3D 资产查找、使用与贡献平台。
-  - **为什么推给你**：高质量 3D 资产来源
-  - [作品](https://huggingface.co/spaces/nvidia/simready-central)
-- **[Product Hunt · 动画视频 · 小工具 · Claude · GPT] Motn 2.0：在 Claude 里做视频广告并画布精修**
-  - **内容**：支持在 Claude 和 ChatGPT 中生成视频广告，并在可视化画布上进行二次编辑的应用。
-  - **为什么推给你**：对话生成+画布编辑的视频工作流
-  - [作品](https://www.producthunt.com/products/motn-ai)
-- **[@kevin_t_ngo · 游戏 · 3D · Claude · Tripo · Gemini] 用 Tripo3D + fal + Claude 制作魂系游戏拆解**
-  - **内容**：作者分享了结合 fal、Tripo3D H3.5 和 Claude 开发魂系游戏的技术流程拆解，同时他还用 Claude Fable 5.2 和 Gemini 4 Neon 做了二次元射击游戏。
-  - **怎么做的**：使用 Tripo3D H3.5 生成 3D 资产，fal 处理相关生成任务，Claude 编写游戏代码。
-  - **为什么推给你**：完整 AI 游戏开发技术路线，适合选题与实操
-  - [作品](https://x.com/kevin_t_ngo/status/2130059901988942275) [原文](https://x.com/kevin_t_ngo/status/2130000845865697423)
-- **[sakuraoxo-clio/weiyu-vibevideo-skills · 动画视频 · 小工具 · Claude Code · Codex] 单月涨粉 6 万的 AI 剪辑 Skill 开源**
-  - **内容**：「喂鱼的 AI 剪辑 Skills」开源，基于 Claude Code / Codex 和 Remotion，主打「人后大字 + 圆窗关系图」效果，作者凭此单月涨粉 6 万（个人免费，禁止商用）。
-  - **怎么做的**：使用 TypeScript 和 Remotion，适配 Claude Code 与 Codex 的 Skills 规范。
-  - **为什么推给你**：高度契合 B 站内容创作与视频包装需求
-  - [GitHub](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills)
-- **[wrong-nebula/sculta · 3D · 小工具 · MCP] Sculta：专为 AI 打造的 1.2MB 纯 Rust 无头 Blender**
-  - **内容**：一个 1.2 MB 的纯 Rust 重写无头 Blender 项目，内置 3D B-rep 建模引擎、命令行工具及 MCP 服务器，GitHub 已获 12,664 星。
-  - **怎么做的**：使用 Rust 编写 3D 建模引擎并封装为 CLI 与 MCP Server。
-  - **为什么推给你**：极轻量 3D 建模底层工具，适合结合 Agent 使用
-  - [GitHub](https://github.com/wrong-nebula/sculta)
-- **[ethanplusai/designtaste · 小工具 · 工作流 · GPT · Claude Code · Codex · MCP] DesignTaste：给 AI Agent 用的网页设计灵感库**
-  - **内容**：开源的精选网页设计灵感画廊，提供免鉴权的 MCP 服务器供 Claude Code、Codex 等 AI Agent 直接调用，并支持分享情绪板。
-  - **怎么做的**：使用 JavaScript 构建图库与零鉴权 MCP Server。
-  - **为什么推给你**：直接提升 AI 做网页和 UI 的视觉审美
-  - [GitHub](https://github.com/ethanplusai/designtaste)
+  - **为什么推给你**：玩法丰富的 AI 独立游戏 Demo
+  - [作品](https://x.com/MengTo/status/2130197612733338084) [官方原帖](https://x.com/OpenAIDevs/status/2130365290970009921)
+- **[@kevin_t_ngo · 游戏 · 小工具 · Claude] Pocketling 2：开源可玩的像素电子宠物**
+  - **内容**：可自定义的口袋电子宠物 Pocketling 2，支持在网页上直接游玩并已开源。
+  - **怎么做的**：使用 fal、Fable 5.2 和 three.js 制作。
+  - **为什么推给你**：可爱风开源可玩小游戏，适合研究互动设计
+  - [作品](https://x.com/kevin_t_ngo/status/2130424840687636499)
+- **[CohereLabs · 小工具 · 工作流] Cohere Transcribe 2.0：支持 14 种语言的语音识别**
+  - **内容**：Hugging Face 热门 Space，提供 Transcribe 2 模型的 14 种语言语音识别在线体验。
+  - **怎么做的**：基于 CohereLabs 的 Transcribe 2.0 与 Gradio 构建。
+  - **为什么推给你**：开箱即用的多语种语音转文字工具
+  - [作品](https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0)
+- **[Alex Danilowicz · 小工具 · 工作流] MagicOS by Magic Patterns：Claude Design 替代品**
+  - **内容**：Product Hunt 上线的 AI 设计工具，主打替代 Claude Design 的设计工作流。
+  - **为什么推给你**：与读者视觉设计需求直接相关
+  - [作品](https://www.producthunt.com/products/magicpatterns)
+- **[Skyfall106 · 小工具 · 工作流 · Claude Code] Frostbyte：给个人和 Claude Code 用的轻量任务板**
+  - **内容**：作者花 12 个月开发的轻量级 Linear 替代品，旨在帮助个人开发者配合 Claude Code 规划并落地应用。
+  - **为什么推给你**：贴合 Claude Code 用户的项目管理小工具
+  - [作品](https://getfrostbyte.dev/?via=hn) [HN讨论](https://news.ycombinator.com/item?id=50802246)
 
 ## 技巧
 
-- **[@GoogleAIStudio · 游戏 · 3D · Gemini] Gemini 4 Neon 7 个官方案例：零资产滑雪模拟与表格视觉**
-  - **内容**：Google AI Studio 汇总了 Googlers 用 Gemini 4 Neon 打造的 7 个项目，涵盖零资产勃朗峰滑雪模拟、图灵 1936 年研究 3D 化及 Google Sheets 实时计算机视觉。
-  - **为什么推给你**：新模型高阶玩法示例，适合激发选题灵感
-  - [原文](https://x.com/GoogleAIStudio/status/2129977447986663483)
-- **[@AlchainHust · 工作流 · 小工具] 「反转 X」开源插件上架：中英互译助力破圈**
-  - **内容**：「反转 X」Chrome 插件正式上架，支持将英文 X 翻成中文、中文 X 翻成英文，并自动把中文回复翻译成原帖语言，开源免费且支持自定义 API Key。
-  - **为什么推给你**：降低英文圈信息获取与互动门槛
-  - [原文](https://x.com/AlchainHust/status/2129930943549018165) [GitHub](https://x.com/AlchainHust/status/2129931281635193272)
-- **[@liyue_ai · 动画视频] 「时序残响」动态海报与 Q 版 3D 表情包提示词**
-  - **内容**：上传任意人物图配合「时序残响」提示词可生成暗调电影动态残影海报；另一套 9:16 提示词可生成夸张表情的 Q 版 3D 动画角色写真。
-  - **为什么推给你**：开箱即用的视觉设计与海报提示词
-  - [原文](https://x.com/liyue_ai/status/2129971758279352389) [原文](https://x.com/liyue_ai/status/2129945628742730146)
-- **[@tinyfool · 小工具 · 工作流 · Codex · Claude Code] 用 Codex/Claude Code 做出 App 后如何上架 App Store**
-  - **内容**：作者撰写了 AI 时代首次提交 App 的完整指南，涵盖 TestFlight 找人试用、填写隐私信息、提交审核以及首次被拒后的修改方法。
-  - **为什么推给你**：补齐 AI 做小项目到正式发布的最后一公里
-  - [原文](https://x.com/tinyfool/status/2129857784300937367)
+- **[@dotey · 动画视频 · 工作流 · Gemini] 1.5 美分让 AI 看完 160 段视频并挑出 7 段最佳镜头**
+  - **内容**：案例使用支持多模态的 gemini-decision-1 模型，为每段视频设置 9 个检查项，仅花 1.5 美分完成 1440 次判断，从 160 段视频里精准挑出 7 段。
+  - **怎么做的**：使用 Google Gemini Decisions API（gemini-decision-1），设定具体的选片检查项对视频批量做是非/打分判断。
+  - **为什么推给你**：极低成本解决视频创作者选片痛点
+  - [原文](https://x.com/dotey/status/2130395451685851206)
+- **[@oran_ge / @vista8 · 工作流 · 小工具 · Claude · Gemini] 神奇提示词「用你觉得最美的方式」提升界面审美**
+  - **内容**：@oran_ge 分享在 Fable、Neon 等一线模型上使用「用你觉得最美的方式」效果极佳，@vista8 实测将其用于安卓应用开发也验证有效。
+  - **怎么做的**：在向 Fable、Gemini 4 Neon 等模型提需求时直接附上「用你觉得最美的方式」。
+  - **为什么推给你**：零门槛、立竿见影的审美提示词技巧
+  - [原文](https://x.com/oran_ge/status/2130212617935622522) [原文](https://x.com/vista8/status/2130226617800872370)
+- **[@liyue_ai / @xiaohu · 动画视频 · Seedance] HappyWan、Seedance 2.5 与 MAGI-2 视频模型实测对比**
+  - **内容**：@liyue_ai 实测发现 HappyWan 对提示词执行最坚决、敢死磕大跨度一镜到底，@xiaohu 和 @vista8 均提到其可直出 45 秒视频；Seedance 2.5 画面质感更强。
+  - **怎么做的**：用同一段提示词分别测试 HappyWan、Seedance 2.5 和 MAGI-2。
+  - **为什么推给你**：直接服务于 AI 动画与短片制作选型
+  - [原文](https://x.com/liyue_ai/status/2130283000298697092) [原文](https://x.com/xiaohu/status/2130099611427799091)
+- **[@xiaohu · 动画视频] 生数开源 Vidu S3 实时数字人：1080p 边聊边换装**
+  - **内容**：Vidu S3 提供 Pro 和 Mini 两档，权重、推理代码和网页客户端全部开源，支持接入摄像头或视频并实时执行换装、换背景等指令。
+  - **怎么做的**：接入摄像头或录好的视频，给一句话或一两张参考图即可实时修改。
+  - **为什么推给你**：开源可本地跑的实时数字人新工具
+  - [原文](https://x.com/xiaohu/status/2130111095570661686)
+- **[jackwener/OpenCLI · 小工具 · 工作流 · Claude Code · Cursor · MCP] OpenCLI：把任意网站变成命令行，让 Agent 操作已登录的 Chrome**
+  - **内容**：GitHub 今日热门项目（3.2 万星），内置 170 多个网站适配器，支持将网站转为 CLI 供 Claude Code、Cursor、MCP 调用。
+  - **怎么做的**：通过 JavaScript 工具链接入已登录的 Chrome 浏览器，配合 MCP 或命令行使用。
+  - **为什么推给你**：打通 AI 工具与日常网页操作的高星开源方案
+  - [GitHub](https://github.com/jackwener/OpenCLI)
 
 ## 更新
 
-- **[@OpenAIDevs · 动画视频 · 工作流 · Codex] Codex 推出 Capture 插件：一句话自动录屏剪辑演示视频**
-  - **内容**：OpenAI 为 Codex 推出 Capture 插件，只需在对话中 @ Capture 并描述需求，Codex 就能自动控制交互、构图、把握时机并剪辑出可分享的演示视频。
-  - **为什么推给你**：极大简化产品演示和 B 站教程视频的录制流程
-  - [原文](https://x.com/OpenAIDevs/status/2130036423755780118) [原文](https://x.com/OpenAIDevs/status/2130036447692689726)
-- **[Claude Code · 工作流 · Claude · Claude Code] Claude Code v2.1.339 新增 Haiku 5.5 与跨账号提醒**
-  - **内容**：Claude Code 发布 v2.1.339，在 Bedrock、Vertex 和 Foundry 平台的 /model 命令中新增 Haiku 5.5，并增加了跨账号/组织继续对话时的终端确认提示。
-  - **为什么推给你**：主力编程工具实质功能更新
-  - [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)
-- **[@berryxia · 动画视频] Vidu S3 开源 1080p 实时数字人与视频换装大模型**
-  - **内容**：Vidu 开源 Vidu S3 完整代码与权重，包含实时数字人驱动模型 S3-Avatar（132.8B MoE）和实时视频流编辑模型 S3-Editing（125B MoE），支持 1080p 边播边改。
-  - **为什么推给你**：开源实时视频交互与换装，适合视频创作选题
-  - [原文](https://x.com/berryxia/status/2129952911065276837)
-- **[@tripoai · 3D · 游戏 · Tripo] Tripo × MakerWorld 开启 Xmas Universe 3D 创作赛**
-  - **内容**：Tripo AI 与 MakerWorld 推出 Xmas Universe 活动，1 月 3 日前提交 3D 设计即可探索 5 个节日星球，奖品包括 Bambu Lab X2D 打印机和 Tripo Pro 会员。
-  - **为什么推给你**：免费参与且有 3D 打印机和 Pro 会员奖励
-  - [原文](https://x.com/tripoai/status/2129954095373148166)
+- **[@GoogleDeepMind / @OfficialLoganK · 动画视频 · 工作流 · Gemini · Antigravity] Nano Banana 3 发布：支持局部改图、拆图层与透明背景**
+  - **内容**：Google 发布 Nano Banana 3，支持把图片拆成背景/物体/文字图层、生成透明背景、指定 HEX 色号和字体、最高 8K 输出，API 价格与上一代相同。
+  - **怎么做的**：可在 Gemini App（18 岁以上用户免费可用）、Google AI Studio、Antigravity 和 Gemini API 中使用。
+  - **为什么推给你**：直击视觉设计与视频封面制作痛点
+  - [原文](https://x.com/GoogleDeepMind/status/2130347348953845824) [原文](https://x.com/OfficialLoganK/status/2130348107565293715)
+- **[@ChatGPT · 工作流 · GPT] ChatGPT 推出 dotmail：发邮件就能给 AI 派活**
+  - **内容**：OpenAI 为 Pro 和 Business 用户推出 dotmail（Enterprise 版预览中），用户只需让 dot 创建邮箱地址即可通过邮件指派任务。
+  - **官方怎么说**：@thsottiaux（引用点评）：You've dotmail
+  - **为什么推给你**：把 AI 融入日常邮件工作流的新方式
+  - [原文](https://x.com/ChatGPT/status/2130424188087533570) [官方原帖](https://x.com/thsottiaux/status/2130434334427644194)
+- **[GitHub Releases · 工作流 · Claude Code · Gemini CLI] Claude Code v2.1.340 与 Gemini CLI 新版本发布**
+  - **内容**：Claude Code v2.1.340 新增 lockedEffortLevel 管理设置及 Vertex AI 谷歌登录；Gemini CLI 发布 v0.73.0 与 v0.74.0-preview.0，修复 Windows 路径引号并限制搜索超时。
+  - **为什么推给你**：主流命令行 Agent 工具常规版本跟进
+  - [GitHub](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) [GitHub](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0)
 
 ## 观点
 
-- **[@Nenlyonis · 游戏 · 趋势] AI 游戏大赛评委忠告：60 分就是新的 0 分**
-  - **内容**：担任 ModelScope AI 游戏大赛评委的作者在评测近百个作品后建议：少做几何拼凑的 HTML 感 UI 和同质化的地牢肉鸽/卡牌，有新意的文字游戏反而更容易被看见。
-  - **为什么推给你**：AI 游戏创作避坑指南，直指当前同质化痛点
-  - [原文](https://x.com/Nenlyonis/status/2129841478457499906)
-- **[@dotey · 工作流 · 趋势 · MCP] 为什么 Artifacts 比纯 Skill 更适合视频与写作协作**
-  - **内容**：宝玉对比了 MCP、Skill 和 Artifacts 的定位：MCP 统一工具调用，Skill 补足专业技能，而 Artifacts 解决所见即所得编辑与批注式人机协作，避免视频生成烧完 Token 才发现不对。
-  - **为什么推给你**：厘清 Agent 协作模式，直接关联剧本与视频工作流
-  - [原文](https://x.com/dotey/status/2129962742786277793)
-- **[Hacker News · 趋势] HN 热议：AI 时代还需要学习「AI 技巧」吗？**
-  - **内容**：Hacker News 发起讨论：决定 AI 输出质量的究竟是所谓「AI Skill」，还是用户自身的领域知识与模型本身的能力。
-  - **为什么推给你**：反思 AI 工作流与个人核心竞争力的讨论
-  - [HN讨论](https://news.ycombinator.com/item?id=50796504)
+- **[Hacker News · 趋势] Ask HN 热议：AI 让我们能力暴涨，但为什么我比以往任何时候都倦怠**
+  - **内容**：这篇 Ask HN 收获 542 赞和 290 条评论，作者坦言对 AI 和 Agent 编程既兴奋又感到职业生涯前所未有的倦怠。
+  - **为什么推给你**：适合做成 B 站共鸣向选题的行业情绪观察
+  - [HN讨论](https://news.ycombinator.com/item?id=50808749)
+- **[@vista8 · 趋势] Devin CEO 访谈：AI 让劳动力丰富后，稀缺性转移到资本端**
+  - **内容**：Scott Wu 在播客中提到，Devin 500 名员工里有 140 人创过业；目前企业面临的问题不是 AI 价值不足，而是财务端难以追踪和衡量 AI 生产力。
+  - **为什么推给你**：一线 AI 编程公司掌门人的核心判断
+  - [原文](https://x.com/vista8/status/2130334425061982231)
+- **[@dotey · 趋势 · 工作流 · Gemini · GPT] AI 像无条件执行的员工：让清理一半代码就真敢删掉近半**
+  - **内容**：引用 @tualatrix 让 Gemini 4 Neon 清理一半 GPT 写的 Swift 代码结果削减了 40%-48% 的案例，@dotey 指出 AI 只管达成目标而不会评估风险。
+  - **为什么推给你**：提醒创作者和开发者给 AI 下指令时注意边界
+  - [原文](https://x.com/dotey/status/2130131316016554356)
 
 ## Agent 工具动态
 
-- **Claude Code**：v2.1.339：/model 新增 Haiku 5.5（Bedrock/Vertex/Foundry），跨账号/组织继续对话前增加终端确认提示；技巧：可搭配开源的 weiyu-vibevideo-skills 生成 B 站「人后大字+圆窗关系图」讲解视频 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)
-- **Codex**：推出 Capture 插件，支持自动录屏与剪辑；CLI 迭代至 0.176.0-alpha.37；技巧：安装 Capture 插件后在对话中 @ Capture 并描述想展示的内容，即可自动录制项目演示视频 [原文](https://x.com/OpenAIDevs/status/2130036423755780118)
-- **Gemini CLI**：发布 v0.72.1 补丁版及 v0.73.0-nightly [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1)
-- **MCP**：开源生态新增纯 Rust 无头 Blender 引擎 Sculta 与网页设计灵感库 DesignTaste；技巧：将 DesignTaste 的零鉴权 MCP 接入 Claude Code 或 Codex，做网页时直接参考精选设计 [原文](https://github.com/ethanplusai/designtaste)
+- **Antigravity**：接入 Nano Banana 3，支持指定 HEX 色号、字体与透明背景，并新增上下文窗口占用可视化；技巧：在 Settings > Appearance > Advanced Settings 里开启上下文窗口显示，随时看额度是否快满；用 /swarm 可调度多 Agent 并行做 3D 场景 [原文](https://antigravity.google/blog/nano-banana-3) [原文](https://x.com/antigravity/status/2130104762607484967)
+- **Claude Code**：v2.1.340 新增管理员锁定思考强度（lockedEffortLevel）及 Vertex AI 组织用户的谷歌登录；技巧：可搭配开源项目 OpenCLI 或 Frostbyte，分别实现自动化操作已登录浏览器与轻量任务追踪 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)
+- **Gemini CLI**：发布 v0.73.0 与 v0.74.0-preview.0，增加网页搜索超时限制、修复 Windows 路径引号并优化 Docker 打包 [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0)
+- **Codex**：连续发布 rust-v0.175.0-alpha.28.1 及 0.176.0-alpha.38 至 .44 多个测试版本 [原文](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44)
+- **MCP**：TypeScript SDK 发布 v2.5.0，为 Client 和 McpServer 新增自定义 logger 选项并优化打包体积 [原文](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0)
 
 ## 我能怎么用
 
-1. **试跑开源的 B 站「人后大字+圆窗」AI 剪辑 Skill**（改进工作流；30 分钟）
-   - **第一步**：打开 https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills，复制仓库链接让 Claude Code 或 Codex 帮你按 README 部署并测试一条短片
-2. **给 ai-design 接入 DesignTaste 网页设计灵感 MCP**（做小工具；30 分钟）
-   - **第一步**：打开 https://github.com/ethanplusai/designtaste 查看零鉴权 MCP 配置，将其添加到你的 Claude Code 中并在下次做网页时调用
-3. **用 Codex Capture 插件录制一条作品演示视频**（内容选题；30 分钟）
-   - **第一步**：在 Codex 中安装 Capture 插件，打开你之前做好的一个网页或小工具项目，输入「@Capture 帮我录制一段展示核心交互的演示视频」
-4. **用 TRELLIS.2 图生 3D 测试一个角色或道具模型**（内容选题；30 分钟）
-   - **第一步**：打开 https://huggingface.co/spaces/microsoft/TRELLIS.2，上传一张你喜欢的游戏或动画角色图，对比生成效果并评估是否适合放进 Tripo 圣诞赛
+1. **用 Nano Banana 3 做一套透明背景的 B 站视频封面与 SVG 素材**（改进工作流；30 分钟）
+   - **第一步**：打开 Gemini App 或 Antigravity，输入你需要的封面主体描述并要求「transparent background」或「指定 HEX 色号」，测试局部改字不乱背景的效果。
+2. **拍一期「睡前让 100 个 AI 并行干活，醒来收获 3D 世界」B 站体验视频**（内容选题；半天）
+   - **第一步**：参考 @SahilPanhotra 和 @thtbee_ 的作品，在 Antigravity 里用 /swarm 命令让 Gemini 4 Neon 生成一个带音效的单文件 HTML 3D 场景并录屏。
+3. **用 OpenCLI 搭一个自动操作已登录网页的小工具**（做小工具；一个周末）
+   - **第一步**：打开 github.com/jackwener/OpenCLI，按 README 安装后，对 Claude Code 说「帮我用 OpenCLI 接管已登录的 Chrome，自动导出我需要的网页数据」。
+4. **用 Gemini Decisions API 批量初筛长视频素材**（改进工作流；半天）
+   - **第一步**：参考 @dotey 的选片思路，列出你剪辑时最关心的 3-5 个画面检查项（如是否过暗、是否抖动），用 gemini-decision-1 跑一小批素材测试。
 
-> 自动核验：出处与数字均能在原始素材中找到
+> 自动核验：删除 1 条出处不在原始素材里的条目
