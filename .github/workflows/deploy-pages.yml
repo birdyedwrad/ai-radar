@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -47,5 +47,26 @@ jobs:
         with:
           path: site
 
-      - id: deployment
+      # 发布偶尔会因为 GitHub 那边临时出错而失败（比如 2026-12-09 报 "No artifacts named github-pages"），
+      # 重跑一次就好。所以这里最多试 3 次：失败后先等 1 分钟再试，再失败等 3 分钟试最后一次。
+      # 前两次失败不算整体失败；第 3 次还失败，任务才会标红。
+      - id: deploy1
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retry 2
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 60
+
+      - id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retry 3
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 180
+
+      - id: deploy3
+        if: steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4
