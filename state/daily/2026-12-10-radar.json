@@ -1,0 +1,822 @@
+{
+ "date": "2026-12-10",
+ "overview": "Nano Banana 3 支持分层 SVG 与做游戏，Claude Code 预编译提速 40%，开源宣传片工作流走红。",
+ "window_text": "最近 48 小时（截止 2026-12-09 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "陪孩子用 Nano Banana 3 和 Gemini Neon 做出可玩小游戏",
+   "summary": "作者和孩子坐在一起，用 Nano Banana 3 激发创意，再用 Gemini Neon 把想法做成了可玩的游戏。",
+   "how": "使用 Nano Banana 3 搭配 Gemini Neon。",
+   "endorsement": "@GeminiApp 引用点评，未附评论。",
+   "why": "零代码把脑洞变成可玩游戏，适合做趣味选题。",
+   "source": "@NeoAIForecast",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/NeoAIForecast/status/2130439622731895000"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/GeminiApp/status/2130767701031428319"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Nano Banana 3 生成创意",
+    "Gemini Neon 编写游戏"
+   ],
+   "platform": "X",
+   "plain": "家长陪孩子用嘴说出想法，AI 直接把点子变成能玩的小游戏。",
+   "relevance": "能直接拿来当做 AI 游戏的低门槛灵感参考。",
+   "level": "入门",
+   "ts": "2026-12-09T20:53:00+00:00",
+   "score": 35.4565,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "百万播放爆款中国宣传片《China》开源 Claude Code 制作流",
+   "summary": "开源了爆款中国宣传片《China》的完整代码、提示词、工作记录和工作流，可用自己的 Agent 复刻。",
+   "how": "使用 Claude Code 制作，仓库内包含完整代码、提示词和工作记录。",
+   "endorsement": "",
+   "why": "高度契合 B 站视频创作，可直接复刻整套短片流程。",
+   "source": "zahT3/china",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/zahT3/china"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Claude Code 编写与编排",
+    "开源代码与提示词"
+   ],
+   "platform": "GitHub",
+   "plain": "全网百万播放的中国主题短片，把背后的提示词和制作流程全部公开了。",
+   "relevance": "能直接抄作业拍 B 站短片，还能结合你自己的风格改。",
+   "level": "进阶",
+   "ts": "2026-12-04T14:13:00+00:00",
+   "score": 14.850000000000001,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Doan：让 AI 编程助手在写代码前先和你一起设计界面",
+   "summary": "一款配合编程 Agent 使用的工具，强调在正式写代码之前先完成屏幕界面设计。",
+   "how": "",
+   "endorsement": "",
+   "why": "解决 AI 写网页审美失控的痛点，适合前端视觉设计。",
+   "source": "Product Hunt",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/doan"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [
+    "与编程助手共同设计界面",
+    "再生成实际代码"
+   ],
+   "platform": "Product Hunt",
+   "plain": "先和 AI 把网页或软件长什么样定下来，满意了再让它动手写。",
+   "relevance": "非常适合你这种重视视觉设计、不想让 AI 瞎写界面的创作者。",
+   "level": "入门",
+   "ts": "2026-12-08T12:46:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Zero-SDK WebGL2 Live2D 工作室：支持 47 部件绑定与本地面捕",
+   "summary": "开源的 WebGL2 Live2D 工作室，支持 47 部件 Nano Banana 3 绑定、物理效果、本地 ARKit 52 隐私面捕及 Agent Skill。",
+   "how": "基于 TypeScript 和 WebGL2，结合 Nano Banana 3 部件绑定与 Agent Skill。",
+   "endorsement": "",
+   "why": "带 Agent Skill 的网页版 Live2D 工具，适合虚拟主播与动画。",
+   "source": "Misakago/langcore-live2d-studio",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Nano Banana 3 拆分 47 部件",
+    "WebGL2 驱动 Live2D 与面捕"
+   ],
+   "platform": "GitHub",
+   "plain": "在网页里就能直接驱动虚拟二次元形象，还带本地人脸追踪。",
+   "relevance": "做 B 站虚拟形象出镜或动画短片时能直接用上。",
+   "level": "进阶",
+   "ts": "2026-12-09T12:17:00+00:00",
+   "score": 14.850000000000001,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 Nano Banana 3 搭配不同相机与胶片质感生图",
+   "summary": "作者测试了用 Nano Banana 3 模拟不同相机和胶片型号的出图效果，获得 Gemini 官方转发点评。",
+   "how": "使用 Nano Banana 3。",
+   "endorsement": "@GeminiApp 引用点评，未附评论。",
+   "why": "摄影与胶片质感提示词参考，可直接用于视觉设计。",
+   "source": "@azed_ai",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/azed_ai/status/2130397796704329802"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/GeminiApp/status/2130767696795222187"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "Nano Banana 3 模拟相机与胶片"
+   ],
+   "platform": "X",
+   "plain": "用文字指定特定相机和胶卷型号，生成逼真的胶片摄影照片。",
+   "relevance": "做海报或视频背景图时，能用来调出更有电影感的色调。",
+   "level": "入门",
+   "ts": "2026-12-09T20:53:00+00:00",
+   "score": 209.725,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Codex 社区一周年活动日历：展示全球 350+ 场黑客松亮点",
+   "summary": "受 Codex Micro 启发制作的 Event Advent 互动项目，第 9 天展示了在科钦行驶的火车上举办的黑客松。",
+   "how": "",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "创意互动网页展示形式值得借鉴。",
+   "source": "@dgrreen",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/dgrreen/status/2130753835971027054"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2130790576580669876"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "把程序员社区一年里在世界各地举办的活动做成了一个互动倒数日历。",
+   "relevance": "了解即可，可参考这种互动网页的展现形式。",
+   "level": "入门",
+   "ts": "2026-12-09T22:23:00+00:00",
+   "score": 38.2245,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Kairos 3.2：面向具身智能体的可控世界动作模型",
+   "summary": "Hugging Face 热门 Space，主打高可控性的世界动作模型，用于机器人与具身智能体。",
+   "how": "",
+   "endorsement": "",
+   "why": "可直接在线试玩的视频生成与世界模型。",
+   "source": "Hugging Face Spaces",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/kairos-agi/Kairos3.2"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "plain": "一个能在网页上试用的世界模型，可以根据指令生成连续的动态画面。",
+   "relevance": "了解即可，属于视频生成与世界模型前沿。",
+   "level": "入门",
+   "ts": "2026-12-09T12:37:00+00:00",
+   "score": 90.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Qwen4 WebGPU：直接在浏览器里本地运行 Qwen4-35B-A3B",
+   "summary": "通过 WebGPU 技术让 Qwen4-35B-A3B 模型完全在用户本地浏览器中运行。",
+   "how": "基于 WebGPU。",
+   "endorsement": "",
+   "why": "零配置体验本地运行开源大模型。",
+   "source": "Hugging Face Spaces",
+   "uses": [
+    "小工具"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/webml-community/Qwen4-WebGPU"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "浏览器 WebGPU 本地运行 Qwen4-35B-A3B"
+   ],
+   "platform": "Hugging Face",
+   "plain": "不用下载安装包也不用连服务器，打开浏览器就能在自己电脑上跑通义千问模型。",
+   "relevance": "想测试本地免费跑大模型时可以直接打开体验。",
+   "level": "入门",
+   "ts": "2026-12-04T05:01:00+00:00",
+   "score": 88.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Cora by Canva：能直接帮你做出完整可编辑设计项目的 AI 助手",
+   "summary": "Canva 推出的 AI 智能体，能够构建完整的、完全可编辑的设计项目。",
+   "how": "",
+   "endorsement": "",
+   "why": "直接生成可编辑的完整设计，契合视觉设计需求。",
+   "source": "Product Hunt",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/canva"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "Canva 推出的 AI 助手，不再只给单张图，而是直接做出整套可修改的设计。",
+   "relevance": "做海报或视频封面时，能省去很多从零搭版面的时间。",
+   "level": "入门",
+   "ts": "2026-12-08T21:09:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Nano Banana 3 支持输出分层矢量 SVG，可局部改字和弯曲标签",
+   "summary": "通过 Gemini 接口或 FlowbyGoogle，Nano Banana 3 可返回分层 SVG 矢量文件，支持原地改字、曲面贴合与动态光影。",
+   "how": "在 Gemini 接口或 FlowbyGoogle 中调用 Nano Banana 3 的 SVG 输出功能。",
+   "endorsement": "",
+   "why": "直接输出分层 SVG，完美契合你的 SVG 动画工作流。",
+   "source": "@GoogleDeepMind",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleDeepMind/status/2130701692882534741"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 的新画图模型现在能直接输出可编辑的矢量图层，不再是一张死图。",
+   "relevance": "做 SVG 动画、海报和板书讲义时，能直接拿来改字和调光影。",
+   "level": "进阶",
+   "ts": "2026-12-09T16:30:00+00:00",
+   "score": 1023.368,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用 Gemini Neon + Nano Banana 3 从参考图生成游戏精灵图",
+   "summary": "分享了 @fofrAI 的提示词模板，用 Gemini Neon 配合 Nano Banana 3 快速搭建从参考图生成游戏精灵图的网页应用。",
+   "how": "复制原推文中的提示词，使用 Gemini Neon 和 Nano Banana 3 生成网页应用。",
+   "endorsement": "",
+   "why": "现成的游戏素材生成提示词，可直接复用。",
+   "source": "@dotey",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2130526870047490411"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "给 AI 一张参考图，就能帮你做一个专门生成游戏角色动作贴图的小网页。",
+   "relevance": "做 2D 小游戏或像素风动画时，能直接套用原推里的提示词。",
+   "level": "进阶",
+   "ts": "2026-12-09T04:56:00+00:00",
+   "score": 107.6465,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "免费的 Muse Ember 1.1 接入 Claude Code，修 bug 打平 Opus 5.5",
+   "summary": "实测将 OpenRouter 限免的 Muse Ember 1.1 接入 Claude Code，在 4 个开源项目真实 bug 中修好 3 个，与 Opus 5.5 持平且花费为 0。",
+   "how": "通过 OpenRouter 获取限免的 Muse Ember 1.1 并接入 Claude Code。",
+   "endorsement": "@AIatMeta（回复）：One of our favorite creative use cases of Ember so far, kudos! 🔥",
+   "why": "零成本替代昂贵模型跑 Claude Code 的实用信息差。",
+   "source": "@frankzeng2020",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/frankzeng2020/status/2130689903142772911"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/AIatMeta/status/2130762849765195982"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "把 Meta 新出的免费模型接进 Claude Code 里修代码错误，效果和昂贵的顶级模型一样。",
+   "relevance": "以后用 Claude Code 写小工具时，可以用免费模型省下一笔钱。",
+   "level": "进阶",
+   "ts": "2026-12-09T20:33:00+00:00",
+   "score": 25.9695,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 用 Bun 预编译提速 40%，v2.1.341 新增请求头设置",
+   "summary": "Claude Code 现已用 Bun 预编译为原生代码，内存和 CPU 降 40%、启动快 20%；v2.1.341 新增 customHeadersHelper 并修复默认模式问题。",
+   "how": "",
+   "endorsement": "@bcherny 转发，未附评论。",
+   "why": "主力编程工具的性能大升级。",
+   "source": "Claude Code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/jarredsumner/status/2130400680649359760"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Claude Code 底层换了编译方式，打开更快、更省电脑内存，还修了默认模式的小毛病。",
+   "relevance": "日常用 Claude Code 干活会明显感觉更流畅、不卡顿。",
+   "level": "开发者",
+   "ts": "2026-12-09T21:26:00+00:00",
+   "score": 4636.617,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini Notebook 上线 Comics 功能，笔记一键转多格漫画",
+   "summary": "Gemini Notebook（原 NotebookLM）在 Studio 面板上线 Comic 功能，由 Nano Banana 3 驱动，支持自定义画风、语言、版式和篇幅。",
+   "how": "打开任意笔记本，在 Studio 面板选择「Comic」即可生成。",
+   "endorsement": "",
+   "why": "直接把资料转成漫画分镜，适合内容创作与脚本可视化。",
+   "source": "@berryxia",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/berryxia/status/2130539933488349503"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 的笔记软件现在能直接把你的资料变成多格漫画，还能自选画风和篇幅。",
+   "relevance": "写完中文剧本或知识讲义后，能一键生成漫画分镜用于 B 站讲解。",
+   "level": "入门",
+   "ts": "2026-12-09T05:47:00+00:00",
+   "score": 41.117,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "腾讯混元 Hy3D PolyGen 3.0 上线：15 秒生成美术级低模",
+   "summary": "Hy3D PolyGen 3.0 上线 Pro 和 flash 版，支持 4K 空间精度、最高 6 万面自定义、原生四边面和自动分部件，最快 15 秒出图。",
+   "how": "可在 Tencent Hy 3D Studio 中直接试用。",
+   "endorsement": "",
+   "why": "3D 低模生成效率高，适合游戏与 3D 场景搭建。",
+   "source": "@TencentHunyuan",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [
+    "Hunyuan"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/TencentHunyuan/status/2130603359417541069"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "腾讯新出的 3D 模型工具，能把图片或高精度模型在 15 秒内转成游戏能用的低模。",
+   "relevance": "做 3D 场景或独立游戏时，能大幅省去手动减面和分部件的功夫。",
+   "level": "入门",
+   "ts": "2026-12-09T10:00:00+00:00",
+   "score": 749.2755,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "context-mode：帮 Claude Code 等工具省下 99% 上下文占用",
+   "summary": "免费本地插件，通过沙箱和 SQLite 搜索把工具输出留在上下文窗口之外，减少 99% 字节占用，支持 Claude Code、Codex、Gemini CLI 等。",
+   "how": "",
+   "endorsement": "",
+   "why": "解决 AI 编程工具上下文爆炸的实用开源插件。",
+   "source": "mksglu/context-mode",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/mksglu/context-mode"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个免费本地小插件，把工具运行产生的长篇废话挡在外面，不浪费 AI 的记忆额度。",
+   "relevance": "用 AI 编程工具跑长任务时，能避免对话动不动就超长报错。",
+   "level": "开发者",
+   "ts": "",
+   "score": 1768.5,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google AI Ultra 订阅开启 30 天试点，可在第三方编程工具用 Gemini 4",
+   "summary": "为期 30 天的试点，支持将个人 Google AI Ultra 订阅接入 OpenCode、OpenClaw、AmpCode 等工具使用 Gemini 4 Neon 等模型。",
+   "how": "在支持的第三方工具中绑定个人 Google AI Ultra 账号，试点至明年 1 月 9 日。",
+   "endorsement": "",
+   "why": "拓展了 Google 会员额度的使用场景。",
+   "source": "@GoogleAIStudio",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleAIStudio/status/2130793188353085868"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 允许你把自己的会员额度拿到 OpenCode 等第三方编程软件里去用。",
+   "relevance": "有 Google 会员的话，可以在更多顺手的工具里直接调用 Gemini 4 Neon。",
+   "level": "进阶",
+   "ts": "2026-12-09T22:34:00+00:00",
+   "score": 913.3725,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "让 AI 操作剪辑时间线是歪路，用代码和命令行剪视频才是正道",
+   "summary": "针对开放时间线给 AI 剪辑的工具 WeftCut，宝玉认为让 Agent 通过时间线剪辑是人的惯性思维，用代码和命令行直接剪辑才是正道。",
+   "how": "",
+   "endorsement": "",
+   "why": "印证了用代码生成视频工作流的前瞻性。",
+   "source": "@dotey",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2130458764897828934"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "别逼着 AI 像人一样去点剪辑软件的时间轴，让它直接写代码剪辑反而更准。",
+   "relevance": "和你的 motion-studio 用代码做视频的思路不谋而合。",
+   "level": "入门",
+   "ts": "2026-12-09T00:25:00+00:00",
+   "score": 132.9115,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "OpenRouter 年度报告：AI 最大用户已变成 Agent，开源占近八成",
+   "summary": "OpenRouter 2026 年度报告显示全年消耗 3130 万亿 token，主要用户从人变成 Agent，开源模型（主力为中国模型）占比涨至近八成。",
+   "how": "",
+   "endorsement": "",
+   "why": "非常适合做 B 站年度 AI 趋势盘点的选题数据。",
+   "source": "@xiaohu",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2130662384629158345"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "过去一年用掉最多 AI 额度的不再是真人，而是自动干活的 AI 助手，且开源模型用量占了大头。",
+   "relevance": "适合作为 B 站科技趋势科普视频的硬核数据素材。",
+   "level": "入门",
+   "ts": "2026-12-09T13:54:00+00:00",
+   "score": 34.328,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "实测对比：Nano Banana 3 的人像审美和复杂排版仍不如 GPT Image",
+   "summary": "作者用同一段复杂网页排版提示词和人像需求测试，认为 Nano Banana 3 出现字体过小模糊、信息遗漏和审美欠佳的问题，仍不及 GPT Image。",
+   "how": "",
+   "endorsement": "",
+   "why": "避免在人像和复杂文字海报上踩坑的真实测评。",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini",
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2130496792487960952"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "虽然新模型能拆图层，但真要画好看的人像或带很多小字的网页图，还是 GPT 更稳。",
+   "relevance": "做海报或人物图时心里有数，按需求挑模型别盲目追新。",
+   "level": "入门",
+   "ts": "2026-12-09T02:56:00+00:00",
+   "score": 18.8525,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.341 新增 customHeadersHelper 并修复默认模式启动问题；底层改用 Bun 预编译为原生代码，内存和 CPU 降 40%。",
+   "tip": "可尝试将 OpenRouter 限免的 Muse Ember 1.1 接入 Claude Code 省钱，或搭配 context-mode 插件减少上下文占用。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "0.175.0 新增 codex exec --cloud 从脚本运行云端任务，/diff 现可查看整个工作区的未追踪变更。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "所有套餐现已全面支持在执行任务中直接生成 Nano Banana 3 图片。",
+   "tip": "执行设计或网页开发任务时，可直接让它调用 Nano Banana 3 出图配合使用。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2130457127546433845"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "v0.73.0-nightly.20261209 默认沙箱镜像移除全局 npm/npx，改为按需开启。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "拆解百万播放宣传片《China》开源仓库，准备一期 B 站复刻选题",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开 https://github.com/zahT3/china 浏览里面的提示词和工作记录，用 Claude Code 试跑一段。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/zahT3/china"
+    }
+   ]
+  },
+  {
+   "title": "测试 Nano Banana 3 分层 SVG 输出，接入你的 SVG 动画工作流",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://x.com/GoogleDeepMind/status/2130701692882534741 查看官方指南，在 Antigravity 或 Gemini 里试着生成一张分层 SVG。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/GoogleDeepMind/status/2130701692882534741"
+    }
+   ]
+  },
+  {
+   "title": "用参考图一键生成游戏精灵图的小工具",
+   "use": "游戏",
+   "direction": "做小工具",
+   "time": "30 分钟",
+   "first_step": "打开 https://x.com/dotey/status/2130526870047490411 复制原推里的提示词，交给 Gemini Neon 跑出网页版精灵图生成器。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/dotey/status/2130526870047490411"
+    }
+   ]
+  },
+  {
+   "title": "给 Claude Code 装上 context-mode 省下上下文额度",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/mksglu/context-mode 按照 README 说明在本地安装插件。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/mksglu/context-mode"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Nano Banana 3 被用来和孩子一起做可玩游戏及胶片风摄影",
+   "百万播放宣传片《China》开源了 Claude Code 完整制作流",
+   "Product Hunt 出现先设计界面再写代码的 Doan 等新工具"
+  ],
+  "tips": [
+   "Nano Banana 3 新增分层矢量 SVG 输出，可局部改字",
+   "免费的 Muse Ember 1.1 接入 Claude Code 修 bug 打平 Opus 5.5",
+   "context-mode 插件可帮编程工具省下 99% 的上下文占用"
+  ],
+  "agents": [
+   "Claude Code 用 Bun 预编译为原生代码，内存和 CPU 降 40%",
+   "Codex 0.175.0 支持脚本跑云端任务，Antigravity 全员可用 Nano Banana 3"
+  ]
+ },
+ "routes": [
+  "Nano Banana 3 生图 → Gemini Neon 写逻辑 → 可玩游戏",
+  "Claude Code 编排 → 代码与提示词 → 完整宣传片",
+  "参考图 → Nano Banana 3 + Gemini Neon → 游戏精灵图"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 26551,
+  "completion_tokens": 7656,
+  "total_tokens": 36260,
+  "est_usd": 0.1126
+ }
+}
