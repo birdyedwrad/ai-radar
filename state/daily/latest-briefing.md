@@ -1,129 +1,133 @@
-**早报日期：2026-12-10｜最近 48 小时（截止 2026-12-09 23:18 UTC）｜今日总览：Nano Banana 3 支持分层 SVG 与做游戏，Claude Code 预编译提速 40%，开源宣传片工作流走红。**
+**早报日期：2026-12-11｜最近 48 小时（截止 2026-12-10 23:18 UTC）｜今日总览：Nano Banana 3 支持抠图层做动画，Three.js 游戏工作流获官方转发**
 
 ## 作品墙
 
-- **[@NeoAIForecast · 游戏 · Gemini] 陪孩子用 Nano Banana 3 和 Gemini Neon 做出可玩小游戏**
-  - **内容**：作者和孩子坐在一起，用 Nano Banana 3 激发创意，再用 Gemini Neon 把想法做成了可玩的游戏。
-  - **怎么做的**：使用 Nano Banana 3 搭配 Gemini Neon。
+- **[@majidmanzarpour · 游戏 · 3D · Gemini · Tripo · Antigravity] 用 Three.js 游戏技能包串联多模型做出 3D 游戏演示**
+  - **内容**：展示了基于 Three.js 游戏开发 Agent 技能包的完整 3D 游戏演示，获 Tripo 官方转发。
+  - **怎么做的**：使用 Gemini 4 Nano 在 Antigravity 中编写代码，Tripo 3.5 生成 3D 模型，Nano Banana 3 制作贴图，ElevenLabs 生成音效。
+  - **官方怎么说**：@tripoai 转发，未附评论。
+  - **为什么推给你**：3D+游戏+多工具串联，契合你的技术栈
+  - [作品](https://x.com/majidmanzarpour/status/2130851204565483679) [官方原帖](https://x.com/tripoai/status/2130874861937680498)
+- **[@marcthecreatorr · 3D · 动画视频] Meta 轻量新模型 Muse Ember 1.1 实测 Three.js 与像素画**
+  - **内容**：作者在 OpenRouter 免费试用 Muse Ember 1.1，测试了 Three.js、像素艺术及“活体玻璃盒”等创意构建，模型能持续自检迭代。
+  - **怎么做的**：在 OpenRouter 上免费调用 Muse Ember 1.1 生成并迭代 Three.js 与像素画代码。
+  - **官方怎么说**：@AIatMeta（回复）：活体玻璃盒测试 🤯
+  - **为什么推给你**：免费轻量模型跑 Three.js 创意，适合做视觉原型
+  - [作品](https://x.com/marcthecreatorr/status/2130614765261082704) [官方原帖](https://x.com/AIatMeta/status/2131063549866955165)
+- **[@mspd4100 · 动画视频 · 趋势] Muse Ember 1.1 7 分钟跑出「秦始皇骑鹈鹕」测试**
+  - **内容**：测试 Meta 性价比新模型 Muse Ember 1.1，生成速度达 331 tok/s，7 分钟完成“秦始皇骑鹈鹕”测试，目前在 OpenCode 限免至 12 月 15 日。
+  - **怎么做的**：在 OpenCode 上直接调用限免的 Muse Ember 1.1 模型。
+  - **官方怎么说**：@AIatMeta（回复）：应该研究一下“鹈鹕骑自行车”的演变史 😂
+  - **为什么推给你**：331 tok/s 极速且限免，适合做趣味评测
+  - [作品](https://x.com/mspd4100/status/2130928022907707891) [官方原帖](https://x.com/AIatMeta/status/2131069469195935979)
+- **[@Maercihh · 动画视频 · Gemini] Nano Banana 3 生成暖色调杂志风人像摄影**
+  - **内容**：展示 Nano Banana 3 在 Gemini 中生成编辑级人像摄影的效果，包含完整的暖陶土色背景与针织衫材质提示词。
+  - **怎么做的**：在 Gemini 中使用 Nano Banana 3，配合详细的材质、光影和构图提示词生成。
   - **官方怎么说**：@GeminiApp 引用点评，未附评论。
-  - **为什么推给你**：零代码把脑洞变成可玩游戏，适合做趣味选题。
-  - [作品](https://x.com/NeoAIForecast/status/2130439622731895000) [官方原帖](https://x.com/GeminiApp/status/2130767701031428319)
-- **[zahT3/china · 动画视频 · 工作流 · Claude Code] 百万播放爆款中国宣传片《China》开源 Claude Code 制作流**
-  - **内容**：开源了爆款中国宣传片《China》的完整代码、提示词、工作记录和工作流，可用自己的 Agent 复刻。
-  - **怎么做的**：使用 Claude Code 制作，仓库内包含完整代码、提示词和工作记录。
-  - **为什么推给你**：高度契合 B 站视频创作，可直接复刻整套短片流程。
-  - [GitHub](https://github.com/zahT3/china)
-- **[Product Hunt · 小工具 · 工作流] Doan：让 AI 编程助手在写代码前先和你一起设计界面**
-  - **内容**：一款配合编程 Agent 使用的工具，强调在正式写代码之前先完成屏幕界面设计。
-  - **为什么推给你**：解决 AI 写网页审美失控的痛点，适合前端视觉设计。
-  - [作品](https://www.producthunt.com/products/doan)
-- **[Misakago/langcore-live2d-studio · 动画视频 · 小工具 · Gemini] Zero-SDK WebGL2 Live2D 工作室：支持 47 部件绑定与本地面捕**
-  - **内容**：开源的 WebGL2 Live2D 工作室，支持 47 部件 Nano Banana 3 绑定、物理效果、本地 ARKit 52 隐私面捕及 Agent Skill。
-  - **怎么做的**：基于 TypeScript 和 WebGL2，结合 Nano Banana 3 部件绑定与 Agent Skill。
-  - **为什么推给你**：带 Agent Skill 的网页版 Live2D 工具，适合虚拟主播与动画。
-  - [GitHub](https://github.com/Misakago/langcore-live2d-studio)
-- **[@azed_ai · 动画视频 · Gemini] 用 Nano Banana 3 搭配不同相机与胶片质感生图**
-  - **内容**：作者测试了用 Nano Banana 3 模拟不同相机和胶片型号的出图效果，获得 Gemini 官方转发点评。
-  - **怎么做的**：使用 Nano Banana 3。
+  - **为什么推给你**：高质量海报级人像提示词，可直接参考
+  - [作品](https://x.com/Maercihh/status/2131008548499009836) [官方原帖](https://x.com/GeminiApp/status/2131131324266369396)
+- **[@cfryant · 动画视频 · Gemini] Nano Banana 3 实测低光环境下改变光照方向**
+  - **内容**：对比测试 Nano Banana 3 在低光环境下修改光照方向的表现，解决了此前 Pro 版本处理不好的痛点。
+  - **怎么做的**：使用 Nano Banana 3 对低光照片进行局部重打光。
   - **官方怎么说**：@GeminiApp 引用点评，未附评论。
-  - **为什么推给你**：摄影与胶片质感提示词参考，可直接用于视觉设计。
-  - [作品](https://x.com/azed_ai/status/2130397796704329802) [官方原帖](https://x.com/GeminiApp/status/2130767696795222187)
-- **[@dgrreen · 小工具 · Codex] Codex 社区一周年活动日历：展示全球 350+ 场黑客松亮点**
-  - **内容**：受 Codex Micro 启发制作的 Event Advent 互动项目，第 9 天展示了在科钦行驶的火车上举办的黑客松。
-  - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：创意互动网页展示形式值得借鉴。
-  - [作品](https://x.com/dgrreen/status/2130753835971027054) [官方原帖](https://x.com/OpenAIDevs/status/2130790576580669876)
-- **[Hugging Face Spaces · 动画视频 · 趋势] Kairos 3.2：面向具身智能体的可控世界动作模型**
-  - **内容**：Hugging Face 热门 Space，主打高可控性的世界动作模型，用于机器人与具身智能体。
-  - **为什么推给你**：可直接在线试玩的视频生成与世界模型。
-  - [作品](https://huggingface.co/spaces/kairos-agi/Kairos3.2)
-- **[Hugging Face Spaces · 小工具 · Qwen] Qwen4 WebGPU：直接在浏览器里本地运行 Qwen4-35B-A3B**
-  - **内容**：通过 WebGPU 技术让 Qwen4-35B-A3B 模型完全在用户本地浏览器中运行。
-  - **怎么做的**：基于 WebGPU。
-  - **为什么推给你**：零配置体验本地运行开源大模型。
-  - [作品](https://huggingface.co/spaces/webml-community/Qwen4-WebGPU)
-- **[Product Hunt · 工作流] Cora by Canva：能直接帮你做出完整可编辑设计项目的 AI 助手**
-  - **内容**：Canva 推出的 AI 智能体，能够构建完整的、完全可编辑的设计项目。
-  - **为什么推给你**：直接生成可编辑的完整设计，契合视觉设计需求。
-  - [作品](https://www.producthunt.com/products/canva)
+  - **为什么推给你**：解决暗光重打光痛点，提升视觉设计可控性
+  - [作品](https://x.com/cfryant/status/2130349922583244865) [官方原帖](https://x.com/GeminiApp/status/2131131322483806357)
+- **[X-HighVoltage-X · 动画视频 · 小工具 · Qwen] Qwen Image 2.1 无审查版多合一 LoRA 在线工作室**
+  - **内容**：Hugging Face 热门 Space，提供基于 Qwen Image 2.1 无审查版的多合一 LoRA 图像生成体验，已获 193 赞。
+  - **怎么做的**：在 Hugging Face Spaces 上通过 Gradio 界面在线运行。
+  - **为什么推给你**：开箱即用的千问多风格生图工具
+  - [作品](https://huggingface.co/spaces/X-HighVoltage-X/qwen-image-2.1-uncensored-aio-loras)
+- **[Vikram Menon · 工作流 · 小工具 · Claude · Claude Code] Crew Chief：让 Claude Code 当经理自动挑模型干活**
+  - **内容**：Product Hunt 新上架工具，将 Claude Code 作为调度管理者，按具体任务自动匹配最佳模型。
+  - **为什么推给你**：优化 Claude Code 多模型调度工作流
+  - [作品](https://www.producthunt.com/products/crew-chief-2)
+- **[Kate Ramakaieva · 工作流 · 趋势 · GPT] Dotmail by OpenAI：给 ChatGPT 助手配专属邮箱**
+  - **内容**：OpenAI 在 Product Hunt 推出的产品，为 ChatGPT Agent 提供专属电子邮箱地址。
+  - **为什么推给你**：了解 Agent 独立身份与自动化新形态
+  - [作品](https://www.producthunt.com/products/openai)
+- **[Rohan Chaubey · 动画视频 · 小工具] Ideogram 4.6 Dev：24G 显存就能跑的开源改图模型**
+  - **内容**：Product Hunt 上架的开源权重图像编辑模型，支持在 24GB 显存设备上本地运行。
+  - **为什么推给你**：24G 显存可跑的高质量开源改图模型
+  - [作品](https://www.producthunt.com/products/ideogram)
 
 ## 技巧
 
-- **[@dotey · 游戏 · 小工具 · Gemini] 用 Gemini Neon + Nano Banana 3 从参考图生成游戏精灵图**
-  - **内容**：分享了 @fofrAI 的提示词模板，用 Gemini Neon 配合 Nano Banana 3 快速搭建从参考图生成游戏精灵图的网页应用。
-  - **怎么做的**：复制原推文中的提示词，使用 Gemini Neon 和 Nano Banana 3 生成网页应用。
-  - **为什么推给你**：现成的游戏素材生成提示词，可直接复用。
-  - [原文](https://x.com/dotey/status/2130526870047490411)
-- **[@frankzeng2020 · 工作流 · Claude · Claude Code] 免费的 Muse Ember 1.1 接入 Claude Code，修 bug 打平 Opus 5.5**
-  - **内容**：实测将 OpenRouter 限免的 Muse Ember 1.1 接入 Claude Code，在 4 个开源项目真实 bug 中修好 3 个，与 Opus 5.5 持平且花费为 0。
-  - **怎么做的**：通过 OpenRouter 获取限免的 Muse Ember 1.1 并接入 Claude Code。
-  - **官方怎么说**：@AIatMeta（回复）：One of our favorite creative use cases of Ember so far, kudos! 🔥
-  - **为什么推给你**：零成本替代昂贵模型跑 Claude Code 的实用信息差。
-  - [原文](https://x.com/frankzeng2020/status/2130689903142772911) [官方原帖](https://x.com/AIatMeta/status/2130762849765195982)
-- **[mksglu/context-mode · 工作流 · 小工具 · Claude Code · Codex · Gemini CLI] context-mode：帮 Claude Code 等工具省下 99% 上下文占用**
-  - **内容**：免费本地插件，通过沙箱和 SQLite 搜索把工具输出留在上下文窗口之外，减少 99% 字节占用，支持 Claude Code、Codex、Gemini CLI 等。
-  - **为什么推给你**：解决 AI 编程工具上下文爆炸的实用开源插件。
-  - [GitHub](https://github.com/mksglu/context-mode)
+- **[@GeminiApp / @dotey · 动画视频 · 工作流 · Gemini] Nano Banana 3 支持图层抠图与自定义品牌风格**
+  - **内容**：Gemini 上线 Nano Banana 3 自定义风格功能（支持参考图、配色、字体），并演示了单物体编辑与平面图拆解为可编辑图层，大幅简化 Live 2D 制作。
+  - **怎么做的**：在 Gemini 应用的“Library”标签页创建自定义风格，提示词中用 @ 提及即可复用。
+  - **为什么推给你**：直接提升你的视觉设计与动画拆层效率
+  - [原文](https://x.com/GeminiApp/status/2131154399095644408) [观看](https://www.youtube.com/watch?v=ZwFTmTMY9Wk)
+- **[@theo / @OfficialLoganK · 工作流 · Gemini] Gemini Ultra 订阅现可直接登录 OpenCode 等第三方工具**
+  - **内容**：Google 开放用 Gemini Ultra 订阅登录 OpenCode、Hermes Agent 等工具；官方补充 AI Pro 和 Ultra 均包含可累积的 API 额度。
+  - **怎么做的**：在 OpenCode、Hermes Agent 等工具中选择使用 Google/Gemini 订阅账号登录。
+  - **官方怎么说**：@OfficialLoganK（回复）：值得一提的是 Google AI Pro、Ultra $100 和 Ultra $200 订阅都包含 API 额度，还可以追溯叠加之前的额度……
+  - **为什么推给你**：实打实的会员额度复用信息差
+  - [原文](https://x.com/theo/status/2131121564796264820) [官方原帖](https://x.com/OfficialLoganK/status/2131132362922824153)
+- **[@dotey · 小工具 · 工作流] sketch-svg-match：2 毫秒手绘搜 1.6 万个 SVG 图标**
+  - **内容**：Anthony Fu 从 Icônes 拆出的 TypeScript 库 sketch-svg-match，纯靠传统图像算法实现浏览器与 Node.js 端 2 毫秒以图搜图标。
+  - **怎么做的**：将用户笔迹与图标画到同一张画布上进行传统图像算法比对，无需外部依赖。
+  - **为什么推给你**：零模型成本极速搜 SVG 图标，适合集成进设计工具
+  - [原文](https://x.com/dotey/status/2131158240939422088)
+- **[@berryxia · 工作流 · 动画视频 · Gemini] 用 Nano Banana 3 Skills 工作流做电商图与视频**
+  - **内容**：作者指出单靠 Nano Banana 3 生图只是中等偏上，结合其搭建的 Skills 工作流才能发挥电商等场景的威力，并计划免费开源。
+  - **为什么推给你**：有现成 Skills 工作流思路可参考
+  - [原文](https://x.com/berryxia/status/2130960169471488106)
 
 ## 更新
 
-- **[@GoogleDeepMind · 动画视频 · 工作流 · Gemini] Nano Banana 3 支持输出分层矢量 SVG，可局部改字和弯曲标签**
-  - **内容**：通过 Gemini 接口或 FlowbyGoogle，Nano Banana 3 可返回分层 SVG 矢量文件，支持原地改字、曲面贴合与动态光影。
-  - **怎么做的**：在 Gemini 接口或 FlowbyGoogle 中调用 Nano Banana 3 的 SVG 输出功能。
-  - **为什么推给你**：直接输出分层 SVG，完美契合你的 SVG 动画工作流。
-  - [原文](https://x.com/GoogleDeepMind/status/2130701692882534741)
-- **[Claude Code · 工作流 · Claude Code] Claude Code 用 Bun 预编译提速 40%，v2.1.341 新增请求头设置**
-  - **内容**：Claude Code 现已用 Bun 预编译为原生代码，内存和 CPU 降 40%、启动快 20%；v2.1.341 新增 customHeadersHelper 并修复默认模式问题。
-  - **官方怎么说**：@bcherny 转发，未附评论。
-  - **为什么推给你**：主力编程工具的性能大升级。
-  - [原文](https://x.com/jarredsumner/status/2130400680649359760) [GitHub](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)
-- **[@berryxia · 动画视频 · 工作流 · Gemini] Gemini Notebook 上线 Comics 功能，笔记一键转多格漫画**
-  - **内容**：Gemini Notebook（原 NotebookLM）在 Studio 面板上线 Comic 功能，由 Nano Banana 3 驱动，支持自定义画风、语言、版式和篇幅。
-  - **怎么做的**：打开任意笔记本，在 Studio 面板选择「Comic」即可生成。
-  - **为什么推给你**：直接把资料转成漫画分镜，适合内容创作与脚本可视化。
-  - [原文](https://x.com/berryxia/status/2130539933488349503)
-- **[@TencentHunyuan · 3D · 游戏 · Hunyuan] 腾讯混元 Hy3D PolyGen 3.0 上线：15 秒生成美术级低模**
-  - **内容**：Hy3D PolyGen 3.0 上线 Pro 和 flash 版，支持 4K 空间精度、最高 6 万面自定义、原生四边面和自动分部件，最快 15 秒出图。
-  - **怎么做的**：可在 Tencent Hy 3D Studio 中直接试用。
-  - **为什么推给你**：3D 低模生成效率高，适合游戏与 3D 场景搭建。
-  - [原文](https://x.com/TencentHunyuan/status/2130603359417541069)
-- **[@GoogleAIStudio · 工作流 · Gemini] Google AI Ultra 订阅开启 30 天试点，可在第三方编程工具用 Gemini 4**
-  - **内容**：为期 30 天的试点，支持将个人 Google AI Ultra 订阅接入 OpenCode、OpenClaw、AmpCode 等工具使用 Gemini 4 Neon 等模型。
-  - **怎么做的**：在支持的第三方工具中绑定个人 Google AI Ultra 账号，试点至明年 1 月 9 日。
-  - **为什么推给你**：拓展了 Google 会员额度的使用场景。
-  - [原文](https://x.com/GoogleAIStudio/status/2130793188353085868)
+- **[@googledevs / @dotey · 工作流 · 动画视频 · Gemini · Antigravity] Google 发布 Gemini Transcribe 1：1 小时录音约 0.19 美元**
+  - **内容**：Google 发布 Gemini Transcribe 1（最长 8 小时录音、词级时间戳、93 种语言）和 Transcribe Live 1（实时语音、错误率降 36%），已上线 AI Studio 与 API。
+  - **怎么做的**：通过 Gemini API 或 Google AI Studio 直接调用，Antigravity 也正在推送低延迟语音听写。
+  - **为什么推给你**：长视频逐字稿与多说话人区分成本大幅降低
+  - [原文](https://x.com/googledevs/status/2131075054297637241) [HN讨论](https://news.ycombinator.com/item?id=50841026)
+- **[anthropics/claude-code · 工作流 · Claude · Claude Code] Claude Code v2.1.345 支持按 p 恢复失败的工作流**
+  - **内容**：v2.1.345 新增在 /workflows 中按 p 恢复失败或停止的工作流（已完成的 Agent 不会重跑），并支持全屏模式下 Shift+点击选字。
+  - **怎么做的**：在 /workflows 界面按 p 键恢复任务；全屏模式下先点击起点再 Shift+点击终点即可选中文本。
+  - **为什么推给你**：直接提升 Claude Code 长任务容错与操作体验
+  - [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
+- **[openai/codex · 工作流 · Codex] OpenAI Codex 0.176.0/0.177.0 支持搜索并恢复归档对话**
+  - **内容**：Codex CLI 发布 0.176.0 及 0.177.0，审批请求默认直接发给用户，支持在 Agents 概览中搜索已归档对话并按 R 键恢复。
+  - **怎么做的**：在 Agents overview 中搜索归档对话，浏览历史后按 R 键恢复。
+  - **为什么推给你**：Codex 日常开发与历史上下文恢复更方便
+  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.176.0)
+- **[@edbayes · 工作流 · GPT · Codex] ChatGPT 与 Codex 网页/桌面端界面大简化**
+  - **内容**：ChatGPT/Codex 网页和桌面端更新简化了视觉设计与信息架构，最近记录纳入网页和幻灯片等产物，左侧栏支持完全自定义。
+  - **官方怎么说**：@thsottiaux（引用点评）：还有什么需要我们改进的？
+  - **为什么推给你**：常用工具界面优化，产物查找更直观
+  - [原文](https://x.com/edbayes/status/2131080065643667891) [官方原帖](https://x.com/thsottiaux/status/2131157105940038072)
 
 ## 观点
 
-- **[@dotey · 动画视频 · 工作流 · MCP] 让 AI 操作剪辑时间线是歪路，用代码和命令行剪视频才是正道**
-  - **内容**：针对开放时间线给 AI 剪辑的工具 WeftCut，宝玉认为让 Agent 通过时间线剪辑是人的惯性思维，用代码和命令行直接剪辑才是正道。
-  - **为什么推给你**：印证了用代码生成视频工作流的前瞻性。
-  - [原文](https://x.com/dotey/status/2130458764897828934)
-- **[@xiaohu · 趋势] OpenRouter 年度报告：AI 最大用户已变成 Agent，开源占近八成**
-  - **内容**：OpenRouter 2026 年度报告显示全年消耗 3130 万亿 token，主要用户从人变成 Agent，开源模型（主力为中国模型）占比涨至近八成。
-  - **为什么推给你**：非常适合做 B 站年度 AI 趋势盘点的选题数据。
-  - [原文](https://x.com/xiaohu/status/2130662384629158345)
-- **[@liyue_ai · 动画视频 · 工作流 · Gemini · GPT] 实测对比：Nano Banana 3 的人像审美和复杂排版仍不如 GPT Image**
-  - **内容**：作者用同一段复杂网页排版提示词和人像需求测试，认为 Nano Banana 3 出现字体过小模糊、信息遗漏和审美欠佳的问题，仍不及 GPT Image。
-  - **为什么推给你**：避免在人像和复杂文字海报上踩坑的真实测评。
-  - [原文](https://x.com/liyue_ai/status/2130496792487960952)
+- **[@shao__meng · 趋势 · 工作流 · Cursor] Cursor 2026 秋季报告：开发者正变成 AI 调度者**
+  - **内容**：Grok Build (Cursor) 发布 2026 秋季开发者习惯报告：同时推进的任务变多、单轮结束对话增加、打断 Agent 减少，用途转向代码评审和数据分析。
+  - **为什么推给你**：看清 AI 编程工作流演进方向
+  - [原文](https://x.com/shao__meng/status/2130994624898736488)
+- **[@dotey · 动画视频 · 趋势 · Gemini · Antigravity] 实测 Gemini Notebook 漫画功能：不如自己写 Skill**
+  - **内容**：宝玉吐槽 Gemini Notebook 漫画与 Video Overview 功能无法定制脚本、编辑文字或修改图片，认为不如在 Antigravity 里自己写 Skill 做。
+  - **为什么推给你**：帮你避坑低自由度官方工具，坚定自建 Skill 路线
+  - [原文](https://x.com/dotey/status/2131134682330722336)
+- **[@xiaohu / @berryxia · 动画视频 · 趋势 · Seedance] 中国 AI 视频模型即将迎来爆发周，Seedance 2.6 将至**
+  - **内容**：多位博主预告本周将迎来国产 AI 视频模型密集发布期，Seedance 2.6 即将登场，主打快且最长支持 45 秒视频。
+  - **为什么推给你**：直接关系到你未来的 AI 视频创作工具选择
+  - [原文](https://x.com/xiaohu/status/2131038852790010201) [原文](https://x.com/berryxia/status/2131024266271605005)
 
 ## Agent 工具动态
 
-- **Claude Code**：v2.1.341 新增 customHeadersHelper 并修复默认模式启动问题；底层改用 Bun 预编译为原生代码，内存和 CPU 降 40%。；技巧：可尝试将 OpenRouter 限免的 Muse Ember 1.1 接入 Claude Code 省钱，或搭配 context-mode 插件减少上下文占用。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)
-- **Codex**：0.175.0 新增 codex exec --cloud 从脚本运行云端任务，/diff 现可查看整个工作区的未追踪变更。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.175.0)
-- **Antigravity**：所有套餐现已全面支持在执行任务中直接生成 Nano Banana 3 图片。；技巧：执行设计或网页开发任务时，可直接让它调用 Nano Banana 3 出图配合使用。 [原文](https://x.com/dotey/status/2130457127546433845)
-- **Gemini CLI**：v0.73.0-nightly.20261209 默认沙箱镜像移除全局 npm/npx，改为按需开启。 [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16)
+- **Claude Code**：v2.1.345：支持在 /workflows 中按 p 恢复失败或停止的任务，全屏模式支持 Shift+点击选字。；技巧：跑长任务中途失败时，直接进 /workflows 按 p 续传，已完成的步骤不会重跑。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
+- **Codex**：rust-v0.177.0 / 0.176.0：审批请求默认直达本人，支持在 Agents 概览中搜索并按 R 恢复归档对话。；技巧：需要找回以前的代码修改上下文时，在 Agents 概览里搜关键词后按 R 键即可恢复。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.176.0)
+- **Antigravity**：正在推送 Gemini Transcribe 低延迟语音听写功能，并新增 AlphaFold 生物数据连接工具。；技巧：写提示词或脚本时可以尝试直接用语音听写输入。 [原文](https://x.com/googledevs/status/2131075059246886974)
+- **Cursor**：Grok Build (Cursor) 发布 2026 秋季开发者习惯报告，显示多任务并发与调度成为主流。；技巧：MacOS 用户注意：Agents Window 看完图片后点右侧的「x」关闭预览，别点错左边窗口按钮。 [原文](https://x.com/shao__meng/status/2130994624898736488)
+- **Gemini CLI**：v0.75.0-nightly：修复迁移时不支持的 SessionStart compact matcher 警告问题。 [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c)
 
 ## 我能怎么用
 
-1. **拆解百万播放宣传片《China》开源仓库，准备一期 B 站复刻选题**（内容选题；半天）
-   - **第一步**：打开 https://github.com/zahT3/china 浏览里面的提示词和工作记录，用 Claude Code 试跑一段。
-2. **测试 Nano Banana 3 分层 SVG 输出，接入你的 SVG 动画工作流**（改进工作流；30 分钟）
-   - **第一步**：打开 https://x.com/GoogleDeepMind/status/2130701692882534741 查看官方指南，在 Antigravity 或 Gemini 里试着生成一张分层 SVG。
-3. **用参考图一键生成游戏精灵图的小工具**（做小工具；30 分钟）
-   - **第一步**：打开 https://x.com/dotey/status/2130526870047490411 复制原推里的提示词，交给 Gemini Neon 跑出网页版精灵图生成器。
-4. **给 Claude Code 装上 context-mode 省下上下文额度**（改进工作流；30 分钟）
-   - **第一步**：打开 https://github.com/mksglu/context-mode 按照 README 说明在本地安装插件。
+1. **用 Nano Banana 3 建一套自己的视觉风格并测试抠图层**（改进工作流；30 分钟）
+   - **第一步**：打开 Gemini 应用的 Library 标签页，上传你常用的海报或插画参考图创建一个自定义风格，再用 @ 提及它测试生成分层素材。
+2. **白嫖 Muse Ember 1.1 跑一个 Three.js 创意网页 Demo**（内容选题；半天）
+   - **第一步**：打开 OpenCode（12 月 15 日前限免）或 OpenRouter，选用 Muse Ember 1.1，输入一个带物理交互的 3D 小场景需求看它的自检迭代效果，顺便录屏做 B 站实测。
+3. **把 Gemini Transcribe 1 接入长视频/播客逐字稿工作流**（做小工具；30 分钟）
+   - **第一步**：打开 Google AI Studio，上传一段最长 8 小时的中文参考视频音频，测试 Gemini Transcribe 1 的词级时间戳和自定义词库转写效果。
+4. **蹲守本周国产 AI 视频模型大更新（Seedance 2.6）**（了解趋势；30 分钟）
+   - **第一步**：先构思好一个 30-45 秒的中文短片分镜脚本，等 Seedance 2.6 正式上线后第一时间拿去实测长镜头表现。
 
 > 自动核验：出处与数字均能在原始素材中找到
