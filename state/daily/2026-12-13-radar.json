@@ -1,0 +1,840 @@
+{
+ "date": "2026-12-13",
+ "overview": "GPT-6.3 Astra 刷屏 3D 与视频代码渲染，Tripo 3.5 与多款 Agent 工具同步更新。",
+ "window_text": "最近 48 小时（截止 2026-12-12 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "50 分钟做出战损城市 3D 丧尸游戏",
+   "summary": "作者用 GPT-6.3 Astra 在 50 分钟内做出战火纷飞的欧洲城市丧尸游戏，仅消耗 $200 Pro 套餐 2% 额度。",
+   "how": "使用 GPT-6.3 Astra 编写 Python 脚本，生成包含燃烧车辆、体积雾、实时反射及 19 骨骼程序化动画的丧尸群。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "直观展示单人用 AI 做 3D 游戏的最新上限",
+   "source": "@TokenGremlin",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/TokenGremlin/status/2131546330287784256"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2131617600513712345"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "GPT-6.3 Astra 编写 Python 脚本",
+    "程序化生成 19 骨骼丧尸动画",
+    "构建体积雾与实时反射场景"
+   ],
+   "platform": "X",
+   "plain": "用 AI 在 50 分钟内做出带体积雾、实时反射和成群丧尸的 3D 游戏。",
+   "relevance": "做 AI 游戏实测或 B 站演示视频的绝佳素材。",
+   "level": "入门",
+   "ts": "2026-12-12T05:10:00+00:00",
+   "score": 8572.354,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Codex 全自动剪辑并检查产品发布视频",
+   "summary": "团队用 Codex 驱动 Astra 完成发布视频的拼接与剪辑，实现了从镜头对齐到转场质检的全流程自动化。",
+   "how": "用 Codex 让 Astra 写 Python 脚本：OpenCV 对齐镜头、Bandit v2 分离音效、FFmpeg 渲染，并用视频插件逐帧检查转场。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "高度契合 B 站内容创作与自动化剪辑需求",
+   "source": "@reach_vb",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/reach_vb/status/2131819093120471546"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2131839356898009501"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Codex 调用 Astra 写 Python",
+    "OpenCV 对齐镜头",
+    "Bandit v2 分离音效",
+    "FFmpeg 渲染并逐帧检查转场"
+   ],
+   "platform": "X",
+   "plain": "让 AI 自己写脚本对齐画面、分离音效、渲染成片并逐帧检查转场。",
+   "relevance": "你的 B 站视频剪辑与音效对齐流程可以直接借鉴。",
+   "level": "进阶",
+   "ts": "2026-12-12T19:51:00+00:00",
+   "score": 93.485,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "18 分钟做出超写实 FPS 游戏与预告片",
+   "summary": "作者输入“MAKE AN FPS, EVERYTHING ULTRA REALISTIC then make a beautiful trailer mp4”，18 分钟得到可玩游戏与 MP4 预告片。",
+   "how": "单句提示词直接驱动 GPT-6.3 Astra 生成。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "18 分钟出游戏加预告片，效率惊人",
+   "source": "@RezAIT00",
+   "uses": [
+    "游戏",
+    "动画视频"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/RezAIT00/status/2131490871396663501"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2131617747385635122"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "输入单句提示词",
+    "GPT-6.3 Astra 生成写实 FPS 与预告片"
+   ],
+   "platform": "X",
+   "plain": "只用一句提示词，让 AI 在 18 分钟内做出第一人称射击游戏和宣传片。",
+   "relevance": "适合关注 AI 游戏快速原型制作与短片生成。",
+   "level": "入门",
+   "ts": "2026-12-12T05:10:00+00:00",
+   "score": 1460.277,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "AI 自主查资料在 Blender 重建伦敦水晶宫",
+   "summary": "作者要求 AI 自主寻找参考资料与照片，在 Blender 中设计并渲染出照片级的伦敦水晶宫场景。",
+   "how": "提示词要求先搜集参考文档与照片，再进行 Blender 场景建模与照片级渲染。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "AI 自主查资料+3D 建模的典型工作流",
+   "source": "@Dimillian",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/Dimillian/status/2131471492412027075"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2131617676640293090"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "GPT-6.3 Astra 检索历史参考图",
+    "在 Blender 中建模并照片级渲染"
+   ],
+   "platform": "X",
+   "plain": "让 AI 自己去搜历史照片和文献，然后在 3D 软件里把烧毁的水晶宫逼真还原出来。",
+   "relevance": "做历史科普或建筑还原类 B 站视频很有启发。",
+   "level": "入门",
+   "ts": "2026-12-12T05:10:00+00:00",
+   "score": 863.142,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "从零手写渲染器做出 40 秒日落林间驾驶片",
+   "summary": "使用 GPT-6.3 Astra 的 Persistent 模式和 6 小时预算，单提示词从零构建渲染器并输出 40 秒稀疏森林驾驶视频。",
+   "how": "单提示词指定车内司机第一视角与日落光线，启用 Persistent 模式连续运行。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "展示长时运行模式下从零构建渲染器的能力",
+   "source": "@dkundel",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/dkundel/status/2131537806073684464"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2131544687844708548"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "开启 Persistent 模式与 6 小时预算",
+    "从零编写渲染器生成 40 秒驾驶短片"
+   ],
+   "platform": "X",
+   "plain": "不用现成视频模型，让 AI 花 6 小时从零写一个渲染器，做出车内视角的 40 秒日落短片。",
+   "relevance": "了解“纯代码渲染视频”替代视频模型的新路径。",
+   "level": "入门",
+   "ts": "2026-12-12T00:20:00+00:00",
+   "score": 1286.415,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "AI 听懂旋律节拍，直接剪出整支音乐 MV",
+   "summary": "展示了 GPT-6.3 Astra 利用原生的音视频理解能力，直接跟随旋律剪辑整部音乐视频的效果。",
+   "how": "利用 GPT-6.3 Astra 的原生音频与视频理解能力完成卡点剪辑。",
+   "endorsement": "@thsottiaux 转发，未附评论。",
+   "why": "原生音频理解让 AI 剪辑真正能卡上节拍",
+   "source": "@romainhuet",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/romainhuet/status/2131499393945899177"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/thsottiaux/status/2131850859369918941"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "GPT-6.3 Astra 理解音频旋律",
+    "按旋律节拍剪辑整支音乐 MV"
+   ],
+   "platform": "X",
+   "plain": "AI 现在能直接听懂音乐旋律，并跟着节拍把整支 MV 剪辑出来。",
+   "relevance": "做音乐短片或 B 站卡点视频时能省大量时间。",
+   "level": "入门",
+   "ts": "2026-12-12T20:37:00+00:00",
+   "score": 1320.189,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "纯 SVG 矢量代码生成的蝙蝠与蝴蝶科普动画",
+   "summary": "用 GPT-6.3 Astra 制作的 SVG 矢量动画科普视频，所有画面均为 SVG 绘制，可无限放大且每一帧都能导出为可编辑矢量图。",
+   "how": "直接让 GPT-6.3 Astra 输出 SVG 动画代码。",
+   "endorsement": "",
+   "why": "直接对应你的 SVG 动画与 B 站科普视频需求",
+   "source": "@op7418",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/op7418/status/2131667425284505865"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "GPT-6.3 Astra 生成全 SVG 矢量动画代码"
+   ],
+   "platform": "X",
+   "plain": "不用视频模型，AI 直接用可无限放大的矢量图形代码画出细节丰富的科普动画。",
+   "relevance": "与你常用的 motion-studio 做 SVG 动画高度契合。",
+   "level": "进阶",
+   "ts": "2026-12-12T08:28:00+00:00",
+   "score": 48.5105,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "不用视频模型，Codex + Blender 渲染 677 帧 MV",
+   "summary": "作者将原创歌曲《蓝图之外》交给 Codex 并要求不用视频模型，Codex 写出 Python 代码并用 Blender 逐帧渲染了 677 帧画面。",
+   "how": "Codex 编写 Python 脚本控制 Blender 逐帧渲染。",
+   "endorsement": "",
+   "why": "可复现的纯代码+Blender 音乐视觉制作路径",
+   "source": "@AxtonLiu",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/AxtonLiu/status/2131815160671322567"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "将歌曲交给 Codex",
+    "编写 Python 代码",
+    "Blender 逐帧渲染 677 帧 MV"
+   ],
+   "platform": "X",
+   "plain": "把自己的歌交给编程助手，让它写代码用 3D 软件一帧帧渲染出副歌 MV。",
+   "relevance": "适合你尝试“代码+Blender”制作定格或视觉短片。",
+   "level": "进阶",
+   "ts": "2026-12-12T18:15:00+00:00",
+   "score": 2.211,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "POKO：拥有超能力的 AI 宠物猫应用",
+   "summary": "Product Hunt AI 分类新品，主打“拥有超能力的宠物猫”互动体验。",
+   "how": "",
+   "endorsement": "",
+   "why": "Product Hunt 今日上新的趣味 AI 应用",
+   "source": "Product Hunt",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/poko"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "Product Hunt 上新的一款 AI 桌面或互动宠物猫应用。",
+   "relevance": "了解即可，可作为轻松向小工具灵感参考。",
+   "level": "入门",
+   "ts": "2026-12-12T07:15:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Tripo H3.5 + Astra + Blender 搭建沙丘城市",
+   "summary": "Tripo 官方实测新工作流：GPT-6.3 Astra 负责城市布局与自检，Tripo 3.5 Preview 重建关键地标，最后在 Blender 中完成制作。",
+   "how": "GPT-6.3 Astra 布局与自检 → 挑选地标在 Tripo 3.5 Preview 重建 → 导入 Blender 收尾。",
+   "endorsement": "",
+   "why": "官方验证的 3D 场景生成与精修标准工作流",
+   "source": "@tripoai",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [
+    "GPT",
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2131692613615132984"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "先让 AI 规划城市布局并自检，再用 Tripo 3.5 重建关键地标，最后进 Blender 精修。",
+   "relevance": "你做 3D 场景或短片背景时可直接套用这套分工。",
+   "level": "进阶",
+   "ts": "2026-12-12T10:08:00+00:00",
+   "score": 124.845,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用 Google 会员自带的 Colab 算力加速 3D 渲染",
+   "summary": "针对 4K 视频本地渲染动辄十小时的问题，作者提醒 Google $100/$200 会员含 Colab 算力权益（$200 送 2000 额度），可调用 A100 或 96G 显存的 Pro 6000 做分布式渲染。",
+   "how": "让 GPT-6.3 Astra 在渲染时直接调用 Google Colab 里的 A100 或 Pro 6000 算力。",
+   "endorsement": "",
+   "why": "解决本地 3D 渲染硬件瓶颈的实用信息差",
+   "source": "@Khazix0918",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [
+    "GPT",
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Khazix0918/status/2131743773319475518"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "如果你买过 Google 的百刀会员，别忘了里面送的云端显卡额度能直接拿来渲染 4K 视频。",
+   "relevance": "做 3D 或视频渲染卡在本地电脑配置时能救急。",
+   "level": "进阶",
+   "ts": "2026-12-12T13:31:00+00:00",
+   "score": 331.01,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "按 Astra 指南配置的 Codex 全局 Agent.md 指令",
+   "summary": "作者结合 OpenAI 最新的 GPT-6.3 Astra 提示词指南，整理了一套写入全局 Agent.md 的高自主性、低沟通成本指令，适配游戏、网页和自动化工作流。",
+   "how": "查阅 GPT-6.3 Astra 提示词指南后，将“高级技术合伙人”原则写入全局 Agent.md。",
+   "endorsement": "",
+   "why": "直接可用的 Codex 全局提示词配置模板",
+   "source": "@liyue_ai",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2131752280810746160"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一套可以放进 Codex 全局配置的提示词模板，让 AI 减少废话、自主完成游戏和网页任务。",
+   "relevance": "能直接复制到你的 Codex 配置里提升日常开发效率。",
+   "level": "进阶",
+   "ts": "2026-12-12T14:05:00+00:00",
+   "score": 61.087,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "geminidock：把本机 Gemini 变成后台零弹窗子代理",
+   "summary": "将 macOS 本机 Gemini.app（任务模式）封装为纯后台、零弹窗的命令行与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用。",
+   "how": "",
+   "endorsement": "",
+   "why": "打通本机 Gemini 与主流 AI 编程工具的桥梁",
+   "source": "hejingzhouai/geminidock",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity",
+    "Codex",
+    "Claude Code",
+    "Cursor",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/hejingzhouai/geminidock"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个开源小工具，让 Mac 上的 Gemini 应用在后台安静干活，供 Claude Code 等工具直接调用。",
+   "relevance": "用 Claude Code 或 Codex 时多一个免费的本机副手。",
+   "level": "开发者",
+   "ts": "2026-12-12T03:51:00+00:00",
+   "score": 20.450000000000003,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "unrender：把照片直接变成 Blender Python 渲染代码",
+   "summary": "开源 Agent 技能，能将一张照片转化为 Blender Python 代码并在 Cycles 中照片级渲染，无需 3D 重建或导入模型，网格、材质与灯光全由代码生成。",
+   "how": "",
+   "endorsement": "",
+   "why": "纯代码还原照片级 3D 场景的新技能",
+   "source": "chingswy/unrender",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/chingswy/unrender"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个 AI 技能，不靠 3D 重建，直接把照片翻译成 Blender 代码并渲染出照片级画面。",
+   "relevance": "做视觉设计或 3D 场景还原时可以省去手动建模。",
+   "level": "开发者",
+   "ts": "2026-12-06T13:17:00+00:00",
+   "score": 10.55,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex CLI 发布 0.177.4 与 0.178.0-alpha.5",
+   "summary": "OpenAI Codex CLI 连续发布 rust-v0.177.4 以及 0.178.0-alpha.4、0.178.0-alpha.5 预览版。",
+   "how": "",
+   "endorsement": "",
+   "why": "主力编程工具 Codex 的例行版本迭代",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的命令行编程工具连续发布稳定版与测试版更新。",
+   "relevance": "如果你在用 Codex，可以留意更新到最新版本。",
+   "level": "开发者",
+   "ts": "2026-12-12T22:01:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini CLI 夜间版修复流中断与软链接读取问题",
+   "summary": "Release v0.75.0-nightly.20261212 修复了 InvalidStream 与 hook 终止回合穿透到 checkNextSpeaker 的问题，并支持识别软链接的 agent markdown 文件。",
+   "how": "",
+   "endorsement": "",
+   "why": "修复了影响 Agent 配置读取与对话稳定性的 Bug",
+   "source": "Gemini CLI",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Google 的命令行工具修复了对话意外中断和无法识别软链接配置文档的问题。",
+   "relevance": "了解即可，使用 Gemini CLI 夜间版的开发者可更新。",
+   "level": "开发者",
+   "ts": "2026-12-12T01:16:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude 平台合规接口支持删除项目及远程会话",
+   "summary": "2026-12-11 更新：Compliance API 支持删除新版项目体验中的项目及其文件，同时会删除关联的远程会话。",
+   "how": "",
+   "endorsement": "",
+   "why": "涉及数据删除的平台重要提醒",
+   "source": "Claude 平台",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://docs.claude.com/en/release-notes/overview#2026-12-11"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Claude 平台更新了项目删除功能，删除项目会连带删掉远程对话，操作前记得先导出。",
+   "relevance": "在 Claude 平台管理项目时注意备份重要对话。",
+   "level": "开发者",
+   "ts": "2026-12-11T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "大模型正在吃掉科普、插图动画等非叙事视频需求",
+   "summary": "作者认为 GPT-6.3 Astra 让 3D 资产工作栈在科幻特效中的可用性大增（可复用、不抽卡），且说明类、科普类、插图动画类等非叙事影像需求已被其基本吃掉。",
+   "how": "",
+   "endorsement": "",
+   "why": "直接关系到你的 B 站科普讲解视频制作方式",
+   "source": "@hq4ai",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/hq4ai/status/2131680464155075032"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "业内观点认为，Astra 6.3 的 3D 资产可复用、不抽卡，已经基本接管了科普和说明类动画。",
+   "relevance": "做 B 站科普讲解视频时，可以大胆用代码动画替代传统制作。",
+   "level": "入门",
+   "ts": "2026-12-12T09:20:00+00:00",
+   "score": 489.1125,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "反思 Astra 6.3 刷屏：是 AI 强，不是我们强",
+   "summary": "作者认为用 SOTA 模型生成的惊艳视频只是“投币许愿”，不具备直接商业护城河；随着模型降价和开源跟进，个人与企业正逐步放弃对最新模型的盲目追逐。",
+   "how": "",
+   "endorsement": "",
+   "why": "提醒创作者回归内容本身而非迷信模型",
+   "source": "@oran_ge",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/oran_ge/status/2131746899061608497"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "模型越强，个人和企业越难靠单纯追最新模型赚钱，真正值钱的是自己的创意和工作流。",
+   "relevance": "保持清醒，把精力放在选题和审美壁垒上。",
+   "level": "入门",
+   "ts": "2026-12-12T13:44:00+00:00",
+   "score": 271.123,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "GPT-6.3 Astra 实测简评：3D 与前端强，文案不如 Neon",
+   "summary": "作者评价 Astra 6.3 在视觉与 3D 建模断档第一、前端加 Computer Use 提效夸张，但写代码略逊于 Neon，且做视频文案不如 Neon（虽然视频效果更好）。",
+   "how": "",
+   "endorsement": "",
+   "why": "帮你按场景选模型：3D/前端用 Astra，文案用 Neon",
+   "source": "@hylarucoder",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "GPT",
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/hylarucoder/status/2131766497068675205"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "实测显示 Astra 在 3D 建模、前端页面和审查代码上最强，但写视频文案不如 Gemini 4 Neon。",
+   "relevance": "写中文剧本或视频文案时，可以继续优先用 Neon 或 Claude。",
+   "level": "入门",
+   "ts": "2026-12-12T15:01:00+00:00",
+   "score": 13.253,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Codex",
+   "change": "发布 0.177.4 与 0.178.0-alpha.5；社区实测其调用 OpenCV/FFmpeg/Blender 自动化出片能力极强。",
+   "tip": "将 GPT-6.3 Astra 提示词指南中的“高级技术合伙人”原则写入全局 Agent.md，减少沟通返工。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "v0.75.0-nightly.20261212 修复了 InvalidStream 中断穿透及无法识别软链接 agent markdown 文件的问题。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "新兴工具 geminidock 支持将 macOS 本机 Gemini.app 转为零弹窗后台 MCP/CLI 子代理。",
+   "tip": "可在 Antigravity、Codex、Claude Code 或 Cursor 中直接把本机 Gemini 当作子代理调用。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/hejingzhouai/geminidock"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用纯 SVG 矢量代码做一条 B 站科普动画片段",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "参考 @op7418 的做法，在 motion-studio 中让 AI 直接输出可无限放大的 SVG 动画代码，对比传统视频模型的效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/op7418/status/2131667425284505865"
+    }
+   ]
+  },
+  {
+   "title": "实测 Tripo H3.5 + Blender 搭建一个风格化 3D 场景",
+   "use": "3D",
+   "direction": "改进工作流",
+   "time": "半天",
+   "first_step": "打开 Tripo H3.5 Preview（https://t.co/A7Vy2K6Dzb），按 @tripoai 的流程先生成关键地标模型，再导入 Blender 组合渲染。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/tripoai/status/2131692613615132984"
+    }
+   ]
+  },
+  {
+   "title": "把本机 Gemini 接入 Claude Code / Codex 当后台子代理",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "30 分钟",
+   "first_step": "克隆 https://github.com/hejingzhouai/geminidock，按 README 配置好 MCP 后在 Claude Code 中测试调用。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/hejingzhouai/geminidock"
+    }
+   ]
+  },
+  {
+   "title": "策划一期《50 分钟用 AI 做出 3D 丧尸游戏》B 站实测选题",
+   "use": "游戏",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "以 @TokenGremlin 的 50 分钟 3D 游戏和 @RezAIT00 的 18 分钟 FPS 为切入点，写一版带“代码出片 vs 视频模型”对比的脚本大纲。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/TokenGremlin/status/2131546330287784256"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "GPT-6.3 Astra 50 分钟做出 3D 丧尸游戏，18 分钟做出 FPS",
+   "用 Python + Blender/SVG 写代码出片成为新热点，告别视频抽卡",
+   "Codex 配合 OpenCV 与 FFmpeg 实现自动剪辑与逐帧检查"
+  ],
+  "tips": [
+   "Tripo H3.5 结合 GPT-6.3 Astra 与 Blender 搭建沙丘风格城市",
+   "Google 会员附带的 Colab 算力可用于加速 3D 分布式渲染",
+   "geminidock 可把 macOS 本机 Gemini 变成后台零弹窗子代理"
+  ],
+  "agents": [
+   "OpenAI Codex 连发 0.177.4 与 0.178.0-alpha.5",
+   "Gemini CLI 夜间版修复流中断与软链接读取问题",
+   "Claude 平台合规接口支持删除项目，需注意先导出"
+  ]
+ },
+ "routes": [
+  "GPT-6.3 Astra 规划布局 → Tripo 3.5 重建地标 → Blender 精修渲染",
+  "Codex 写 Python 脚本 → OpenCV 对齐画面 → FFmpeg 渲染出片",
+  "GPT-6.3 Astra 生成 SVG 矢量代码 → 导出可编辑矢量动画"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 21079,
+  "completion_tokens": 8020,
+  "total_tokens": 31295,
+  "est_usd": 0.1082
+ }
+}
