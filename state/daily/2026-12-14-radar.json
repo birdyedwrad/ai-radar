@@ -1,0 +1,867 @@
+{
+ "date": "2026-12-14",
+ "overview": "GPT-6.3 Astra 作品刷屏，3D、音乐与游戏创作门槛骤降",
+ "window_text": "最近 48 小时（截止 2026-12-13 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "浏览器实时物理模拟《Beat It》吉他独奏",
+   "summary": "作者用 GPT-6.3 Astra 逆向工程吉他音色并近似模拟了原版录音室的手指动作，在浏览器中实时物理模拟出泛音等细节。",
+   "how": "使用 GPT-6.3 Astra 分析录音并生成浏览器端实时物理模拟代码。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "展示 AI 音频与物理模拟结合的惊人效果",
+   "source": "@_mnat_",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/_mnat_/status/2131961432640258138"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2132160041839161519"
+    }
+   ],
+   "top": true,
+   "category": "音乐",
+   "pipeline": [
+    "GPT-6.3 Astra 逆向吉他音色",
+    "近似模拟手指演奏动作",
+    "浏览器内实时物理发声"
+   ],
+   "platform": "X",
+   "plain": "AI 听懂了经典摇滚吉他独奏，并在网页里实时模拟手指弹奏。",
+   "relevance": "做音乐或音频可视化视频时极具参考价值。",
+   "level": "入门",
+   "ts": "2026-12-13T17:05:00+00:00",
+   "score": 5377.177,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "AI 造出 184 英亩与三万棵树的 3D 花园",
+   "summary": "作者让 GPT-6.3 Astra 在单个持续的 Codex 线程中用 three.js 建造了包含 6 英里小径和 38,219 棵树的 3D 花园。",
+   "how": "GPT-6.3 Astra 配合 Codex 单线程使用 three.js 构建。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "3D 场景规模惊人，适合视觉与动画参考",
+   "source": "@victornunez",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/victornunez/status/2132140748183109859"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2132159827749335276"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "GPT-6.3 Astra 构思场景",
+    "Codex 单线程持续编写",
+    "three.js 渲染 3D 花园"
+   ],
+   "platform": "X",
+   "plain": "让 AI 在一个对话里连续工作，用网页技术搭出超大 3D 花园。",
+   "relevance": "可借鉴来生成网页互动背景或短片 3D 场景。",
+   "level": "入门",
+   "ts": "2026-12-13T17:04:00+00:00",
+   "score": 556.36,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "18 小时做出融合虚幻引擎与 Blender 的短片",
+   "summary": "作者结合 GPT-6.3 Astra、Unreal Engine、Blender 和 fal，在 18 小时内完成了极具视觉冲击力的作品，获得超 32 万次观看。",
+   "how": "GPT-6.3 Astra + Unreal + Blender + fal。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "18 小时出片的 3D 动画工作流标杆",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2132139799821820360"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2132159866760479174"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "GPT-6.3 Astra 统筹创意",
+    "Blender 与 Unreal 建场景",
+    "fal 生成或处理视觉素材"
+   ],
+   "platform": "X",
+   "plain": "一个人用 AI 搭配专业 3D 软件，18 小时做出电影感短片。",
+   "relevance": "做 B 站 AI 动画短片可参考这套工具组合。",
+   "level": "进阶",
+   "ts": "2026-12-13T17:05:00+00:00",
+   "score": 4322.997,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "能真实操作系统的 3D 复古 95 年代电脑",
+   "summary": "作者用 GPT-6.3 Astra 制作了一个 3D 的 1995 年代电脑场景，且用户可以直接在里面交互操作电脑系统。",
+   "how": "使用 GPT-6.3 Astra 构建 3D 场景与交互界面。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "复古 UI 与 3D 交互结合的绝佳创意",
+   "source": "@stevibe",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/stevibe/status/2132082103840133228"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2132160151654400467"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "GPT-6.3 Astra 生成 3D 场景",
+    "构建可交互的 95 年代电脑"
+   ],
+   "platform": "X",
+   "plain": "AI 不仅画出了 3D 老式电脑，还让屏幕里的系统真的能点开用。",
+   "relevance": "网页设计与复古风视觉创作的好灵感。",
+   "level": "入门",
+   "ts": "2026-12-13T17:06:00+00:00",
+   "score": 316.6075,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "AI 连续跑 6 小时做出无限地图机甲飞行游戏",
+   "summary": "作者让 GPT-6.3 Astra 在持续模式下运行 6 小时，做出了一款支持机甲自定义和无限地图的飞行游戏，现已开放体验。",
+   "how": "GPT-6.3 Astra 持续模式运行 6 小时。",
+   "endorsement": "",
+   "why": "可在线试玩的 AI 机甲游戏新案例",
+   "source": "@op7418",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/op7418/status/2132157642479141165"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "GPT-6.3 Astra 持续模式运行 6 小时",
+    "生成无限地图机甲飞行游戏"
+   ],
+   "platform": "X",
+   "plain": "让 AI 自己连续干活 6 小时，做出一个能自定义机甲的飞行游戏。",
+   "relevance": "可直接试玩，也能当作 B 站游戏实测选题。",
+   "level": "入门",
+   "ts": "2026-12-13T16:56:00+00:00",
+   "score": 29.4255,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 AI 重建圆明园与海晏堂十二铜首影片",
+   "summary": "作者展示了用 GPT-6.3 Astra 重建圆明园影片的局部成果，包括渲染静帧与实拍对比以及海晏堂十二铜首。",
+   "how": "使用 GPT-6.3 Astra 进行 3D 重建与渲染。",
+   "endorsement": "",
+   "why": "国内创作者用 AI 做历史 3D 复原的惊艳案例",
+   "source": "@Khazix0918",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/Khazix0918/status/2132052702209425580"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "GPT-6.3 Astra 建模与渲染",
+    "还原圆明园海晏堂十二铜首"
+   ],
+   "platform": "X",
+   "plain": "用新模型渲染圆明园古建筑，静帧效果直逼真实实拍画面。",
+   "relevance": "历史题材或国风 3D 动画短片的优质参考。",
+   "level": "入门",
+   "ts": "2026-12-13T09:59:00+00:00",
+   "score": 227.515,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "ACE Music V1 Flash：输入歌词实时生成整首歌",
+   "summary": "Hugging Face 上的热门开源应用，支持根据一段文字描述和歌词，实时流式生成完整歌曲。",
+   "how": "基于 Gradio 部署在 Hugging Face Spaces。",
+   "endorsement": "",
+   "why": "零门槛在线试用的 AI 音乐生成工具",
+   "source": "ACE-Music",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
+    }
+   ],
+   "top": false,
+   "category": "音乐",
+   "pipeline": [
+    "输入描述与歌词",
+    "ACE Music V1 Flash 实时流式生成歌曲"
+   ],
+   "platform": "Hugging Face",
+   "plain": "在网页里写上风格描述和歌词，就能实时流式生成完整歌曲。",
+   "relevance": "做短片或动画时快速生成专属背景音乐。",
+   "level": "入门",
+   "ts": "2026-12-12T05:06:00+00:00",
+   "score": 39.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Free AI Mastering：无需上传的浏览器音频母带工具",
+   "summary": "Product Hunt 上的免费 AI 音频母带处理工具，完全在本地浏览器中运行，无需上传音频文件。",
+   "how": "",
+   "endorsement": "",
+   "why": "免费且保护隐私的视频后期音频工具",
+   "source": "Wiktor Sierociński",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/free-ai-mastering"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "浏览器本地加载音频",
+    "AI 本地完成母带处理"
+   ],
+   "platform": "Product Hunt",
+   "plain": "直接在浏览器里用 AI 优化音频质感，不用把文件传到服务器。",
+   "relevance": "剪辑 B 站视频配音或背景音时顺手就能用。",
+   "level": "入门",
+   "ts": "2026-12-12T06:51:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "LittlePost：对着手机说话就能寄出实体明信片",
+   "summary": "Product Hunt 上的 AI 应用，用户只需对着手机说话，就能生成并寄出一张真实的照片明信片。",
+   "how": "",
+   "endorsement": "",
+   "why": "语音交互结合实体周边的轻量产品创意",
+   "source": "Nate Westheimer",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/littlepost"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "对着手机说话",
+    "生成并邮寄实体照片明信片"
+   ],
+   "platform": "Product Hunt",
+   "plain": "用嘴说出想法，AI 帮你做成带照片的实体明信片寄出去。",
+   "relevance": "了解即可，属于有趣的软硬件结合小产品。",
+   "level": "入门",
+   "ts": "2026-12-12T13:58:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用 Agent 做复杂项目的三步法：规格、原型与拆解",
+   "summary": "分享了用 Agent 开发复杂项目的最佳实践：写详细规格并让模型反问自己；做交互式网页原型反复打磨手感；最后把上下文交给 Agent 拆解逐步实现。",
+   "how": "编写详细规格文档 -> 让模型采访自己 -> 迭代 HTML 交互原型 -> 交给 Agent 分步开发。",
+   "endorsement": "",
+   "why": "直接提升用 AI 编程工具做项目的成功率",
+   "source": "@trq212",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/trq212/status/2132202069406994826"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "让 AI 做大项目前，先写清需求让它反问，再做网页原型确认手感。",
+   "relevance": "用 Claude Code 做网页或小工具时非常管用。",
+   "level": "进阶",
+   "ts": "2026-12-13T19:52:00+00:00",
+   "score": 7547.4145,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "将旧自动化流程迁移到 GPT-6.3 Astra 的实用技巧",
+   "summary": "作者分享迁移旧版 Astra/Sol 自动化流程的经验：保留现有系统提示词，把历史运行记录转为评测集，然后逐个移除多余指令并测试效果变化。",
+   "how": "历史记录转评测集 -> 逐条精简系统提示词 -> 对比评测结果。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "官方转发的提示词精简与评测方法",
+   "source": "@reach_vb",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/reach_vb/status/2132131434362023943"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2132159919566782647"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "升级新模型时，先拿旧记录建个测试集，再一条条删掉多余提示词。",
+   "relevance": "优化自己常用的脚本或提示词工作流时可用。",
+   "level": "进阶",
+   "ts": "2026-12-13T17:05:00+00:00",
+   "score": 245.537,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "一句话让 GPT-6.3 Astra 联动工具做 MV 与城市宣传片",
+   "summary": "分享了两套实测有效的提示词：用 renoise mcp 制作 1080P 歌曲 MV，以及指定优先用 Three.js 其次 Blender 配合 SeedAudio 1.5 配音制作城市宣传片。",
+   "how": "在提示词中明确指定 Three.js、Blender、SeedAudio 1.5 或 renoise mcp 等工具链。",
+   "endorsement": "",
+   "why": "把多种视频与音频工具串成一句话工作流",
+   "source": "@berryxia",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "GPT",
+    "Seedance"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/berryxia/status/2132081178564071631"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "在提示词里直接指定用网页 3D 或建模软件，再搭配配音模型出片。",
+   "relevance": "写中文短片脚本和做视觉动画时可直接套用。",
+   "level": "进阶",
+   "ts": "2026-12-13T11:52:00+00:00",
+   "score": 69.3305,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "agx：把 Gemini 网页版接入 Antigravity 实现双倍额度",
+   "summary": "开源项目 agx 可将 Gemini Web Agent (4 Carbon Deep Think) 桥接到 Antigravity 子智能体中，从而翻倍 Antigravity 与 Gemini 的可用额度。",
+   "how": "",
+   "endorsement": "",
+   "why": "Antigravity 用户的实用额度扩展工具",
+   "source": "xsser/agx",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/xsser/agx"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个开源小工具，能把网页版 Gemini 接进编程工具里白嫖双倍额度。",
+   "relevance": "常用 Antigravity 的话能省不少额度。",
+   "level": "开发者",
+   "ts": "2026-12-12T09:11:00+00:00",
+   "score": 15.850000000000001,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "antigravity-breakarmor：Antigravity v4.5 防截断与冻结更新套件",
+   "summary": "针对 Google Antigravity v4.5 的一键部署套件，提供精简防截断规约、三阶段巩固 Hook、自动更新冻结、悬浮窗及一键无损回滚功能。",
+   "how": "",
+   "endorsement": "",
+   "why": "解决 Antigravity 实际使用痛点的开源套件",
+   "source": "Dgkncn/antigravity-breakarmor",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Dgkncn/antigravity-breakarmor"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "给 Google 编程工具打补丁的套件，防止输出被截断还能锁住版本。",
+   "relevance": "使用 Antigravity 遇到输出中断时可考虑。",
+   "level": "开发者",
+   "ts": "2026-12-12T02:50:00+00:00",
+   "score": 18.75,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "baku：支持用 JavaScript 控制的无头 Blender 工具",
+   "summary": "Rust 编写的 Agent 优先无头 Blender 工具，提供常驻守护进程、命令行与 MCP 接口，并支持用 JavaScript 调用 bpy 接口。",
+   "how": "",
+   "endorsement": "",
+   "why": "打通 AI 编程工具与 Blender 3D 自动化的桥梁",
+   "source": "anomalyco/baku",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anomalyco/baku"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "让 AI 不用写 Python 就能在后台自动操作 Blender 做 3D 建模。",
+   "relevance": "想让 AI 编程工具自动生成 3D 场景时很有用。",
+   "level": "开发者",
+   "ts": "2026-12-08T14:52:00+00:00",
+   "score": 22.400000000000002,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini CLI 发布 v0.75.0-nightly 测试版本",
+   "summary": "Google Gemini CLI 仓库发布了 v0.75.0-nightly.20261213.g2ecf9dce4 版本更新。",
+   "how": "",
+   "endorsement": "",
+   "why": "跟踪 Gemini CLI 最新版本动态",
+   "source": "Gemini CLI",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Google 的命令行 AI 编程工具发布了最新的每日测试版。",
+   "relevance": "了解即可，保持常规更新节奏。",
+   "level": "开发者",
+   "ts": "2026-12-13T01:28:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 团队探讨是否恢复 /buddy 命令",
+   "summary": "有用户发帖询问是否应该在 Claude Code 中恢复 /buddy 功能，获得核心开发者 @bcherny 转发。",
+   "how": "",
+   "endorsement": "@bcherny 转发，未附评论。",
+   "why": "Claude Code 官方成员关注的实用功能动向",
+   "source": "@bcherny",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/alistaiir/status/2131560177765851272"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/bcherny/status/2131891072641155162"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Claude Code 开发者在社区征求意见，考虑把 /buddy 功能加回来。",
+   "relevance": "用 Claude Code 时可留意后续版本更新。",
+   "level": "进阶",
+   "ts": "2026-12-12T23:16:00+00:00",
+   "score": 446.8135,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Google 高管：用 AI 的最大陷阱是批量制造垃圾内容",
+   "summary": "Logan Kilpatrick 表示，使用 AI 最大的陷阱是产出更多低质内容，而不是将作品的工艺、设计与用心程度提升 10 倍。",
+   "how": "",
+   "endorsement": "",
+   "why": "提醒创作者在 AI 时代守住审美与精品底线",
+   "source": "@OfficialLoganK",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OfficialLoganK/status/2132190247186489765"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 负责人提醒，AI 应该用来把作品质量提升十倍，而不是量产水货。",
+   "relevance": "做 B 站视频和视觉设计时，质感比数量更重要。",
+   "level": "入门",
+   "ts": "2026-12-13T19:05:00+00:00",
+   "score": 7286.151,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "研究称 AI 每 15 天就能写出相当于整个公开互联网的文本量",
+   "summary": "Hacker News 热门讨论文章对比了大模型输出量与人类文本，指出 AI 每 15 天生成的文本量已相当于整个公开互联网。",
+   "how": "",
+   "endorsement": "",
+   "why": "直观感受 AI 内容爆发速度的行业数据",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50879862"
+    },
+    {
+     "label": "原文",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "最新研究测算，AI 现在每半个月产出的文字就顶得上过去整个互联网的总和。",
+   "relevance": "了解即可，可作为 B 站科技杂谈视频的数据素材。",
+   "level": "入门",
+   "ts": "2026-12-13T19:06:00+00:00",
+   "score": 840.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "讨论：Opus 和 Sonnet 总是打破 Skill 里写死的规则",
+   "summary": "Hacker News 上的一篇讨论指出，Opus 和 Sonnet 等前沿模型在执行 Skills 时经常违反书面写明的规则。",
+   "how": "",
+   "endorsement": "",
+   "why": "使用 Claude Code 编写复杂 Skill 时的避坑参考",
+   "source": "Hacker News",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50872677"
+    },
+    {
+     "label": "原文",
+     "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "开发者吐槽 Claude 大模型经常不按预设技能文件里的规矩办事。",
+   "relevance": "自己写 Claude Code 技能或提示词时要注意测试。",
+   "level": "开发者",
+   "ts": "2026-12-13T03:53:00+00:00",
+   "score": 210.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Antigravity",
+   "change": "社区出现 agx（双倍额度桥接）与 v4.5 防截断套件；官方确认单人工作区订阅修复即将上线。",
+   "tip": "若经常遇到输出截断或额度不够，可尝试 GitHub 上的 agx 或 antigravity-breakarmor。",
+   "links": [
+    {
+     "label": "agx",
+     "url": "https://github.com/xsser/agx"
+    },
+    {
+     "label": "breakarmor",
+     "url": "https://github.com/Dgkncn/antigravity-breakarmor"
+    }
+   ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "官方核心成员转发讨论，考虑在后续版本中恢复 /buddy 命令。",
+   "tip": "配合 @trq212 的三步法：先让模型反问补全需求，再做 HTML 原型确认手感，最后拆解执行。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/bcherny/status/2131891072641155162"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "配合 GPT-6.3 Astra 在单个持续线程中可完成 184 英亩级别的 three.js 3D 场景构建。",
+   "tip": "做大型 3D 网页场景时，可尝试在单个长线程中持续迭代而非频繁重开对话。",
+   "links": [
+    {
+     "label": "案例",
+     "url": "https://x.com/victornunez/status/2132140748183109859"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "发布 v0.75.0-nightly.20261213.g2ecf9dce4 每日测试版。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "无头 Blender 工具 baku 上线，支持通过 MCP 与 JavaScript 直接控制 Blender。",
+   "tip": "做视频或 3D 自动化时，可在提示词里直接指定调用 renoise mcp 或 Blender。",
+   "links": [
+    {
+     "label": "baku",
+     "url": "https://github.com/anomalyco/baku"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用「规格 + 网页原型」工作流改进下一个小工具开发",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Claude Code，对它说：「我想做一个[工具名称]，请先根据我的想法反问我 5 个关键问题，然后帮我生成一个可交互的 HTML 原型。」",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/trq212/status/2132202069406994826"
+    }
+   ]
+  },
+  {
+   "title": "试玩并拆解 AI 机甲游戏与复古 3D 电脑作为 B 站选题",
+   "use": "游戏",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "打开 @op7418 分享的机甲飞行游戏和 @stevibe 的 3D 复古电脑链接，录屏体验 5 分钟，构思「AI 连续干活 6 小时能做出什么游戏」视频开头。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/op7418/status/2132157642479141165"
+    }
+   ]
+  },
+  {
+   "title": "用免费音乐生成与浏览器母带工具给短片配乐",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 ACE Music V1 Flash 输入一段视频氛围描述和歌词生成配乐，再打开 Free AI Mastering 在浏览器里一键优化音质。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash"
+    }
+   ]
+  },
+  {
+   "title": "体验用 JS 控制的无头 Blender 工具 baku",
+   "use": "3D",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "访问 anomalyco/baku 的 GitHub 仓库查看说明，测试能否通过 MCP 让 AI 编程工具在后台自动生成一个简单 3D 场景。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/anomalyco/baku"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "GPT-6.3 Astra 在浏览器里物理模拟出吉他独奏",
+   "用 Codex 单线程建出 184 英亩的 3D 花园",
+   "开源音乐生成与浏览器母带工具可直接试玩"
+  ],
+  "tips": [
+   "做复杂项目先写规格书再做网页原型给 Agent",
+   "迁移旧自动化流程时先建评测再逐条删减指令",
+   "用一句话让模型调用 Blender 与音频工具出片"
+  ],
+  "agents": [
+   "Antigravity 出现双倍额度桥接与防截断套件",
+   "Claude Code 团队考虑恢复 /buddy 功能",
+   "Gemini CLI 发布最新 nightly 版本"
+  ]
+ },
+ "routes": [
+  "GPT-6.3 Astra → three.js / Codex → 3D 场景与游戏",
+  "GPT-6.3 Astra → Unreal / Blender / fal → 短片制作",
+  "写详细规格 → 做交互网页原型 → 拆解给 Agent 实现"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 18026,
+  "completion_tokens": 7743,
+  "total_tokens": 27704,
+  "est_usd": 0.0996
+ }
+}
