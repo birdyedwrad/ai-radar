@@ -1,0 +1,14 @@
+{
+  "summary": "删除 1 条出处不在原始素材里的条目",
+  "removed_items": [
+    "32 分钟做出可玩的砂石拉力赛 3D 游戏 → https://x.com/N1njaCodex/status/2130261947807588796"
+  ],
+  "number_warnings": [],
+  "model": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 27267,
+    "completion_tokens": 7651,
+    "total_tokens": 36594,
+    "est_usd": 0.1109
+  }
+}

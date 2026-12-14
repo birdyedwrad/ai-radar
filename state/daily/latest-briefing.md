@@ -1,130 +1,116 @@
-**早报日期：2026-12-14｜最近 48 小时（截止 2026-12-13 23:18 UTC）｜今日总览：GPT-6.3 Astra 作品刷屏，3D、音乐与游戏创作门槛骤降**
+**早报日期：2026-12-15｜最近 48 小时（截止 2026-12-14 23:17 UTC）｜今日总览：GPT-6.3 Astra 霸榜 3D 与游戏作品墙，OpenAI 推出实时控屏工具 Skydive。**
 
 ## 作品墙
 
-- **[@_mnat_ · 动画视频 · 小工具 · GPT] 浏览器实时物理模拟《Beat It》吉他独奏**
-  - **内容**：作者用 GPT-6.3 Astra 逆向工程吉他音色并近似模拟了原版录音室的手指动作，在浏览器中实时物理模拟出泛音等细节。
-  - **怎么做的**：使用 GPT-6.3 Astra 分析录音并生成浏览器端实时物理模拟代码。
+- **[@basakzsy · 游戏 · 3D · GPT] 用 GPT-6.3 Astra 打造“活体城镇”3D 游戏**
+  - **内容**：作者用 GPT-6.3 Astra 在虚幻引擎中开发了一款整个城镇都是活体有机体的游戏，获得了近 37 万次浏览。
+  - **怎么做的**：使用 fal 生成网格、贴图和语音，在 Blender 中完成绑定，最终在 Unreal Engine 中用 GPT-6.3 Astra 驱动逻辑。
   - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：展示 AI 音频与物理模拟结合的惊人效果
-  - [作品](https://x.com/_mnat_/status/2131961432640258138) [官方原帖](https://x.com/OpenAIDevs/status/2132160041839161519)
-- **[@victornunez · 3D · 动画视频 · GPT · Codex] AI 造出 184 英亩与三万棵树的 3D 花园**
-  - **内容**：作者让 GPT-6.3 Astra 在单个持续的 Codex 线程中用 three.js 建造了包含 6 英里小径和 38,219 棵树的 3D 花园。
-  - **怎么做的**：GPT-6.3 Astra 配合 Codex 单线程使用 three.js 构建。
+  - **为什么推给你**：高互动官推转发的 AI 游戏管线案例
+  - [作品](https://x.com/basakzsy/status/2132285742458028227) [官方原帖](https://x.com/OpenAIDevs/status/2132588913688707208)
+- **[@krishnerkar · 3D · 动画视频 · GPT] 单条提示词 3D 还原圣家堂 144 年建造延时**
+  - **内容**：作者向 GPT-6.3 Astra 输入一条提示词，模型耗时 20 小时检索历史档案、蓝图与卫星图，最终重建出圣家堂 144 年建造史的 3D 延时大片，获百万浏览。
+  - **怎么做的**：单条提示词驱动 GPT-6.3 Astra 自主检索历史图像与卫星数据并完成 3D 建模。
   - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：3D 场景规模惊人，适合视觉与动画参考
-  - [作品](https://x.com/victornunez/status/2132140748183109859) [官方原帖](https://x.com/OpenAIDevs/status/2132159827749335276)
-- **[@kevin_t_ngo · 动画视频 · 3D · GPT] 18 小时做出融合虚幻引擎与 Blender 的短片**
-  - **内容**：作者结合 GPT-6.3 Astra、Unreal Engine、Blender 和 fal，在 18 小时内完成了极具视觉冲击力的作品，获得超 32 万次观看。
-  - **怎么做的**：GPT-6.3 Astra + Unreal + Blender + fal。
+  - **为什么推给你**：百万播放的 AI 3D 历史视觉大片
+  - [作品](https://x.com/krishnerkar/status/2131877531280347304) [官方原帖](https://x.com/OpenAIDevs/status/2132462540651139583)
+- **[@axbehr · 动画视频 · GPT · Codex] 在 Codex 中用 GPT-6.3 Astra 制作科幻短片**
+  - **内容**：作者一直想拍科幻电影，于是测试在 Codex 中极限压榨 GPT-6.3 Astra 的能力，最终产出了完整的科幻短片并分享了经验。
+  - **怎么做的**：在 Codex 中调用 GPT-6.3 Astra 制作。
   - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：18 小时出片的 3D 动画工作流标杆
-  - [作品](https://x.com/kevin_t_ngo/status/2132139799821820360) [官方原帖](https://x.com/OpenAIDevs/status/2132159866760479174)
-- **[@stevibe · 3D · 游戏 · GPT] 能真实操作系统的 3D 复古 95 年代电脑**
-  - **内容**：作者用 GPT-6.3 Astra 制作了一个 3D 的 1995 年代电脑场景，且用户可以直接在里面交互操作电脑系统。
-  - **怎么做的**：使用 GPT-6.3 Astra 构建 3D 场景与交互界面。
-  - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：复古 UI 与 3D 交互结合的绝佳创意
-  - [作品](https://x.com/stevibe/status/2132082103840133228) [官方原帖](https://x.com/OpenAIDevs/status/2132160151654400467)
-- **[@op7418 · 游戏 · GPT] AI 连续跑 6 小时做出无限地图机甲飞行游戏**
-  - **内容**：作者让 GPT-6.3 Astra 在持续模式下运行 6 小时，做出了一款支持机甲自定义和无限地图的飞行游戏，现已开放体验。
-  - **怎么做的**：GPT-6.3 Astra 持续模式运行 6 小时。
-  - **为什么推给你**：可在线试玩的 AI 机甲游戏新案例
-  - [作品](https://x.com/op7418/status/2132157642479141165)
-- **[@Khazix0918 · 动画视频 · 3D · GPT] 用 AI 重建圆明园与海晏堂十二铜首影片**
-  - **内容**：作者展示了用 GPT-6.3 Astra 重建圆明园影片的局部成果，包括渲染静帧与实拍对比以及海晏堂十二铜首。
-  - **怎么做的**：使用 GPT-6.3 Astra 进行 3D 重建与渲染。
-  - **为什么推给你**：国内创作者用 AI 做历史 3D 复原的惊艳案例
-  - [作品](https://x.com/Khazix0918/status/2132052702209425580)
-- **[ACE-Music · 动画视频 · 小工具] ACE Music V1 Flash：输入歌词实时生成整首歌**
-  - **内容**：Hugging Face 上的热门开源应用，支持根据一段文字描述和歌词，实时流式生成完整歌曲。
-  - **怎么做的**：基于 Gradio 部署在 Hugging Face Spaces。
-  - **为什么推给你**：零门槛在线试用的 AI 音乐生成工具
-  - [作品](https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash)
-- **[Wiktor Sierociński · 动画视频 · 小工具] Free AI Mastering：无需上传的浏览器音频母带工具**
-  - **内容**：Product Hunt 上的免费 AI 音频母带处理工具，完全在本地浏览器中运行，无需上传音频文件。
-  - **为什么推给你**：免费且保护隐私的视频后期音频工具
-  - [作品](https://www.producthunt.com/products/free-ai-mastering)
-- **[Nate Westheimer · 小工具] LittlePost：对着手机说话就能寄出实体明信片**
-  - **内容**：Product Hunt 上的 AI 应用，用户只需对着手机说话，就能生成并寄出一张真实的照片明信片。
-  - **为什么推给你**：语音交互结合实体周边的轻量产品创意
-  - [作品](https://www.producthunt.com/products/littlepost)
+  - **为什么推给你**：Codex + Astra 制作短片的实战参考
+  - [作品](https://x.com/axbehr/status/2132285441022018044) [官方原帖](https://x.com/OpenAIDevs/status/2132519389677396377)
+- **[@tripoai · 动画视频 · 3D · Tripo] Tripo 演示纯代码驱动的 38 秒路径追踪动画**
+  - **内容**：Tripo 官方展示了纯代码生成视频的管线，全程零手动点击界面，100% 由 JSON 驱动动画，帧级精确可控。
+  - **怎么做的**：Tripo H3.5 Preview 生成 24 个定制模型，6 阶段 Headless Blender 脚本处理 UV 与材质，Playwright 将 Three.js 录制为 JSON 驱动 Cycles 渲染。
+  - **为什么推给你**：绝对可控的 3D 动画生成新思路
+  - [原文](https://x.com/tripoai/status/2132475702670663895)
+- **[heygen-com/hyperframes · 动画视频 · 小工具 · Claude Code · Codex] HeyGen 开源 Hyperframes：写 HTML 就能渲染成 MP4 视频**
+  - **内容**：HeyGen 开源的 AI 视频编辑器（10.4 万星），支持用 Claude Code、Codex 或免费 Studio 应用编辑素材、编写 HTML 并渲染为 MP4。
+  - **怎么做的**：通过编写 HTML 描述画面与动画，由 Hyperframes 引擎渲染导出 MP4。
+  - **为什么推给你**：直接赋能代码视频与动画制作
+  - [GitHub](https://github.com/heygen-com/hyperframes)
+- **[cayden970207/nb3-pixel-character-craft · 游戏 · 小工具 · Gemini] 开源 2D 像素游戏角色生成技能包**
+  - **内容**：开源的 Nano Banana 3 Agent Skill，内置 12 种工作室风格预设与 CC0 骨骼人偶，支持无损网格提取和自动镜像拼合图集。
+  - **怎么做的**：基于 Nano Banana 3 的 Agent Skill，结合 8 方向等距与 4 方向俯视人偶模板生成。
+  - **为什么推给你**：像素游戏开发的现成素材利器
+  - [GitHub](https://github.com/cayden970207/nb3-pixel-character-craft)
+- **[rjwittams/earshot · 小工具] Earshot：本地 GPU 运行的语音转文字应用**
+  - **内容**：Hugging Face 热门 Space，支持在用户本地设备的 GPU 上直接运行语音转文字。
+  - **为什么推给你**：开箱即用的本地语音转写工具
+  - [作品](https://huggingface.co/spaces/rjwittams/earshot)
+- **[Mariz Melo · 小工具 · 工作流] Enio：在本地替你操作电脑的 AI 助手**
+  - **内容**：登上 Product Hunt 的本地 AI Agent 应用，能够在用户的电脑上直接执行各类操作任务。
+  - **为什么推给你**：Product Hunt 每日新上架 AI 应用
+  - [作品](https://www.producthunt.com/products/enio)
 
 ## 技巧
 
-- **[@trq212 · 工作流 · 小工具] 用 Agent 做复杂项目的三步法：规格、原型与拆解**
-  - **内容**：分享了用 Agent 开发复杂项目的最佳实践：写详细规格并让模型反问自己；做交互式网页原型反复打磨手感；最后把上下文交给 Agent 拆解逐步实现。
-  - **怎么做的**：编写详细规格文档 -> 让模型采访自己 -> 迭代 HTML 交互原型 -> 交给 Agent 分步开发。
-  - **为什么推给你**：直接提升用 AI 编程工具做项目的成功率
-  - [原文](https://x.com/trq212/status/2132202069406994826)
-- **[@reach_vb · 工作流 · GPT] 将旧自动化流程迁移到 GPT-6.3 Astra 的实用技巧**
-  - **内容**：作者分享迁移旧版 Astra/Sol 自动化流程的经验：保留现有系统提示词，把历史运行记录转为评测集，然后逐个移除多余指令并测试效果变化。
-  - **怎么做的**：历史记录转评测集 -> 逐条精简系统提示词 -> 对比评测结果。
-  - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：官方转发的提示词精简与评测方法
-  - [原文](https://x.com/reach_vb/status/2132131434362023943) [官方原帖](https://x.com/OpenAIDevs/status/2132159919566782647)
-- **[@berryxia · 动画视频 · 工作流 · GPT · Seedance · MCP] 一句话让 GPT-6.3 Astra 联动工具做 MV 与城市宣传片**
-  - **内容**：分享了两套实测有效的提示词：用 renoise mcp 制作 1080P 歌曲 MV，以及指定优先用 Three.js 其次 Blender 配合 SeedAudio 1.5 配音制作城市宣传片。
-  - **怎么做的**：在提示词中明确指定 Three.js、Blender、SeedAudio 1.5 或 renoise mcp 等工具链。
-  - **为什么推给你**：把多种视频与音频工具串成一句话工作流
-  - [原文](https://x.com/berryxia/status/2132081178564071631)
+- **[gnawbit/tabretake · 动画视频 · 小工具 · Claude Code · Codex] TabRetake：用一句话让 AI 自动重录产品演示视频**
+  - **内容**：Show HN 新项目 TabRetake，通过 Playwright 和 FFmpeg 从 JSON 自动录制网页应用演示，支持直接用 Codex 或 Claude Code 一句话修改并重录。
+  - **怎么做的**：编辑 JSON 脚本或向 Codex / Claude Code 下达指令，驱动 Playwright 自动操作并由 FFmpeg 录制。
+  - **为什么推给你**：极省时间的软件演示视频自动化工具
+  - [GitHub](https://github.com/gnawbit/tabretake) [HN讨论](https://news.ycombinator.com/item?id=50890206)
 
 ## 更新
 
-- **[xsser/agx · 工作流 · 小工具 · Gemini · Antigravity] agx：把 Gemini 网页版接入 Antigravity 实现双倍额度**
-  - **内容**：开源项目 agx 可将 Gemini Web Agent (4 Carbon Deep Think) 桥接到 Antigravity 子智能体中，从而翻倍 Antigravity 与 Gemini 的可用额度。
-  - **为什么推给你**：Antigravity 用户的实用额度扩展工具
-  - [GitHub](https://github.com/xsser/agx)
-- **[Dgkncn/antigravity-breakarmor · 工作流 · Antigravity] antigravity-breakarmor：Antigravity v4.5 防截断与冻结更新套件**
-  - **内容**：针对 Google Antigravity v4.5 的一键部署套件，提供精简防截断规约、三阶段巩固 Hook、自动更新冻结、悬浮窗及一键无损回滚功能。
-  - **为什么推给你**：解决 Antigravity 实际使用痛点的开源套件
-  - [GitHub](https://github.com/Dgkncn/antigravity-breakarmor)
-- **[anomalyco/baku · 3D · 工作流 · MCP] baku：支持用 JavaScript 控制的无头 Blender 工具**
-  - **内容**：Rust 编写的 Agent 优先无头 Blender 工具，提供常驻守护进程、命令行与 MCP 接口，并支持用 JavaScript 调用 bpy 接口。
-  - **为什么推给你**：打通 AI 编程工具与 Blender 3D 自动化的桥梁
-  - [GitHub](https://github.com/anomalyco/baku)
-- **[Gemini CLI · 工作流 · Gemini · Gemini CLI] Gemini CLI 发布 v0.75.0-nightly 测试版本**
-  - **内容**：Google Gemini CLI 仓库发布了 v0.75.0-nightly.20261213.g2ecf9dce4 版本更新。
-  - **为什么推给你**：跟踪 Gemini CLI 最新版本动态
-  - [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4)
-- **[@bcherny · 工作流 · Claude · Claude Code] Claude Code 团队探讨是否恢复 /buddy 命令**
-  - **内容**：有用户发帖询问是否应该在 Claude Code 中恢复 /buddy 功能，获得核心开发者 @bcherny 转发。
-  - **官方怎么说**：@bcherny 转发，未附评论。
-  - **为什么推给你**：Claude Code 官方成员关注的实用功能动向
-  - [原文](https://x.com/alistaiir/status/2131560177765851272) [官方原帖](https://x.com/bcherny/status/2131891072641155162)
+- **[@OpenAIDevs · 工作流 · 趋势 · Codex] OpenAI 发布 Skydive：实时视频流控屏，速度提升 10 倍**
+  - **内容**：OpenAI 在 macOS 版 ChatGPT 与 Codex 桌面端推出 Skydive（Pro 与 Business Premium 用户可用），跳过截图步骤直接接入实时视频流，操作速度比以往快 10 倍以上。
+  - **怎么做的**：通过实时视频流接入模型进行推理，用户可随时用语音或文字插话调整方向。
+  - **为什么推给你**：今天最重磅的电脑操作 Agent 更新
+  - [原文](https://x.com/OpenAIDevs/status/2132559140262416852) [HN讨论](https://news.ycombinator.com/item?id=50895017)
+- **[@GeminiApp · 工作流 · 趋势 · Gemini] Google 推出新版 Gemini Agent：一条长对话管所有杂事**
+  - **内容**：Google 发布新版 Gemini Agent，支持单条连续对话、iMessage 集成与主动简报提醒，目前面向美、加、澳、韩免费开放；Gemini Live 挂断后也能继续后台干活。
+  - **为什么推给你**：个人日常 Agent 交互形态的新变化
+  - [原文](https://x.com/GeminiApp/status/2132521556450701476) [HN讨论](https://news.ycombinator.com/item?id=50893169)
+- **[@ClaudeDevs · 工作流 · Claude · Claude Code] Claude Code v2.1.347：后台自动压缩上下文 + 审查测试**
+  - **内容**：Claude Code 本地会话默认开启后台自动压缩（可在 /config 关闭）；v2.1.347 新增 /eval-builder 测试 /code-review 效果，并在自动模式拦截操作时给出快捷放行提示（ctrl+x y）。
+  - **为什么推给你**：直接提升 Claude Code 日常使用流畅度
+  - [原文](https://x.com/ClaudeDevs/status/2132513194094846332) [GitHub](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)
+- **[@Kling_ai · 动画视频 · Kling · MCP] Kling 4.5 预览版发布：单次直出 45 秒视频 + 草稿模式**
+  - **内容**：Kling 4.5 Preview 上线网页端，支持 3–45 秒单次成片、16,000 tokens 长剧本输入、18 种语言配音、480p 草稿模式（$0.014/秒）以及原生 MCP 和 CLI 支持。
+  - **为什么推给你**：视频生成时长与成本控制大幅进化
+  - [原文](https://x.com/Kling_ai/status/2132520998549307525) [原文](https://x.com/berryxia/status/2132519904096244149)
+- **[Google Antigravity · 工作流 · Gemini · Antigravity] Google Antigravity v2.39.0：支持对话分支与自带 Key**
+  - **内容**：Antigravity 发布 v2.39.0，支持分叉对话（Fork conversations）及自带 Gemini API Key，同时官方推出了冬季雪天主题。
+  - **为什么推给你**：读者主力工具之一的实用功能更新
+  - [原文](https://www.producthunt.com/products/google-antigravity) [原文](https://x.com/googledevs/status/2132566425483235503)
+- **[@deepseek_ai · 3D · 工作流 · DeepSeek] DeepSeek-V4.1-Flash-1214 开源：新增后台控屏与 3D 重建**
+  - **内容**：DeepSeek 发布并开源 V4.1-Flash-1214，官网与 API 已同步更新且价格不变；支持并行工具调用、长程后台操作电脑，并能根据视频参考在 3D 中重建复杂动态场景。
+  - **为什么推给你**：开源高性价比模型的 Agent 与 3D 能力跃升
+  - [原文](https://x.com/deepseek_ai/status/2132452693746864478) [HN讨论](https://news.ycombinator.com/item?id=50889013)
 
 ## 观点
 
-- **[@OfficialLoganK · 趋势] Google 高管：用 AI 的最大陷阱是批量制造垃圾内容**
-  - **内容**：Logan Kilpatrick 表示，使用 AI 最大的陷阱是产出更多低质内容，而不是将作品的工艺、设计与用心程度提升 10 倍。
-  - **为什么推给你**：提醒创作者在 AI 时代守住审美与精品底线
-  - [原文](https://x.com/OfficialLoganK/status/2132190247186489765)
-- **[Hacker News · 趋势] 研究称 AI 每 15 天就能写出相当于整个公开互联网的文本量**
-  - **内容**：Hacker News 热门讨论文章对比了大模型输出量与人类文本，指出 AI 每 15 天生成的文本量已相当于整个公开互联网。
-  - **为什么推给你**：直观感受 AI 内容爆发速度的行业数据
-  - [HN讨论](https://news.ycombinator.com/item?id=50879862) [原文](https://www.sid.ai/research/llm-output-vs-human-text)
-- **[Hacker News · 趋势 · 工作流 · Claude] 讨论：Opus 和 Sonnet 总是打破 Skill 里写死的规则**
-  - **内容**：Hacker News 上的一篇讨论指出，Opus 和 Sonnet 等前沿模型在执行 Skills 时经常违反书面写明的规则。
-  - **为什么推给你**：使用 Claude Code 编写复杂 Skill 时的避坑参考
-  - [HN讨论](https://news.ycombinator.com/item?id=50872677) [原文](https://ajaychavda.com/blog/turn-off-superpowers-frontier-models)
+- **[@dotey · 趋势] 宝玉：别用 AI 10 倍制造垃圾，要用 AI 打磨 10 倍精品**
+  - **内容**：宝玉分享观点称，2027 年做产品需要的是一流的做工、出色的设计和十足的用心，而不是用 AI 10 倍速制造垃圾内容。
+  - **为什么推给你**：对内容创作者与独立开发者的清醒提醒
+  - [原文](https://x.com/dotey/status/2132576486272172511)
+- **[@oran_ge · 动画视频 · 趋势 · Kling · GPT] 对比 Kling 4.5 与 Astra：同质化模板 vs 百花齐放**
+  - **内容**：Orange 评论称，相比 GPT-6.3 Astra 作品的百花齐放，Kling 4.5 预热案例全是一个模板和画风，观众在正式发布前就已经看吐了。
+  - **为什么推给你**：帮助判断不同视频/视觉模型的风格上限
+  - [原文](https://x.com/oran_ge/status/2132613737375060204)
+- **[@hylarucoder · 趋势] 开发者吐槽：AI 编程让我把 Vim 快捷键忘得只剩 JK**
+  - **内容**：开发者调侃“AI 编程害人不浅”，一年前熟练使用 Vim HJKL 各种快捷键，现在技能退化到只记得 JK。
+  - **为什么推给你**：社区对 AI 编程依赖度的真实写照
+  - [原文](https://x.com/hylarucoder/status/2132546327326367922)
 
 ## Agent 工具动态
 
-- **Antigravity**：社区出现 agx（双倍额度桥接）与 v4.5 防截断套件；官方确认单人工作区订阅修复即将上线。；技巧：若经常遇到输出截断或额度不够，可尝试 GitHub 上的 agx 或 antigravity-breakarmor。 [agx](https://github.com/xsser/agx) [breakarmor](https://github.com/Dgkncn/antigravity-breakarmor)
-- **Claude Code**：官方核心成员转发讨论，考虑在后续版本中恢复 /buddy 命令。；技巧：配合 @trq212 的三步法：先让模型反问补全需求，再做 HTML 原型确认手感，最后拆解执行。 [原文](https://x.com/bcherny/status/2131891072641155162)
-- **Codex**：配合 GPT-6.3 Astra 在单个持续线程中可完成 184 英亩级别的 three.js 3D 场景构建。；技巧：做大型 3D 网页场景时，可尝试在单个长线程中持续迭代而非频繁重开对话。 [案例](https://x.com/victornunez/status/2132140748183109859)
-- **Gemini CLI**：发布 v0.75.0-nightly.20261213.g2ecf9dce4 每日测试版。 [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4)
-- **MCP**：无头 Blender 工具 baku 上线，支持通过 MCP 与 JavaScript 直接控制 Blender。；技巧：做视频或 3D 自动化时，可在提示词里直接指定调用 renoise mcp 或 Blender。 [baku](https://github.com/anomalyco/baku)
+- **Claude Code**：v2.1.347：本地会话默认开启后台自动压缩上下文，新增 /eval-builder 测试代码审查效果。；技巧：当自动模式拦截了终端命令时，按 ctrl+x y 可设置为永久放行。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)
+- **Codex**：macOS 桌面端上线 Skydive 实时视频流控屏（Pro/Business 可用），CLI 持续高频迭代至 rust-v0.180.0-alpha.1。；技巧：用 Skydive 测试本地构建时，可随时用语音或文字插话改变它的操作方向。 [原文](https://x.com/OpenAIDevs/status/2132559140262416852)
+- **Antigravity**：v2.39.0 上线对话分支（Fork）与自带 Gemini API Key，并推出冬季雪天主题。；技巧：做设计或写代码想同时试两条路时，直接 Fork 当前对话即可。 [原文](https://www.producthunt.com/products/google-antigravity)
+- **Gemini CLI**：v0.75.0-nightly.20261214：修复 Shell 注释与换行符解析时的 Bash 单词边界对齐问题。 [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5)
 
 ## 我能怎么用
 
-1. **用「规格 + 网页原型」工作流改进下一个小工具开发**（改进工作流；30 分钟）
-   - **第一步**：打开 Claude Code，对它说：「我想做一个[工具名称]，请先根据我的想法反问我 5 个关键问题，然后帮我生成一个可交互的 HTML 原型。」
-2. **试玩并拆解 AI 机甲游戏与复古 3D 电脑作为 B 站选题**（内容选题；30 分钟）
-   - **第一步**：打开 @op7418 分享的机甲飞行游戏和 @stevibe 的 3D 复古电脑链接，录屏体验 5 分钟，构思「AI 连续干活 6 小时能做出什么游戏」视频开头。
-3. **用免费音乐生成与浏览器母带工具给短片配乐**（改进工作流；30 分钟）
-   - **第一步**：打开 ACE Music V1 Flash 输入一段视频氛围描述和歌词生成配乐，再打开 Free AI Mastering 在浏览器里一键优化音质。
-4. **体验用 JS 控制的无头 Blender 工具 baku**（做小工具；半天）
-   - **第一步**：访问 anomalyco/baku 的 GitHub 仓库查看说明，测试能否通过 MCP 让 AI 编程工具在后台自动生成一个简单 3D 场景。
+1. **用 Hyperframes 配合 Claude Code 做一个 HTML 代码演示视频**（改进工作流；半天）
+   - **第一步**：打开 https://github.com/heygen-com/hyperframes 查看文档，让 Claude Code 帮你写一个带动画的 HTML 页面并渲染成 MP4。
+2. **用 TabRetake 自动化录制你的网页小工具演示**（做小工具；30 分钟）
+   - **第一步**：克隆 https://github.com/gnawbit/tabretake ，用一句话让 Claude Code 或 Codex 根据你的网页地址生成录制 JSON。
+3. **策划一期 B 站视频：《AI 已经能实时接管电脑和 3D 建城了》**（内容选题；半天）
+   - **第一步**：收集 OpenAI Skydive 实测片段与圣家堂 144 年 3D 延时案例，用“以前截图等半天，现在视频流直接控屏”作为视频开头。
+4. **试玩 Earshot 本地语音转文字，辅助中文剧本口述起草**（了解趋势；30 分钟）
+   - **第一步**：打开 https://huggingface.co/spaces/rjwittams/earshot 体验本地 GPU 语音转写效果。
 
-> 自动核验：出处与数字均能在原始素材中找到
+> 自动核验：删除 1 条出处不在原始素材里的条目

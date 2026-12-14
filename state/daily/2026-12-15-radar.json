@@ -1,0 +1,796 @@
+{
+ "date": "2026-12-15",
+ "overview": "GPT-6.3 Astra 霸榜 3D 与游戏作品墙，OpenAI 推出实时控屏工具 Skydive。",
+ "window_text": "最近 48 小时（截止 2026-12-14 23:17 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "用 GPT-6.3 Astra 打造“活体城镇”3D 游戏",
+   "summary": "作者用 GPT-6.3 Astra 在虚幻引擎中开发了一款整个城镇都是活体有机体的游戏，获得了近 37 万次浏览。",
+   "how": "使用 fal 生成网格、贴图和语音，在 Blender 中完成绑定，最终在 Unreal Engine 中用 GPT-6.3 Astra 驱动逻辑。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "高互动官推转发的 AI 游戏管线案例",
+   "source": "@basakzsy",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/basakzsy/status/2132285742458028227"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2132588913688707208"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "fal 生成模型与配音",
+    "Blender 绑定",
+    "UE5 搭建城镇",
+    "GPT-6.3 Astra 驱动逻辑"
+   ],
+   "platform": "X",
+   "plain": "整个游戏里的城镇是一个活着的有机体，模型、贴图和配音全由 AI 生成",
+   "relevance": "想做 AI 游戏或 3D 场景短片时，这套资产管线可直接参考",
+   "level": "进阶",
+   "ts": "2026-12-14T21:29:00+00:00",
+   "score": 4315.2255000000005,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "单条提示词 3D 还原圣家堂 144 年建造延时",
+   "summary": "作者向 GPT-6.3 Astra 输入一条提示词，模型耗时 20 小时检索历史档案、蓝图与卫星图，最终重建出圣家堂 144 年建造史的 3D 延时大片，获百万浏览。",
+   "how": "单条提示词驱动 GPT-6.3 Astra 自主检索历史图像与卫星数据并完成 3D 建模。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "百万播放的 AI 3D 历史视觉大片",
+   "source": "@krishnerkar",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/krishnerkar/status/2131877531280347304"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2132462540651139583"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "GPT-6.3 Astra 检索历史档案",
+    "3D 重建圣家堂建造过程"
+   ],
+   "platform": "X",
+   "plain": "只给 AI 一句话，它花了 20 小时查资料并建出圣家堂百年建造的 3D 延时动画",
+   "relevance": "做历史、建筑类 B 站讲解视频时，这种 3D 延时视觉效果极佳",
+   "level": "入门",
+   "ts": "2026-12-14T13:07:00+00:00",
+   "score": 7595.1005000000005,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "在 Codex 中用 GPT-6.3 Astra 制作科幻短片",
+   "summary": "作者一直想拍科幻电影，于是测试在 Codex 中极限压榨 GPT-6.3 Astra 的能力，最终产出了完整的科幻短片并分享了经验。",
+   "how": "在 Codex 中调用 GPT-6.3 Astra 制作。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "Codex + Astra 制作短片的实战参考",
+   "source": "@axbehr",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/axbehr/status/2132285441022018044"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2132519389677396377"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Codex 调用 GPT-6.3 Astra",
+    "生成科幻短片"
+   ],
+   "platform": "X",
+   "plain": "用编程工具里的 AI 模型直接做出了一部科幻短片",
+   "relevance": "探索用编程 Agent 辅助生成短片的新工作流",
+   "level": "进阶",
+   "ts": "2026-12-14T16:53:00+00:00",
+   "score": 174.87,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Tripo 演示纯代码驱动的 38 秒路径追踪动画",
+   "summary": "Tripo 官方展示了纯代码生成视频的管线，全程零手动点击界面，100% 由 JSON 驱动动画，帧级精确可控。",
+   "how": "Tripo H3.5 Preview 生成 24 个定制模型，6 阶段 Headless Blender 脚本处理 UV 与材质，Playwright 将 Three.js 录制为 JSON 驱动 Cycles 渲染。",
+   "endorsement": "",
+   "why": "绝对可控的 3D 动画生成新思路",
+   "source": "@tripoai",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/tripoai/status/2132475702670663895"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Tripo H3.5 生成 24 个模型",
+    "Headless Blender 处理材质",
+    "Playwright 录制 Three.js 驱动渲染"
+   ],
+   "platform": "X",
+   "plain": "不用传统视频抽卡，完全用代码控制 3D 模型和镜头，做出精确可控的动画",
+   "relevance": "结合你常用的动画工具链，code2video 能解决画面不可控的痛点",
+   "level": "开发者",
+   "ts": "2026-12-14T14:00:00+00:00",
+   "score": 40.3955,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "HeyGen 开源 Hyperframes：写 HTML 就能渲染成 MP4 视频",
+   "summary": "HeyGen 开源的 AI 视频编辑器（10.4 万星），支持用 Claude Code、Codex 或免费 Studio 应用编辑素材、编写 HTML 并渲染为 MP4。",
+   "how": "通过编写 HTML 描述画面与动画，由 Hyperframes 引擎渲染导出 MP4。",
+   "endorsement": "",
+   "why": "直接赋能代码视频与动画制作",
+   "source": "heygen-com/hyperframes",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/heygen-com/hyperframes"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Claude Code / Codex 写 HTML",
+    "Hyperframes 渲染 MP4"
+   ],
+   "platform": "GitHub",
+   "plain": "专为 AI 编程工具打造的开源视频编辑器，写网页代码就能直接导出高清视频",
+   "relevance": "非常契合你做代码视频和 SVG 动画的日常工作流",
+   "level": "开发者",
+   "ts": "",
+   "score": 5201.6,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "开源 2D 像素游戏角色生成技能包",
+   "summary": "开源的 Nano Banana 3 Agent Skill，内置 12 种工作室风格预设与 CC0 骨骼人偶，支持无损网格提取和自动镜像拼合图集。",
+   "how": "基于 Nano Banana 3 的 Agent Skill，结合 8 方向等距与 4 方向俯视人偶模板生成。",
+   "endorsement": "",
+   "why": "像素游戏开发的现成素材利器",
+   "source": "cayden970207/nb3-pixel-character-craft",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Nano Banana 3 生成像素风",
+    "自动提取网格与拼合图集"
+   ],
+   "platform": "GitHub",
+   "plain": "一个专门帮 AI 生成真像素风 2D 游戏小人动作图的开源插件",
+   "relevance": "做 2D 像素小游戏时，再也不用自己一帧帧画角色动作了",
+   "level": "进阶",
+   "ts": "2026-12-13T03:00:00+00:00",
+   "score": 31.05,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Earshot：本地 GPU 运行的语音转文字应用",
+   "summary": "Hugging Face 热门 Space，支持在用户本地设备的 GPU 上直接运行语音转文字。",
+   "how": "",
+   "endorsement": "",
+   "why": "开箱即用的本地语音转写工具",
+   "source": "rjwittams/earshot",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/rjwittams/earshot"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "plain": "直接在你自己的电脑显卡上跑的语音转文字工具，不用上传云端",
+   "relevance": "写中文剧本或口播稿时，可用于本地快速语音转文字",
+   "level": "入门",
+   "ts": "2026-12-11T21:36:00+00:00",
+   "score": 74.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Enio：在本地替你操作电脑的 AI 助手",
+   "summary": "登上 Product Hunt 的本地 AI Agent 应用，能够在用户的电脑上直接执行各类操作任务。",
+   "how": "",
+   "endorsement": "",
+   "why": "Product Hunt 每日新上架 AI 应用",
+   "source": "Mariz Melo",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/enio"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "一个装在你电脑本地、能帮你自动干活的 AI 小助手",
+   "relevance": "了解即可，可对比观察本地电脑操作 Agent 的发展",
+   "level": "入门",
+   "ts": "2026-12-14T02:34:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI 发布 Skydive：实时视频流控屏，速度提升 10 倍",
+   "summary": "OpenAI 在 macOS 版 ChatGPT 与 Codex 桌面端推出 Skydive（Pro 与 Business Premium 用户可用），跳过截图步骤直接接入实时视频流，操作速度比以往快 10 倍以上。",
+   "how": "通过实时视频流接入模型进行推理，用户可随时用语音或文字插话调整方向。",
+   "endorsement": "",
+   "why": "今天最重磅的电脑操作 Agent 更新",
+   "source": "@OpenAIDevs",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2132559140262416852"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50895017"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "ChatGPT 和 Codex 桌面版现在能直接看着你的屏幕帮你操作电脑，还能随时语音打断",
+   "relevance": "B 站做 AI 实测选题的绝佳素材，也能用来自动测试本地项目",
+   "level": "入门",
+   "ts": "2026-12-14T19:31:00+00:00",
+   "score": 2229.074,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google 推出新版 Gemini Agent：一条长对话管所有杂事",
+   "summary": "Google 发布新版 Gemini Agent，支持单条连续对话、iMessage 集成与主动简报提醒，目前面向美、加、澳、韩免费开放；Gemini Live 挂断后也能继续后台干活。",
+   "how": "",
+   "endorsement": "",
+   "why": "个人日常 Agent 交互形态的新变化",
+   "source": "@GeminiApp",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GeminiApp/status/2132521556450701476"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50893169"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Gemini 新增 Agent 标签页，像发微信一样在一个对话里把杂事全交给它后台处理",
+   "relevance": "可留意其主动提醒和后台长任务交互方式，适合做内容选题",
+   "level": "入门",
+   "ts": "2026-12-14T17:02:00+00:00",
+   "score": 16363.609,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.347：后台自动压缩上下文 + 审查测试",
+   "summary": "Claude Code 本地会话默认开启后台自动压缩（可在 /config 关闭）；v2.1.347 新增 /eval-builder 测试 /code-review 效果，并在自动模式拦截操作时给出快捷放行提示（ctrl+x y）。",
+   "how": "",
+   "endorsement": "",
+   "why": "直接提升 Claude Code 日常使用流畅度",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2132513194094846332"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Claude Code 现在会在后台悄悄整理对话记忆，不用等它卡住再压缩，还新增了代码审查测试",
+   "relevance": "日常用 Claude Code 写长项目时，等待时间会明显变短",
+   "level": "开发者",
+   "ts": "2026-12-14T16:29:00+00:00",
+   "score": 3653.9915,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Kling 4.5 预览版发布：单次直出 45 秒视频 + 草稿模式",
+   "summary": "Kling 4.5 Preview 上线网页端，支持 3–45 秒单次成片、16,000 tokens 长剧本输入、18 种语言配音、480p 草稿模式（$0.014/秒）以及原生 MCP 和 CLI 支持。",
+   "how": "",
+   "endorsement": "",
+   "why": "视频生成时长与成本控制大幅进化",
+   "source": "@Kling_ai",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/Kling_ai/status/2132520998549307525"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/berryxia/status/2132519904096244149"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "可灵新版本一次能生成 45 秒完整视频，还支持用便宜的 480p 草稿模式先试错",
+   "relevance": "做 B 站短片或动画时，45 秒长镜头和低价草稿模式非常实用",
+   "level": "入门",
+   "ts": "2026-12-14T17:00:00+00:00",
+   "score": 67.2005,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google Antigravity v2.39.0：支持对话分支与自带 Key",
+   "summary": "Antigravity 发布 v2.39.0，支持分叉对话（Fork conversations）及自带 Gemini API Key，同时官方推出了冬季雪天主题。",
+   "how": "",
+   "endorsement": "",
+   "why": "读者主力工具之一的实用功能更新",
+   "source": "Google Antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.producthunt.com/products/google-antigravity"
+    },
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2132566425483235503"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "Google 的 AI 编程工具 Antigravity 现在可以把对话分叉成不同分支，还能用自己的 API 密钥",
+   "relevance": "你日常使用 Antigravity 时，可以用分支功能同时试两种设计方案",
+   "level": "进阶",
+   "ts": "2026-12-13T16:30:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "DeepSeek-V4.1-Flash-1214 开源：新增后台控屏与 3D 重建",
+   "summary": "DeepSeek 发布并开源 V4.1-Flash-1214，官网与 API 已同步更新且价格不变；支持并行工具调用、长程后台操作电脑，并能根据视频参考在 3D 中重建复杂动态场景。",
+   "how": "",
+   "endorsement": "",
+   "why": "开源高性价比模型的 Agent 与 3D 能力跃升",
+   "source": "@deepseek_ai",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [
+    "DeepSeek"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50889013"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "DeepSeek 新版免费开源模型上线，能后台操作电脑，还能把视频里的动态场景重建成 3D",
+   "relevance": "性价比极高，适合用来跑后台自动化任务或尝试视频转 3D",
+   "level": "开发者",
+   "ts": "2026-12-14T12:28:00+00:00",
+   "score": 43003.625,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "TabRetake：用一句话让 AI 自动重录产品演示视频",
+   "summary": "Show HN 新项目 TabRetake，通过 Playwright 和 FFmpeg 从 JSON 自动录制网页应用演示，支持直接用 Codex 或 Claude Code 一句话修改并重录。",
+   "how": "编辑 JSON 脚本或向 Codex / Claude Code 下达指令，驱动 Playwright 自动操作并由 FFmpeg 录制。",
+   "endorsement": "",
+   "why": "极省时间的软件演示视频自动化工具",
+   "source": "gnawbit/tabretake",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/gnawbit/tabretake"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50890206"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "改几行配置或对 AI 说一句话，就能自动用浏览器重录一遍软件操作演示视频",
+   "relevance": "做 B 站教程或展示自己做的小工具时，再也不用手动录屏剪辑了",
+   "level": "进阶",
+   "ts": "2026-12-14T14:10:00+00:00",
+   "score": 114.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "宝玉：别用 AI 10 倍制造垃圾，要用 AI 打磨 10 倍精品",
+   "summary": "宝玉分享观点称，2027 年做产品需要的是一流的做工、出色的设计和十足的用心，而不是用 AI 10 倍速制造垃圾内容。",
+   "how": "",
+   "endorsement": "",
+   "why": "对内容创作者与独立开发者的清醒提醒",
+   "source": "@dotey",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2132576486272172511"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "不要用 AI 批量水内容，未来的产品需要的是好设计、好做工和用心打磨",
+   "relevance": "做 B 站视频和视觉设计时，这句话值得放在桌边提醒自己",
+   "level": "入门",
+   "ts": "2026-12-14T20:40:00+00:00",
+   "score": 7.142,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "对比 Kling 4.5 与 Astra：同质化模板 vs 百花齐放",
+   "summary": "Orange 评论称，相比 GPT-6.3 Astra 作品的百花齐放，Kling 4.5 预热案例全是一个模板和画风，观众在正式发布前就已经看吐了。",
+   "how": "",
+   "endorsement": "",
+   "why": "帮助判断不同视频/视觉模型的风格上限",
+   "source": "@oran_ge",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [
+    "Kling",
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/oran_ge/status/2132613737375060204"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "有博主吐槽 Kling 4.5 的演示视频全是同一个模板画风，而 Astra 显得更加多元",
+   "relevance": "选视频或视觉模型时，警惕审美疲劳与模板化输出",
+   "level": "入门",
+   "ts": "2026-12-14T23:08:00+00:00",
+   "score": 1.1625,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "开发者吐槽：AI 编程让我把 Vim 快捷键忘得只剩 JK",
+   "summary": "开发者调侃“AI 编程害人不浅”，一年前熟练使用 Vim HJKL 各种快捷键，现在技能退化到只记得 JK。",
+   "how": "",
+   "endorsement": "",
+   "why": "社区对 AI 编程依赖度的真实写照",
+   "source": "@hylarucoder",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/hylarucoder/status/2132546327326367922"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "用了一年 AI 写代码，以前熟练的键盘快捷键退化到只会上下翻页了",
+   "relevance": "了解即可，AI 正在快速改变创作者和开发者的肌肉记忆",
+   "level": "入门",
+   "ts": "2026-12-14T18:40:00+00:00",
+   "score": 5.36,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.347：本地会话默认开启后台自动压缩上下文，新增 /eval-builder 测试代码审查效果。",
+   "tip": "当自动模式拦截了终端命令时，按 ctrl+x y 可设置为永久放行。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "macOS 桌面端上线 Skydive 实时视频流控屏（Pro/Business 可用），CLI 持续高频迭代至 rust-v0.180.0-alpha.1。",
+   "tip": "用 Skydive 测试本地构建时，可随时用语音或文字插话改变它的操作方向。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/OpenAIDevs/status/2132559140262416852"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "v2.39.0 上线对话分支（Fork）与自带 Gemini API Key，并推出冬季雪天主题。",
+   "tip": "做设计或写代码想同时试两条路时，直接 Fork 当前对话即可。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.producthunt.com/products/google-antigravity"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "v0.75.0-nightly.20261214：修复 Shell 注释与换行符解析时的 Bash 单词边界对齐问题。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 Hyperframes 配合 Claude Code 做一个 HTML 代码演示视频",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "半天",
+   "first_step": "打开 https://github.com/heygen-com/hyperframes 查看文档，让 Claude Code 帮你写一个带动画的 HTML 页面并渲染成 MP4。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/heygen-com/hyperframes"
+    }
+   ]
+  },
+  {
+   "title": "用 TabRetake 自动化录制你的网页小工具演示",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "30 分钟",
+   "first_step": "克隆 https://github.com/gnawbit/tabretake ，用一句话让 Claude Code 或 Codex 根据你的网页地址生成录制 JSON。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/gnawbit/tabretake"
+    }
+   ]
+  },
+  {
+   "title": "策划一期 B 站视频：《AI 已经能实时接管电脑和 3D 建城了》",
+   "use": "趋势",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "收集 OpenAI Skydive 实测片段与圣家堂 144 年 3D 延时案例，用“以前截图等半天，现在视频流直接控屏”作为视频开头。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/OpenAIDevs/status/2132559140262416852"
+    },
+    {
+     "label": "基于",
+     "url": "https://x.com/krishnerkar/status/2131877531280347304"
+    }
+   ]
+  },
+  {
+   "title": "试玩 Earshot 本地语音转文字，辅助中文剧本口述起草",
+   "use": "工作流",
+   "direction": "了解趋势",
+   "time": "30 分钟",
+   "first_step": "打开 https://huggingface.co/spaces/rjwittams/earshot 体验本地 GPU 语音转写效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/rjwittams/earshot"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "GPT-6.3 Astra 搭配 Tripo 或 fal 做 3D 游戏与短片成主流",
+   "Tripo 演示纯代码驱动的 38 秒路径追踪动画流程",
+   "HeyGen 开源 Hyperframes，支持用 HTML 写视频并渲染 MP4"
+  ],
+  "tips": [
+   "TabRetake 支持用一句话让 Codex/Claude Code 自动重录产品演示",
+   "Kling 4.5 预览版支持 45 秒单次成片、1.6 万字长剧本与草稿模式",
+   "Claude Code 后台自动压缩上下文，减少长对话等待时间"
+  ],
+  "agents": [
+   "OpenAI 推出 Skydive，实时视频流控屏比人工快 10 倍",
+   "Claude Code v2.1.347 新增 /eval-builder 测试代码审查效果",
+   "Google Antigravity v2.39.0 支持分支对话与自带 Gemini API Key"
+  ]
+ },
+ "routes": [
+  "Tripo 生成 3D 资产 → GPT-6.3 Astra 编写游戏逻辑",
+  "fal 生成模型与配音 → Blender 绑定 → UE5 搭建场景",
+  "Claude Code / Codex 编写 HTML → Hyperframes 渲染 MP4"
+ ],
+ "check_summary": "删除 1 条出处不在原始素材里的条目",
+ "removed": [
+  "32 分钟做出可玩的砂石拉力赛 3D 游戏 → https://x.com/N1njaCodex/status/2130261947807588796"
+ ],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 27267,
+  "completion_tokens": 7651,
+  "total_tokens": 36594,
+  "est_usd": 0.1109
+ }
+}
