@@ -1,0 +1,14 @@
+{
+  "summary": "删除 1 条出处不在原始素材里的条目",
+  "removed_items": [
+    "Dust 开源小模型：把图片或文字变成可编辑的 3D 代码 → https://x.com/ThiboNeveu/status/2132813383783141429"
+  ],
+  "number_warnings": [],
+  "model": "gemini-4-hydrogen",
+  "usage": {
+    "prompt_tokens": 27823,
+    "completion_tokens": 7860,
+    "total_tokens": 36276,
+    "est_usd": 0.1051
+  }
+}

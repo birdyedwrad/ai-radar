@@ -1,0 +1,759 @@
+{
+ "date": "2026-12-16",
+ "overview": "Claude Code 支持语音对话，Kling 4.5 与 Astra 3D/游戏作品集中刷屏",
+ "window_text": "最近 48 小时（截止 2026-12-15 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "用 Astra 做出类似王者荣耀的网页版 MOBA 游戏",
+   "summary": "作者使用 GPT-6.3 Astra、three.js 和 fal 制作了可直接在浏览器游玩的 3D 竞技场对战游戏，并持续新增了 10 个角色、酒店广场地图和角色皮肤。",
+   "how": "使用 GPT-6.3 Astra 编写游戏逻辑，three.js 负责 3D 渲染，fal 提供生成能力。",
+   "endorsement": "",
+   "why": "适合做 AI 游戏实测视频，也能参考其网页 3D 交互",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/kevin_t_ngo/status/2132721218138866059"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "GPT-6.3 Astra 写逻辑",
+    "three.js 搭场景",
+    "fal 生成素材"
+   ],
+   "platform": "X",
+   "plain": "有人用 AI 做出了一款类似王者荣耀的 3D 网页对战游戏，手机电脑都能玩。",
+   "relevance": "可拆解它的网页视觉与互动设计，当做 B 站选题",
+   "level": "入门",
+   "ts": "2026-12-15T06:15:00+00:00",
+   "score": 479.926,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Kling 4.5 一次直出 45 秒《雾山五行》水墨打斗",
+   "summary": "用 Kling 4.5 Preview 一次生成 45 秒《雾山五行》风格水墨打斗，包含高频刀枪快打、枯笔残影和原生鼓点唢呐配乐，全程未出现 2D 水墨风格漂移。",
+   "how": "通过提示词一次直出，未重复抽卡；此前也用 Gemini 写提示词测了广州塔怪兽大战。",
+   "endorsement": "",
+   "why": "2D 水墨风一致性与音画卡点对动画创作极有价值",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Kling",
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/liyue_ai/status/2132846705657971043"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Gemini 写提示词",
+    "Kling 4.5 Preview 生成"
+   ],
+   "platform": "X",
+   "plain": "国产视频模型一次生成 45 秒水墨风高燃打斗动画，鼓点和唢呐卡点很准。",
+   "relevance": "做动画短片和 B 站二创时，可直接拿来测分镜",
+   "level": "入门",
+   "ts": "2026-12-15T14:34:00+00:00",
+   "score": 30.72,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 桌面与网页端上线语音对话与隐私模式",
+   "summary": "Claude Code 在桌面端和网页端推出语音对话（Beta），按声波按钮即可口述需求；桌面端同步上线 Broadcast mode，自动遮蔽邮箱、IP、账单和密钥等敏感信息。",
+   "how": "在桌面端 Settings 中开启 Broadcast mode；语音功能支持 Pro、Max、Ultra 和 Team 订阅。",
+   "endorsement": "",
+   "why": "直接提升录屏出教程的安全性与日常交互效率",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2132951643415367772"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "现在可以直接按住麦克风对 Claude Code 说话写代码，还能一键隐藏屏幕上的隐私信息。",
+   "relevance": "录 B 站教程时开隐私模式能防泄密，语音改需求更顺手",
+   "level": "入门",
+   "ts": "2026-12-15T21:31:00+00:00",
+   "score": 4917.5575,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "三行提示词用 Astra + Tripo MCP 一次生成 3D 场景",
+   "summary": "作者仅用 3 行提示词结合 GPT-6.3 Astra 与 Tripo MCP 一次生成 3D 作品，获得 Tripo 官方转发点赞。",
+   "how": "三行提示词 + GPT-6.3 Astra + Tripo MCP。",
+   "endorsement": "@tripoai（回复）：三行提示词 + Astra + Tripo MCP，史诗级作品！",
+   "why": "三行提示词即可出 3D 场景，门槛极低",
+   "source": "@he__ta",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "GPT",
+    "Tripo"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/he__ta/status/2131735951580033167"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2132875658108035349"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "GPT-6.3 Astra",
+    "Tripo MCP"
+   ],
+   "platform": "X",
+   "plain": "只写了三行文字指令，AI 就联动 3D 生成工具一次性搭出了完整场景，获得 21 万浏览。",
+   "relevance": "适合快速搭建 3D 概念原型或动画背景",
+   "level": "进阶",
+   "ts": "2026-12-15T16:29:00+00:00",
+   "score": 1532.324,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Diffusers.js：图像、视频和音乐生成全在浏览器本地跑",
+   "summary": "开源项目 Diffusers.js 支持在浏览器本地运行图像、视频和音乐生成，无需服务器和订阅费，已支持 Qwen-Image 2.1、FLUX.3 Klein、Ideogram 4.6 等 8 个模型家族。",
+   "how": "纯浏览器端运行，无需后端服务。",
+   "endorsement": "@huggingface 转发，未附评论。",
+   "why": "零成本在网页里跑多模态生成，适合做个人小工具",
+   "source": "@xenovacom",
+   "uses": [
+    "小工具",
+    "动画视频"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/xenovacom/status/2132896217134682610"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/huggingface/status/2132929979478651253"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "浏览器本地运行 Diffusers.js"
+   ],
+   "platform": "X",
+   "plain": "不用连服务器也不用花钱买额度，打开浏览器就能直接生成图片、视频和音乐。",
+   "relevance": "做前端视觉小工具时可直接集成，零服务器成本",
+   "level": "进阶",
+   "ts": "2026-12-15T20:05:00+00:00",
+   "score": 346.6395,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 Codex 从零设计一架无人机并提前排查结构冲突",
+   "summary": "作者使用 Codex 从零完成无人机的电子与机械设计，并在实际采购前通过对话排查出零件装配尺寸不匹配的问题。",
+   "how": "使用 Codex 进行跨电子与机械工程的设计与干涉检查。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "展示了编程助手在硬件与结构设计中的跨界用法",
+   "source": "@forkbombETH",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/forkbombETH/status/2132892469188837810"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2132898742189588547"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Codex 辅助硬件与机械设计"
+   ],
+   "platform": "X",
+   "plain": "作者用编程助手从零设计无人机，在下单买零件前就先用 AI 检查出尺寸装不下的问题。",
+   "relevance": "了解即可",
+   "level": "进阶",
+   "ts": "2026-12-15T18:01:00+00:00",
+   "score": 58.284,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "H3EROS：带同步配乐的 AI 视频生成应用",
+   "summary": "Hugging Face Spaces 热门项目 H3EROS，支持直接在线体验带同步音轨的视频生成，目前获 160 赞。",
+   "how": "基于 Gradio 部署在 Hugging Face Spaces，打开网页即可试用。",
+   "endorsement": "",
+   "why": "开箱即用的音画同步视频生成，适合短片测试",
+   "source": "Daankular/H3EROS",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/Daankular/H3EROS"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "H3EROS 音画同步生成"
+   ],
+   "platform": "Hugging Face",
+   "plain": "Hugging Face 热门在线应用，输入想法就能生成自带同步背景音乐的视频。",
+   "relevance": "做短片或分镜概念测试时，省去单独找配乐的麻烦",
+   "level": "入门",
+   "ts": "2026-12-15T17:40:00+00:00",
+   "score": 160.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Nuv1：能自己 DIY 的口袋 AI 伴侣，自带独立小脾气",
+   "summary": "Product Hunt 上线项目 Nuv1，主打可 DIY 的口袋 AI 伴侣设备，拥有独立性格与情绪反馈。",
+   "how": "",
+   "endorsement": "",
+   "why": "有性格的 AI 硬件交互，适合做视觉与互动灵感参考",
+   "source": "Massimo Di Leo",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/nuv1"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "DIY 硬件 + 独立性格 AI"
+   ],
+   "platform": "Product Hunt",
+   "plain": "Product Hunt 上的新产品，一个可以自己动手做的口袋 AI 宠物，有自己的性格。",
+   "relevance": "了解即可，可作为硬件或互动设计灵感",
+   "level": "入门",
+   "ts": "2026-12-15T07:53:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "一句话让 Astra 生成极简聊天气泡配音短视频",
+   "summary": "作者用一段提示词让 GPT-6.3 Astra 回答知乎问题，并直接生成白底聊天气泡、黑色线条小人动画与 Seed Audio 男女声配音的竖屏视频。",
+   "how": "在提示词中明确规定开场方式、视觉元素（白底气泡+线条小人）、配音音色与背景音乐。",
+   "endorsement": "",
+   "why": "极简动画+配音模板可直接复用到 B 站内容创作",
+   "source": "@oran_ge",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "GPT",
+    "Seedance"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/oran_ge/status/2132775391508959742"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "GPT-6.3 Astra 一句话生成脚本与分镜",
+    "Seed Audio 配音"
+   ],
+   "platform": "X",
+   "plain": "用一段结构化提示词，让 AI 直接把知乎问答做成带配音和钢琴配乐的极简竖屏视频。",
+   "relevance": "非常适合用来批量制作 B 站轻科普或观点类短视频",
+   "level": "入门",
+   "ts": "2026-12-15T09:50:00+00:00",
+   "score": 129.2585,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google 发布音乐模型 Lyria 4，支持局部改曲与换风格",
+   "summary": "Google 推出 Lyria 4，支持生成和延长最长 5 分钟的 48kHz 音频，支持上传无声乐录音续写、局部段落编辑、曲风转换及跨语言歌词翻译。",
+   "how": "已在 Google AI Studio 和 Gemini API 上线。",
+   "endorsement": "",
+   "why": "局部编辑与曲风切换大幅提升视频配乐可控性",
+   "source": "@GoogleAIStudio",
+   "uses": [
+    "动画视频",
+    "游戏"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleAIStudio/status/2132899664890343450"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 新音乐模型能生成 5 分钟歌曲，还能只改某一段、换曲风或翻译歌词不跑调。",
+   "relevance": "做短片和动画配乐时，不用整首重抽，直接局部微调",
+   "level": "入门",
+   "ts": "2026-12-15T18:04:00+00:00",
+   "score": 4287.6855,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google AI Studio 免费发布应用上限升至 10 个",
+   "summary": "Google AI Studio 宣布免费发布应用数量从 2 个提升至 10 个，并新增内置 Firebase Firestore 实时数据库查看编辑器和零配置访问统计。",
+   "how": "",
+   "endorsement": "",
+   "why": "免费托管额度翻 5 倍，适合部署个人小项目",
+   "source": "@GoogleAIStudio",
+   "uses": [
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GoogleAIStudio/status/2132928835847168097"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google AI Studio 现在可以免费发布 10 个在线小应用，还自带实时数据和访问统计。",
+   "relevance": "做个人小工具或设计展示网页时，免费托管额度更宽裕",
+   "level": "入门",
+   "ts": "2026-12-15T20:00:00+00:00",
+   "score": 621.7145,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Nano Banana 3 支持图层级编辑与可编辑 SVG 输出",
+   "summary": "Nano Banana 3 带来图层级控制能力，支持在 Gemini API 中进行蒙版编辑以及实时可编辑的 SVG 矢量图输出。",
+   "how": "",
+   "endorsement": "",
+   "why": "可编辑 SVG 与图层控制精准契合视觉设计与动画需求",
+   "source": "@googledevs",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2132660846056935861"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Google 图像模型新增图层控制和蒙版编辑，还能直接输出可二次修改的矢量图。",
+   "relevance": "做海报、UI 和 SVG 动画时，终于能直接改图层了",
+   "level": "进阶",
+   "ts": "2026-12-15T02:15:00+00:00",
+   "score": 102.5315,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Codex 0.178.0 默认切换 GPT-6.3 Astra 并新增 /goal",
+   "summary": "Codex CLI 发布 0.178.0，符合条件的账号新对话默认使用 GPT-6.3 Astra，并支持在支持的对话中先单独运行 /goal 再发送任务。",
+   "how": "在对话中先输入 /goal，再发送具体任务描述。",
+   "endorsement": "",
+   "why": "默认模型升级且新增目标指令，适合复杂任务规划",
+   "source": "openai/codex",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 编程助手更新：新对话默认用最新 Astra 模型，还能用新指令先定目标再干活。",
+   "relevance": "用 Codex 写小工具时，可试试用 /goal 明确长期任务",
+   "level": "开发者",
+   "ts": "2026-12-15T22:15:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "让 AI 自己排查性能与体验问题的「首席工程师」提示词",
+   "summary": "分享一段实战提示词，要求 AI 以「首席工程师 + 最挑剔用户」身份，从首次打开到高频使用沿完整路径排查最慢和出错的体验。",
+   "how": "将提示词中的产品说明替换为自己的项目，让 AI 按用户任务路径逐一检查。",
+   "endorsement": "",
+   "why": "不用写测试代码也能让 AI 主动发现体验短板",
+   "source": "@vista8",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/vista8/status/2132831658042888510"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一段很实用的提示词：让 AI 扮演首席工程师和最挑剔的用户，顺着操作路径自己找卡顿和报错。",
+   "relevance": "写完小工具或网页后，用这段提示词让 AI 自己测一遍",
+   "level": "入门",
+   "ts": "2026-12-15T13:34:00+00:00",
+   "score": 125.4255,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "freefall：OpenAI Skydive 的开源本地平替，支持 macOS",
+   "summary": "GitHub 热门项目 freefall（6.2k 星）定位为 OpenAI Skydive 的开源替代品，支持 macOS 语音+屏幕控制，且可接入任意模型。",
+   "how": "基于 Python 构建，支持 Claude、Gemini 等多种模型。",
+   "endorsement": "",
+   "why": "开源免费且不绑定单一模型，适合极客尝鲜",
+   "source": "walidboulanouar/freefall",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "Claude",
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/walidboulanouar/freefall"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个叫 freefall 的开源项目，让你在 Mac 上也能用语音指挥任意大模型直接点击操作电脑。",
+   "relevance": "想体验语音控电脑但不想开高价订阅，可以先试这个",
+   "level": "开发者",
+   "ts": "2026-12-15T00:03:00+00:00",
+   "score": 310.75,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "AntiGravity-Unlocked：跨平台解锁 Google Antigravity 地区限制",
+   "summary": "开源工具 AntiGravity-Unlocked 支持 Windows 11、macOS、Linux 与 WSL2，覆盖桌面端、CLI、VSCode 扩展与 Remote SSH。",
+   "how": "",
+   "endorsement": "",
+   "why": "解决读者常用工具 Antigravity 的地区访问限制",
+   "source": "iliaoke/AntiGravity-Unlocked",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/iliaoke/AntiGravity-Unlocked"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个开源小工具，帮你在 Windows、Mac 或 Linux 上解锁 Google Antigravity 的地区限制。",
+   "relevance": "如果平时常用 Antigravity 但遇到地区报错，可备用",
+   "level": "开发者",
+   "ts": "2026-12-09T12:18:00+00:00",
+   "score": 14.700000000000001,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Ask HN 热议：AI 让效率暴涨后，怎么防止自己变笨？",
+   "summary": "HN 首页高赞讨论（516 分 / 382 评论），探讨在 AI 极大提升产出速度的背景下，如何避免沦为 Agent 的传话筒并持续积累真实技能。",
+   "how": "",
+   "endorsement": "",
+   "why": "高共鸣社区讨论，适合做 B 站观点类视频选题",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50906074"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "初级开发者在 HN 发帖求助：天天让 AI 代写代码，怎么避免自己变成只会传话的工具人？",
+   "relevance": "用 AI 辅助创作和写剧本时，也值得思考怎么保持核心能力",
+   "level": "入门",
+   "ts": "2026-12-15T15:26:00+00:00",
+   "score": 1548.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Skydive 实测：提速 10-20 倍后，电脑操作终于能用来共读和解说",
+   "summary": "作者发布 13 分钟实测解析，认为 Skydive 相比传统电脑操作提速 10 到 20 倍，使共读书籍、手把手教学、玩游戏和实时解说成为可用场景。",
+   "how": "",
+   "endorsement": "",
+   "why": "指出实时屏幕交互在教学与内容解说上的新机会",
+   "source": "@AlchainHust",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/AlchainHust/status/2132815139594494427"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "博主实测 OpenAI 新出的电脑操作功能，认为提速十几倍后，能用来手把手教学和实时解说游戏。",
+   "relevance": "可关注这种实时屏幕交互形态，未来能辅助做视频解说",
+   "level": "入门",
+   "ts": "2026-12-15T12:28:00+00:00",
+   "score": 31.698,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.348：hook 支持传入图片与文档路径，桌面/网页端上线语音对话与隐私模式，/buddy 限时回归。",
+   "tip": "录屏做教程前，在桌面端 Settings 开启 Broadcast mode 可自动遮蔽邮箱和密钥。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "0.178.0：新对话默认切换为 GPT-6.3 Astra，新增 /goal 指令先定目标再执行任务。",
+   "tip": "在支持的对话中先单独发送 /goal，再输入完整任务描述，减少偏航。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "v0.74.0：为网页搜索增加时间限制并在中止时停止重试，重构精简版 Node 22 Docker 运行时。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "官方博客发布 3 篇 Gemini 4 科学研究与蛋白质结构预测深度文章；社区出现跨平台地区解锁工具。",
+   "tip": "若遇到地区限制报错，可参考开源项目 AntiGravity-Unlocked。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/iliaoke/AntiGravity-Unlocked"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用极简聊天气泡模板做一条 B 站观点短视频",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "打开 @oran_ge 的原帖复制提示词，把问题换成「如何防止用 AI 后变笨」，生成测试短片。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/oran_ge/status/2132775391508959742"
+    }
+   ]
+  },
+  {
+   "title": "体验 Claude Code 语音对话与直播隐私模式",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "更新 Claude 桌面端，在 Settings 开启 Broadcast mode，按声波按钮口述一个小网页修改需求。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/ClaudeDevs/status/2132951643415367772"
+    }
+   ]
+  },
+  {
+   "title": "用「首席工程师」提示词体检手头的视觉/网页项目",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 @vista8 的原帖复制完整提示词，发给 Claude Code 让它按用户路径排查卡顿和空状态。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/vista8/status/2132831658042888510"
+    }
+   ]
+  },
+  {
+   "title": "策划一期「三行提示词做 3D / 网页游戏」实测视频",
+   "use": "游戏",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "试玩 @kevin_t_ngo 的网页版 MOBA 游戏并录屏，结合 @he__ta 的 3D 案例写一版中文口播脚本。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/kevin_t_ngo/status/2132721218138866059"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "GPT-6.3 Astra 搭配 three.js 与 fal 做出可玩网页版 MOBA 游戏",
+   "Kling 4.5 Preview 一次直出 45 秒《雾山五行》水墨打斗短片",
+   "Diffusers.js 让图像、视频与音乐模型直接在浏览器本地运行"
+  ],
+  "tips": [
+   "Claude Code 网页与桌面端新增语音对话与直播隐私模式",
+   "用「首席工程师 + 最挑剔用户」提示词让 AI 自己排查性能问题",
+   "Google AI Studio 免费发布额度升至 10 个，并内置实时数据库"
+  ],
+  "agents": [
+   "Claude Code v2.1.348 支持 hook 传入图片附件并新增语音对话",
+   "Codex 0.178.0 默认模型切为 GPT-6.3 Astra，新增 /goal 指令",
+   "Gemini CLI v0.74.0 优化网页搜索超时控制与 Docker 运行环境"
+  ]
+ },
+ "routes": [
+  "GPT-6.3 Astra → three.js → fal（网页游戏开发）",
+  "Gemini 生成提示词 → Kling 4.5 Preview（风格化动画短片）",
+  "GPT-6.3 Astra → Tripo MCP（三行提示词生成 3D 场景）"
+ ],
+ "check_summary": "删除 1 条出处不在原始素材里的条目",
+ "removed": [
+  "Dust 开源小模型：把图片或文字变成可编辑的 3D 代码 → https://x.com/ThiboNeveu/status/2132813383783141429"
+ ],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 27823,
+  "completion_tokens": 7860,
+  "total_tokens": 36276,
+  "est_usd": 0.1051
+ }
+}
