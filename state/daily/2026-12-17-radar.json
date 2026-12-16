@@ -1,0 +1,838 @@
+{
+ "date": "2026-12-17",
+ "overview": "Meta Muse Video 2 登顶视频榜，Google 推出全双工语音模型 Gemini Live Duplex 1。",
+ "window_text": "最近 48 小时（截止 2026-12-16 23:17 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "1.2 美元一键生成 30 秒成片，含 140 个自动剪辑镜头",
+   "summary": "作者在 Higgsfield 上用 Muse Video 2 纯文生视频，不附带任何素材，花费 1.20 美元（每秒 0.04 美元，720p）一次性生成 30 秒包含 140 个剪辑镜头的成片。",
+   "how": "使用 Higgsfield 平台上的 Meta Muse Video 2 模型，纯文本生成。",
+   "endorsement": "@AIatMeta（回复）：Video = Spooky Cost = Oowee 😮‍💨",
+   "why": "极低成本实现带剪辑节奏的短片，适合视频选题与分镜测试。",
+   "source": "@adilinthewild",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/adilinthewild/status/2133323511167058063"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/AIatMeta/status/2133330290877845700"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "纯文本提示词输入",
+    "Muse Video 2 生成并自动剪辑"
+   ],
+   "platform": "X",
+   "plain": "只用一段文字，AI 就直接生成并剪辑好一部 30 秒带情绪表演的短片。",
+   "relevance": "做 B 站短片或分镜概念测试时，成本极低且省去粗剪。",
+   "level": "入门",
+   "ts": "2026-12-16T22:35:00+00:00",
+   "score": 242.999,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 Muse Video 2 拍摄的两幕式科幻短片《CENSUS》",
+   "summary": "作者受邀提前测试 Meta Muse Video 2，将模型测试过程融入剧情结构，制作了两幕式短片《CENSUS》。",
+   "how": "使用 Meta Muse Video 2 的文生视频能力。",
+   "endorsement": "@AIatMeta 转发，未附评论。",
+   "why": "把技术测试融入剧本叙事，是很棒的 B 站内容选题思路。",
+   "source": "@TheoMediaAI",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/TheoMediaAI/status/2133323165887566283"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/AIatMeta/status/2133328845017432472"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Muse Video 2 文生视频",
+    "两幕式短片结构编排"
+   ],
+   "platform": "X",
+   "plain": "创作者把模型测试过程直接编进剧本，拍出一部两幕式 AI 短片。",
+   "relevance": "适合参考如何用叙事结构包装 AI 视频测试，做成 B 站专栏或短片。",
+   "level": "入门",
+   "ts": "2026-12-16T22:30:00+00:00",
+   "score": 40.713,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "寓言短片《零碎之物的守护者》：720p 下的连贯续写体验",
+   "summary": "作者使用 Meta Muse Image 2 和 Muse Video 2 制作寓言短片《THE KEEPERS OF ODDS AND ENDS》，重点体验了视频续写功能。",
+   "how": "结合 Muse Image 2 和 Muse Video 2，利用视频续写功能保持故事连贯。",
+   "endorsement": "@AIatMeta 转发，未附评论。",
+   "why": "展示如何用续写功能串联完整故事短片。",
+   "source": "@henrydaubrez",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/henrydaubrez/status/2133324104480829791"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/AIatMeta/status/2133328280598233450"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Muse Image 2 设定画面",
+    "Muse Video 2 续写与生成视频"
+   ],
+   "platform": "X",
+   "plain": "用新模型连续生成并续写镜头，做出一部完整童话寓言短片。",
+   "relevance": "验证了图生视频+续写镜头做长故事的可行性。",
+   "level": "入门",
+   "ts": "2026-12-16T22:27:00+00:00",
+   "score": 40.6,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 Codex + GPT-6.3 Astra 做出能纠错的“钢琴私教”",
+   "summary": "作者在 Codex 中调用 GPT-6.3 Astra 做出第一版钢琴练习助手，能将乐谱与练习视频同步、在琴键上标出错误音符、提示节奏不稳并给出踏板建议。",
+   "how": "在 Codex 中使用 GPT-6.3 Astra 构建多模态视频与乐谱分析应用。",
+   "endorsement": "@OpenAIDevs（回复）：@onemoresushi very cool!",
+   "why": "结合多模态识别与 Codex 开发垂直小工具的典型案例。",
+   "source": "@onemoresushi",
+   "uses": [
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/onemoresushi/status/2132482658496049480"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2133265786143658143"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [
+    "GPT-6.3 Astra 识别乐谱与视频",
+    "Codex 编写钢琴私教应用"
+   ],
+   "platform": "X",
+   "plain": "一个能看懂你弹琴视频、同步乐谱并标出弹错音符的 AI 练习工具。",
+   "relevance": "展示用 AI 编程工具做垂直小工具的绝佳范例，周末就能复刻思路。",
+   "level": "进阶",
+   "ts": "2026-12-16T18:19:00+00:00",
+   "score": 59.411500000000004,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "给 AI 看两张照片，GPT-6.3 Astra 直接找出缺失的拼图",
+   "summary": "作者将放置数月的拼图摊开，给 GPT-6.3 Astra 看缺了一块的拼图和散落拼图的两张照片，模型成功定位了缺失的那一块。",
+   "how": "向 GPT-6.3 Astra 输入两张对比图片进行视觉推理。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "直观展示最新视觉模型的精细空间匹配能力。",
+   "source": "@RezAIT00",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/RezAIT00/status/2133210044057743550"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2133262455996662262"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "拍摄两张拼图照片",
+    "GPT-6.3 Astra 视觉定位缺失块"
+   ],
+   "platform": "X",
+   "plain": "把散落的拼图和缺一块的画面拍给 AI，它直接帮你找到对应那一块。",
+   "relevance": "了解多模态模型在极细微视觉匹配上的新能力。",
+   "level": "入门",
+   "ts": "2026-12-16T18:06:00+00:00",
+   "score": 170.914,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Wan2.2 14B 自定义 Lora 图生视频在线空间（免算力费）",
+   "summary": "Hugging Face 热门 Space，提供 Wan2.2 14B 图生视频模型的快速选项与自定义 Lora 支持，基于 ZeroGPU 免费运行。",
+   "how": "基于 Gradio 搭建，支持设置预设与 ZeroGPU 推理。",
+   "endorsement": "",
+   "why": "免费在线体验 Wan2.2 图生视频与自定义风格。",
+   "source": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "上传图片与自定义 Lora",
+    "Wan2.2 14B 生成图生视频"
+   ],
+   "platform": "Hugging Face",
+   "plain": "在网页上免费试跑 Wan2.2 大模型，支持挂载自定义画风微调。",
+   "relevance": "做定格或特定画风动画测试时，可直接白嫖在线算力。",
+   "level": "入门",
+   "ts": "2026-12-09T06:30:00+00:00",
+   "score": 59.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Qwen 2511 + FLUX.2 Klein 组合修图空间",
+   "summary": "Hugging Face 热门修图空间（515 赞），结合 Qwen 2511 的图像编辑能力与 FLUX.2 Klein 的画质增强能力。",
+   "how": "使用 Gradio 串联 Qwen 2511 与 FLUX.2 Klein。",
+   "endorsement": "",
+   "why": "双模型接力修图，适合视觉设计与海报素材处理。",
+   "source": "AST-1320/Qwen-2511-Plus-Flux.2-klein",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Qwen 2511 编辑图像",
+    "FLUX.2 Klein 增强画质"
+   ],
+   "platform": "Hugging Face",
+   "plain": "先用千问模型按指令改图，再用 FLUX 模型把画面质感拉满。",
+   "relevance": "做海报、网页配图或设计素材精修时，可直接打开网页用。",
+   "level": "入门",
+   "ts": "2026-12-04T20:48:00+00:00",
+   "score": 515.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Google Lyria 4：支持分轨编辑与混音的 AI 音乐工具",
+   "summary": "Google Lyria 4 登上 Product Hunt，支持通过歌曲规划生成音乐，并可对分轨（stems）进行编辑和混音。",
+   "how": "",
+   "endorsement": "",
+   "why": "分轨编辑让短片配乐更容易贴合视频节奏。",
+   "source": "Product Hunt",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/google"
+    }
+   ],
+   "top": false,
+   "category": "音乐",
+   "pipeline": [
+    "输入歌曲规划",
+    "Google Lyria 4 生成并分轨混音"
+   ],
+   "platform": "Product Hunt",
+   "plain": "Google 的新音乐生成工具，不仅能写歌，还能把人声和乐器分开微调。",
+   "relevance": "做 B 站短片或动画时，能自己定制无版权背景音乐并微调。",
+   "level": "入门",
+   "ts": "2026-12-15T18:02:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Opendive：开源跨平台的桌面端 AI 操控替代品",
+   "summary": "Opendive 是面向 Windows 和 macOS 的开源 Skydive 替代方案，提供桌面端 AI 自动化操控能力。",
+   "how": "",
+   "endorsement": "",
+   "why": "开源免费替代方案，降低桌面自动化门槛。",
+   "source": "Product Hunt",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/opendive-2"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "OpenAI Skydive 的开源替代品，支持 Windows 和 Mac 电脑。",
+   "relevance": "想低成本体验 AI 自动帮你点鼠标、操作电脑软件可以关注。",
+   "level": "进阶",
+   "ts": "2026-12-16T04:42:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google 发布 Gemini Live Duplex 1：能边看边听边插话的语音模型",
+   "summary": "Google 推出全双工实时语音模型 Gemini Live Duplex 1（支持边看、边听、边说）以及支持 70+ 语言、2000+ 音色的生产级语音模型 Gemini Live 1。",
+   "how": "",
+   "endorsement": "",
+   "why": "全双工交互改变头脑风暴与实时协作体验。",
+   "source": "@googledevs",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/googledevs/status/2133292393105698876"
+    },
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=fUG4HaMqnek"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "不像以前只能一句一句对讲，这个新模型能看着你的屏幕或摄像头，像真人一样随时插话讨论。",
+   "relevance": "写剧本或做设计时，可以开着屏幕共享让它实时给反馈。",
+   "level": "入门",
+   "ts": "2026-12-16T20:05:00+00:00",
+   "score": 97.788,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.349：支持订阅 MCP 事件与内置文档搜索",
+   "summary": "Claude Code 发布 v2.1.349–v2.1.351，新增订阅 MCP 服务器事件功能（Pro/Max/Ultra 测试版）以及内置 Claude Platform 插件用于搜索 API 文档。",
+   "how": "",
+   "endorsement": "",
+   "why": "提升 MCP 联动能力，减少查文档来回切换。",
+   "source": "Claude Code",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Claude Code 现在能主动接收外部工具的消息通知，还能直接在里面查官方开发文档。",
+   "relevance": "用 Claude Code 写小工具或配自动化流程时，查文档和联动更省事。",
+   "level": "开发者",
+   "ts": "2026-12-16T18:15:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini Mac 版免费开放电脑操控，Windows 版新增 Alt+G 浮窗",
+   "summary": "Gemini Mac 版免费开放后台 Computer Use、连接苹果原生应用及侧边预览生成文件；Windows 版新增 Alt+G 迷你浮窗、窗口共享与本地文件夹连接。",
+   "how": "",
+   "endorsement": "",
+   "why": "免费桌面自动化与快捷浮窗直接提升日常效率。",
+   "source": "@GeminiApp",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/GeminiApp/status/2133238511910396355"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/joshwoodward/status/2133241072449110220"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Mac 用户免费让 Gemini 在后台帮你点鼠标填表，Windows 用户按 Alt+G 就能呼出小窗。",
+   "relevance": "整理素材文件夹、写稿时随时呼出浮窗问问题非常顺手。",
+   "level": "入门",
+   "ts": "2026-12-16T16:31:00+00:00",
+   "score": 4246.584,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google Antigravity 正式支持 Google Workspace 账号",
+   "summary": "Google Antigravity 现已支持 Google Workspace 账号，覆盖桌面应用、命令行及 IDE 扩展，支持按用户配额或预付按量付费。",
+   "how": "",
+   "endorsement": "",
+   "why": "读者常用工具之一，账号体系打通更方便。",
+   "source": "@antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2132979003937968482"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "用企业或团队版 Google 账号也能直接登录使用 Antigravity 编程工具了。",
+   "relevance": "如果你用 Workspace 账号办公，现在可以无缝切入 Antigravity。",
+   "level": "进阶",
+   "ts": "2026-12-15T23:19:00+00:00",
+   "score": 2267.5465,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Kling 4.5 Preview 技巧：首帧参考图 + 风格提示词规避版权",
+   "summary": "作者分享 Kling 4.5 Preview 实测技巧：利用首帧参考图锁定画面，提示词中规避版权角色名，专注于描述 2D 作画线条、透视与光影规格即可生成高燃动画。",
+   "how": "上传首帧参考图，在提示词中详细限定作画风格、帧率质感与禁止项（如禁止转为 3D）。",
+   "endorsement": "",
+   "why": "可直接复用的 2D 动作动画提示词思路。",
+   "source": "@liyue_ai",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Kling"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/liyue_ai/status/2133215301949141249"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "想做特定动漫风格的打斗视频，只需放一张首帧图，提示词只写画风不写角色名。",
+   "relevance": "做二创或热血 2D 动画风格短片时，这套提示词模板能直接复用。",
+   "level": "进阶",
+   "ts": "2026-12-16T14:58:00+00:00",
+   "score": 97.8495,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Diffusers.js：在浏览器里本地跑图、视频和音乐生成",
+   "summary": "Hugging Face 发布 Diffusers.js，通过 WebGPU 在浏览器端本地运行 Qwen-Image 2.1、FLUX.3 Klein、Wan 2.1 等模型，直读 safetensors/GGUF 权重。",
+   "how": "在 Chrome/Edge 中安装 preview 版，首次运行下载模型权重后即可本地推理。",
+   "endorsement": "",
+   "why": "零服务器成本在前端跑通生图生视频。",
+   "source": "@xiaohu",
+   "uses": [
+    "小工具",
+    "动画视频"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2133032386518736907"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "不用买接口密钥也不用配服务器，打开浏览器就能调用自己电脑显卡生成图片和视频。",
+   "relevance": "适合做纯本地隐私向的创意小工具，提示词完全不离机。",
+   "level": "开发者",
+   "ts": "2026-12-16T02:52:00+00:00",
+   "score": 58.653,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Codex 线程启动延迟优化 75%，并发布 0.180.0-alpha.2",
+   "summary": "Codex 团队在 macOS 上将线程启动延迟降低了约 75%（从 3.34 秒降至 0.87 秒），同时发布了 0.180.0-alpha.2 版本。",
+   "how": "",
+   "endorsement": "",
+   "why": "核心编程 Agent 性能大幅提速。",
+   "source": "@simonw",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/simonw/status/2133049126451544567"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Codex 在 Mac 上的启动等待时间从 3 秒多缩短到不到 1 秒。",
+   "relevance": "日常用 Codex 写小项目时，响应速度明显变快。",
+   "level": "开发者",
+   "ts": "2026-12-16T03:58:00+00:00",
+   "score": 848.3595,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini CLI 发布 v0.76.0-nightly",
+   "summary": "Gemini CLI 发布 v0.76.0-nightly.20261216，汇总了 v0.75.0-preview.0 与 v0.74.0 的更新日志。",
+   "how": "",
+   "endorsement": "",
+   "why": "保持对常用命令行 Agent 更新的关注。",
+   "source": "Gemini CLI",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Google 的命令行 AI 编程工具更新到最新每夜构建版。",
+   "relevance": "了解即可。",
+   "level": "开发者",
+   "ts": "2026-12-16T01:12:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Anthropic 内部数据：给 Agent 扩编组团，冲刺速度提升 10 倍",
+   "summary": "Anthropic 内部数据显示，5300 名员工背后有 4.3 万个 Claude 智能体在线协同；实验表明 100 个智能体冲刺到 95% 分数的速度是 10 个的 10 倍，输出消耗仅多 1.14 倍。",
+   "how": "",
+   "endorsement": "",
+   "why": "多 Agent 协同是提升交付速度的新方向。",
+   "source": "@dotey",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2132997917342359914"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "与其死磕单个 AI 变聪明，让 100 个 AI 组队干活能把交付速度拉快 10 倍。",
+   "relevance": "做复杂项目时，可以考虑让多个 AI 分工并行而不是单线程死磕。",
+   "level": "入门",
+   "ts": "2026-12-16T00:35:00+00:00",
+   "score": 133.819,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Stripe 数据：SaaS 行业自 10 月起全面负增长，客单价越高退订越多",
+   "summary": "根据 Stripe 18.2 万家企业数据，48 个年营收超 10 万美元的 SaaS 群体中有 39 个在萎缩，11 月客户流失率达 7.62%，客单价超 500 美元的产品退订最多。",
+   "how": "",
+   "endorsement": "",
+   "why": "解释了为什么现在自己动手做小工具越来越划算。",
+   "source": "@xiaohu",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/xiaohu/status/2133123211038793868"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "越来越多人用 AI 自己做小工具，传统按月收费的软件正在被大量退订。",
+   "relevance": "印证了用 Claude Code 自己攒小工具替代付费软件的趋势。",
+   "level": "入门",
+   "ts": "2026-12-16T08:52:00+00:00",
+   "score": 25.747,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "fast.ai：AI 正在削弱数十年来关于“有效解决问题”的研究成果",
+   "summary": "fast.ai 文章引发 Hacker News 热议（318 赞 / 139 评论），探讨过度依赖 AI 求解对人类发现和定义问题能力的负面影响。",
+   "how": "",
+   "endorsement": "",
+   "why": "值得留意的反向思考，适合做视频观点素材。",
+   "source": "fast.ai",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50921804"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "太依赖 AI 直接给答案，反而让人丧失了“发现真问题”的能力。",
+   "relevance": "提醒我们在用 AI 写剧本或做设计时，保留自己定义问题的思考。",
+   "level": "入门",
+   "ts": "2026-12-16T16:23:00+00:00",
+   "score": 954.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.349–v2.1.351：新增订阅 MCP 服务器事件（测试版）与内置 Claude Platform 文档搜索插件。",
+   "tip": "在写需要调用 Claude API 的小工具时，可直接让它内置搜索最新官方文档。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "0.180.0-alpha.2：macOS 上线程启动延迟降低约 75%（3.34s 降至 0.87s）。",
+   "tip": "搭配 GPT-6.3 Astra 可快速构建带视频/音频实时分析的垂直小应用。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "正式支持 Google Workspace 账号，覆盖桌面应用、CLI 和 IDE 扩展。",
+   "tip": "使用 Workspace 团队账号的用户现在可以直接登录使用，无需切回个人号。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2132979003937968482"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "v0.76.0-nightly.20261216：同步 v0.75.0-preview.0 与 v0.74.0 更新。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "拍一期 B 站视频：1.2 美元让 AI 自己拍并剪完 140 个镜头",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开 @adilinthewild 和 @TheoMediaAI 的 X 原帖，收集 Muse Video 2 的成片案例与成本数据作为视频开头。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/adilinthewild/status/2133323511167058063"
+    }
+   ]
+  },
+  {
+   "title": "用 Qwen 2511 + FLUX.2 Klein 免费精修一组海报或网页配图",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Hugging Face Spaces 上的 Qwen-2511-Plus-Flux.2-klein 空间，上传一张草图测试修图与画质增强效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein"
+    }
+   ]
+  },
+  {
+   "title": "体验 Gemini Live Duplex 1 全双工语音，边看屏幕边聊剧本",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Google AI Studio 试用 Gemini Live Duplex 1，尝试在共享屏幕状态下口头讨论剧本大纲。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/googledevs/status/2133292393105698876"
+    }
+   ]
+  },
+  {
+   "title": "用 Claude Code 试着接一个本地 WebGPU 生图小页面",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "一个周末",
+   "first_step": "对 Claude Code 说：“帮我查一下 Hugging Face 新出的 Diffusers.js，搭建一个能在浏览器本地跑生图的极简网页。”",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/xiaohu/status/2133032386518736907"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Meta 官方密集转发 Muse Video 2 短片，可自动剪辑 30 秒内 140 个镜头",
+   "用 Codex + GPT-6.3 Astra 做出能同步乐谱、纠错的钢琴私教",
+   "HF Spaces 上线 Qwen 2511 + FLUX.2 Klein 图像编辑与增强工具"
+  ],
+  "tips": [
+   "Kling 4.5 Preview 可用首帧参考图+风格提示词规避版权角色",
+   "Diffusers.js 支持在浏览器本地用 WebGPU 跑图、视频和音乐生成",
+   "Gemini Mac 版免费开放后台操控电脑，Windows 版新增 Alt+G 浮窗"
+  ],
+  "agents": [
+   "Claude Code 新增订阅 MCP 服务器事件与内置文档搜索",
+   "Codex 线程启动延迟从 3.34 秒降至 0.87 秒",
+   "Antigravity 正式支持 Google Workspace 企业与团队账号"
+  ]
+ },
+ "routes": [
+  "Muse Image 2 定风格 → Muse Video 2 生成并自动剪辑成片",
+  "Qwen-2511 编辑图像 → FLUX.2 Klein 增强画质",
+  "GPT-6.3 Astra 视觉识别 → Codex 编写交互逻辑"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 27238,
+  "completion_tokens": 8646,
+  "total_tokens": 37434,
+  "est_usd": 0.1173
+ }
+}
