@@ -1,636 +1,745 @@
-# AI Radar 每日原始情报 (2026-12-17)
+# AI Radar 每日原始情报 (2026-12-18)
 
-- 生成时间: `2026-12-16 23:17:57 UTC`
+- 生成时间: `2026-12-17 23:18:19 UTC`
 - 时间窗口: 最近 `48` 小时
-- 收录条目: `149` 条
+- 收录条目: `172` 条
 
 ## 1. 官方点名的社区作品
 
 ### 官方点名的社区作品
 
-- **[@higgsfield: Muse Video 2 from @Meta debuts at #1 in Text-to-Video on the Higgsfield Arena video leade…](https://x.com/higgsfield/status/2133330887656026606)**
-  - X 官方号点名 · 2026-12-16 22:55 UTC · by @higgsfield · 17,691 views · 224 likes / 100 RTs / 99 bookmarks · `#x` `#official_pick` `#转发`
-  - Muse Video 2 from @Meta debuts at #1 in Text-to-Video on the Higgsfield Arena video leaderboard. - Score: 1136 - Win rate: 66.5% - Strongest in Acting and VFX Integration - +40 points over Kling 4.5 Preview Ranked by blind head-to-head votes. Now live on Higgsfield. https://t.co/APulX3D84o
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133335253905441207)
-- **[@claireszhou: New Muse Video & Image models are rolling out in Muse & Muse Code natively and available…](https://x.com/claireszhou/status/2133329110495854989)**
-  - X 官方号点名 · 2026-12-16 22:49 UTC · by @claireszhou · 1,924 views · 17 likes / 4 RTs / 1 bookmarks · `#x` `#official_pick` `#转发`
-  - New Muse Video & Image models are rolling out in Muse & Muse Code natively and available direct in API As an ex-ballerina, can confirm this multi-shot output is en pointe ;) from the spotting in turns to the physics of the tutu to the small extension of the spotlight dancer at the end Have fun!!
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133333598874824981)
-- **[@Uncanny_Harry: I was given early access to @Meta's muse video and was really impressed with it's feature…](https://x.com/Uncanny_Harry/status/2133329668854231265)**
-  - X 官方号点名 · 2026-12-16 22:45 UTC · by @Uncanny_Harry · 5,463 views · 57 likes / 9 RTs / 24 bookmarks · `#x` `#official_pick` `#转发`
-  - I was given early access to @Meta's muse video and was really impressed with it's features. First thing that struck me was the subtlety and contextual understanding of the acting, understated and believable without extended prompting. Then the clarity of text and reflections both of which were generated in model. But the real stand out feature is extend, we can now extended clips seamlessly no colour shift, grade or frame size bump, just a seamless extension of your shot. Two shots in this video are extensions, see if you can guess which ones. At present it's only 720p but as soon as we have a 1080p version I will be using this feature in my professional workflows. So much potential in this model, as things stand, for me it's the west's best hope at producing something to rival the Chinese. 👀All this was made with 3 images prompts and text. Next I will be giving it a spin with some video/blender references.
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133332736286818599)
-- **[@madmadhere: @higgsfield Muse Video 2 is cracked at BTS shoots. It even understands the specific camer…](https://x.com/madmadhere/status/2133324120045842789)**
-  - X 官方号点名 · 2026-12-16 22:38 UTC · by @madmadhere · 7,154 views · 197 likes / 178 RTs / 91 bookmarks · `#x` `#official_pick` `#转发`
-  - @higgsfield Muse Video 2 is cracked at BTS shoots. It even understands the specific cameras used in each era prompt: “BTS of Ronald Reagan’s famous speech, shot on a camera from the 1980s” $0.04/second of gen https://t.co/MZlN60aVWa
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133330868798415227)
-- **[@adilinthewild: I one-shotted this on @higgsfield Muse Video 2 for $1.20… text-to-video, 0 assets attache…](https://x.com/adilinthewild/status/2133323511167058063)**
-  - X 官方号点名 · 2026-12-16 22:35 UTC · by @adilinthewild · 17,998 views · 234 likes / 152 RTs / 124 bookmarks · `#x` `#official_pick` `#回复`
-  - I one-shotted this on @higgsfield Muse Video 2 for $1.20… text-to-video, 0 assets attached 3 things stand out to me: - The model edits the video end to end, giving you the final edited output. Makes up to 140 cuts in a 30-second video - $0.04 per second at 720p - Human emotions and acting
-  - 官方点名: @AIatMeta（回复） · 官方原话: @adilinthewild @higgsfield Video = Spooky Cost = Oowee 😮‍💨 · [官方原帖](https://x.com/AIatMeta/status/2133330290877845700)
-- **[@techhalla: Meta just dropped Muse Video 2 and I've spent the last few days testing it in early acces…](https://x.com/techhalla/status/2133323010308477261)**
-  - X 官方号点名 · 2026-12-16 22:30 UTC · by @techhalla · 13,447 views · 73 likes / 10 RTs / 57 bookmarks · `#x` `#official_pick` `#转发`
-  - Meta just dropped Muse Video 2 and I've spent the last few days testing it in early access.. and now I can tell you the AI video race just got a lot more interesting! What makes it different + my full workflow for creating music videos like this one 👇 What stood out to me: • This model is genuinely smart. It can actually solve problems on its own (I'll show you some examples soon) • Spatial understanding unlike anything I've seen in other video models • Incredible understanding of culture and time periods. Everything feels authentic and in the right place. No weird artifacts • Huge potential for video editing, VFX, motion graphics and text • The extend feature is insane (more on that very soon) • Native 720p generation • Audio-to-video: feed it a track and watch it perform • Omni-reference: combine images, video and audio in a single prompt How I made this music video with Muse Video 2 (full tutorial in the video): 1. Create one master shot of the band, then generate 8 starting…
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133328910083309670)
-- **[@TheoMediaAI: Presenting: CENSUS A Short Film in Two Acts, Created with Meta Muse Video 2 I was given e…](https://x.com/TheoMediaAI/status/2133323165887566283)**
-  - X 官方号点名 · 2026-12-16 22:30 UTC · by @TheoMediaAI · 3,426 views · 39 likes / 6 RTs / 4 bookmarks · `#x` `#official_pick` `#转发`
-  - Presenting: CENSUS A Short Film in Two Acts, Created with Meta Muse Video 2 I was given early access to Meta's new video model and invited to make a short film with it. With CENSUS, I wanted to build the testing process into the structure of the film itself. Act I showcases the model's Text-to-Video capabilities, while Act II focuses on Image-to-Video and Reference-to-Video. I'll have more details on the channel later this week in my usual behind-the-scenes breakdown. But for now, I hope you enjoy this Census report...
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133328845017432472)
-- **[@TomLikesRobots: Big news! Muse Video 2 and Muse Image 2 launch today. I was lucky enough to partner with…](https://x.com/TomLikesRobots/status/2133327585085907445)**
-  - X 官方号点名 · 2026-12-16 22:29 UTC · by @TomLikesRobots · 5,615 views · 45 likes / 11 RTs / 18 bookmarks · `#x` `#official_pick` `#转发`
-  - Big news! Muse Video 2 and Muse Image 2 launch today. I was lucky enough to partner with Meta for early access to both models via the API. I started experimenting with text, detail and character consistency and ended up making a short British crime drama. Here's a taste of Before Nine. A little about how I made it below 🧵
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133328725055869094)
-- **[@henrydaubrez: THE KEEPERS OF ODDS AND ENDS: A fable made with @Meta Muse Video 2. 🎞️✨ 🎬 MAKING OF BELOW…](https://x.com/henrydaubrez/status/2133324104480829791)**
-  - X 官方号点名 · 2026-12-16 22:27 UTC · by @henrydaubrez · 3,200 views · 39 likes / 6 RTs / 14 bookmarks · `#x` `#official_pick` `#转发`
-  - THE KEEPERS OF ODDS AND ENDS: A fable made with @Meta Muse Video 2. 🎞️✨ 🎬 MAKING OF BELOW 👇 I had early access to @Meta's Muse Image and Video 2, and I have to say, despite it currently being 720p, I had a really good time with it. Some notes from my experience: 🔗 Being able to continue a video with the next one made it possible to put together a 9+ minute narrative piece in only 10 days. 🎨 Text to video has an impressively wide range of styles and understanding. 🎯 Prompt adherence has been excellent, which kept my rerolls low. I suspect that's also tied to your assets and the style you're going for, but that's to be confirmed. 🫠 My only pet peeve: melting artifacts on fast movements. I hope they fix that soon. ✍️ In the end I spent far more time on narration, pacing and story, and a lot less on fixing shots. That's the part I care about. This is my experience. Yours might differ when you get to use it. I'm definitely looking forward to more, and it's refreshing to see more…
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133328280598233450)
-- **[@alexandr_wang: 🚨 MODEL LAUNCH 🚨 1/ muse video 2 & muse image 2 are here! the model now generates, extend…](https://x.com/alexandr_wang/status/2133321672648524212)**
-  - X 官方号点名 · 2026-12-16 22:27 UTC · by @alexandr_wang · 66,357 views · 1,228 likes / 117 RTs / 287 bookmarks · `#x` `#official_pick` `#转发`
-  - 🚨 MODEL LAUNCH 🚨 1/ muse video 2 & muse image 2 are here! the model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories. check out this video that @henrydaubrez made: https://t.co/Y8QrRTKB7v
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133328251397263595)
-- **[@alexandr_wang: 🚨 MUSE LAUNCH ALERT 🚨 muse video 2 and muse image 2 starting to roll out today in muse! a…](https://x.com/alexandr_wang/status/2133325072886898842)**
-  - X 官方号点名 · 2026-12-16 22:27 UTC · by @alexandr_wang · 42,057 views · 570 likes / 41 RTs / 59 bookmarks · `#x` `#official_pick` `#转发`
-  - 🚨 MUSE LAUNCH ALERT 🚨 muse video 2 and muse image 2 starting to roll out today in muse! also powering new features across ig, edits, and whatsapp muse is now the ultimate creative partner (and the secret weapon behind my meme game). try it out now: https://t.co/kq1yS7JmZN https://t.co/FHpJaqzzlo
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133328207025955193)
-- **[@Intelligence_ai: Muse Video 2 by @AIatMeta is the #1 video model in the world, making Meta the #1 video la…](https://x.com/Intelligence_ai/status/2133322075997983214)**
-  - X 官方号点名 · 2026-12-16 22:27 UTC · by @Intelligence_ai · 35,108 views · 245 likes / 30 RTs / 66 bookmarks · `#x` `#official_pick` `#转发`
-  - Muse Video 2 by @AIatMeta is the #1 video model in the world, making Meta the #1 video lab overall. It leads by the largest margin of all the models in the top 20, putting it far ahead of the field. At an average of 36s per generation, Muse Video 2 is faster than 90% of the entire video model field. Congrats to the @AIatMeta team on creating the best video model of the year!
-  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133328093511328199)
-- **[@mweinbach: Gemini Agent is fantastic and it's really powerful because of Sign In with Google being s…](https://x.com/mweinbach/status/2133307013937479754)**
-  - X 官方号点名 · 2026-12-16 22:00 UTC · by @mweinbach · 16,383 views · 304 likes / 11 RTs / 21 bookmarks · `#x` `#official_pick` `#转发`
-  - Gemini Agent is fantastic and it's really powerful because of Sign In with Google being so universally accepted. It can log into your accounts without your passwords with it, and it's just so good.
-  - 官方点名: @GeminiApp（转发） · [官方原帖](https://x.com/GeminiApp/status/2133321363079528872)
-- **[@onemoresushi: Tried GPT-6.3 Astra in Codex to built piano sensei🎹🎶 Even the first version works beyond…](https://x.com/onemoresushi/status/2132482658496049480)**
-  - X 官方号点名 · 2026-12-16 18:19 UTC · by @onemoresushi · 8,823 views · 55 likes / 5 RTs / 36 bookmarks · `#x` `#official_pick` `#回复` `#转发`
-  - Tried GPT-6.3 Astra in Codex to built piano sensei🎹🎶 Even the first version works beyond my expectations: 🎶it syncs my score to my practice video 🎶marks wrong notes on the keys 🎶flags shaky chords and tempo slips 🎶 even gives phrasing and pedaling tips Next up: catching wrong fingering, and making it real-time with sensor 🙌
-  - 官方点名: @OpenAIDevs（回复） · 官方原话: @onemoresushi very cool! · [官方原帖](https://x.com/OpenAIDevs/status/2133265786143658143)
-  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133265754099486779)
-- **[@codestantine: Want to add safety checks into your AI app but don't know where to start? I made a mini-c…](https://x.com/codestantine/status/2133251381075329156)**
-  - X 官方号点名 · 2026-12-16 18:16 UTC · by @codestantine · 7,194 views · 45 likes / 4 RTs / 20 bookmarks · `#x` `#official_pick` `#转发`
-  - Want to add safety checks into your AI app but don't know where to start? I made a mini-course on Security and Guardrails! - Flag harmful messages with the Moderation API - Check replies against your app’s rules with the Decisions API - Limit which tools the model can call https://t.co/oRo4WPQezX
-  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133265031387324516)
-- **[@RezAIT00: GPT 6.3 Astra can solve jigsaw puzzles. I've had this puzzle sitting for months. Yesterda…](https://x.com/RezAIT00/status/2133210044057743550)**
-  - X 官方号点名 · 2026-12-16 18:06 UTC · by @RezAIT00 · 13,828 views · 164 likes / 15 RTs / 38 bookmarks · `#x` `#official_pick` `#转发`
-  - GPT 6.3 Astra can solve jigsaw puzzles. I've had this puzzle sitting for months. Yesterday night I decided to lay them out and let Astra have a try. I gave it 2 images, one with a missing piece.... it was able to find the missing piece. I am just in awe. https://t.co/yib5MUJtAe
-  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133262455996662262)
-- **[@joshwoodward: 🎉 New: Gemini for Windows updates - mini chat (Alt+G): pull up the lightweight floating c…](https://x.com/joshwoodward/status/2133241072449110220)**
-  - X 官方号点名 · 2026-12-16 17:09 UTC · by @joshwoodward · 163,125 views · 899 likes / 54 RTs / 157 bookmarks · `#x` `#official_pick` `#引用点评`
-  - 🎉 New: Gemini for Windows updates - mini chat (Alt+G): pull up the lightweight floating chat window - window sharing: share an open window with Gemini - connect local folders (except UK, EEA, Switzerland, Nigeria for now - working hard to enable soon) What else would be great on the Windows app for you? Get the app at https://t.co/ZBaG9pp7dV
-  - 官方点名: @GeminiApp（引用点评） · 官方原话: Windows folks, this one's for you. In the Gemini app for Windows, you can now press Alt+G to pull up mini chat over any app, share a window for help in the mom… · [官方原帖](https://x.com/GeminiApp/status/2133248076739661946)
-- **[@joshwoodward: 🎉 New and free: Gemini for Mac updates - free computer use in US, India, Japan, and Korea…](https://x.com/joshwoodward/status/2133241778568577363)**
-  - X 官方号点名 · 2026-12-16 16:48 UTC · by @joshwoodward · 47,178 views · 496 likes / 34 RTs / 116 bookmarks · `#x` `#official_pick` `#转发`
-  - 🎉 New and free: Gemini for Mac updates - free computer use in US, India, Japan, and Korea - connectors for Apple Mail, Notes, Reminders, Calendar, and Messages in US - live Google Docs and Sheets editing globally - side-by-side previews of generated files globally We’ll keep expanding to more countries, just wanted to get this out before the holidays! Enjoy! Get the app at https://t.co/ZBaG9pp7dV
-  - 官方点名: @GeminiApp（转发） · [官方原帖](https://x.com/GeminiApp/status/2133242838465003742)
-- **[@gauravkheterpal: Dear @OpenAI & @sama Everyone's talking about how SkyDive is a game changer for tech indu…](https://x.com/gauravkheterpal/status/2133214626737504395)**
-  - X 官方号点名 · 2026-12-16 16:36 UTC · by @gauravkheterpal · 44,392 views · 614 likes / 54 RTs / 102 bookmarks · `#x` `#official_pick` `#转发`
-  - Dear @OpenAI & @sama Everyone's talking about how SkyDive is a game changer for tech industry - coding, design, testing and beyond. I'll leave that all aside for a moment. For the elderly, what you have created is a godsend. ❤️ My 82-year-old bedridden mother struggles with most mobile apps. But now she has absolutely no trouble using AI, thanks to SkyDive She simply speaks in Hindi. “Call Jyoti on WhatsApp.” “Order my oats from Amazon.” “Play Premanand Maharaj's pravachan on YouTube.” Until recently, she had to wait for someone to do these little things for her. Or figure out her way around apps which were too complex for her. Now, she doesn't. From a grateful son, thank you. 🙏
-  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133239938812371341)
-- **[@Photoroom: @MiniMax_AI H3 on our inference stack: a 5s 768p video with audio in 2.70 s on 8×H200, do…](https://x.com/Photoroom/status/2133216763814785310)**
-  - X 官方号点名 · 2026-12-16 15:46 UTC · by @Photoroom · 2,685 views · 16 likes / 2 RTs / 1 bookmarks · `#x` `#official_pick` `#转发`
-  - @MiniMax_AI H3 on our inference stack: a 5s 768p video with audio in 2.70 s on 8×H200, down from 30.8 s. Same weights, no extra training. @david_lc98 breaks down every optimization 👇 https://t.co/znSRU8iREh
-  - 官方点名: @MiniMax_AI（转发） · [官方原帖](https://x.com/MiniMax_AI/status/2133227171015762032)
-- **[@pushmeet: Last month, I wrote that we're seeing a phase transition in the speed of scientific progr…](https://x.com/pushmeet/status/2132895599561519135)**
-  - X 官方号点名 · 2026-12-16 09:47 UTC · by @pushmeet · 56,160 views · 644 likes / 87 RTs / 234 bookmarks · `#x` `#official_pick` `#转发`
-  - Last month, I wrote that we're seeing a phase transition in the speed of scientific progress . Today, in a @NewsFromGoogle blog, we are sharing the impact of this acceleration - scientific results obtained by the @GoogleDeepMind Science team using Gemini 4 models in @Google @antigravity. These examples span a wide range of disciplines, from quantum computing to protein modeling to open-source scientific software: Physics: Showing that 3D passive quantum memory is possible, answering a decades-old problem in quantum physics. Protein prediction: Predicting rare or fast-evolving proteins, with Gemini guiding AlphaFold 3. This significantly improved prediction accuracies on challenging targets in this year’s CASP17 protein structure prediction competition. Enzyme design: Designing and validating 800+ enzymes for several complex reactions, from breaking down toxic plastic additives to early work with Rubisco, the vital enzyme that converts carbon dioxide into plant food. Open-source…
-  - 官方点名: @GoogleDeepMind（转发） · [官方原帖](https://x.com/GoogleDeepMind/status/2133136916250079316)
-- **[@Pumpnasterr: Not enough people are talking about @tripoai’s Tripothon S1.5. $100k prize pool and more…](https://x.com/Pumpnasterr/status/2132830697635090541)**
-  - X 官方号点名 · 2026-12-16 07:24 UTC · by @Pumpnasterr · 1,773 views · 29 likes / 5 RTs / 7 bookmarks · `#x` `#official_pick` `#转发`
-  - Not enough people are talking about @tripoai’s Tripothon S1.5. $100k prize pool and more than 10 places to win. Since Spawn uses Tripo natively and H3.5 is excellent for game-ready assets, I’m entering with Skein an action-combat micro MMO focused on fast-paced combat and a unique story between humans and void elves. Early access is out now you can play it here: https://t.co/HO01atpMQ5
-  - 官方点名: @tripoai（转发） · [官方原帖](https://x.com/tripoai/status/2133100995194634587)
-- **[@xbh_artist: I grew a Christmas tree from a handful of snowflakes ❄️ Kinda made me feel like a kid aga…](https://x.com/xbh_artist/status/2133079129637671265)**
-  - X 官方号点名 · 2026-12-16 06:08 UTC · by @xbh_artist · 1,957 views · 23 likes / 3 RTs / 12 bookmarks · `#x` `#official_pick` `#转发`
-  - I grew a Christmas tree from a handful of snowflakes ❄️ Kinda made me feel like a kid again :) The little toy bird can actually fly, ringing the bell lights the tree back up, and I can even play a little tune by tapping the lights with a candy cane. I made this little Christmas project with TRAE, PICO Space Pro and @tripoai 🎄
-  - 官方点名: @tripoai（转发） · [官方原帖](https://x.com/tripoai/status/2133081772095320439)
-- **[@echtzeittokyo: Breakdown: rebuilding Deckard's apartment from Blade Runner, tile by tile. Astra 6.3 coun…](https://x.com/echtzeittokyo/status/2132880266549174458)**
-  - X 官方号点名 · 2026-12-16 04:24 UTC · by @echtzeittokyo · 378,824 views · 5,309 likes / 650 RTs / 3,474 bookmarks · `#x` `#official_pick` `#引用点评`
-  - Breakdown: rebuilding Deckard's apartment from Blade Runner, tile by tile. Astra 6.3 counted the blocks, solved the film cameras and modeled through MCP in Blender. Props via Seedream → @tripoai. All real-time in @UnrealEngine 5.9 https://t.co/VhHx83CKS5
-  - 官方点名: @tripoai（引用点评） · 官方原话: From Astra's logic to Tripo's 3D props, straight into Unreal Engine 5.9. With H3.5 Official now live, production-ready assets with true fidelity are the new st… · [官方原帖](https://x.com/tripoai/status/2133055552360263902)
-- **[@TH3TAN3X: @tripoai Pretty good so far! https://t.co/BxrSLfENSw](https://x.com/TH3TAN3X/status/2132911812140204342)**
-  - X 官方号点名 · 2026-12-16 03:56 UTC · by @TH3TAN3X · 408 views · 2 likes / 0 RTs / 0 bookmarks · `#x` `#official_pick` `#回复`
-  - @tripoai Pretty good so far! https://t.co/BxrSLfENSw
-  - 官方点名: @tripoai（回复） · 官方原话: @TH3TAN3X Good to hear! · [官方原帖](https://x.com/tripoai/status/2133048570798575726)
-- **[@MaiFut01: @tripoai site lixo de merda. Já estou na quinta tentativa de cada personagem e NADA.. Só…](https://x.com/MaiFut01/status/2132905754302771586)**
-  - X 官方号点名 · 2026-12-16 03:53 UTC · by @MaiFut01 · 462 views · 2 likes / 0 RTs / 0 bookmarks · `#x` `#official_pick` `#回复`
-  - @tripoai site lixo de merda. Já estou na quinta tentativa de cada personagem e NADA.. Só descontando 55 créditos de cada vez! https://t.co/wNVr4Q9WNW
-  - 官方点名: @tripoai（回复） · 官方原话: @MaiFut01 Sorry about this. Please DM us your account email so we can look into the issue. · [官方原帖](https://x.com/tripoai/status/2133047870068765132)
-- **[@MrDavids1: @tripoai Big fan of the 3.5 update @tripoai I've been testing it across all sorts of diff…](https://x.com/MrDavids1/status/2132908589945602167)**
-  - X 官方号点名 · 2026-12-16 03:48 UTC · by @MrDavids1 · 709 views · 6 likes / 0 RTs / 0 bookmarks · `#x` `#official_pick` `#回复`
-  - @tripoai Big fan of the 3.5 update @tripoai I've been testing it across all sorts of different imagery, truly amazed at the level of generated detail, even down to the stitches on a shoe. Well done! 👍🏾👍🏾 As someone who has been using Tripo for a long time it's amazing to see improvements like this with regards to fidelity. #TripoAmbassadorProgram #TripoAI
-  - 官方点名: @tripoai（回复） · 官方原话: @MrDavids1 Thanks for the support, Travis! · [官方原帖](https://x.com/tripoai/status/2133046652022018173)
-- **[@Nonsolay: I gave ChatGPT, Gemini and Claude the same photo and the exact same prompt to recreate me…](https://x.com/Nonsolay/status/2132848817775182187)**
-  - X 官方号点名 · 2026-12-16 03:02 UTC · by @Nonsolay · 854,744 views · 7,654 likes / 225 RTs / 1,848 bookmarks · `#x` `#official_pick` `#回复`
-  - I gave ChatGPT, Gemini and Claude the same photo and the exact same prompt to recreate me in Blender, all on high effort. Here’s what they came back with. Astra 6.3 is miles clear. https://t.co/ZysGGJJEaA
-  - 官方点名: @thsottiaux（回复） · 官方原话: @Nonsolay Plot twist would be that top left is also a model · [官方原帖](https://x.com/thsottiaux/status/2133034930909409477)
-- **[@cognition: Over 2.5M businesses pay for ChatGPT. Starting today, if your team is on ChatGPT Business…](https://x.com/cognition/status/2132605655840399558)**
-  - X 官方号点名 · 2026-12-15 23:59 UTC · by @cognition · 68,231 views · 665 likes / 45 RTs / 137 bookmarks · `#x` `#official_pick` `#转发`
-  - Over 2.5M businesses pay for ChatGPT. Starting today, if your team is on ChatGPT Business, your quota now works in Devin. Teams on Devin report up to 75% savings by connecting their ChatGPT plan. https://t.co/CxWjPSqhBf
-  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2132988972947124484)
+- **[@AntonioSitongLi: GPT-Astra 6.3, might be the GPT moment for robotics. https://t.co/wxksXNscl6](https://x.com/AntonioSitongLi/status/2133661361502908553)**
+  - X 官方号点名 · 2026-12-17 22:17 UTC · by @AntonioSitongLi · 7,037 views · 90 likes / 5 RTs / 20 bookmarks · `#x` `#official_pick` `#转发`
+  - GPT-Astra 6.3, might be the GPT moment for robotics. https://t.co/wxksXNscl6
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133688112195006774)
+- **[@shengjia_zhao: We are launching Muse Realtime Voice, the speech-to-speech model that powers voice in Mus…](https://x.com/shengjia_zhao/status/2133683062210961727)**
+  - X 官方号点名 · 2026-12-17 22:12 UTC · by @shengjia_zhao · 5,256 views · 73 likes / 10 RTs / 14 bookmarks · `#x` `#official_pick` `#转发`
+  - We are launching Muse Realtime Voice, the speech-to-speech model that powers voice in Muse on the Meta Model API. It’s a conversational voice model that delegates to a reasoning and agentic text backend, so the conversation keeps going while a Muse model, or your own agent, handles complex tasks in the background. This delivers the combination of realtime audio and top tier performance. Read our research blog → https://t.co/5wcfa5k74g
+  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133686767366586715)
+- **[@varunshenoy_: https://t.co/v0RhoLcWX6](https://x.com/varunshenoy_/status/2133673232460845221)**
+  - X 官方号点名 · 2026-12-17 22:09 UTC · by @varunshenoy_ · 21,646 views · 274 likes / 21 RTs / 332 bookmarks · `#x` `#official_pick` `#转发`
+  - https://t.co/v0RhoLcWX6
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133685926874235072)
+- **[@kwindla: It's been a super busy week for all of us who are interested in realtime and voice AI! To…](https://x.com/kwindla/status/2133670532507959632)**
+  - X 官方号点名 · 2026-12-17 21:32 UTC · by @kwindla · 4,405 views · 26 likes / 4 RTs / 4 bookmarks · `#x` `#official_pick` `#转发`
+  - It's been a super busy week for all of us who are interested in realtime and voice AI! Today we get an exciting new release from @AIatMeta: the Muse Realtime Voice speech-to-speech model. If you've used the "call" feature in the Muse app, you've talked to a Meta speech-to-speech model. Now you can build your own applications with Muse Realtime Voice. See below for some notes and demo code. Here are two Muse Realtime Voice characters debating whether a hot dot is a sandwich.
+  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133676617226723754)
+- **[@_arsoncode: The @GeminiApp Agent is next level. It's filling all the gaps right now for me while I'm…](https://x.com/_arsoncode/status/2133463734282813549)**
+  - X 官方号点名 · 2026-12-17 21:29 UTC · by @_arsoncode · 6,486 views · 20 likes / 3 RTs / 3 bookmarks · `#x` `#official_pick` `#转发`
+  - The @GeminiApp Agent is next level. It's filling all the gaps right now for me while I'm out of tokens.
+  - 官方点名: @GeminiApp（转发） · [官方原帖](https://x.com/GeminiApp/status/2133676002941534625)
+- **[@rishabincloud: learn how to build a real-time voice ai phone agent using @twilio agent connect and @goog…](https://x.com/rishabincloud/status/2133588687367647372)**
+  - X 官方号点名 · 2026-12-17 19:29 UTC · by @rishabincloud · 2,109 views · 14 likes / 1 RTs / 3 bookmarks · `#x` `#official_pick` `#回复`
+  - learn how to build a real-time voice ai phone agent using @twilio agent connect and @googledevs gemini live! - connect a real phone call to Gemini Live - stream bidirectional audio using twilio - convert audio formats in real time - handle call state, tools,and interruptions https://t.co/WQv4QgaZ0j
+  - 官方点名: @googledevs（回复） · 官方原话: @rishabincloud @twilio Great walkthrough, Rishab! @twilio 🤝 Gemini Live · [官方原帖](https://x.com/googledevs/status/2133645658070691875)
+- **[@hakimieiqbal: 14 hours with GPT-6.3 Astra and Unreal Engine 5.9, starting with zero experience in Unrea…](https://x.com/hakimieiqbal/status/2133534695644184996)**
+  - X 官方号点名 · 2026-12-17 19:23 UTC · by @hakimieiqbal · 38,478 views · 773 likes / 44 RTs / 375 bookmarks · `#x` `#official_pick` `#转发`
+  - 14 hours with GPT-6.3 Astra and Unreal Engine 5.9, starting with zero experience in Unreal Engine. This is already a playable 3D game prototype featuring detailed environments, physics, interactive objects, and a spider's perspective. The technical breakdown: - GPT-6.3 Astra on Ultra via Codex - Unreal Engine 5.9 + C++ - Persistent mode enabled - 4 free 3D models from Poly Haven - 34 textures sourced from Poly Haven - 26 texture maps generated through scripts - No Blender or Blender MCP The piano, books, spider, and most other objects were built from scratch directly in Unreal Engine. The attention to detail is particularly impressive. Some piano keys sit slightly higher than others to suggest previous repairs. Another sits lower to simulate worn felt underneath. Even the peeling corner of a paper label on a book was individually modeled. The workflow involved hundreds of interactions, continuous playtesting, screenshot comparisons, and independent visual critiques from multiple AI…
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133644166940778537)
+- **[@ArtificialAnlys: Meta's Muse Realtime Voice ranks #5 on the Artificial Analysis Speech to Speech Index at…](https://x.com/ArtificialAnlys/status/2133633029809876997)**
+  - X 官方号点名 · 2026-12-17 19:11 UTC · by @ArtificialAnlys · 12,992 views · 81 likes / 8 RTs / 10 bookmarks · `#x` `#official_pick` `#转发`
+  - Meta's Muse Realtime Voice ranks #5 on the Artificial Analysis Speech to Speech Index at 86.6, at less than half the cost of any other model in the top 7 ➤ 𝜏-Voice 2.0: 83.8% (#5) ➤ Speech Agent Arena: #8, Task Success Rate 82.7% ➤ $1.41 per hour of input audio ($0.007 per task) ➤ Time to First Audio: 0.88s Congratulations to @AIatMeta on the release! 🧵
+  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133641181951345142)
+- **[@DaniyalMohaa: Here’s how admins can set it up for their teams. Go to Workspace settings → Plugins, choo…](https://x.com/DaniyalMohaa/status/2133637261409603815)**
+  - X 官方号点名 · 2026-12-17 19:04 UTC · by @DaniyalMohaa · 20,023 views · 38 likes / 4 RTs / 31 bookmarks · `#x` `#official_pick` `#转发`
+  - Here’s how admins can set it up for their teams. Go to Workspace settings → Plugins, choose a supported plugin, then select Set up under Managed authorization. Now in beta on all ChatGPT Business and Enterprise plans. https://t.co/8DtpSn9B7w https://t.co/7QMkB5cd0x
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133639418737291736)
+- **[@DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex.…](https://x.com/DaniyalMohaa/status/2133637258947235851)**
+  - X 官方号点名 · 2026-12-17 19:04 UTC · by @DaniyalMohaa · 196,310 views · 438 likes / 31 RTs / 355 bookmarks · 被 2 个官方号点名 · `#x` `#official_pick` `#引用点评` `#转发`
+  - We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID. No extra setup, no additional sign-ins, same permissions.
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133639411166494902)
+  - 官方点名: @thsottiaux（引用点评） · 官方原话: Send this to your admin · [官方原帖](https://x.com/thsottiaux/status/2133642033437065443)
+- **[@DaniyalMohaa: Building a ChatGPT plugin? We want to make it easier for companies to roll out your plugi…](https://x.com/DaniyalMohaa/status/2133637263506710816)**
+  - X 官方号点名 · 2026-12-17 19:04 UTC · by @DaniyalMohaa · 14,605 views · 49 likes / 8 RTs / 35 bookmarks · `#x` `#official_pick` `#转发`
+  - Building a ChatGPT plugin? We want to make it easier for companies to roll out your plugin to their entire organization. If you’re interested in adding managed authorization to your plugin, join our developer waitlist 📷 https://t.co/yrCaWmkbbz
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133639395102343309)
+- **[@BlendiByl: this is the most advanced tornado sim ever built on the browser gpt 6.3 went deep into at…](https://x.com/BlendiByl/status/2133409253071171844)**
+  - X 官方号点名 · 2026-12-17 18:51 UTC · by @BlendiByl · 63,244 views · 800 likes / 48 RTs / 497 bookmarks · `#x` `#official_pick` `#转发`
+  - this is the most advanced tornado sim ever built on the browser gpt 6.3 went deep into atmospheric physics research to simulate the forces inside a tornado, from violent rotating updrafts to pressure drops and winds reaching 270 km/h open source: https://t.co/EUgWwzB7HM https://t.co/VDzBGbVwVp
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133636309348704465)
+- **[@Replit: @Replit + @OpenAI are helping keep your software secure. We’re launching vulnerability sc…](https://x.com/Replit/status/2133609154409578936)**
+  - X 官方号点名 · 2026-12-17 18:43 UTC · by @Replit · 20,416 views · 115 likes / 14 RTs / 25 bookmarks · `#x` `#official_pick` `#转发`
+  - @Replit + @OpenAI are helping keep your software secure. We’re launching vulnerability scanning and verification on Cloud Agents powered by models provided by @OpenAI through OpenAI Daybreak Trusted Access. Join the waitlist https://t.co/FdzaQ3kgD2 https://t.co/MIfAUOJYg9
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133634156215038096)
+- **[@addyosmani: The path to an AI-native SDLC: where and how to start https://t.co/4tTEuuQKL8 From June t…](https://x.com/addyosmani/status/2133626124265816114)**
+  - X 官方号点名 · 2026-12-17 18:24 UTC · by @addyosmani · 42,432 views · 619 likes / 63 RTs / 930 bookmarks · `#x` `#official_pick` `#转发`
+  - The path to an AI-native SDLC: where and how to start https://t.co/4tTEuuQKL8 From June to September, merged PRs to the Claude Code codebase more than doubled. The share we had to revert fell by more than 40%. Here's how to start working towards that on your own team. https://t.co/TY0xRnMLkr
+  - 官方点名: @bcherny（转发） · [官方原帖](https://x.com/bcherny/status/2133629401237741582)
+- **[@alexandr_wang: 🚨 MODEL LAUNCH ALERT🚨 1/ we’re bringing muse realtime voice, the model powering voice in…](https://x.com/alexandr_wang/status/2133624759003001014)**
+  - X 官方号点名 · 2026-12-17 18:17 UTC · by @alexandr_wang · 124,824 views · 1,447 likes / 111 RTs / 313 bookmarks · `#x` `#official_pick` `#转发`
+  - 🚨 MODEL LAUNCH ALERT🚨 1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance https://t.co/uZiun4GwNn
+  - 官方点名: @AIatMeta（转发） · [官方原帖](https://x.com/AIatMeta/status/2133627662203855283)
+- **[@HBCoop_: A few things I made with Meta's new Muse Video 2 @AIatMeta https://t.co/xA6UUgWpUj](https://x.com/HBCoop_/status/2133609241814655218)**
+  - X 官方号点名 · 2026-12-17 17:38 UTC · by @HBCoop_ · 951 views · 14 likes / 1 RTs / 4 bookmarks · `#x` `#official_pick` `#回复`
+  - A few things I made with Meta's new Muse Video 2 @AIatMeta https://t.co/xA6UUgWpUj
+  - 官方点名: @AIatMeta（回复） · 官方原话: @HBCoop_ There was one clear star of the show · [官方原帖](https://x.com/AIatMeta/status/2133617909775892496)
+- **[@joshwoodward: Yesterday, people got access to the Gemini agent and immediately started asking for a way…](https://x.com/joshwoodward/status/2133435077417943283)**
+  - X 官方号点名 · 2026-12-17 17:23 UTC · by @joshwoodward · 101,355 views · 1,591 likes / 61 RTs / 161 bookmarks · `#x` `#official_pick` `#转发`
+  - Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA16ptBA
+  - 官方点名: @GeminiApp（转发） · [官方原帖](https://x.com/GeminiApp/status/2133614195241558311)
+- **[@PixelAigc: 太厉害了！《清明上河图》上演真人版古代追捕。 汴京的街市、虹桥、船工、酒楼，千年前的烟火气， 捕头追击黑衣人，Muse Video 2 30秒一镜到底，非常惊险。 Made in…](https://x.com/PixelAigc/status/2133535741456109790)**
+  - X 官方号点名 · 2026-12-17 17:07 UTC · by @PixelAigc · 2,555 views · 13 likes / 0 RTs / 3 bookmarks · `#x` `#official_pick` `#回复`
+  - 太厉害了！《清明上河图》上演真人版古代追捕。 汴京的街市、虹桥、船工、酒楼，千年前的烟火气， 捕头追击黑衣人，Muse Video 2 30秒一镜到底，非常惊险。 Made in Muse Video 2 on @Higgsfield https://t.co/xWHK5LsY05
+  - 官方点名: @AIatMeta（回复） · 官方原话: @PixelAigc @higgsfield We're ready for the full movie now tbh 🔥 · [官方原帖](https://x.com/AIatMeta/status/2133610142583443763)
+- **[@maxxmalist: Dune: The Rise Of Muse model: Higgsfield Muse Video 2 i don’t know what @alexandr_wang an…](https://x.com/maxxmalist/status/2133372969779134661)**
+  - X 官方号点名 · 2026-12-17 17:04 UTC · by @maxxmalist · 106,578 views · 291 likes / 40 RTs / 60 bookmarks · `#x` `#official_pick` `#回复`
+  - Dune: The Rise Of Muse model: Higgsfield Muse Video 2 i don’t know what @alexandr_wang and Meta fed this model with, but it’s insane https://t.co/VkqIxHOf0x
+  - 官方点名: @AIatMeta（回复） · 官方原话: @maxxmalist @alexandr_wang Absolute Cinema 🤌 · [官方原帖](https://x.com/AIatMeta/status/2133609250689798453)
+- **[@aarti_bagul: The entire human body, by 6.3 astra https://t.co/OY4shMOjyu https://t.co/NREynZT17Y](https://x.com/aarti_bagul/status/2133596927119986726)**
+  - X 官方号点名 · 2026-12-17 16:34 UTC · by @aarti_bagul · 102,203 views · 2,166 likes / 292 RTs / 1,304 bookmarks · `#x` `#official_pick` `#转发`
+  - The entire human body, by 6.3 astra https://t.co/OY4shMOjyu https://t.co/NREynZT17Y
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133601790025474501)
+- **[@gabrielchua: Spent the afternoon getting two 6.3 Astra agents to draw a Christmas tree together 🎄 Each…](https://x.com/gabrielchua/status/2133443158021460130)**
+  - X 官方号点名 · 2026-12-17 16:34 UTC · by @gabrielchua · 14,440 views · 111 likes / 18 RTs / 24 bookmarks · `#x` `#official_pick` `#转发`
+  - Spent the afternoon getting two 6.3 Astra agents to draw a Christmas tree together 🎄 Each had a robot arm and a camera, but no way to communicate directly. And of course, we asked Astra to make it 100x more realistic @brandon1 @kstonekuan @hbr_pbc @OpenAIDevs https://t.co/zWQysOFMh7
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133601691333435431)
+- **[@Llama_app: Your personal data should stay completely yours. We're happy to collaborate with @opencla…](https://x.com/Llama_app/status/2133592211853893878)**
+  - X 官方号点名 · 2026-12-17 16:05 UTC · by @Llama_app · 9,412 views · 30 likes / 5 RTs / 14 bookmarks · `#x` `#official_pick` `#转发`
+  - Your personal data should stay completely yours. We're happy to collaborate with @openclaw to bring Llama to your personal agents 🦞 Get started with Llama on OpenClaw on either GUI installer or through CLI! https://t.co/Gnv00unzsG https://t.co/zmiw7QhKLA
+  - 官方点名: @huggingface（转发） · [官方原帖](https://x.com/huggingface/status/2133594438513705017)
+- **[@RisingSayak: 1/ Agents writing GPU kernels need a deterministic loop: same inputs, same build, and fai…](https://x.com/RisingSayak/status/2133546632855908394)**
+  - X 官方号点名 · 2026-12-17 16:01 UTC · by @RisingSayak · 6,481 views · 37 likes / 1 RTs / 28 bookmarks · `#x` `#official_pick` `#转发`
+  - 1/ Agents writing GPU kernels need a deterministic loop: same inputs, same build, and failures surfaced at build time, not when a user loads the kernel on their GPU. How 🤗 kernel-builder's Nix build gives agents that 🧵
+  - 官方点名: @huggingface（转发） · [官方原帖](https://x.com/huggingface/status/2133593457633685976)
+- **[@jacopo_reale: I've spent the last two days experimenting with the new Kling 4.5 Preview. @Kling_ai And.…](https://x.com/jacopo_reale/status/2133517625518961008)**
+  - X 官方号点名 · 2026-12-17 15:18 UTC · by @jacopo_reale · 2,676 views · 42 likes / 7 RTs / 16 bookmarks · `#x` `#official_pick` `#转发`
+  - I've spent the last two days experimenting with the new Kling 4.5 Preview. @Kling_ai And...It's now clear that 2027 will be the year of fully AI-generated entertainment. The quality of the acting has reached astonishing levels. The diegetic audio is outstanding. I even asked the model to compose the music for a ballroom dance scene, and you can experience the result in the very first scene. I also pushed the model quite hard on the editing within individual scenes, as you can see in the inserts in the penultimate scene, set in a stone corridor lit only by candlelight. Kling 4.5 Preview consistently understood exactly what I wanted in terms of staging, rhythm and musical cues. It captured the balance between comedy, cynicism and the grotesque remarkably well! This is something that is genuinely difficult to achieve. Today, making an AI film no longer means trying to make a film. Today, it means making a film. Oh, and a little trick I discovered: Kling 4.5 Preview currently only…
+  - 官方点名: @Kling_ai（转发） · [官方原帖](https://x.com/Kling_ai/status/2133582566615847221)
+- **[@trymelius: You can now zerg your GPT 6.3 Astra + Kling 4.5 Preview agent swarm with Melius Next-leve…](https://x.com/trymelius/status/2132952023624818732)**
+  - X 官方号点名 · 2026-12-17 15:08 UTC · by @trymelius · 16,392 views · 63 likes / 6 RTs / 18 bookmarks · `#x` `#official_pick` `#引用点评`
+  - You can now zerg your GPT 6.3 Astra + Kling 4.5 Preview agent swarm with Melius Next-level, stylized animation in 2D and 3D > Lowest prices on the market > Up to 45 seconds in one generation > Realistic physics and expressive acting Try it now, on Melius MCP/API/UI https://t.co/uy2K17bpjF
+  - 官方点名: @Kling_ai（引用点评） · 官方原话: Explore new creative workflows with Kling 4.5 Preview and @trymelius ⚡ · [官方原帖](https://x.com/Kling_ai/status/2133580033369514095)
+- **[@TapNow_AI: Kling 4.5 Preview is now available on TapNow. Watch a live-action scene drop into a compl…](https://x.com/TapNow_AI/status/2133089773359386904)**
+  - X 官方号点名 · 2026-12-17 15:06 UTC · by @TapNow_AI · 142,378 views · 656 likes / 13 RTs / 46 bookmarks · `#x` `#official_pick` `#引用点评`
+  - Kling 4.5 Preview is now available on TapNow. Watch a live-action scene drop into a completely different visual style in the same shot. Launch offer: Generate video with Kling 4.5 on TapNow from $0.01 per second. https://t.co/lxn71uamy6
+  - 官方点名: @Kling_ai（引用点评） · 官方原话: See what you can create with Kling 4.5 Preview on @TapNow_AI · [官方原帖](https://x.com/Kling_ai/status/2133579633740390451)
+- **[@Picsart: Kling 4.5 Preview landed. 45 seconds in a single generation. Kling 4.0 capped at 30. What…](https://x.com/Picsart/status/2132939947447300564)**
+  - X 官方号点名 · 2026-12-17 14:56 UTC · by @Picsart · 2,016,544 views · 107 likes / 22 RTs / 39 bookmarks · `#x` `#official_pick` `#引用点评`
+  - Kling 4.5 Preview landed. 45 seconds in a single generation. Kling 4.0 capped at 30. What changed: → write a story outline (characters, what happens, how it ends) and it plans the shots itself → Draft Mode: test the idea in 480p, render the final in 1080p → stronger motion and acting One prompt, one 45s scene, no stitching. Try it: https://t.co/BOPtQ4Ovt2
+  - 官方点名: @Kling_ai（引用点评） · 官方原话: One prompt. 45 seconds. No stitching. More creative possibilities with Kling 4.5 Preview, now on @Picsart 💟 · [官方原帖](https://x.com/Kling_ai/status/2133577026552676554)
+- **[@invideoOfficial: Kling 4.5 Preview is now on invideo. Direct the camera, guide how each character delivers…](https://x.com/invideoOfficial/status/2132900198196314564)**
+  - X 官方号点名 · 2026-12-17 14:52 UTC · by @invideoOfficial · 2,023 views · 18 likes / 3 RTs / 3 bookmarks · `#x` `#official_pick` `#转发`
+  - Kling 4.5 Preview is now on invideo. Direct the camera, guide how each character delivers a line, and generate up to 45 seconds in one pass. Draft at 480p, then render the shots you choose at 1080p. https://t.co/MWbMYbHxa8
+  - 官方点名: @Kling_ai（转发） · [官方原帖](https://x.com/Kling_ai/status/2133576050202566864)
+- **[@hynchn353367: @Kling_ai 没看到啊 https://t.co/tV9qUhpQ3d](https://x.com/hynchn353367/status/2133192910359457797)**
+  - X 官方号点名 · 2026-12-17 14:36 UTC · by @hynchn353367 · 3,162 views · 1 likes / 0 RTs / 0 bookmarks · `#x` `#official_pick` `#回复`
+  - @Kling_ai 没看到啊 https://t.co/tV9qUhpQ3d
+  - 官方点名: @Kling_ai（回复） · 官方原话: @hynchn353367 Good news! Kling 4.5 Preview is now available across mobile apps, web, and desktop. Give it another try! ❤️ · [官方原帖](https://x.com/Kling_ai/status/2133572087847755787)
+- **[@perplexity_ai: Today we're releasing Guardian 1 Decider, a decision model for security detection. It scr…](https://x.com/perplexity_ai/status/2133285745096085539)**
+  - X 官方号点名 · 2026-12-17 13:56 UTC · by @perplexity_ai · 103,110 views · 646 likes / 62 RTs / 349 bookmarks · `#x` `#official_pick` `#转发`
+  - Today we're releasing Guardian 1 Decider, a decision model for security detection. It screens logs and agent sessions in 1 forward pass, scoring 0.923 AUPRC on SecDetect, our security-detection benchmark, at $0.02 per million input tokens. https://t.co/PGiOavbi81
+  - 官方点名: @huggingface（转发） · [官方原帖](https://x.com/huggingface/status/2133561907210842600)
+- **[@vanstriendaniel: Uploaded a dataset of 1.2M historical newspaper photos (1890–1969), extracted from Europe…](https://x.com/vanstriendaniel/status/2133262198986420560)**
+  - X 官方号点名 · 2026-12-17 09:01 UTC · by @vanstriendaniel · 26,423 views · 482 likes / 60 RTs / 456 bookmarks · `#x` `#official_pick` `#转发`
+  - Uploaded a dataset of 1.2M historical newspaper photos (1890–1969), extracted from Europeana & Digital Commonwealth with RF-DETR and embedded with EmbeddingGemma-2 on @huggingface Jobs ($26.44). Search them and put photos back on the original page: https://t.co/A8sBray08o https://t.co/8DTU1mLwT4
+  - 官方点名: @huggingface（转发） · [官方原帖](https://x.com/huggingface/status/2133487722614374753)
+- **[@agrande: Built this game with Astra 6.3, @fal (Nano Banana 3, Tripo H3.5, TRELLIS.2, ElevenLabs),…](https://x.com/agrande/status/2133245786293178399)**
+  - X 官方号点名 · 2026-12-17 08:49 UTC · by @agrande · 37,924 views · 862 likes / 56 RTs / 746 bookmarks · `#x` `#official_pick` `#回复`
+  - Built this game with Astra 6.3, @fal (Nano Banana 3, Tripo H3.5, TRELLIS.2, ElevenLabs), Blender and Unreal Engine. For the workflow, I borrowed tips, prompts and repos from @kevin_t_ngo, @gokayfem and @xikhar. Go follow them. https://t.co/6wytE6b2Un
+  - 官方点名: @tripoai（回复） · 官方原话: @agrande @fal @kevin_t_ngo @gokayfem @xikhar Absolutely gorgeous! · [官方原帖](https://x.com/tripoai/status/2133484765559095489)
+- **[@luccacerf: Astra 6.3 + Tripo H 3.5 + Fal + Blender leveled up my factory! It wasn't so hard to do th…](https://x.com/luccacerf/status/2133345440015823074)**
+  - X 官方号点名 · 2026-12-17 08:39 UTC · by @luccacerf · 6,037 views · 72 likes / 8 RTs / 80 bookmarks · `#x` `#official_pick` `#转发`
+  - Astra 6.3 + Tripo H 3.5 + Fal + Blender leveled up my factory! It wasn't so hard to do this... Give the right references for Astra to create your character. Then, ask it to use tripo H 3.5 for quality meshs and Fal to texture it with nano banana 3. After that, send it to blender to rig and animate it. At the end, ask him to create a dashboard like this for you to see your creations and any adjustment you need.
+  - 官方点名: @tripoai（转发） · [官方原帖](https://x.com/tripoai/status/2133482108081549631)
+- **[@SushiNFTart: GPT-6.3 Astra、3Dモデル制作が楽になりすぎてる…。 動画のこの子を3Dにするのに、私が確認や指示に使った時間は、体感で1〜2時間くらいです。 【PR｜Tripo】…](https://x.com/SushiNFTart/status/2133160269434273989)**
+  - X 官方号点名 · 2026-12-17 08:32 UTC · by @SushiNFTart · 249,355 views · 1,507 likes / 126 RTs / 2,374 bookmarks · `#x` `#official_pick` `#回复` `#转发`
+  - GPT-6.3 Astra、3Dモデル制作が楽になりすぎてる…。 動画のこの子を3Dにするのに、私が確認や指示に使った時間は、体感で1〜2時間くらいです。 【PR｜Tripo】 動画の32秒あたり、Tripoで立体化した髪の流れや振袖の形を見てほしいです。まだ色も付いていないのに、もうこの子なんですよね。 しかも今回、初めて3Dアバター制作ツールの「きゃらくる」を使ったんですが、私自身は一度もアプリを操作していません。 じゃあ、誰が操作していたのかというと、GPT-6.3 Astraです。セットアップからアプリの操作まで、すべてお願いしました。 前回、TripoとAIとBlenderでキャラクターを作ったときは、制作に2日。私が確認や指示に使った時間は、体感で4〜5時間くらいでした。 前回はパーツごとの画像を用意して、Tripoの画面で生成設定を選び、画像を送るところまで私がやっていたんですよね。 今回は最初の確認用の3Dモデル（VRM）ができるまで、1日かかりませんでした。表情や衣装の細かな調整もAstraにお願いしています。 今回のポイントは、同じGPT-6.3 Astraに「監督」と「作業担当」の両方をお願いしたこと。 実際にどうやって作ったのか、順番にご紹介しますね。 ① きゃらくるのセットアップをAIにお願いする まずはAstraに、私の環境できゃらくるを使えるようにしてもらいました。私はチャットで進み具合を確認しながら、必要なところで許可を出しました。 ② Images 2.6でキャラクターシートを作る 振袖に散りばめた桜の柄、帯の結び方、髪飾りの形。後ろから見たときにどうなっているかも含めて、1枚のシートにまとめました。 このシートが、私とAstraで「こんな子を作りたい」を共有するための見本になります。 ③ Astraに監督と作業を分担してもらう 私が直接やりとりするのは監督役のAstra。制作の進め方を決めて、別のセッションで動いている作業担当のAstraに指示を出してもらいます。 作業が終わると、監督役のAstraが仕上がりをチェックして、気になるところがあれば作業担当のAstraに修正を指示します。 ④ きゃらくるの手順に沿って、AIがTripoで3Dモデルを作る…
+  - 官方点名: @tripoai（转发） · [官方原帖](https://x.com/tripoai/status/2133480354384392255)
+  - 官方点名: @tripoai（回复） · 官方原话: @SushiNFTart Less manual work, more time for the perfect details. ✨ · [官方原帖](https://x.com/tripoai/status/2133480334507528635)
+- **[@localghost: Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys…](https://x.com/localghost/status/2133295916090261980)**
+  - X 官方号点名 · 2026-12-17 05:37 UTC · by @localghost · 3,718,433 views · 19,751 likes / 1,436 RTs / 5,997 bookmarks · `#x` `#official_pick` `#转发`
+  - Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place. Will we see some new computer input methods soon? https://t.co/QBNsHY182q
+  - 官方点名: @thsottiaux（转发） · [官方原帖](https://x.com/thsottiaux/status/2133436434996760604)
+- **[@replicate: Kling 4.5 Preview is live 45 second videos with sound, multilingual dialogue, and 480p dr…](https://x.com/replicate/status/2132958760305844419)**
+  - X 官方号点名 · 2026-12-17 05:02 UTC · by @replicate · 4,461 views · 19 likes / 3 RTs / 3 bookmarks · `#x` `#official_pick` `#转发`
+  - Kling 4.5 Preview is live 45 second videos with sound, multilingual dialogue, and 480p drafts before your 1080p final https://t.co/SsxfOmOaoP
+  - 官方点名: @Kling_ai（转发） · [官方原帖](https://x.com/Kling_ai/status/2133427606720815500)
+- **[@krea_ai: Kling 4.5 Preview is now on Krea. 45 second generations with native dialogue, music and s…](https://x.com/krea_ai/status/2132664459592425922)**
+  - X 官方号点名 · 2026-12-17 05:00 UTC · by @krea_ai · 18,218 views · 197 likes / 15 RTs / 53 bookmarks · `#x` `#official_pick` `#引用点评`
+  - Kling 4.5 Preview is now on Krea. 45 second generations with native dialogue, music and sound effects. draft in 480p, finalize in 1080p. try it now 👇 https://t.co/NwxnquIRyg
+  - 官方点名: @Kling_ai（引用点评） · 官方原话: Kling 4.5 Preview is now on Krea. #KlingAI · [官方原帖](https://x.com/Kling_ai/status/2133426980049784911)
+- **[@FlixlyAI: Kling 4.5 Preview is live on Flixly 🎬 One prompt → seven shots, 45 seconds, with sound. S…](https://x.com/FlixlyAI/status/2132597169823633585)**
+  - X 官方号点名 · 2026-12-17 04:58 UTC · by @FlixlyAI · 1,271 views · 7 likes / 2 RTs / 0 bookmarks · `#x` `#official_pick` `#转发`
+  - Kling 4.5 Preview is live on Flixly 🎬 One prompt → seven shots, 45 seconds, with sound. Start with a 480p draft, then render the same draft in 1080p. Full prompt and results: #KlingAI #AIVideo https://t.co/5WCqIdMbLm
+  - 官方点名: @Kling_ai（转发） · [官方原帖](https://x.com/Kling_ai/status/2133426532530196927)
+- **[@OpenDesignHQ: Kling 4.5 Preview is here! Day 0 support for @Kling_ai’s latest powerful model on OpenDes…](https://x.com/OpenDesignHQ/status/2132521796171911288)**
+  - X 官方号点名 · 2026-12-17 04:55 UTC · by @OpenDesignHQ · 5,184 views · 24 likes / 2 RTs / 0 bookmarks · `#x` `#official_pick` `#转发`
+  - Kling 4.5 Preview is here! Day 0 support for @Kling_ai’s latest powerful model on OpenDesign. One prompt. A whole scene. Up to 45 seconds from setup to payoff, with sound built in. 1080p at $0.197/sec for a limited time. https://t.co/oU4RpKniYi
+  - 官方点名: @Kling_ai（转发） · [官方原帖](https://x.com/Kling_ai/status/2133425776192266740)
+- **[@FireworksAI_HQ: @MiniMax_AI M4 ranks #1 among open-weight models on our Specialized Intelligence Index. O…](https://x.com/FireworksAI_HQ/status/2133395497046118479)**
+  - X 官方号点名 · 2026-12-17 03:47 UTC · by @FireworksAI_HQ · 39,959 views · 52 likes / 7 RTs / 6 bookmarks · `#x` `#official_pick` `#引用点评`
+  - @MiniMax_AI M4 ranks #1 among open-weight models on our Specialized Intelligence Index. On τ³-Banking, a multi-step support benchmark, it matches GPT-6.3 Astra at 90% lower cost. Now available on Fireworks, one of the first inference platforms to offer it. Try M4: https://t.co/dhvv58S42o
+  - 官方点名: @MiniMax_AI（引用点评） · 官方原话: MiniMax M4 ranks #1 among open-weight models on Fireworks’ Specialized Intelligence Index (SII), with the lowest relative cost per task among the top 10. • 6th… · [官方原帖](https://x.com/MiniMax_AI/status/2133408655206969821)
+- **[@addyosmani: https://t.co/Snitu9xuYR](https://x.com/addyosmani/status/2132737146096353512)**
+  - X 官方号点名 · 2026-12-17 03:18 UTC · by @addyosmani · 609,242 views · 4,875 likes / 522 RTs / 10,883 bookmarks · `#x` `#official_pick` `#转发`
+  - https://t.co/Snitu9xuYR
+  - 官方点名: @bcherny（转发） · [官方原帖](https://x.com/bcherny/status/2133401345713725951)
+- **[@benjedwards: Using the coding of Codex (GPT-6.3 Astra) and a weird idea I had about gradient libraries…](https://x.com/benjedwards/status/2133306912720486587)**
+  - X 官方号点名 · 2026-12-17 01:51 UTC · by @benjedwards · 1,028,626 views · 11,175 likes / 991 RTs / 3,694 bookmarks · `#x` `#official_pick` `#转发`
+  - Using the coding of Codex (GPT-6.3 Astra) and a weird idea I had about gradient libraries, I created a new NES 3D engine prototype that runs on original hardware (MMC5) without 3D acceleration BX3D can display 3D objects or power a Mario 64-style platformer #Buildermas day 10 https://t.co/sQpfNnawoG
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133379582510436631)
+- **[@reach_vb: bringing back office hours tomorrow at 11am GMT for a GPT-6.3 Astra AMA :) would love to…](https://x.com/reach_vb/status/2133274917810634831)**
+  - X 官方号点名 · 2026-12-16 23:21 UTC · by @reach_vb · 24,054 views · 157 likes / 17 RTs / 23 bookmarks · `#x` `#official_pick` `#转发`
+  - bringing back office hours tomorrow at 11am GMT for a GPT-6.3 Astra AMA :) would love to see what you folks have been building with it so far! feel free to drop your questions here too come join in https://t.co/pD4zxdVfej
+  - 官方点名: @OpenAIDevs（转发） · [官方原帖](https://x.com/OpenAIDevs/status/2133341743206613480)
+- **[@SimonBrandeis: after 6 months of intense cooking, tokenizers is finally back 50x faster and 2x lighter r…](https://x.com/SimonBrandeis/status/2133225405137969448)**
+  - X 官方号点名 · 2026-12-16 16:14 UTC · by @SimonBrandeis · 20,094 views · 215 likes / 35 RTs / 104 bookmarks · `#x` `#official_pick` `#转发`
+  - after 6 months of intense cooking, tokenizers is finally back 50x faster and 2x lighter releasing tokenizers v1.0.0 !! it was thrilling to contribute 10x-ing the tokenizers ecosystem, I'm honored to have been part of that 🫡 btw we've put together a nice blogpost explaining all the goodies in this release, read it! https://t.co/qiDAloqlXb
+  - 官方点名: @huggingface（转发） · [官方原帖](https://x.com/huggingface/status/2133234431116677146)
+- **[@hanouticelina: Open-weight inference on Hugging Face goes beyond chat! You can now run decision models (…](https://x.com/hanouticelina/status/2132891204907848172)**
+  - X 官方号点名 · 2026-12-16 10:23 UTC · by @hanouticelina · 17,706 views · 65 likes / 22 RTs / 45 bookmarks · `#x` `#official_pick` `#转发`
+  - Open-weight inference on Hugging Face goes beyond chat! You can now run decision models (including Clef 2 by @Cloudflare, the most accurate open-weight decision model), TTS, audio transcription, and embeddings with your HF token on Hugging Face Inference Providers. Powered by @OpenRouter at 0% markup with Zero Data Retention. You can find the docs, examples, and guides here: https://t.co/JaRtZyUwlN
+  - 官方点名: @huggingface（转发） · [官方原帖](https://x.com/huggingface/status/2133146042497728922)
+- **[@linoy_tsaban: The future is serverless: Diffusers.js is out 🔥🧨 And to make it even faster for webgpu ap…](https://x.com/linoy_tsaban/status/2132938771142488545)**
+  - X 官方号点名 · 2026-12-16 10:20 UTC · by @linoy_tsaban · 22,313 views · 290 likes / 34 RTs / 303 bookmarks · `#x` `#official_pick` `#转发`
+  - The future is serverless: Diffusers.js is out 🔥🧨 And to make it even faster for webgpu applications, we're also releasing 1-step and 2-step LoRAs for SOTA image models: > Qwen-Image 2.1 → 1 step > Ideogram 4.6 → 2 steps Both already ship in Diffusers.js ⚡ Blog post: https://t.co/MCb4Bw9aXN The LoRAs 👇 Qwen-Image 2.1, 1 step: https://t.co/qgUwk9QuTd Ideogram 4.6, 2 steps: https://t.co/kFKLdmh0Wj
+  - 官方点名: @huggingface（转发） · [官方原帖](https://x.com/huggingface/status/2133145262415892569)
 
 ## 2. 官方号动态（工具技巧 / 信息差来源）
 
 ### @googledevs
 
-- **[@googledevs: Try both in @GoogleAIStudio, or build with Gemini Live Duplex 1 on the Live Interactions…](https://x.com/googledevs/status/2133292396012245128)**
-  - X 官方号 · 2026-12-16 20:05 UTC · 1,931 views · 7 likes / 3 RTs / 1 bookmarks · `#x` `#official` `#Google`
-  - Try both in @GoogleAIStudio, or build with Gemini Live Duplex 1 on the Live Interactions API and Gemini Live 1 on the Gemini Live API. Learn more: https://t.co/EWX2qAw4do
-- **[@googledevs: Need a voice model ready for production scale today? Gemini Live 1 is our upgraded produc…](https://x.com/googledevs/status/2133292395060179011)**
-  - X 官方号 · 2026-12-16 20:05 UTC · 1,913 views · 9 likes / 4 RTs / 1 bookmarks · `#x` `#official` `#Google`
-  - Need a voice model ready for production scale today? Gemini Live 1 is our upgraded production engine built to hold a steady voice across long conversations, handle complex tasks more reliably, and scale across 70+ spoken languages and 2,000+ expressive voices.
-- **[@googledevs: 🎙️ Today, we’re introducing Gemini Live Duplex 1 and Gemini Live 1, advancing both the fr…](https://x.com/googledevs/status/2133292393105698876)**
-  - X 官方号 · 2026-12-16 20:05 UTC · 11,576 views · 92 likes / 11 RTs / 17 bookmarks · `#x` `#official` `#Google`
-  - 🎙️ Today, we’re introducing Gemini Live Duplex 1 and Gemini Live 1, advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale. Gemini Live Duplex 1 is our full-duplex model (#1 on @ArtificialAnlys S2S) that can see, listen, and talk at the same time. It handles overlapping speech and continuous live camera or screen share without pausing for turns. Even in a rapid-fire debate, Live Duplex 1 jumps right in and goes back and forth in real time instead of waiting:
+- **[@googledevs: — Download on @HuggingFace, @Kaggle, and the Gemini platform (plus on-device versions via…](https://x.com/googledevs/status/2133609235003093491)**
+  - X 官方号 · 2026-12-17 17:04 UTC · 2,586 views · 11 likes / 4 RTs / 3 bookmarks · `#x` `#official` `#Google`
+  - — Download on @HuggingFace, @Kaggle, and the Gemini platform (plus on-device versions via LiteRT Community) — Works out of the box with Transformers, Sentence Transformers, LiteRT-LM, vLLM, SGLang, MLX, llama.cpp, and @Ollama https://t.co/rDEhAI9PJN
+- **[@googledevs: Meet EmbeddingGemma for Biomedicine, our new open, lightweight multimodal embedding model…](https://x.com/googledevs/status/2133609233379975307)**
+  - X 官方号 · 2026-12-17 17:04 UTC · 26,154 views · 412 likes / 53 RTs / 163 bookmarks · `#x` `#official` `#Google`
+  - Meet EmbeddingGemma for Biomedicine, our new open, lightweight multimodal embedding model for developers building healthcare search and research tools ⚕️ Here’s how it works: The model translates medical images, clinical text, and single-cell data into a single shared embedding space, so apps can instantly search, match, and compare them — like finding similar chest X-rays from a radiology report or reference scan. And because it’s small enough to run locally on a hospital server, laptop, or even offline on a phone, sensitive patient data never has to leave the building.
 
 ### @GoogleAIStudio
 
-- **[@GoogleAIStudio: introducing two Gemini Live models in AI Studio & the API: Gemini Live Duplex 1: full-dup…](https://x.com/GoogleAIStudio/status/2133291717407494608)**
-  - X 官方号 · 2026-12-16 20:02 UTC · 57,828 views · 556 likes / 58 RTs / 237 bookmarks · `#x` `#official` `#Google`
-  - introducing two Gemini Live models in AI Studio & the API: Gemini Live Duplex 1: full-duplex collaborator that sees, chimes in & talks at once https://t.co/LVCFaaVjFv Gemini Live 1: for your production voice agents in 70+ languages, warmer voice & tools https://t.co/y5q3fSnMfz https://t.co/JbDK2EW793
-
-### @OfficialLoganK
-
-- **[@OfficialLoganK: Usage of our live models has been growing really quickly, it is great to see so much trac…](https://x.com/OfficialLoganK/status/2133292510634226066)**
-  - X 官方号 · 2026-12-16 20:05 UTC · 13,939 views · 93 likes / 5 RTs / 15 bookmarks · `#x` `#official` `#Google`
-  - Usage of our live models has been growing really quickly, it is great to see so much traction. Read more: https://t.co/ijzjhEGG1v
-- **[@OfficialLoganK: Introducing the new Gemini Live 1 and Gemini Live Duplex 1 models, our latest realtime sp…](https://x.com/OfficialLoganK/status/2133291819282886742)**
-  - X 官方号 · 2026-12-16 20:02 UTC · 137,933 views · 2,704 likes / 159 RTs / 682 bookmarks · `#x` `#official` `#Google`
-  - Introducing the new Gemini Live 1 and Gemini Live Duplex 1 models, our latest realtime speech to speech models, including a brand new full Duplex model that can see, listen, and talk at the same time! Gemini Live 1 supports 70 languages, 2000 voices, and is production ready! https://t.co/uTwNa9Gxzw
-- **[@OfficialLoganK: Securing the world’s software is one of the most important things happening with AI right…](https://x.com/OfficialLoganK/status/2133237206546616463)**
-  - X 官方号 · 2026-12-16 16:25 UTC · 46,297 views · 341 likes / 7 RTs / 33 bookmarks · `#x` `#official` `#Google`
-  - Securing the world’s software is one of the most important things happening with AI right now. Read more about Titanium and how it’s already being used: https://t.co/bSPchlDfG6
-- **[@OfficialLoganK: Today we are announcing our new frontier cyber defense mode, Gemini Titanium. This is the…](https://x.com/OfficialLoganK/status/2133236655821869218)**
-  - X 官方号 · 2026-12-16 16:23 UTC · 436,502 views · 8,747 likes / 409 RTs / 878 bookmarks · `#x` `#official` `#Google`
-  - Today we are announcing our new frontier cyber defense mode, Gemini Titanium. This is the world's most capable cyber model and a big leap. We are making it available to cyber defenders through out Fairwind program. https://t.co/YbANU8RgNh
+- **[@GoogleAIStudio: with Managed Agents on the Gemini API, one API call spins up a hosted Linux sandbox where…](https://x.com/GoogleAIStudio/status/2133673008145498177)**
+  - X 官方号 · 2026-12-17 21:17 UTC · 18,406 views · 351 likes / 25 RTs / 160 bookmarks · `#x` `#official` `#Google`
+  - with Managed Agents on the Gemini API, one API call spins up a hosted Linux sandbox where agents can: - write & execute code - manage files & search the web - create triggers & run on schedules now you can manage & observe them in Google AI Studio https://t.co/lOOspvwsgj https://t.co/Mr7aY2BDWF
+- **[@GoogleAIStudio: thanks to the ~1,500 of you for celebrating Gemini 4 with us last week from 3D on Neon an…](https://x.com/GoogleAIStudio/status/2133629258794938698)**
+  - X 官方号 · 2026-12-17 18:23 UTC · 12,837 views · 256 likes / 8 RTs / 19 bookmarks · `#x` `#official` `#Google`
+  - thanks to the ~1,500 of you for celebrating Gemini 4 with us last week from 3D on Neon and agentic video evals to a 3D-printed robot dog running Gemini on a Raspberry Pi we asked founders at Gemini 4 Night in San Francisco what changed when Gemini 4 dropped https://t.co/7mKvpMQ739
 
 ### @antigravity
 
-- **[@antigravity: Google Antigravity is now available for @GoogleWorkspace accounts, across the Antigravity…](https://x.com/antigravity/status/2132979003937968482)**
-  - X 官方号 · 2026-12-15 23:19 UTC · 197,093 views · 2,169 likes / 180 RTs / 507 bookmarks · `#x` `#official` `#Google`
-  - Google Antigravity is now available for @GoogleWorkspace accounts, across the Antigravity app, CLI, and supported IDE extensions. Admins can quickly get started by picking a Gemini Team plan for per-user quotas, or loading prepaid credits for pay-as-you-go access. We know folks have been waiting for this. We wanted to get this right (and make it much easier) for the scale of businesses that Google supports, and are excited to ship more multi-user org features shortly! Get started: https://t.co/RztYqBjqtw
+- **[@antigravity: Researchers are using Gemini models in Antigravity to run parallel agent swarms across ph…](https://x.com/antigravity/status/2133353958206845109)**
+  - X 官方号 · 2026-12-17 00:09 UTC · 88,223 views · 1,452 likes / 132 RTs / 310 bookmarks · `#x` `#official` `#Google`
+  - Researchers are using Gemini models in Antigravity to run parallel agent swarms across physics, biology, and scientific computing • Multi-agent swarms building custom evolutionary alignments for unmodified AlphaFold 3 across challenging protein targets, lifting accuracy scores • Agents sped up 9 of the 10 most-cited open-source simulation engines (63 merged PRs, up to 54% faster). • Researchers partnered with Gemini in Antigravity to design and wet-lab test 800+ enzymes, and helped formally verify a passive 3D quantum memory proof. Read more: https://t.co/nZ02VVIgha
 
 ### @GoogleDeepMind
 
-- **[@GoogleDeepMind: Here’s what’s new: 🔵 Live Duplex 1: Brainstorm out loud or share your camera and screen –…](https://x.com/GoogleDeepMind/status/2133291650625757339)**
-  - X 官方号 · 2026-12-16 20:02 UTC · 16,448 views · 126 likes / 12 RTs / 27 bookmarks · `#x` `#official` `#Google`
-  - Here’s what’s new: 🔵 Live Duplex 1: Brainstorm out loud or share your camera and screen – it chimes in, pushes back, and reacts live to what you show it. 🔵 Live 1: Supports 70+ languages and 2,000+ voices – bringing clearer, smoother narration and better follow-through on complex tasks. Full availability and API details → https://t.co/2Dx8ov1LIE
-- **[@GoogleDeepMind: Gemini Live Duplex 1 can see, listen, and talk – all at once. It’s rolling out in @Google…](https://x.com/GoogleDeepMind/status/2133291643482599751)**
-  - X 官方号 · 2026-12-16 20:02 UTC · 87,306 views · 1,326 likes / 85 RTs / 256 bookmarks · `#x` `#official` `#Google`
-  - Gemini Live Duplex 1 can see, listen, and talk – all at once. It’s rolling out in @GoogleAIStudio alongside Gemini Live 1, our upgraded audio model for building real-time voice apps. https://t.co/DDazM1OzfH
-- **[@GoogleDeepMind: In testing, it uncovered 5x more verified vulnerabilities in @GoogleChrome's codebase tha…](https://x.com/GoogleDeepMind/status/2133231060733321333)**
-  - X 官方号 · 2026-12-16 16:01 UTC · 60,410 views · 600 likes / 26 RTs / 86 bookmarks · `#x` `#official` `#Google`
-  - In testing, it uncovered 5x more verified vulnerabilities in @GoogleChrome's codebase than competing models in its class, and found a critical cloud flaw in just 15 minutes with @wiz_io. Through our new Fairwind Beacon tier, approved critical infrastructure operators, allied governments, and authorized red-team and security research providers are gaining access to Titanium as the rollout progresses to build better defenses before new threats arrive. Find out more → https://t.co/DXBbT96BNc
-- **[@GoogleDeepMind: Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks. I…](https://x.com/GoogleDeepMind/status/2133231054593167371)**
-  - X 官方号 · 2026-12-16 16:01 UTC · 683,713 views · 10,000 likes / 870 RTs / 1,413 bookmarks · `#x` `#official` `#Google`
-  - Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks. It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. https://t.co/z1HuKxakms
+- **[@GoogleDeepMind: Watch the full episode on YouTube → https://t.co/L88lI0lPCA Or listen wherever you get yo…](https://x.com/GoogleDeepMind/status/2133668566834827697)**
+  - X 官方号 · 2026-12-17 21:00 UTC · 12,559 views · 16 likes / 0 RTs / 6 bookmarks · `#x` `#official` `#Google`
+  - Watch the full episode on YouTube → https://t.co/L88lI0lPCA Or listen wherever you get your podcasts!
+- **[@GoogleDeepMind: Is the human brain computable? Can we simulate a living cell? How close are we to recursi…](https://x.com/GoogleDeepMind/status/2133668566084002058)**
+  - X 官方号 · 2026-12-17 21:00 UTC · 30,755 views · 444 likes / 33 RTs / 184 bookmarks · `#x` `#official` `#Google`
+  - Is the human brain computable? Can we simulate a living cell? How close are we to recursive self-improvement? In our special end-of-year podcast episode, @fryrsquared revisits the biggest questions we explored with our researchers in 2026. Timecodes: 00:00 Introduction 00:55 Recursive Self-Improvement — Koray Kavukcuoglu 04:11 Rethinking AGI & Multi-Agent Systems — Nenad Tomašev 07:20 How Do We Know What AI Is Thinking? — Neel Nanda 10:52 Uncertainty, Continual Learning & Brain Efficiency — Zoubin Ghahramani 13:57 Is the Brain Computable? — Kim Stachenfeld & Maria Eckstein 17:10 AGI Economics & Human Value — Alex Imas 20:17 Watermarking AI & Biology with SynthID — Jeremy Ratcliff & Pushmeet Kohli 23:04 AI Weather Forecasting with WeatherNext — Peter Battaglia 25:40 Decoding DNA & Modeling a Cell with AlphaGenome 2 — Žiga Avsec & Adam Gayoso 28:58 Wrap-up & Looking Ahead
+- **[@GoogleDeepMind: Developers can pair it with MedGemma 2 to create tools that answer questions using local…](https://x.com/GoogleDeepMind/status/2133608264688345258)**
+  - X 官方号 · 2026-12-17 17:00 UTC · 14,778 views · 83 likes / 4 RTs / 24 bookmarks · `#x` `#official` `#Google`
+  - Developers can pair it with MedGemma 2 to create tools that answer questions using local records – providing verifiable sources for health workers. Download the weights on @HuggingFace, @Kaggle, and the Gemini platform. Find out more ↓ https://t.co/EEnUFvuabM
+- **[@GoogleDeepMind: EmbeddingGemma for Biomedicine is a new open model built on Gemma 4. It helps health apps…](https://x.com/GoogleDeepMind/status/2133608262620561906)**
+  - X 官方号 · 2026-12-17 17:00 UTC · 110,232 views · 1,552 likes / 178 RTs / 490 bookmarks · `#x` `#official` `#Google`
+  - EmbeddingGemma for Biomedicine is a new open model built on Gemma 4. It helps health apps search across X-rays, clinical notes, and guidelines in one place. Care teams get a fuller view of each patient, while sensitive data stays inside a secure network. https://t.co/AqlHO9umSl
 
 ### @GeminiApp
 
-- **[@GeminiApp: One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google…](https://x.com/GeminiApp/status/2133306860241571960)**
-  - X 官方号 · 2026-12-16 21:02 UTC · 30,542 views · 395 likes / 32 RTs / 51 bookmarks · `#x` `#official` `#Google`
-  - One conversation. Steps ahead of your day 🏃 The new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat. Available free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!
-- **[@GeminiApp: @gmail Free of charge across devices. The new Gemini agent is available for eligible user…](https://x.com/GeminiApp/status/2133299363611046268)**
-  - X 官方号 · 2026-12-16 20:32 UTC · 11,097 views · 46 likes / 1 RTs / 16 bookmarks · `#x` `#official` `#Google`
-  - @gmail Free of charge across devices. The new Gemini agent is available for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Find it in the "Agent" tab in Gemini's left menu. Read more about how it works: https://t.co/dIVhUEmQwu
-- **[@GeminiApp: @gmail Your standard chats aren't going anywhere. Start a fresh chat anytime to go deep,…](https://x.com/GeminiApp/status/2133299212658040951)**
-  - X 官方号 · 2026-12-16 20:32 UTC · 11,843 views · 42 likes / 1 RTs / 6 bookmarks · `#x` `#official` `#Google`
-  - @gmail Your standard chats aren't going anywhere. Start a fresh chat anytime to go deep, code, or dive into Notebooks. Over time, Chat and Tasks will come together into one experience, so you can just ask and Gemini will figure out whether to answer or get to work.
-- **[@GeminiApp: Ready on day one with your Google Account. Gemini connects context across the Google apps…](https://x.com/GeminiApp/status/2133299092608651400)**
-  - X 官方号 · 2026-12-16 20:31 UTC · 6,229 views · 37 likes / 1 RTs / 3 bookmarks · `#x` `#official` `#Google`
-  - Ready on day one with your Google Account. Gemini connects context across the Google apps you choose, like @Gmail and Calendar, so set up is simple. It always asks for your 1-tap approval before it sends, books, or buys.
-- **[@GeminiApp: Share your view, finish the task. In Gemini Live, point your camera at a shelf of storage…](https://x.com/GeminiApp/status/2133298941508878374)**
-  - X 官方号 · 2026-12-16 20:31 UTC · 6,665 views · 34 likes / 1 RTs / 7 bookmarks · `#x` `#official` `#Google`
-  - Share your view, finish the task. In Gemini Live, point your camera at a shelf of storage bins to inventory what's inside in a Google Sheet, or share your screen to turn what you're looking at into a Doc.
-- **[@GeminiApp: Delegate multiple tasks without waiting. Pull deadlines onto your Calendar, stage draft r…](https://x.com/GeminiApp/status/2133298822151594146)**
-  - X 官方号 · 2026-12-16 20:30 UTC · 7,103 views · 43 likes / 2 RTs / 4 bookmarks · `#x` `#official` `#Google`
-  - Delegate multiple tasks without waiting. Pull deadlines onto your Calendar, stage draft replies in Gmail, and research across the web, all at once. Check progress anytime in Activity and step in whenever you want.
-- **[@GeminiApp: Get proactive help, only when it counts. Wake up to a tailored rundown of your priorities…](https://x.com/GeminiApp/status/2133298669093097527)**
-  - X 官方号 · 2026-12-16 20:30 UTC · 8,209 views · 50 likes / 4 RTs / 7 bookmarks · `#x` `#official` `#Google`
-  - Get proactive help, only when it counts. Wake up to a tailored rundown of your priorities, schedule clashes, and key updates. Throughout the day, Gemini stays quiet unless something's worth a heads-up, like a double-booking or an urgent email.
-- **[@GeminiApp: Keep everything in one ongoing conversation. Ask what time a museum opens, hand off getti…](https://x.com/GeminiApp/status/2133298538528624853)**
-  - X 官方号 · 2026-12-16 20:29 UTC · 9,351 views · 65 likes / 6 RTs / 10 bookmarks · `#x` `#official` `#Google`
-  - Keep everything in one ongoing conversation. Ask what time a museum opens, hand off getting tickets, and move on while Gemini handles the legwork, all in the same chat.
-- **[@GeminiApp: Your day, tasks, and chats, all in one place. The new Gemini agent is now available for a…](https://x.com/GeminiApp/status/2133298338791645281)**
-  - X 官方号 · 2026-12-16 20:28 UTC · 89,128 views · 1,259 likes / 72 RTs / 285 bookmarks · `#x` `#official` `#Google`
-  - Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or talking. Here's everything it can do 🧵
-- **[@GeminiApp: @GoogleWorkspace All three updates are free of charge and are rolling out starting today.…](https://x.com/GeminiApp/status/2133238901934538994)**
-  - X 官方号 · 2026-12-16 16:32 UTC · 64,927 views · 304 likes / 8 RTs / 119 bookmarks · `#x` `#official` `#Google`
-  - @GoogleWorkspace All three updates are free of charge and are rolling out starting today. Download or update the Gemini app for Mac at https://t.co/DTZ4YFoxbz For personal accounts (18+): Computer use is available in English in the US, India, Japan, and South Korea. Native app integrations are in English in the US, with other countries to follow. Creating files from connected folders in Task mode excludes the EEA, UK, Switzerland, and Nigeria.
-- **[@GeminiApp: 3) Your files now open right beside your chat, ready to refine. Turn connected folders, n…](https://x.com/GeminiApp/status/2133238662083305655)**
-  - X 官方号 · 2026-12-16 16:31 UTC · 71,353 views · 303 likes / 4 RTs / 25 bookmarks · `#x` `#official` `#Google`
-  - 3) Your files now open right beside your chat, ready to refine. Turn connected folders, notes, CSVs, or PDFs into a polished doc, deck, spreadsheet, or web app in @GoogleWorkspace or formats like .docx, .pptx, and .xlsx. Review each draft in tabs next to your chat, then save it straight to your desktop.
-- **[@GeminiApp: 2) Now you can connect Apple Mail, Notes, Reminders, Calendar, and Messages to Gemini. St…](https://x.com/GeminiApp/status/2133238580235661624)**
-  - X 官方号 · 2026-12-16 16:31 UTC · 75,017 views · 394 likes / 7 RTs / 42 bookmarks · `#x` `#official` `#Google`
-  - 2) Now you can connect Apple Mail, Notes, Reminders, Calendar, and Messages to Gemini. Stop digging through texts and emails for follow-ups. Pull them straight into Reminders, turn trip notes into Calendar events, and prep for tomorrow's meetings with your Notes. Nothing gets sent or saved without your approval.
-- **[@GeminiApp: The Gemini app for Mac just got 3 new updates 🧵 1) Computer use is now free of charge. Ha…](https://x.com/GeminiApp/status/2133238511910396355)**
-  - X 官方号 · 2026-12-16 16:31 UTC · 613,168 views · 3,940 likes / 227 RTs / 2,114 bookmarks · `#x` `#official` `#Google`
-  - The Gemini app for Mac just got 3 new updates 🧵 1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the background, so your screen stays free.
+- **[@GeminiApp: The new Gemini agent is now available free of charge for eligible users in the U.S., Cana…](https://x.com/GeminiApp/status/2133623674796392540)**
+  - X 官方号 · 2026-12-17 18:01 UTC · 19,914 views · 114 likes / 10 RTs / 13 bookmarks · `#x` `#official` `#Google`
+  - The new Gemini agent is now available free of charge for eligible users in the U.S., Canada, Australia, and South Korea on @Android, iOS, web, macOS, and Windows. Tap Agent in Gemini's left menu to try it out. How have you been using the new Gemini agent so far? Share your favorite moment in the replies 💬
+- **[@GeminiApp: Last-minute hosting save: A table for a holiday party was delayed in the mail, so Gemini…](https://x.com/GeminiApp/status/2133623536015360270)**
+  - X 官方号 · 2026-12-17 18:01 UTC · 23,403 views · 126 likes / 8 RTs / 12 bookmarks · `#x` `#official` `#Google`
+  - Last-minute hosting save: A table for a holiday party was delayed in the mail, so Gemini flagged it, helped call a local rental shop, and lined up an option for the next day, tablecloth included. Credits caught before midnight: Gemini found $100 in expiring credits buried in old emails, with just hours left to use them. Beat-the-clock parent admin: The moment a school posted its January pre-K info night, Gemini sent a heads-up with a 1-tap option to add it to Calendar. A morning check-in also caught a late e-signature request, a missed school form, and an overlapping invite. Connecting the dots: A reminder about an insurance task came with the exact document needed, pulled straight from @GooglePhotos. Snap it, file it: One quick photo of a document, and Gemini filed it in the right @GoogleDrive folder. No more digging for where it should go. Tracking down real-time updates: When a carrier's site wouldn't cooperate, Gemini found another way to get the latest delivery status. Another…
+- **[@GeminiApp: Our team has been putting the new Gemini agent to work. Here are a few real moments where…](https://x.com/GeminiApp/status/2133623342573949182)**
+  - X 官方号 · 2026-12-17 18:00 UTC · 91,317 views · 1,197 likes / 40 RTs / 189 bookmarks · `#x` `#official` `#Google`
+  - Our team has been putting the new Gemini agent to work. Here are a few real moments where it helped us stay on top of things 👇
 
 ### @ClaudeDevs
 
-- **[@ClaudeDevs: We also published this blog post detailing our approach to the Rust migration: https://t.…](https://x.com/ClaudeDevs/status/2133294174309073168)**
-  - X 官方号 · 2026-12-16 20:12 UTC · 19,478 views · 51 likes / 2 RTs / 61 bookmarks · `#x` `#official` `#Anthropic`
-  - We also published this blog post detailing our approach to the Rust migration: https://t.co/RUy2ULUxGm
-- **[@ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the language.…](https://x.com/ClaudeDevs/status/2133294172589232285)**
-  - X 官方号 · 2026-12-16 20:12 UTC · 125,564 views · 1,390 likes / 74 RTs / 635 bookmarks · `#x` `#official` `#Anthropic`
-  - Our engineers who migrated the Messages API from Python to Rust barely knew the language. @arvin and @bharat discuss how the team gave Claude a goal, the logs, and telemetry to check its work. Watch the full conversation: https://t.co/lLP1mbSlBd https://t.co/FqOA4dGWJR
-- **[@ClaudeDevs: The Anthropic Rust SDK is now in public beta 🦀 Use the full Messages API and Claude Manag…](https://x.com/ClaudeDevs/status/2133275978743087178)**
-  - X 官方号 · 2026-12-16 19:00 UTC · 197,015 views · 3,191 likes / 174 RTs / 1,182 bookmarks · `#x` `#official` `#Anthropic`
-  - The Anthropic Rust SDK is now in public beta 🦀 Use the full Messages API and Claude Managed Agents from Rust. To install: `cargo add anthropic` https://t.co/0GuA79p2fb
-- **[@ClaudeDevs: Share your feedback with us on GitHub: https://t.co/VmDTjX6X2Q Read more in the docs: htt…](https://x.com/ClaudeDevs/status/2133275979447750746)**
-  - X 官方号 · 2026-12-16 19:00 UTC · 23,009 views · 64 likes / 7 RTs / 28 bookmarks · `#x` `#official` `#Anthropic`
-  - Share your feedback with us on GitHub: https://t.co/VmDTjX6X2Q Read more in the docs: https://t.co/XdZYEQ6eYr
-- **[@ClaudeDevs: OpenTelemetry tracing is now generally available on the Claude Platform, including Claude…](https://x.com/ClaudeDevs/status/2133260745257234890)**
-  - X 官方号 · 2026-12-16 17:59 UTC · 125,336 views · 1,103 likes / 50 RTs / 588 bookmarks · `#x` `#official` `#Anthropic`
-  - OpenTelemetry tracing is now generally available on the Claude Platform, including Claude Platform on AWS and Claude Models on Google Cloud (Anthropic Managed). Send traces from the Messages API, Claude Managed Agents, and Claude Code to monitoring tools you already use and love. Docs: https://t.co/5hcJjBj7Je
-- **[@ClaudeDevs: New since beta: - Trace tool use into your MCP servers - Track token usage and errors - S…](https://x.com/ClaudeDevs/status/2133260746968723818)**
-  - X 官方号 · 2026-12-16 17:59 UTC · 18,629 views · 37 likes / 2 RTs / 25 bookmarks · `#x` `#official` `#Anthropic`
-  - New since beta: - Trace tool use into your MCP servers - Track token usage and errors - See which requests in a batch failed - Connect to more tools, with 20+ setup guides now available Blog: https://t.co/xKXwbVFrX8
-- **[@ClaudeDevs: Available today in beta for supported plugins on Free, Pro, Max, Ultra and Team plans. To…](https://x.com/ClaudeDevs/status/2133242574492008643)**
-  - X 官方号 · 2026-12-16 16:47 UTC · 32,033 views · 93 likes / 2 RTs / 46 bookmarks · `#x` `#official` `#Anthropic`
-  - Available today in beta for supported plugins on Free, Pro, Max, Ultra and Team plans. To add support or learn more: https://t.co/30QKlgvl7G https://t.co/2qwAJ3dgaA
-- **[@ClaudeDevs: Plugins can now offer Claude as a sign up option. If you're building plugins, add support…](https://x.com/ClaudeDevs/status/2133242571098869865)**
-  - X 官方号 · 2026-12-16 16:47 UTC · 261,288 views · 2,372 likes / 104 RTs / 1,122 bookmarks · `#x` `#official` `#Anthropic`
-  - Plugins can now offer Claude as a sign up option. If you're building plugins, add support to turn more in-chat suggestions into new users. https://t.co/qIhLuJ0rr4
+- **[@ClaudeDevs: As the models get better and sessions run much longer, the way we work with them in Claud…](https://x.com/ClaudeDevs/status/2133677663692947473)**
+  - X 官方号 · 2026-12-17 21:36 UTC · 243,976 views · 3,766 likes / 174 RTs / 5,984 bookmarks · `#x` `#official` `#Anthropic`
+  - As the models get better and sessions run much longer, the way we work with them in Claude Code changes too. We've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back. https://t.co/uaAnftDy8d
+- **[@ClaudeDevs: Claude Code on desktop can now answer your messages while it's still working. Ask how it'…](https://x.com/ClaudeDevs/status/2133656801111679125)**
+  - X 官方号 · 2026-12-17 20:13 UTC · 264,584 views · 7,272 likes / 206 RTs / 896 bookmarks · `#x` `#official` `#Anthropic`
+  - Claude Code on desktop can now answer your messages while it's still working. Ask how it's going or add a request, and Claude replies quickly without interrupting the task. Rolling out now, make sure to update the app. https://t.co/XxuaRN7kf3
+- **[@ClaudeDevs: The Claude Code team uses artifacts to test hypotheses, settle design decisions, track li…](https://x.com/ClaudeDevs/status/2133640119160598638)**
+  - X 官方号 · 2026-12-17 19:07 UTC · 216,469 views · 1,814 likes / 90 RTs / 2,538 bookmarks · `#x` `#official` `#Anthropic`
+  - The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, and run a review queue that updates itself. We wrote up examples, and how we decide which artifacts to keep: https://t.co/He32hFS4xi
 
 ### @claudeai
 
-- **[@claudeai: Radical Health gives cancer patients anywhere in the US an expert opinion on what their t…](https://x.com/claudeai/status/2133299265791316265)**
-  - X 官方号 · 2026-12-16 20:32 UTC · 153,537 views · 1,996 likes / 116 RTs / 421 bookmarks · `#x` `#official` `#Anthropic`
-  - Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support. Founder and CEO Simone Korsgaard Jensen on building it with Claude. https://t.co/Lz9dQJYUGR
-- **[@claudeai: Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and…](https://x.com/claudeai/status/2133249367868092649)**
-  - X 官方号 · 2026-12-16 17:14 UTC · 1,028,095 views · 7,009 likes / 383 RTs / 1,806 bookmarks · `#x` `#official` `#Anthropic`
-  - Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans. We've also added new redlining capabilities in Word, and faster deck building in PowerPoint. Read more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA
+- **[@claudeai: Companies building products on the Claude Platform can now offer their eligible customers…](https://x.com/claudeai/status/2133640163351777650)**
+  - X 官方号 · 2026-12-17 19:07 UTC · 201,623 views · 2,327 likes / 129 RTs / 847 bookmarks · `#x` `#official` `#Anthropic`
+  - Companies building products on the Claude Platform can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards, available today in public beta. Read more: https://t.co/O0o1v1Z88H
+- **[@claudeai: You can also dictate to Claude in 60 languages and use voice mode in 50, including Arabic…](https://x.com/claudeai/status/2133624245741580689)**
+  - X 官方号 · 2026-12-17 18:03 UTC · 146,055 views · 862 likes / 24 RTs / 136 bookmarks · `#x` `#official` `#Anthropic`
+  - You can also dictate to Claude in 60 languages and use voice mode in 50, including Arabic, Tagalog, Tamil, Thai, Urdu, and more. Available on all plans. Languages other than English are in beta. Read more: https://t.co/uSnHqQ7a97
+- **[@claudeai: You can now talk rather than type in almost any app on your computer with quick write. Ho…](https://x.com/claudeai/status/2133624240683589660)**
+  - X 官方号 · 2026-12-17 18:03 UTC · 1,926,964 views · 15,482 likes / 749 RTs / 6,395 bookmarks · `#x` `#official` `#Anthropic`
+  - You can now talk rather than type in almost any app on your computer with quick write. Hold a shortcut and speak, or ask Claude to draft a reply for you. Turn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra. https://t.co/Lu0I632kfY
+- **[@claudeai: Claude can now translate out loud between you and someone who speaks another language whe…](https://x.com/claudeai/status/2133624242889687348)**
+  - X 官方号 · 2026-12-17 18:03 UTC · 208,614 views · 1,541 likes / 61 RTs / 288 bookmarks · `#x` `#official` `#Anthropic`
+  - Claude can now translate out loud between you and someone who speaks another language when you share your phone. Live translation is in beta on iPhone and Android, for Pro, Max, and Ultra plans. https://t.co/SJyKvIUwhK
 
 ### @OpenAIDevs
 
-- **[@OpenAIDevs: A separate AI reviewer checks eligible actions against your request and workspace policie…](https://x.com/OpenAIDevs/status/2133268244849184933)**
-  - X 官方号 · 2026-12-16 18:29 UTC · 14,469 views · 61 likes / 4 RTs / 11 bookmarks · `#x` `#official` `#OpenAI`
-  - A separate AI reviewer checks eligible actions against your request and workspace policies. If approved, Codex keeps working. If declined, Codex can try a safer approach or pause for input. Prefer to review actions yourself? Select “Ask for approval” below the composer. https://t.co/mtGxMIjsfG
-- **[@OpenAIDevs: Starting today, “Approve for me” is the default approval setting in the Codex desktop app…](https://x.com/OpenAIDevs/status/2133268232807358505)**
-  - X 官方号 · 2026-12-16 18:29 UTC · 96,734 views · 1,597 likes / 63 RTs / 122 bookmarks · `#x` `#official` `#OpenAI`
-  - Starting today, “Approve for me” is the default approval setting in the Codex desktop app. If you or your ChatGPT Business or Enterprise admin already chose an approval setting, it won’t change. Auto-review doesn’t count against your usage limits when you sign in with ChatGPT.
+- **[@OpenAIDevs: The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex. @jeeyoungk’s team u…](https://x.com/OpenAIDevs/status/2133690825628688765)**
+  - X 官方号 · 2026-12-17 22:28 UTC · 16,180 views · 175 likes / 5 RTs / 55 bookmarks · `#x` `#official` `#OpenAI`
+  - The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex. @jeeyoungk’s team used OpenAI models to build ATLAS, a benchmark for how well agents find answers on the web. https://t.co/LCw1WMBPGw
+
+### @tripoai
+
+- **[@tripoai: Try H3.5 Official in Tripo Studio here -> https://t.co/PmmPB3noZS](https://x.com/tripoai/status/2133577981847031829)**
+  - X 官方号 · 2026-12-17 15:00 UTC · 623 views · 0 likes / 0 RTs / 1 bookmarks · `#x` `#official` `#Tripo`
+  - Try H3.5 Official in Tripo Studio here -> https://t.co/PmmPB3noZS
+- **[@tripoai: Real geometry. Real prints. A compilation of physical models generated by Tripo H3.5 Offi…](https://x.com/tripoai/status/2133577981125644507)**
+  - X 官方号 · 2026-12-17 15:00 UTC · 2,450 views · 34 likes / 1 RTs / 7 bookmarks · `#x` `#official` `#Tripo`
+  - Real geometry. Real prints. A compilation of physical models generated by Tripo H3.5 Official. Clean meshes and disciplined detail, straight from the generator to the 3D printer. Take a closer look ↓ https://t.co/Qd13Rx3Y6M
+
+### @MiniMax_AI
+
+- **[@MiniMax_AI: MiniMax M4 and M4 Highspeed are now available on U.S. infrastructure through our partners…](https://x.com/MiniMax_AI/status/2133478980510777617)**
+  - X 官方号 · 2026-12-17 08:26 UTC · 15,886 views · 152 likes / 12 RTs / 11 bookmarks · `#x` `#official` `#MiniMax`
+  - MiniMax M4 and M4 Highspeed are now available on U.S. infrastructure through our partners. Same models. More control over where you run them. Pay-as-you-go pricing per 1M tokens M4 $1.20 input · $4.65 output · $0.075 cache read M4 Highspeed (~2–3× faster output generation) $2.40 input · $9.30 output · $0.15 cache read → https://t.co/nnlDsLi7MJ
+- **[@MiniMax_AI: Thanks to the team at @FireworksAI_HQ for the collaboration and for making the benchmark…](https://x.com/MiniMax_AI/status/2133408658071715856)**
+  - X 官方号 · 2026-12-17 03:47 UTC · 3,515 views · 10 likes / 0 RTs / 0 bookmarks · `#x` `#official` `#MiniMax`
+  - Thanks to the team at @FireworksAI_HQ for the collaboration and for making the benchmark results publicly available. M4 is available through the Fireworks serverless API and Playground. https://t.co/DxKDR7dwUi
+
+### @TencentHunyuan
+
+- **[@TencentHunyuan: Hy Image3.5 for professional agentic creative workflows: input one space-cat illustration…](https://x.com/TencentHunyuan/status/2133550234609561866)**
+  - X 官方号 · 2026-12-17 13:09 UTC · 6,063 views · 92 likes / 5 RTs / 24 bookmarks · `#x` `#official` `#Tencent`
+  - Hy Image3.5 for professional agentic creative workflows: input one space-cat illustration. The agent calls Hy Image3.5, splits it into different digital assets — scene, character, lighting — then builds a relightable web page. Drag the work lamp or the cat; cabin lighting and shadows update in real time.
+- **[@TencentHunyuan: Meet Hy Image 3.5 📷 Better images. More precise edits. Greater consistency. What's new? ✅…](https://x.com/TencentHunyuan/status/2133395826034794800)**
+  - X 官方号 · 2026-12-17 02:56 UTC · 27,274 views · 527 likes / 47 RTs / 143 bookmarks · `#x` `#official` `#Tencent`
+  - Meet Hy Image 3.5 📷 Better images. More precise edits. Greater consistency. What's new? ✅Transparent PNG generation with alpha channels ✅Series generation for cohesive visual sets ✅Visual pointing for precise, targeted edits ✅Supports 10+ languages Cost efficient: $0.032/ 2K image Now in Workbuddy, Miora, OnSolo & LAP. API on Tencent Cloud TokenHub. Try it: https://t.co/Rml5K9XHnu
+
+### @Kling_ai
+
+- **[@Kling_ai: One reference sheet. A whole animated story. Learn how to keep characters, products, and…](https://x.com/Kling_ai/status/2133200489345060985)**
+  - X 官方号 · 2026-12-16 14:00 UTC · 637,947 views · 2,872 likes / 147 RTs / 956 bookmarks · `#x` `#official` `#Kling`
+  - One reference sheet. A whole animated story. Learn how to keep characters, products, and visual styles consistent in one video with Kling 4.5 Preview. https://t.co/wdL8Rjghfe
+- **[@Kling_ai: Kling 4.5 Preview is now officially available to all creators worldwide! Jump into Kling…](https://x.com/Kling_ai/status/2133128956073120079)**
+  - X 官方号 · 2026-12-16 09:15 UTC · 801,171 views · 14,374 likes / 769 RTs / 4,462 bookmarks · `#x` `#official` `#Kling`
+  - Kling 4.5 Preview is now officially available to all creators worldwide! Jump into Kling on the web or desktop and explore what's possible. You can also connect via MCP, CLI or plugins to take your creative workflow even further. Coming soon to the Kling mobile app. Stay tuned! Plus, enjoy up to 50% off Kling 4.5 Preview for subscribers during the launch offer, through Dec 21, 2026 (UTC−8). Starting at just $0.014/s. Start creating today!
+- **[@Kling_ai: Explore more ideas, experiment with different creative directions, and iterate faster wit…](https://x.com/Kling_ai/status/2133040713600557369)**
+  - X 官方号 · 2026-12-16 03:25 UTC · 780,910 views · 1,337 likes / 53 RTs / 119 bookmarks · `#x` `#official` `#Kling`
+  - Explore more ideas, experiment with different creative directions, and iterate faster with Draft Mode. Find the right shot before committing to your final generation. Try Draft Mode in Kling 4.5 Preview. https://t.co/VZJhLZuH9c
 
 ### @runwayml
 
-- **[@runwayml: ACE Music V1 is now live, exclusively on Runway. Generate songs with some of the most nat…](https://x.com/runwayml/status/2133282170085220567)**
-  - X 官方号 · 2026-12-16 19:24 UTC · 6,983 views · 66 likes / 8 RTs / 20 bookmarks · `#x` `#official` `#Runway`
-  - ACE Music V1 is now live, exclusively on Runway. Generate songs with some of the most natural vocals of any music model, with MIDI downloads included. Available in the app or through MCP. Try it now at the link below. https://t.co/mfddmKxa7v
-- **[@runwayml: Runway Agent now works in three dimensions. Upload a photo or sketch and Agent builds a 3…](https://x.com/runwayml/status/2133214464950321630)**
-  - X 官方号 · 2026-12-16 14:55 UTC · 8,955 views · 104 likes / 22 RTs / 37 bookmarks · `#x` `#official` `#Runway`
-  - Runway Agent now works in three dimensions. Upload a photo or sketch and Agent builds a 3D model, then makes images and videos of it from any angle. Every shot uses the same model, so products and characters stay consistent, down to a box's label or a dragon's scales. https://t.co/zqez3Fcz2U
+- **[@runwayml: Runway Ads now makes playables. Drop in your store link or gameplay footage, then describ…](https://x.com/runwayml/status/2133617956634468561)**
+  - X 官方号 · 2026-12-17 17:38 UTC · 5,284 views · 33 likes / 4 RTs / 8 bookmarks · `#x` `#official` `#Runway`
+  - Runway Ads now makes playables. Drop in your store link or gameplay footage, then describe the playable ad you want. It builds it in minutes and matches your game’s look. Test as many versions as you need to find your next players. Try it now at the link below. https://t.co/3KB5aSvbTU
+- **[@runwayml: Introducing Runway for Microsoft Copilot. Create visuals for your next presentation, stor…](https://x.com/runwayml/status/2133570826431860739)**
+  - X 官方号 · 2026-12-17 14:31 UTC · 9,292 views · 84 likes / 14 RTs / 12 bookmarks · `#x` `#official` `#Runway`
+  - Introducing Runway for Microsoft Copilot. Create visuals for your next presentation, storyboard a campaign, generate product videos and more with Runway directly in Copilot Chat and Cowork. "Runway's plugin for Microsoft Copilot brings image and video generation into the flow of work, so teams can go from an idea to a finished asset without switching tools," said Chantrelle Nielsen, Principal Product Manager at Microsoft.
 
 ### @AIatMeta
 
-- **[@AIatMeta: Introducing Muse Video 2 and Muse Image 2, our most capable media models yet, built to ta…](https://x.com/AIatMeta/status/2133323393197887676)**
-  - X 官方号 · 2026-12-16 22:08 UTC · 41,104 views · 350 likes / 51 RTs / 69 bookmarks · `#x` `#official` `#Meta`
-  - Introducing Muse Video 2 and Muse Image 2, our most capable media models yet, built to take creation from initial ideas to complete films. Designed to work together across the full creative workflow: 🎬 Muse Video 2 brings multi-shot generation, seamless video extension, and natural-language video-to-video editing with synchronized native audio. 🖼️ Muse Image 2 advances text-to-image realism, precise single-image editing, and multi-turn identity preservation. We’re starting to roll out Muse Video 2 and Muse Image 2 in Meta Model API, @Muse, and across our apps. Learn more about these models and see what you can create: https://t.co/IRJQidBnO4
+- **[@AIatMeta: Muse Realtime Voice, the speech-to-speech system that powers voice in @Muse, is now avail…](https://x.com/AIatMeta/status/2133626130967965841)**
+  - X 官方号 · 2026-12-17 18:11 UTC · 25,909 views · 432 likes / 42 RTs / 102 bookmarks · `#x` `#official` `#Meta`
+  - Muse Realtime Voice, the speech-to-speech system that powers voice in @Muse, is now available to developers via the Meta Model API. It pairs a conversational voice model with a reasoning and agentic text backend. When a request needs tools or more intelligence, it delegates the work to a Muse model or your own agent, and keeps the conversation going while the task runs in the background. Compared with other realtime voice models, Muse Realtime Voice delivers top-tier performance on agentic voice tasks at a much lower cost. Learn more on our research blog: https://t.co/9O7Bmm7SzS
+- **[@AIatMeta: In this demo, the voice model keeps talking with the caller while a separate agent looks…](https://x.com/AIatMeta/status/2133626133568528513)**
+  - X 官方号 · 2026-12-17 18:11 UTC · 4,776 views · 21 likes / 2 RTs / 3 bookmarks · `#x` `#official` `#Meta`
+  - In this demo, the voice model keeps talking with the caller while a separate agent looks up flights and checks fare rules. The results come back between turns, so the model can offer a new flight without talking over the caller. Hear more demos here: https://t.co/c7jrHJNnh8 https://t.co/kdKwAHAq2I
+
+### @bcherny
+
+- **[@bcherny: Another possible name for this: tech deflation](https://x.com/bcherny/status/2133392876956704898)**
+  - X 官方号 · 2026-12-17 02:44 UTC · 68,790 views · 747 likes / 12 RTs / 39 bookmarks · `#x` `#official` `#Anthropic`
+  - Another possible name for this: tech deflation
+- **[@bcherny: As models have gotten smarter, a new thing I have noticed is people on the team deferring…](https://x.com/bcherny/status/2133385146942529738)**
+  - X 官方号 · 2026-12-17 02:13 UTC · 926,250 views · 10,874 likes / 616 RTs / 3,010 bookmarks · `#x` `#official` `#Anthropic`
+  - As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster. This is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of. A less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously. I’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost…
 
 ## 3. 可以直接试的 AI 作品与应用（HF Spaces / Product Hunt / TapTap / B站）
 
 ### Hugging Face Spaces
 
-- **[Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles (Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora)](https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora)**
-  - Hugging Face Trending Spaces · 2026-12-09 06:30 UTC · by Ridinthatjawn · 59 likes · `#gradio` `#mcp-server`
-- **[Qwen 2511 + Flux.2 Klein (AST-1320/Qwen-2511-Plus-Flux.2-klein)](https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein)**
-  - Hugging Face Trending Spaces · 2026-12-04 20:48 UTC · by AST-1320 · 515 likes · `#gradio`
-  - Edit images with Qwen and enhance with FLUX.2 Klein
-- **[MiniMax H3 Ref2VA Studio Unrestricted (cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA)](https://huggingface.co/spaces/cereeenn120/MiniMax-H3-Turbo-Lora-Unrestricted-REF2VA)**
-  - Hugging Face Trending Spaces · 2026-12-04 11:16 UTC · by cereeenn120 · 143 likes · `#gradio`
-  - MiniMax H3 video with image references and audio
+- **[Grog3D (facebook/grog3d)](https://huggingface.co/spaces/facebook/grog3d)**
+  - Hugging Face Trending Spaces · 2026-12-17 09:46 UTC · by facebook · 50 likes · `#gradio` `#image-to-3d` `#scene-reconstruction`
+  - Complete 3D scenes from one or a few unposed images
+- **[The Smol Training Playbook (HuggingFaceTB/smol-training-playbook)](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)**
+  - Hugging Face Trending Spaces · 2026-12-16 10:31 UTC · by HuggingFaceTB · 3,467 likes · `#docker` `#research-article-template` `#research paper` `#scientific paper`
+  - The secrets to building world-class LLMs
+- **[Ora (Amazon-FAR/Ora)](https://huggingface.co/spaces/Amazon-FAR/Ora)**
+  - Hugging Face Trending Spaces · 2026-12-16 03:35 UTC · by Amazon-FAR · 34 likes · `#docker`
+- **[Krea 2 Turbo Revamped: Image Editor (CodeGiant01/Krea2T-Revamped)](https://huggingface.co/spaces/CodeGiant01/Krea2T-Revamped)**
+  - Hugging Face Trending Spaces · 2026-12-08 21:45 UTC · by CodeGiant01 · 45 likes · `#gradio`
+  - Edit one image from a prompt. Keep the look consistent.
 
 ### Product Hunt
 
-- **[Opendive](https://www.producthunt.com/products/opendive-2)**
-  - Product Hunt · AI · 2026-12-16 04:42 UTC · by Sourabh
-  - Open-source Skydive alternative for Windows and macOS Discussion | Link
-- **[Google Lyria 4](https://www.producthunt.com/products/google)**
-  - Product Hunt · AI · 2026-12-15 18:02 UTC · by Rohan Chaubey
-  - Make, edit and remix songs with stems and a song plan Discussion | Link
-- **[Geekflare Crawl API](https://www.producthunt.com/products/geekflare-api)**
-  - Product Hunt · AI · 2026-12-15 12:54 UTC · by Chandan Kumar
-  - Crawl a whole website into Markdown with one API call Discussion | Link
-- **[Kea by Heard Labs](https://www.producthunt.com/products/kea-by-heard-labs)**
-  - Product Hunt · AI · 2026-12-15 06:21 UTC · by Zac Zuo
-  - Your AI teammate who gets stuff done Discussion | Link
+- **[Hermes Mobile](https://www.producthunt.com/products/hermes-4)**
+  - Product Hunt · AI · 2026-12-17 02:43 UTC · by Zac Zuo
+  - The official Hermes Agent app for iOS and Android Discussion | Link
+- **[Metergraph Fine Tuned Models](https://www.producthunt.com/products/metergraph)**
+  - Product Hunt · AI · 2026-12-17 01:31 UTC · by Samuel Bretz
+  - Fine-tune open-weight models on your production traces Discussion | Link
+- **[Caramel-2](https://www.producthunt.com/products/caramel-2-3)**
+  - Product Hunt · AI · 2026-12-16 17:50 UTC · by KP
+  - A free, open source voice model that sounds very human Discussion | Link
+- **[InferCloud](https://www.producthunt.com/products/infercloud)**
+  - Product Hunt · AI · 2026-12-16 17:16 UTC · by Stephen Oni
+  - Provisioning and connecting local AI inference Discussion | Link
+- **[Mailspring 2.0](https://www.producthunt.com/products/mailspring)**
+  - Product Hunt · AI · 2026-12-16 16:40 UTC · by Ben Gotow
+  - An email client you can reshape with a sentence Discussion | Link
+- **[Clueso AI](https://www.producthunt.com/products/clueso)**
+  - Product Hunt · AI · 2026-12-16 14:23 UTC · by Neel Balar
+  - Edit any video by chatting Discussion | Link
+- **[Gemini Decision 2](https://www.producthunt.com/products/gemini-6)**
+  - Product Hunt · AI · 2026-12-16 12:45 UTC · by KP
+  - Faster multimodal decisions, tied #1 on AA Decision Index Discussion | Link
+- **[SideChime](https://www.producthunt.com/products/sidechime)**
+  - Product Hunt · AI · 2026-12-16 06:34 UTC · by Sedrak Vardanyan
+  - Find your next customers in social conversations Discussion | Link
+- **[Vocci](https://www.producthunt.com/products/vocci)**
+  - Product Hunt · AI · 2026-12-16 03:22 UTC · by Jonno Riekwel
+  - Turn conversations into tasks for Claude or Codex Discussion | Link
 
 ## 4. 核心工具更新与 Changelog
 
 ### Claude Code
 
-- **[v2.1.351](https://github.com/anthropics/claude-code/releases/tag/v2.1.351)**
-  - Claude Code Releases · 2026-12-16 23:15 UTC · by claude-code-publisher[bot]
-  - What's changed Bug fixes and reliability improvements
-- **[v2.1.350](https://github.com/anthropics/claude-code/releases/tag/v2.1.350)**
-  - Claude Code Releases · 2026-12-16 19:45 UTC · by claude-code-publisher[bot]
-  - What's changed Bug fixes and reliability improvements
-- **[v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349)**
-  - Claude Code Releases · 2026-12-16 18:15 UTC · by claude-code-publisher[bot]
-  - What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in…
+- **[v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352)**
+  - Claude Code Releases · 2026-12-17 18:35 UTC · by claude-code-publisher[bot]
+  - What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*) Added pluginRedirects managed setting: organizations can…
 
 ### OpenAI Codex
 
-- **[0.180.0-alpha.2](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2)**
-  - OpenAI Codex CLI Releases · 2026-12-16 05:00 UTC · by github-actions[bot]
-  - Release 0.180.0-alpha.2
-- **[0.179.0-alpha.5](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5)**
-  - OpenAI Codex CLI Releases · 2026-12-16 02:31 UTC · by github-actions[bot]
-  - Release 0.179.0-alpha.5
+- **[0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0)**
+  - OpenAI Codex CLI Releases · 2026-12-17 22:54 UTC · by github-actions[bot]
+  - New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. ( #67780 , #67667 ) Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. ( #68016 , #68029 ) Open files and reveal them in…
+- **[0.180.0-alpha.3](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3)**
+  - OpenAI Codex CLI Releases · 2026-12-17 21:45 UTC · by github-actions[bot]
+  - Release 0.180.0-alpha.3
+- **[0.179.0-alpha.5.2](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2)**
+  - OpenAI Codex CLI Releases · 2026-12-17 19:47 UTC · by github-actions[bot]
+  - Release 0.179.0-alpha.5.2
+- **[0.179.0-alpha.5.1](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1)**
+  - OpenAI Codex CLI Releases · 2026-12-17 02:10 UTC · by github-actions[bot]
+  - Release 0.179.0-alpha.5.1
 
 ### Gemini CLI
 
-- **[Release v0.76.0-nightly.20261216.g92fd5619b](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b)**
-  - Google Gemini CLI Releases · 2026-12-16 01:12 UTC · by gemini-cli-robot
-  - What's Changed Changelog for v0.75.0-preview.0 by @gemini-cli-robot in #30852 Changelog for v0.74.0 by @gemini-cli-robot in #30853 chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in #30854 Full Changelog : v0.75.0-nightly.20261215.ga637190d5...v0.76.0-nightly.20261216.g92fd5619b
+- **[Release v0.75.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1)**
+  - Google Gemini CLI Releases · 2026-12-17 20:53 UTC · by gemini-cli-robot
+  - What's Changed fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in #30907 Full Changelog : v0.75.0-preview.0...v0.75.0-preview.1
+- **[Release v0.74.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1)**
+  - Google Gemini CLI Releases · 2026-12-17 20:49 UTC · by gemini-cli-robot
+  - What's Changed fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in #30908 Full Changelog : v0.74.0...v0.74.1
+- **[Release v0.76.0-nightly.20261217.g34a994f4e](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e)**
+  - Google Gemini CLI Releases · 2026-12-17 01:16 UTC · by gemini-cli-robot
+  - What's Changed fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in #30597 fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in #30871 fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncation by @ssabat94 in #30870 fix(core,cli): add directory content signatures and filter CLI-managed…
 
-### Gemini API
+### MCP Protocol & SDKs
 
-- **[Gemini API 更新 · 2026-12-16](https://ai.google.dev/gemini-api/docs/changelog#2026-12-16)**
-  - Gemini API Release Notes · 2026-12-16 00:00 UTC
-  - {12-16-2026} Gemini Live 1 (gemini-live-1) generally available (GA): Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the Live Interactions API (WebRTC and WebSocket) and BidiGenerateContent (WebSocket). Delivers stronger multi-step tool completion, smoother spoken narration during background reasoning, consistent voice stability across long multi-turn sessions, 70+ languages, and over 2,000 preset voices. See Choosing a Live model, Pricing, and Rate limits. `gemini-4-live` remains active with no announced…
+- **[2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0)**
+  - MCP TypeScript SDK Releases · 2026-12-17 19:00 UTC · by felixweinberger
+  - New (experimental) Events (SEP-3415): subscribe to server events by polling, push or webhook. ( #3209 ) Tasks: tools can return a task that the client polls. ( #2782 ) Skills: serve them with extensions: [skills] . attach() is deprecated. ( #3066 ) See the server , client and node changelogs for fixes and behaviour changes. Thanks to @KKonstantinov , @mattzcarey , @maxisbey , @feniix , @earfman…
+- **[@modelcontextprotocol/client@2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fclient%402.6.0)**
+  - MCP TypeScript SDK Releases · 2026-12-17 18:51 UTC · by github-actions[bot]
+  - Minor Changes #3209 abf757e Thanks @KKonstantinov ! - Add the Events extension (SEP-3415), reachable through new ext/events subpaths; package root exports are unchanged. The whole Events API is experimental and may change in a minor release. @modelcontextprotocol/server/ext/events : EventsExtension , whose registerEvent(name, definition) takes a check function or emitOnly: true (with replay…
+- **[@modelcontextprotocol/codemod@2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcodemod%402.6.0)**
+  - MCP TypeScript SDK Releases · 2026-12-17 18:51 UTC · by github-actions[bot]
+  - No content.
+- **[@modelcontextprotocol/express@2.0.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fexpress%402.0.3)**
+  - MCP TypeScript SDK Releases · 2026-12-17 18:51 UTC · by github-actions[bot]
+  - Patch Changes #3355 e22ae49 Thanks @felixweinberger ! - The Express helper and OAuth handlers used body-parser's default, which decompresses request bodies. SDK clients do not compress request bodies, and the other adapters do not decompress them. Set inflate: false for consistency. A request that these parsers handle and that has a Content-Encoding other than identity now gets 415. In…
+- **[@modelcontextprotocol/core@2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcore%402.6.0)**
+  - MCP TypeScript SDK Releases · 2026-12-17 18:51 UTC · by github-actions[bot]
+  - Minor Changes #3209 abf757e Thanks @KKonstantinov ! - Add the Events extension (SEP-3415), reachable through new ext/events subpaths; package root exports are unchanged. The whole Events API is experimental and may change in a minor release. @modelcontextprotocol/server/ext/events : EventsExtension , whose registerEvent(name, definition) takes a check function or emitOnly: true (with replay…
+- **[@modelcontextprotocol/node@2.1.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fnode%402.1.3)**
+  - MCP TypeScript SDK Releases · 2026-12-17 18:50 UTC · by github-actions[bot]
+  - Patch Changes #3325 2442eee Thanks @maxisbey ! - toNodeHandler no longer treats a client that disconnects before its request body has been read as a server failure. It does not call onerror , and sets status 499 instead of 500 . #3209 abf757e Thanks @KKonstantinov ! - toWebRequest , and so toNodeHandler , hands an events/stream request (by its Mcp-Method header) on with its body as a stream, so…
+- **[@modelcontextprotocol/server-legacy@2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver-legacy%402.6.0)**
+  - MCP TypeScript SDK Releases · 2026-12-17 18:50 UTC · by github-actions[bot]
+  - Patch Changes #3355 e22ae49 Thanks @felixweinberger ! - The Express helper and OAuth handlers used body-parser's default, which decompresses request bodies. SDK clients do not compress request bodies, and the other adapters do not decompress them. Set inflate: false for consistency. A request that these parsers handle and that has a Content-Encoding other than identity now gets 415. In…
+- **[@modelcontextprotocol/server@2.6.0](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver%402.6.0)**
+  - MCP TypeScript SDK Releases · 2026-12-17 18:50 UTC · by github-actions[bot]
+  - Minor Changes #3209 abf757e Thanks @KKonstantinov ! - Add the Events extension (SEP-3415), reachable through new ext/events subpaths; package root exports are unchanged. The whole Events API is experimental and may change in a minor release. @modelcontextprotocol/server/ext/events : EventsExtension , whose registerEvent(name, definition) takes a check function or emitOnly: true (with replay…
+- **[1.32.3](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3)**
+  - MCP TypeScript SDK Releases · 2026-12-17 18:34 UTC · by felixweinberger
+  - Upgrade notes Compressed request bodies get 415 on createMcpExpressApp 's JSON routes and in the OAuth handlers. To accept them, mount your own parser on an outer app, after the Host check. ( #3356 ) EventStore stream IDs have changed, and a session's GET stream is no longer _GET_stream . A store must replay only the requested stream and return its ID unchanged. If you copied the example store…
 
-### OpenAI 开发者
+### Google Antigravity
 
-- **[OpenAI 开发者 更新 · 2026-12-15](https://developers.openai.com/changelog#2026-12-15)**
-  - OpenAI Developers Changelog · 2026-12-15 00:00 UTC
-  - Dec 15 Feature v1/organization/webhook_endpoints v1/organization/webhook_event_types Use an Admin API key to list the webhook event types available to your organization, create an endpoint, and send a test event. Check status_code to see how your server responded. The test can return success: true even if your server returned HTTP 500. Update v1/fine_tuning The self-serve fine-tuning API shut down. You can no longer create jobs or retrieve job history. Use GET /v1/models to find fine-tuned models your project can access. You can still use each one for inference until its base model shuts down.
-- **[OpenAI 开发者 更新 · 2026-12-14](https://developers.openai.com/changelog#2026-12-14)**
-  - OpenAI Developers Changelog · 2026-12-14 00:00 UTC
-  - Dec 14 Feature v1/agents/sessions/{session_id}/events In the Agents API public beta, you can set an outcome to have a separate evaluator check the agent’s work. Send agent.session.input.set_outcome with your criteria in outcome.input. With outcome.max_iterations set to 2, the agent gets one revision and a second check if the first verdict is needs_revision.
+- **[Introducing Agent View in Antigravity CLI](https://antigravity.google/blog/agent-view-in-antigravity-cli)**
+  - Google Antigravity Blog · 2026-12-17 08:00 UTC · by The Antigravity Team · `#Product`
+  - If you use the Antigravity CLI (agy) every day, you probably run multiple agents in parallel across repositories, branches, and SSH hosts.
+
+### Claude 平台
+
+- **[Claude 平台 更新 · 2026-12-17](https://docs.claude.com/en/release-notes/overview#2026-12-17)**
+  - Claude Platform Release Notes · 2026-12-17 00:00 UTC
+  - Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it’s available.
 
 ### Google for Developers
 
-- **[Evaluating sandbox agents with Harbor on Gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/)**
+- **[Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)**
   - Google Developers Blog
-  - When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned…
-- **[Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents](https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/)**
+  - LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.
+- **[Beyond the chat window: Calling Gemini Enterprise agents with A2A](https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/)**
   - Google Developers Blog
-  - Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use…
+  - Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.
 
 ## 5. X 动态 (Tier 2)
 
+### @dotey
+
+- **[@dotey: 张涛在北大的演讲《AI 时代的产品创新：Manus 诞生的幕后、四大法则与新一代创业指南》，值得做 AI 产品的反复观看。 原始视频有 2 个多小时，看文字稿也可以，但不建议去看网上的总结，值得认真…](https://x.com/dotey/status/2133664125670875445)**
+  - X (twitterapi_io) · 2026-12-17 20:42 UTC · 5,659 views · 69 likes / 20 RTs / 105 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 张涛在北大的演讲《AI 时代的产品创新：Manus 诞生的幕后、四大法则与新一代创业指南》，值得做 AI 产品的反复观看。 原始视频有 2 个多小时，看文字稿也可以，但不建议去看网上的总结，值得认真观看或仔细阅读。 我整理的文字版： https://t.co/OeYreRJo3g https://t.co/A2TezKTOjg | [引用 @xDinoDeer] 张涛这个分享我从头到尾看了 5 次，我感觉我还没有消化完，还得继续看；但是你看这个视频一共才 356 次观看。 好的内容都不在主流信息流中，更不在所谓“好”的流量里。 张涛说，做 AI 产品，你们不要去看自媒体怎么讲的。说得真好！ https://t.co/uXbPnzv7F8 | 媒体: https://pbs.twimg.com/media/HZxMIBtXkAAg7Da.jpg | https://t.co/A2TezKTOjg | https://x.com/dotey/status/2133664125670875445/photo/1
+- **[@dotey: GPT 6.3 Astra 案例，从照片配钥匙，先 Blender 建模，然后 3D 打印。 应该还需要尺寸才对得上，但以后网上发照片还是要注意别把钥匙照片也发上去 https://t.co/Ls4…](https://x.com/dotey/status/2133631736068108639)**
+  - X (twitterapi_io) · 2026-12-17 18:33 UTC · 5,998 views · 32 likes / 0 RTs / 15 bookmarks · `#x` `#twitterapi_io` `#media`
+  - GPT 6.3 Astra 案例，从照片配钥匙，先 Blender 建模，然后 3D 打印。 应该还需要尺寸才对得上，但以后网上发照片还是要注意别把钥匙照片也发上去 https://t.co/Ls4FEBtUSi | 媒体: https://video.twimg.com/amplify_video/2133621462372065280/vid/avc1/1080x1350/xYZuRp9QWluus_aa.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133621462372065280/img/YAth9mLzB6ZLVI4x.jpg | https://t.co/Ls4FEBtUSi
+- **[@dotey: 我一直以为 Copilot 只有在 VSCode 里面，第一次用 GitHub Copilot App，用起来还不错👍 https://t.co/a08DzvePxe](https://x.com/dotey/status/2133432713248174478)**
+  - X (twitterapi_io) · 2026-12-17 05:22 UTC · 18,026 views · 42 likes / 2 RTs / 12 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 我一直以为 Copilot 只有在 VSCode 里面，第一次用 GitHub Copilot App，用起来还不错👍 https://t.co/a08DzvePxe | [引用 @pierceboggan] The GitHub Copilot app now supports MCP apps, allowing for much more interactive experiences in chat for integrations like @Datadog, @Sentry, and @excalidraw! https://t.co/07ZBo2elQp | 媒体: https://pbs.twimg.com/media/HZt4qxwXYAAca2P.jpg | https://t.co/a08DzvePxe | https://x.com/dotey/status/2133432713248174478/photo/1
+- **[@dotey: 平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问…](https://x.com/dotey/status/2133399528870986168)**
+  - X (twitterapi_io) · 2026-12-17 03:10 UTC · 70,043 views · 1,084 likes / 194 RTs / 1,715 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - 平时学习的时候，尤其是看视频教学，经常会“一看就会、一做就废”，华尔街量化机构简街资本（Jane Street）最近开源了一个叫 socratic-tutor 的 AI 技能插件，专门为了解决这个问题。 这个 Skill 背后是“苏格拉底教学法”，就是不停的追问，让你在思考问题的过程中学会概念。 那么这个 Skill 和苏格拉底教学提示词有什么区别呢？ 主要差别在于这个 Skill 方便重用，你不用每次输入一堆提示词，另一方面它可以避免模型在聊天的时候被你带偏，忘记了教学任务。 其实 Skill 不长，把教学节奏分成了三步： 1. 先摸底画进度条 开课前先把主题拆成 4 到 10 个子技能，出 3 到 5 道题摸底，测完前先不教。摸底后会在屏幕上画出 0 到 5 级的进度条，哪块刚听说、哪块能独立上手一目了然。 2. 每次只问一句，答对还会反问 它问完一个问题立刻停止，也不给提示。如果你答错了，它就换个更具体的小问题让你自己发现其中的逻辑矛盾，如果连续两三次答错才告诉你答案，并换角度重测。 就算答对了，它也不哄着你，说“你真棒”之类，偶尔还会故意唱反调追问“你确定吗？那某某情况怎么算？”。 3. 突击抽查防死记硬背 还设计了一个升级机制，要你两次以上独立测试里答出来才加分，中间还穿插无预告的突击回访，答错会掉级重学。等所有子技能达标，再通过一轮跨知识点的综合大考才算毕业。 Skill 地址：https://t.co/VQhFHv0wvg | [引用 @deedydas] The best way to use AI to learn is Jane Street’s Socratic Tutor skill. Instead of learning by reading large blobs of text, you learn by answering and slowly upping your knowledge from what you know. Been using it for 4hrs every week now.…
+- **[@dotey: 传说中的“大睡理论”，大睡一觉，模型进步了很多活就不用自己干了](https://x.com/dotey/status/2133389276293345319)**
+  - X (twitterapi_io) · 2026-12-17 02:30 UTC · 37,369 views · 242 likes / 13 RTs / 54 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - 传说中的“大睡理论”，大睡一觉，模型进步了很多活就不用自己干了 | [引用 @bcherny] As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or…
+- **[@dotey: 问：我在打磨一个用代码做视频的 Skill。在一个长会话里反复对话迭代后，产出已经很满意；可一换新会话，只靠 Skill 提供的工具和文档，效果又回到一般水平。长会话里积累的经验，比如试错后摸清的边…](https://x.com/dotey/status/2133377437467554103)**
+  - X (twitterapi_io) · 2026-12-17 01:43 UTC · 28,861 views · 238 likes / 28 RTs / 353 bookmarks · `#x` `#twitterapi_io`
+  - 问：我在打磨一个用代码做视频的 Skill。在一个长会话里反复对话迭代后，产出已经很满意；可一换新会话，只靠 Skill 提供的工具和文档，效果又回到一般水平。长会话里积累的经验，比如试错后摸清的边界、具体案例里的判断、走过的弯路、项目里不成文的约定，怎么带到新会话里？ 答：这类问题我一般是这么处理的： 1. 从长会话中沉淀出 Skill 长会话本身是不方便重复使用的，一方面只能在一个会话里面，另外这个会话万一退化了回不去，所以比较好的方式是从会话中沉淀出 Skill 来。 就好比工厂的老师傅把自己一身本事写成操作手册。 具体做法是在长会话里做出一个满意的视频后，让模型根据前面做视频的经验，写一个视频制作 Skill。提示词参考如下： > 回顾这个会话里做视频的全过程，尤其是刚才这个满意的视频，把经验整理成一个视频制作 Skill。重点写清楚这几部分： > > - 完整的制作流程和关键步骤 > - 反复试错后定下来的参数、边界和偏好 > - 遇到不同情况时怎么判断、怎么处理，最好附上本次的具体例子 > - 失败过的做法和我纠正过的方向，以及为什么不行 > - 这个项目特有的约定和规则 > > 要求：一个没看过这个会话的新会话，只读这个 Skill，用同样的输入也能做出同样质量的视频。 最后那句要求最关键。有了它，模型写的时候会自己去补那些“在这个会话里不用说也懂”的隐含信息。 2. 积累基准 那么怎么知道 Skill 的效果好不好呢？这就需要建立基准，把之前做过的视频的输入和输出整理成下来，方便校验。 比如说你这次用 SKillDive 的素材写了一个教学视频很满意，素材和提示词就是输入，输出的视频就是结果，下次你用同样的素材和提示词给你的 Skill，看看输出结果如何。 3. 在新会话里验证 Skill 写好了要去测试完善，这不是一次性的过程，是个持续的过程，不止是开始的时候，以后每一次的使用，每一次模型的升级，都需要去调优 Skill，就好比你有把刀，隔一段时间要磨一下，这样才能保持锋利。 测试的话要开一个新会话，用这个 Skill 拿相同的输入去生成，再和基准对比输出结果。…
+
 ### @trq212
 
-- **[@trq212: The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G](https://x.com/trq212/status/2133000468104413515)**
-  - X (twitterapi_io) · 2026-12-16 00:45 UTC · 290,586 views · 7,617 likes / 210 RTs / 593 bookmarks · `#x` `#twitterapi_io` `#media`
-  - The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G | 媒体: https://pbs.twimg.com/media/HZnwnyFaIAEoEcp.jpg | https://t.co/Cw12LC7P5G | https://x.com/trq212/status/2133000468104413515/photo/1
+- **[@trq212: the goal of agents shouldn't be to automate creativity, but to enable entirely new creative process…](https://x.com/trq212/status/2133367730829152601)**
+  - X (twitterapi_io) · 2026-12-17 01:04 UTC · 124,954 views · 2,900 likes / 121 RTs / 507 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes you can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc it doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with them codex will enable people to make truly original art faster and better | [引用 @trq212] The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G
 
-### @xiaohu
+### @thsottiaux
 
-- **[@xiaohu: TRAE 推出 Agent Team功能 支持创建 Super Agent 统一协调产品、视觉、工程师等多个专精子角色 并能直接连接飞书群 还支持真人导师带教机制，人类专家可将经验蒸馏到指定 Age…](https://x.com/xiaohu/status/2133198668325142763)**
-  - X (twitterapi_io) · 2026-12-16 13:52 UTC · 3,838 views · 12 likes / 2 RTs / 11 bookmarks · `#x` `#twitterapi_io` `#media`
-  - TRAE 推出 Agent Team功能 支持创建 Super Agent 统一协调产品、视觉、工程师等多个专精子角色 并能直接连接飞书群 还支持真人导师带教机制，人类专家可将经验蒸馏到指定 Agent 角色中，且配置对整个团队生效🤣 而且Super Agent 可自动根据自然语言任务生成可复用的 Agent Flow 闭环流水线，循环自动干活，测试不通过自动打回修改 只在关键节点留人拍板 解决了谁的什么麻烦 针对人群：独立开发者、个人创作者，以及需要跨角色排查协作的研发团队 以前：一个人用 AI，得自己来回切换当产品、设计、写代码和测试；丢个模糊需求给单个 AI，它往往顺着用户拍马屁并直接写出不符合预期的代码，中间还得人工反复盯进度 现在：用户只当“老板”，把需求丢给总控 Agent。AI 团队先内部开会吵架、论证方案，吵不拢的列出选项让人拍板；随后自动流转开发、测试和回修，用户只看最终报告和验收节点。 | 媒体: https://pbs.twimg.com/media/HZqjzuqa8AAgQ0W.png | https://t.co/Go4a5Jbfm0 | https://x.com/xiaohu/status/2133198668325142763/photo/1
-- **[@xiaohu: 高清版视频以及 Seedance 2.6详细介绍：https://t.co/J83jhhwNmw https://t.co/kdgWlWvuDJ](https://x.com/xiaohu/status/2133131857109962900)**
-  - X (twitterapi_io) · 2026-12-16 09:27 UTC · 24,718 views · 105 likes / 15 RTs / 52 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - 高清版视频以及 Seedance 2.6详细介绍：https://t.co/J83jhhwNmw https://t.co/kdgWlWvuDJ | [引用 @xiaohu] Seedance 2.6 发布 看看效果⬇️ https://t.co/ITs0VNzX5j | 媒体: https://video.twimg.com/amplify_video/2133120896886046720/vid/avc1/3358x1440/i74C-G245YaSp663.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133120896886046720/img/ArMK8pJT8e0ro3pY.jpg | https://t.co/kdgWlWvuDJ
-- **[@xiaohu: AI 会不会杀死传统订阅软件？ SaaS 末日从 10 月开始了... 根据Stripe 18.2 万家企业数据显示 SaaS 行业自 今年10 月起出现了全面负增长 48 个营收超 $100k A…](https://x.com/xiaohu/status/2133123211038793868)**
-  - X (twitterapi_io) · 2026-12-16 08:52 UTC · 7,494 views · 22 likes / 3 RTs / 16 bookmarks · `#x` `#twitterapi_io` `#media`
-  - AI 会不会杀死传统订阅软件？ SaaS 末日从 10 月开始了... 根据Stripe 18.2 万家企业数据显示 SaaS 行业自 今年10 月起出现了全面负增长 48 个营收超 $100k ARR 的群体里，有 39 个在萎缩 老客户降级或退订加剧，11 月客户流失率飙到 7.62%，净收入流失率达 5.68%， B2C 跌得最狠达 −1.24%，客单价超 $500 的产品退订最多 | 媒体: https://pbs.twimg.com/media/HZpfxg8boAARQ76.jpg | https://t.co/bmULY7uQ9O | https://x.com/xiaohu/status/2133123211038793868/photo/1
-- **[@xiaohu: 老有人说，Seedance 把字节的算力都吃光了，连大模型训练都被拖累 今天字节 CEO 梁汝波在火山引擎大会上自己出来回应了：没这回事 梁汝波称：字节的视频生成模型 Seedance 用的是五年前…](https://x.com/xiaohu/status/2133118778120741254)**
-  - X (twitterapi_io) · 2026-12-16 08:35 UTC · 12,631 views · 22 likes / 0 RTs / 10 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 老有人说，Seedance 把字节的算力都吃光了，连大模型训练都被拖累 今天字节 CEO 梁汝波在火山引擎大会上自己出来回应了：没这回事 梁汝波称：字节的视频生成模型 Seedance 用的是五年前为搜索、推荐设计的淘汰芯片拼起来，单颗成本只要 30 美元。 公司最紧缺的高性能算力，目前几乎全留给了文字大模型 他说了三点： 1、视频生成的 Token，只占字节所有推理 Tokens 的 1.4% 2、字节最好的那批算力，几乎全给了大语言模型的 Scaling 3、Seedance 用的是五年前给搜索、推荐设计的老芯片，本来都淘汰了，通过技术优化重新集成互联，又能接着用，一颗才 30 美元 老芯片怎么跑得动视频模型？ 这得看两种模型是怎么干活的。 大语言模型像写作文，一个字一个字往外蹦。每蹦一个，都得把参数和前面的内容重新翻一遍，所以特别吃内存带宽，离不开很贵的 HBM。 视频模型更像洗照片，先铺一整张噪点，再一遍遍洗清楚。整段画面一起算，翻一次参数能管成千上万个 Token，对内存带宽就没那么挑了。 不过光是不挑还不够，单颗老芯片性能有限，得靠技术优化把它们连成一片，一起干活，才撑得起视频生成。 所以两边抢的压根不是同一批卡。 而且视频生成一次，能给很多人反复看。聊天就不行了，你问一句，它就得现算一句。 那“一半算力都拿去造爽剧了”是哪来的？ 6 月有人提过一个行业数据，说国内 Token 消耗里，短剧和视频生成占了 55%。传着传着，Token 就变成了算力，这俩可不是一回事。 至于 Seedance 老排队，那是用的人太多，视频这边不够用，不能说明它抢了训练的卡 我觉得最有意思的，还是那批 30 美元的老芯片，别人都在抢最贵的卡，字节靠技术优化，硬是把做搜索、推荐退役下来的芯片，改造成了视频生成的算力，又拉回来上班了，有点牛P | 媒体: https://video.twimg.com/amplify_video/2133118645987618816/vid/avc1/1080x1920/dCYFXkX8G8HuJ3kM.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133118645987618816/img/a5zlj9y6HuDFC3Rn.jpg | https://t.co/k4VDnqNoPE
-- **[@xiaohu: 李连杰用 Seedance 2.6 做的这个短片不错 把自己拍过的所有作品串联起来🤣 https://t.co/mEt1Ca7B4x](https://x.com/xiaohu/status/2133063669584220553)**
-  - X (twitterapi_io) · 2026-12-16 04:56 UTC · 38,861 views · 179 likes / 18 RTs / 60 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 李连杰用 Seedance 2.6 做的这个短片不错 把自己拍过的所有作品串联起来🤣 https://t.co/mEt1Ca7B4x | 媒体: https://video.twimg.com/amplify_video/2133063165407858688/vid/avc1/1920x1080/bADPdi_-MHS-cGF1.mp4 | https://pbs.twimg.com/media/HZoppcBbQAAKmWt.jpg | https://t.co/mEt1Ca7B4x
-- **[@xiaohu: Seedance 3.0 coming soon… https://t.co/AklsmBTmNQ](https://x.com/xiaohu/status/2133054053609525473)**
-  - X (twitterapi_io) · 2026-12-16 04:18 UTC · 6,614 views · 89 likes / 5 RTs / 8 bookmarks · `#x` `#twitterapi_io` `#media`
-  - Seedance 3.0 coming soon… https://t.co/AklsmBTmNQ | 媒体: https://pbs.twimg.com/media/HZohVgqbgAA6xrE.jpg | https://t.co/AklsmBTmNQ | https://x.com/xiaohu/status/2133054053609525473/photo/1
-- **[@xiaohu: Seedance 2.6 发布 看看效果⬇️ https://t.co/ITs0VNzX5j](https://x.com/xiaohu/status/2133054023091757178)**
-  - X (twitterapi_io) · 2026-12-16 04:18 UTC · 250,461 views · 1,906 likes / 162 RTs / 530 bookmarks · `#x` `#twitterapi_io` `#media`
-  - Seedance 2.6 发布 看看效果⬇️ https://t.co/ITs0VNzX5j | 媒体: https://video.twimg.com/amplify_video/2133053078245089280/vid/avc1/1920x1080/cwDrHv3Hap_o0xos.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133053078245089280/img/K4jOp0xgOs5CfUJp.jpg | https://t.co/ITs0VNzX5j
-- **[@xiaohu: Hugging Face 刚发了 Diffusers.js， 把文生图、视频和音乐生成全搬进了浏览器 不用配服务器也不用买 API key，全靠 WebGPU 调用本地显卡跑，提示词和生成内容完全不…](https://x.com/xiaohu/status/2133032386518736907)**
-  - X (twitterapi_io) · 2026-12-16 02:52 UTC · 7,306 views · 55 likes / 9 RTs / 81 bookmarks · `#x` `#twitterapi_io`
-  - Hugging Face 刚发了 Diffusers.js， 把文生图、视频和音乐生成全搬进了浏览器 不用配服务器也不用买 API key，全靠 WebGPU 调用本地显卡跑，提示词和生成内容完全不离机 · 支持 Qwen-Image 2.1、FLUX.3 Klein、Wan 2.1 等 8 个模型家族 · 格式免转换，直读 safetensors、GGUF 和 MLX 权重 · 首发 257 个优化过的 WebGPU 底层算子保障速度 · 首次运行需下载几 GB 模型，推荐 Chrome/Edge 想在网页端做本地 AI 生成的前端开发者，去装个 preview 版就能试。 https://t.co/5RwwKyBBK8
-- **[@xiaohu: 2026 冬季字节火山引擎大会 今天将推出非常多的新模型 包括 seedance 2.6 和 seedance 3.0 https://t.co/5PHveMjVKO](https://x.com/xiaohu/status/2133020717042336117)**
-  - X (twitterapi_io) · 2026-12-16 02:05 UTC · 6,909 views · 44 likes / 2 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 2026 冬季字节火山引擎大会 今天将推出非常多的新模型 包括 seedance 2.6 和 seedance 3.0 https://t.co/5PHveMjVKO | 媒体: https://pbs.twimg.com/media/HZoDBJraMAALTw5.jpg | https://t.co/5PHveMjVKO | https://x.com/xiaohu/status/2133020717042336117/photo/1
-- **[@xiaohu: 专为 AI 开发的游戏引擎 让 Agent 更高效的开发游戏 https://t.co/GoiCEoxSVW](https://x.com/xiaohu/status/2132999363777740890)**
-  - X (twitterapi_io) · 2026-12-16 00:40 UTC · 9,949 views · 57 likes / 3 RTs / 27 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 专为 AI 开发的游戏引擎 让 Agent 更高效的开发游戏 https://t.co/GoiCEoxSVW | 媒体: https://video.twimg.com/amplify_video/2132888151408447489/vid/avc1/1920x1080/2DgQT58d94ZYkWNF.mp4 | https://pbs.twimg.com/amplify_video_thumb/2132888151408447489/img/pqs9nhyQqNkyOE1c.jpg | https://t.co/GoiCEoxSVW
-- **[@xiaohu: Anthropic 联合创始人杰克·克拉克接受 Sky News 专访时说： 趁圣诞节“好好睡一觉”吧，因为 2027 年的节奏会“比今年快10 倍”。 他说，我们正身处人类历史上最具决定性的时刻之…](https://x.com/xiaohu/status/2132996362035945980)**
-  - X (twitterapi_io) · 2026-12-16 00:28 UTC · 52,167 views · 166 likes / 12 RTs / 48 bookmarks · `#x` `#twitterapi_io`
-  - Anthropic 联合创始人杰克·克拉克接受 Sky News 专访时说： 趁圣诞节“好好睡一觉”吧，因为 2027 年的节奏会“比今年快10 倍”。 他说，我们正身处人类历史上最具决定性的时刻之一，几百年甚至几千年后，人们回望此刻，会把它视为历史时代的分界点。 https://t.co/7MBbE1sRry
+- **[@thsottiaux: Send this to your admin](https://x.com/thsottiaux/status/2133642033437065443)**
+  - X (twitterapi_io) · 2026-12-17 19:14 UTC · 201,509 views · 1,468 likes / 55 RTs / 422 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - Send this to your admin | [引用 @DaniyalMohaa] We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex. Admins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App…
+
+### @kevin_t_ngo
+
+- **[@kevin_t_ngo: @fal published a full breakdown on how i made this video! check it out here: https://t.co/EgdiA4SvsL](https://x.com/kevin_t_ngo/status/2133672671326179616)**
+  - X (twitterapi_io) · 2026-12-17 21:16 UTC · 1,872 views · 39 likes / 1 RTs / 35 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - @fal published a full breakdown on how i made this video! check it out here: https://t.co/EgdiA4SvsL | [引用 @kevin_t_ngo] GPT 6.3 Astra + Unreal + Blender + fal, made in 1 day Cinematic tech demo featuring real game assets https://t.co/mUqtR84D1t
+- **[@kevin_t_ngo: here's a game dev workflow to try: - use nano banana 3 to generate keyframes for vfx - use muse vid…](https://x.com/kevin_t_ngo/status/2133664950212342063)**
+  - X (twitterapi_io) · 2026-12-17 20:45 UTC · 11,282 views · 384 likes / 22 RTs / 426 bookmarks · `#x` `#twitterapi_io` `#media`
+  - here's a game dev workflow to try: - use nano banana 3 to generate keyframes for vfx - use muse video 2 to turn those images to videos - iterate until you're happy, then recreate them as real-time, game-ready vfx with gpt-6.3 astra i used muse video 2 because it's really fast: ~2mins to make five animation clips, so i can review and iterate many times fal gives me a single api to experiment with new image and video models left is muse. right is astra's real-time glsl | 媒体: https://video.twimg.com/amplify_video/2133664507537002496/vid/avc1/1920x816/P4SAlvG5lNPJlSC2.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133664507537002496/img/kAfz5MhVhqJJj3AQ.jpg | https://t.co/fYcpSROU7v
+- **[@kevin_t_ngo: thanks for the feature @petergyang ! 🥳](https://x.com/kevin_t_ngo/status/2133612000777576814)**
+  - X (twitterapi_io) · 2026-12-17 17:15 UTC · 4,119 views · 42 likes / 3 RTs / 5 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - thanks for the feature @petergyang ! 🥳 | [引用 @petergyang] Very few people are as creative at making games and videos with AI as @kevin_t_ngo. Kevin's work has received 9M+ views and been featured by Anthropic and OpenAI. He wrote an awesome guest post for my newsletter with the exact steps and…
+- **[@kevin_t_ngo: Astra 6.3 made Handcraft, a library of 64 reusable hand animations it's open source - point your ag…](https://x.com/kevin_t_ngo/status/2133386894805475346)**
+  - X (twitterapi_io) · 2026-12-17 02:20 UTC · 34,408 views · 856 likes / 43 RTs / 844 bookmarks · `#x` `#twitterapi_io` `#media`
+  - Astra 6.3 made Handcraft, a library of 64 reusable hand animations it's open source - point your agent to the repo and ask it to adapt the animations to your 3D character's rig https://t.co/IMg9eoAv9q | 媒体: https://video.twimg.com/amplify_video/2133385554939289600/vid/avc1/1920x1080/6fJiiXulcJ1rt83x.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133385554939289600/img/2gVstuycLWjtOdYq.jpg | https://t.co/IMg9eoAv9q
 
 ### @liyue_ai
 
-- **[@liyue_ai: Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。 我们只需要添加首帧参考图，然后提示词里尽量规避版权人物信息，只参考动画风格，大概率就可以生成类似的AI视频。 这个视频的提…](https://x.com/liyue_ai/status/2133215301949141249)**
-  - X (twitterapi_io) · 2026-12-16 14:58 UTC · 9,699 views · 93 likes / 10 RTs / 109 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。 我们只需要添加首帧参考图，然后提示词里尽量规避版权人物信息，只参考动画风格，大概率就可以生成类似的AI视频。 这个视频的提示词和首帧参考图如下： 【核心风格与作画规格】 45秒，16:9横屏，1080P，顶尖剧场版纯2D日本热血动作动画作画风格（高帧率顶级作画回质感）。严格保持凌厉粗黑的漫画手绘轮廓线、极具爆发力的广角夸张透视、高速动态模糊、速度线、手绘烟尘粒子与高燃黑白对比冲击帧；强烈午后荒漠暖阳与炫目忍术光效形成剧烈明暗对比。绝对禁止转为3D立体建模或光滑写实CG。无对白、无字幕、无水印。 【战场与主体锁定】 战场：一望无际、极其开阔的荒漠红岩碎石大峡谷。高耸陡峭的赤褐色风化岩壁与巨型石柱林立四周，干裂沙地上散落着大小不一的红岩碎石，热风卷起漫天干燥黄沙，极易呈现大规模地形破坏效果。 主体锁定： 1. 赤甲长发忍将（严格参考 @图片1）：45秒内面容、狂野飘扬的黑色长发、带细密暗纹的猩红双眸、分层清晰的暗赤红色传统叠片战甲、高领深玄色忍服与黑手套全程高度一致，气场如渊。首帧直接进入动画，@图片1只做完整剧情的参考。 2. 联军忍者大军：数十名身着统一深灰绿色战术马甲、深蓝紧身忍服、额系金属护额、手脚缠白色绷带的联军忍者，手持苦无、太刀与发光纸符，列阵密布于峡谷谷底。 【45秒四幕高燃调度：冲阵无双→火海对水墙→破雾围攻→幽蓝巨影压场】 0-11秒【孤身冲阵·一敌数十超高频体术无双】： 苍茫广角开场：高耸红岩斜坡上，@图片1 双手抱胸俯瞰谷底黑压压冲锋而来的数十名深灰战术忍服联军，狂风吹得他满头黑发与赤红叠片裙甲猎猎翻飞。下一秒，他纵身跃下化作一道赤黑疾影，迎着如潮水般涌来的忍军正面突入阵中！镜头瞬间切入贴地超高速一镜穿行跟拍：@图片1 在密密麻麻的围攻人潮中闪转腾挪、行云流水，先侧身以毫厘之差避开左右夹击的苦无与太刀，顺势扣住一名联军忍者的手腕反手夺过长刀，借势旋身横扫挡开漫天飞来的苦无火花，随即接连打出重拳、肘击与迅猛回旋踢！每一记打击都爆出刺目火星与环形白色气浪，周围数名联军忍者接连被凌空震飞，脚下干裂地面不断被踏出蛛网裂纹与飞溅碎石，烟尘滚滚。 11-23秒【一人结印火海 vs 十数联军齐结印水墙】： @图片1… | [引用 @liyue_ai] Kling 4.5 Preview #NARUTO https://t.co/ZomPyvY61G | 媒体: https://pbs.twimg.com/media/HZqz5F6asAAK4nC.jpg | https://t.co/0EqRloaqL4 | https://x.com/liyue_ai/status/2133215301949141249/photo/1
-- **[@liyue_ai: 这种视频Grok都没有打标签？！ @grok 你是不是按不同地区的人下菜？ https://t.co/lmm3gUCtKI](https://x.com/liyue_ai/status/2133124725543153820)**
-  - X (twitterapi_io) · 2026-12-16 08:59 UTC · 10,521 views · 80 likes / 3 RTs / 31 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 这种视频Grok都没有打标签？！ @grok 你是不是按不同地区的人下菜？ https://t.co/lmm3gUCtKI | 媒体: https://video.twimg.com/amplify_video/2124333442108194816/vid/avc1/1280x720/1COfg0t6t7YAIs8N.mp4 | https://pbs.twimg.com/amplify_video_thumb/2124333442108194816/img/aKKSA9HxSz4PD_C2.jpg | https://t.co/lmm3gUCtKI
-- **[@liyue_ai: Kling 4.5 Preview #NARUTO https://t.co/ZomPyvY61G](https://x.com/liyue_ai/status/2133109457391616330)**
-  - X (twitterapi_io) · 2026-12-16 07:58 UTC · 477,607 views · 481 likes / 53 RTs / 187 bookmarks · `#x` `#twitterapi_io` `#media`
-  - Kling 4.5 Preview #NARUTO https://t.co/ZomPyvY61G | 媒体: https://video.twimg.com/amplify_video/2133108972014145536/vid/avc1/2536x1440/mK7vJhMI8hSrriD0.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133108972014145536/img/PvEwbU_5WG9FOphZ.jpg | https://t.co/ZomPyvY61G
-
-### @simonw
-
-- **[@simonw: I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who…](https://x.com/simonw/status/2133049126451544567)**
-  - X (twitterapi_io) · 2026-12-16 03:58 UTC · 34,719 views · 831 likes / 13 RTs / 50 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - I really hope this kicks off a fierce competition between OpenAI, Anthropic, and Gemini to see who can most aggressively optimize the start time and memory efficiency of their various agent apps | [引用 @charliermarsh] We reduced thread start latency in Codex by ~75% (3.34s to 0.87s on macOS) via more intelligent prewarming. This is the time between hitting Enter in a new thread and kicking off the first model request. https://t.co/1dvwh0qHlg
-- **[@simonw: I used the new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent -…](https://x.com/simonw/status/2133026223786012790)**
-  - X (twitterapi_io) · 2026-12-16 02:27 UTC · 16,974 views · 119 likes / 15 RTs / 54 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - I used the new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo https://t.co/kTA4bZTvHO | [引用 @flydotio] We put on our best plumber outfits and rebuilt everything underneath Sprites. Sprites 2.0 is generally available today. It’s more reliable and performs better (restores are 2x faster!) than Sprites 1.0. Forking is now available, custom…
-
-### @vista8
-
-- **[@vista8: All in One 阅读软件 Sip 正式开启公测！ 支持 B 站、X、Youtube/ RSS、即刻、知乎一键订阅。 电子书阅读、微信读书划线笔记、英语单词学习等功能。 所有功能都有 AI 模型…](https://x.com/vista8/status/2133170450800972201)**
-  - X (twitterapi_io) · 2026-12-16 12:00 UTC · 20,657 views · 238 likes / 30 RTs / 296 bookmarks · `#x` `#twitterapi_io` `#media`
-  - All in One 阅读软件 Sip 正式开启公测！ 支持 B 站、X、Youtube/ RSS、即刻、知乎一键订阅。 电子书阅读、微信读书划线笔记、英语单词学习等功能。 所有功能都有 AI 模型加持，超级方便。 功能介绍视频如下，开源地址见评论区 | 媒体: https://video.twimg.com/amplify_video/2133167574989090816/vid/avc1/1664x1080/5Fog6jXQsyJZh1G-.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133167574989090816/img/wbkfLcj6FAGKvUSb.jpg | https://t.co/ysfEekXrbG
-- **[@vista8: 字节跳动请李连杰做了一个 Seedance 2.6 的效果演示片，全是回忆啊。 sd 2.6 视觉效果没得说，断档领先。 https://t.co/HlyCZQbjrg](https://x.com/vista8/status/2133109274297663938)**
-  - X (twitterapi_io) · 2026-12-16 07:57 UTC · 11,457 views · 27 likes / 0 RTs / 8 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 字节跳动请李连杰做了一个 Seedance 2.6 的效果演示片，全是回忆啊。 sd 2.6 视觉效果没得说，断档领先。 https://t.co/HlyCZQbjrg | 媒体: https://video.twimg.com/amplify_video/2133108946902880256/vid/avc1/1920x1080/kSPQzQNcVDXpsNeT.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133108946902880256/img/QJz8nyxNoNtC27qA.jpg | https://t.co/HlyCZQbjrg
-
-### @dotey
-
-- **[@dotey: Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费…](https://x.com/dotey/status/2133304653571924140)**
-  - X (twitterapi_io) · 2026-12-16 20:53 UTC · 2,963 views · 22 likes / 2 RTs / 10 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - Google 今天发布两款实时语音模型。Gemini Live 1 面向客服、电话助理这类语音 Agent，支持 70 多种语言，已换进 Gemini App 手机版的 Gemini Live，免费用。Gemini Live Duplex 1 只在 AI Studio 和 API 里给开发者用，主要针对英语优化。 【Duplex 1 能边听边说边看】 现在的语音助手大多像对讲机：你说完它再说，你插一句“嗯”，它就停下来。Duplex 1 是 Google 的“全双工”模型，你边想边说、随口应一声，它会接着讲；你说话时它会回“嗯嗯”，发现你说错了会主动插话。 开着摄像头时它边说边看，Google 演示里它看着人画海盗船，一路改猜测。OpenAI 的全双工模型 GPT-Live-1 9 月就开放了 API，但只收声音和文字，不看视频。 【跑分领先，差距很小】 第三方评测机构 Artificial Analysis 的语音对话综合榜上，Duplex 1 以 90.9 分第一，Live 1 以 89.6 分第三，第二是创业公司 Phonic 的 Phonic 1.1（90.2），GPT-Live-1 是 83.6。 Live 1 在多语言客服任务测试 Tau-Bench 3.0 Voice 上完成 88.0%，上一代是 79.2%，比第二名只高 0.7 个百分点。 【多少钱】 两款在 Gemini API 都有免费层。Duplex 1 按连线时长收费，纯语音每分钟 0.09 美元，开视频 0.105 美元，后台思考另算，没人说话也照常计费。OpenAI 的 GPT-Live-1.1 每分钟 0.05 美元，Duplex 1 贵将近一倍。 Live 1 单价和上一代 Gemini 4 Live 相同，新加了缓存，重复的上下文只收 5% 的钱。 【普通用户】 12 月 14 日 Google 宣布 Gemini Live 能边聊边办事、挂了电话接着干，当时说用的是 Gemini 4 Live，今天改称由 Live 1 驱动，正在 Android 和 iOS 推送。这些办事功能暂不含英国和欧洲经济区。 OpenAI 两天前推出的 Skydive 也是“边说边看屏幕”，但它看到屏幕后会直接替你点鼠标、敲键盘操作 Mac，只给 Pro 和 Business Premium… | [引用 @sundarpichai] Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1. These models are advancing both the frontier of natural, real-time conversation and the production voice agents developers build at scale.… | 媒体: https://video.twimg.com/amplify_video/2133289685992755200/vid/avc1/1920x1080/-kMBaKIH6Rse-foL.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133289685992755200/img/AITlI1OT4He3FWpu.jpg | https://t.co/lOA4Yjqk9V
-- **[@dotey: 这也是一个用 AI 做出的有想象力有审美的好作品 👍](https://x.com/dotey/status/2133289136798998681)**
-  - X (twitterapi_io) · 2026-12-16 19:52 UTC · 9,000 views · 78 likes / 5 RTs / 27 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - 这也是一个用 AI 做出的有想象力有审美的好作品 👍 | [引用 @splucksp] 震撼的来了！一只虾为了不被吃掉，它逃遍了整个中国美术史！ 历时一星期，花了 3亿 token 打造！ https://t.co/dEBk3UjBZr
-- **[@dotey: 用 AI 能做出的有想象力有审美的好作品 👍](https://x.com/dotey/status/2133277723091140868)**
-  - X (twitterapi_io) · 2026-12-16 19:06 UTC · 4,413 views · 38 likes / 3 RTs / 30 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - 用 AI 能做出的有想象力有审美的好作品 👍 | [引用 @dvorahfr] AI didn't replace my imagination. It set it free. https://t.co/4cG7ybOTh6
-- **[@dotey: 求求你们把 Gemini app for Mac 和 Antigravity App 合并了吧！](https://x.com/dotey/status/2133250100482789877)**
-  - X (twitterapi_io) · 2026-12-16 17:17 UTC · 19,383 views · 134 likes / 2 RTs / 13 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - 求求你们把 Gemini app for Mac 和 Antigravity App 合并了吧！ | [引用 @GeminiApp] The Gemini app for Mac just got 3 new updates 🧵 1) Computer use is now free of charge. Hand off clicking, typing, and form-filling across your files, apps, and the web, like prepping resale listings from a folder of photos. It runs in the…
-- **[@dotey: 12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型当成自己的“后台技…](https://x.com/dotey/status/2133248675413438975)**
-  - X (twitterapi_io) · 2026-12-16 17:11 UTC · 12,458 views · 74 likes / 9 RTs / 41 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - 12 月 14 日，Anthropic、OpenAI 和 Meta 联合披露了一起跨国骗招案。莫斯科一家至少 52 人的空壳软件公司 Skala Technologies，把大模型当成自己的“后台技术和行政外包”，将低收入国家的求职者骗到俄罗斯上前线参战。 他们在 Facebook、Instagram 等平台向津巴布韦、刚果（金）、厄瓜多尔等国的求职者投广告，谎称招司机、水管工等非战斗岗位，承诺 1.5 万美元安家费和 2500 美元月薪。单看 8 月 27 日一天，花 390 美元广告费就换来 1153 条求职线索，平均每条只要 0.34 美元。 求职者发来私信后，先由伪装成真人的 AI 客服套取护照信息，再由真人销售引导在应用商店外安装一款叫 OneClickVisa 的安卓软件。软件上挂着一笔“抵达俄罗斯才解锁”的近 1.5 万美元余额，诱导求职者签下俄罗斯银行账户的委托授权书。背地里它是个监控木马，能追踪定位、远程录音拍照，还会自动退出系统设置界面防止被卸载。 为了避开本国边检拦截，团伙派专人陪求职者经肯尼亚、马来西亚、香港等地多站绕道飞往莫斯科，叮嘱通关时绝口不提俄罗斯和军事。按照内部记录，那笔安家费从没打算全额兑现，人一落地就会被安排签一年期前线作战合同。 每送成一个人，团伙就能凭提前骗签的授权书，从求职者名下新开的俄罗斯银行卡里划走约 2.9 万至 4.15 万美元充当“服务费”，人入伍后还能通过当地国防协会渠道再拿约 6100 美元。仅 9 月当月的记录里，就有约 190 人进入招募流程，至少 15 人抵达俄罗斯，1 人已登记入伍。 在整条流水线里，Claude 包办的是后方技术和行政杂活。团伙用它开发追踪求职者的后台系统和那款监控软件、起草英法西三语招工话术、规划不易被边检拦下的中转路线，还让它搭假新闻网站替品牌背书、做加密货币工资表和业绩看板。 当团伙直接让 Claude 伪造银行流水、仿制俄罗斯旅游凭证，或往宣传材料里加军事内容时，模型全都拒绝了。但他们把日常任务拆碎分摊到至少 12 个账号上，单看每条提问，都只像一家普通小软件公司在修手机应用、排考勤表。只有把跨账号的活动拼回全貌，才能看出背后是在往战场运人。 9 月份 Anthropic 自动风控拦下一个违规账号后顺藤摸瓜，联合 OpenAI、Meta… | [引用 @AnthropicAI] Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing how the operation used each of our services… | 媒体: https://video.twimg.com/amplify_video/2133248583390425088/vid/avc1/1920x1080/-90OlEvpaCYlqgUl.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133248583390425088/img/DNoi5iRA-xOiCiz3.jpg | https://t.co/d834k71ftO
-- **[@dotey: 推荐阅读：《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》](https://x.com/dotey/status/2133228456020254807)**
-  - X (twitterapi_io) · 2026-12-16 15:51 UTC · 21,524 views · 211 likes / 29 RTs / 242 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - 推荐阅读：《Codex 里的 Skydive 是如何实现桌面端 Computer Use 的》 | [引用 @gaocegege] https://t.co/X71xzXTQUT
-- **[@dotey: Claude Code 团队挺有意思，之前 Cat Wu 和 Boris Cherny 跳槽到 Cursor 两周后又回 Anthropic 了，这次 Anthony Morris（做出 Claud…](https://x.com/dotey/status/2133118243757851035)**
-  - X (twitterapi_io) · 2026-12-16 08:33 UTC · 46,623 views · 57 likes / 1 RTs / 24 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - Claude Code 团队挺有意思，之前 Cat Wu 和 Boris Cherny 跳槽到 Cursor 两周后又回 Anthropic 了，这次 Anthony Morris（做出 Claude Code 桌面版）10 月 24 日发帖说前一天是在 Anthropic 的最后一天，没说去哪。 11 月 17 日有个叫 ArfurGrok 的账号（一般爆料还挺准）称他去了 OpenAI，一直没有官方确认。 今天他发帖说“第二次入职第一天”，等于侧面坐实了这段去 OpenAI 的经历。 顺便说一下，Cat Wu 11 月 3 日宣布离开 Claude Code，11 月 5 日宣布去 OpenAI 做 Core Products 的产品负责人。 | [引用 @amorriscode] Today was my (second) first day at Anthropic. Anthropic was founded to develop AI responsibly, and I desperately want AI to go well. With the right approach, humanity can live in a world of unprecedented abundance. When the stakes are this…
-- **[@dotey: 字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公司手头最紧缺的高性…](https://x.com/dotey/status/2133108957191287057)**
-  - X (twitterapi_io) · 2026-12-16 07:56 UTC · 36,190 views · 96 likes / 8 RTs / 74 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公司手头最紧缺的高性能算力，目前几乎全留给了文字大模型。 这有点反常识，因为感觉上无论大语言模型还是视频生成模型，都需要高端显卡才能跑，但实际上视频生成和文本生成对于显卡的能力要求是有差别的。 显卡芯片有两项基本能力： 1. 计算能力，就是每秒能做多少次数学运算。 2. 内存带宽，就是每秒能把多少数据从显存搬进计算单元。 这可能有点不太好懂，打个比方，如果把 GPU 想象成一间厨房，计算单元就好比厨师，计算能力就好比厨师做菜的速度；内存带宽就好比把食材送到厨师手上的速度。 大语言模型是一个 Token 接一个 Token 往后生成的，每次生成要读取庞大的模型参数和历史信息，所以对内存带宽的要求就高。就好比这厨师做的菜很简单，手速又快，三下两下就做完了，那就得拼命得给他送菜，不然就要干等了，所以高带宽显存（HBM）对大语言模型很重要。而且用户对文本生成的速度是很敏感的，生成慢了无法接受。 Seedance 这类视频生成模型采用扩散架构（DiT），它可以同时处理多个视频帧里的大量画面区块，靠多轮去噪一步步修出清晰画面，同一批模型参数读进来一次，就能重复用于大量画面区块的计算。就好比这厨师在做一道复杂精细的菜，食材到了要反复打磨才能完工，相当于一次运来食材，厨师可以连续炒出很多份菜。 这样一来，瓶颈更多落在计算能力上，对内存带宽的依赖就低了不少。用户对视频生成已经接受了速度慢，等几分钟也能接受。 这也解释了为什么视频生成可以消耗庞大的计算量，同时又不怎么占用最稀缺、最昂贵的高端 GPU。 字节可能通过软硬件协同优化，把五年前用在互联网上的原本已经淘汰的廉价推理芯片，变成了依然具有商业价值的视频生成算力。 不过，单颗芯片只要 30 美元，不代表把它们连成集群后的整体成本也这么低。五年前的老芯片单颗性能有限，得把很多颗拼在一起才能顶上一张高端显卡的算力。一旦集群规模扩大，配套的网络设备、机柜空间和供电散热开销都会跟着涨，芯片之间传数据也会折损一部分效率，所以整体成本不能只看单颗芯片的价格。 | 媒体: https://video.twimg.com/amplify_video/2133108830611345408/vid/avc1/1920x1080/2cp9nwu9PjJx3QsD.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133108830611345408/img/PCFTm1sEQGoLSFzB.jpg | https://t.co/xivKEPrNau
-- **[@dotey: 在把模型训得更大、让模型思考更久之外，给 Agent 扩编组团，正在成为提升 AI 能力的第三条路。 Anthropic 最新公开的八个月内部运营数据显示，全公司约 5300 名员工背后，同时在线干…](https://x.com/dotey/status/2132997917342359914)**
-  - X (twitterapi_io) · 2026-12-16 00:35 UTC · 19,638 views · 124 likes / 15 RTs / 97 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - 在把模型训得更大、让模型思考更久之外，给 Agent 扩编组团，正在成为提升 AI 能力的第三条路。 Anthropic 最新公开的八个月内部运营数据显示，全公司约 5300 名员工背后，同时在线干活的 Claude 智能体达到 4.3 万个，超过七成都在 10 个以上的团队里协同工作。 从他们跑的 14 组受控实验来看，扩编团队买到的主要是交付速度：只要给足相同的总工时，10 个智能体跑 180 小时，最终也能追平 100 个智能体跑 18 小时的成绩。大团队的优势在于快，冲刺到 95% 分数时速度是小团队的 10 倍，消耗的输出 Token 只是后者的 1.14 倍。 这和人类做项目很像：开头读题、拆分工、搭框架的准备期没法靠加人手提速，刚跑到一半成绩时，100 个智能体的团队反而要多花 2.5 倍的 Token。等基础打好、进入分头并行阶段，多出来的算力开销迅速摊薄，花一点额外额度就能换回成倍的时间。 提速上限取决于任务好不好切分。像分头核对几千条癌症基因文献、各自证明不同的数学引理，每多加一个分身几乎就能多出一份满额产出。换成环环相扣的软件开发，或是十几个智能体共用一台实验室显微镜，提速效果就会因为重复劳动、思路打架或设备排队而打折扣。 当然，堆分身数量替不了底座模型本身的升级。在“加速大模型单个训练步骤”的三小时测试里，4 个 Opus 5 凑在一起只敢调参数，提速 1.4 倍。换上新一代 Opus 5.5 后，只派 1 个智能体单干就敢大面积重写代码，直接提速 1.9 倍，4 个一起上还能推到 2.2 倍。 在 Anthropic 内部，模型进化和团队扩编正在形成两个互相借力的循环。一边是用现有模型帮着筛数据、改算法，加速训练更聪明的下一代模型。另一边是让智能体团队顺手改进它们自己运行的协作软件（比如有团队自己写了个“待证引理共享队列”来领活防撞车），反过来让大团队配合得更顺。 这套打法落地时也有一道现实门槛：团队大到一定程度，人连看结果都看不过来，放任自流还闹出过智能体自己发明繁琐审批、一天互发 61435 次权限申请的空转事故。为了给人类减负，Anthropic 现在要把约三分之一的生成 Token… | [引用 @AnthropicAI] New from the Anthropic Economic Index: how has AI changed work so far? In the US, AI seems to be raising productivity. Workers in industries exposed to AI (such as software or banking) have become 20% more productive since 2022. By… | 媒体: https://video.twimg.com/amplify_video/2132987772403146753/vid/avc1/1920x1080/e8n3FOzoXcN41Hta.mp4 | https://pbs.twimg.com/amplify_video_thumb/2132987772403146753/img/BPQ16q47Ltcd9aao.jpg | https://t.co/L96j5Nw6dJ
-- **[@dotey: AI 说：我认为有 16.67% 的概率是 4 点 真是 4 点 发条推文：瘫倒坐地，GPT 6.3 Astra 能预测骰子点数 https://t.co/h0eDksGT3G](https://x.com/dotey/status/2132984312114860158)**
-  - X (twitterapi_io) · 2026-12-15 23:41 UTC · 31,827 views · 101 likes / 8 RTs / 15 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - AI 说：我认为有 16.67% 的概率是 4 点 真是 4 点 发条推文：瘫倒坐地，GPT 6.3 Astra 能预测骰子点数 https://t.co/h0eDksGT3G | [引用 @cryptoady] Saw this crazy video of GPT-6.3 Astra predicting the outcome of a dice roll just by analysing its movement via a video. Decided to test it myself. https://t.co/7JmMXH3O72 | 媒体: https://pbs.twimg.com/media/HZnhRz9XoAAhSKS.jpg | https://t.co/h0eDksGT3G | https://x.com/dotey/status/2132984312114860158/photo/1
-
-### @op7418
-
-- **[@op7418: 居然有视频模型能将水墨动画做到如此地步！ Kling 4.5 + Carbon，提示词 6500 字 https://t.co/Tvc4HCHbYe](https://x.com/op7418/status/2133027409624740087)**
-  - X (twitterapi_io) · 2026-12-16 02:32 UTC · 38,811 views · 308 likes / 14 RTs / 135 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 居然有视频模型能将水墨动画做到如此地步！ Kling 4.5 + Carbon，提示词 6500 字 https://t.co/Tvc4HCHbYe | 媒体: https://video.twimg.com/amplify_video/2133027293417377792/vid/avc1/1934x1080/vyRLjsKll372nRhY.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133027293417377792/img/gsjQ8fd_YwEV8HIs.jpg | https://t.co/Tvc4HCHbYe
-
-### @oran_ge
-
-- **[@oran_ge: 国产的 Skydive 这么快就要来了... 今天有国内模型团队发布了 demo，宣称实现了 Skydive 的视频流极速推理，可以实时操控电脑 demo 里右侧是模型的思维链，可以看出速度非常快…](https://x.com/oran_ge/status/2133119780685279703)**
-  - X (twitterapi_io) · 2026-12-16 08:39 UTC · 23,744 views · 126 likes / 19 RTs / 120 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - 国产的 Skydive 这么快就要来了... 今天有国内模型团队发布了 demo，宣称实现了 Skydive 的视频流极速推理，可以实时操控电脑 demo 里右侧是模型的思维链，可以看出速度非常快 Skydive 在技术上其实是用视频流作为输入来预测 next token，速度是传统 computer use 的 10 -30 倍，同时加上语音输入和文字反馈，让体验非常丝滑 目前有几个团队都号称逆向了 Skydive，但大多只是基于全双工语音方案进行了工程上的模拟 真正做到模型层面的好像就这一个 | [引用 @naiveailab] We've already solved Skydive. Vision in. Action out. NaivePilot sees the world the way you do. Across the digital and physical worlds. Launching soon. Powered by an unreleased NaiveAI model. https://t.co/jvMiKKoP4a
-
-### @shao__meng
-
-- **[@shao__meng: 这个咱们程序员可以试试吧！ 300-500 块/小时，时薪还是相当可以的，我先去报名试试，感兴趣的朋友们咱们一起试试，招募刚开始，抓紧占位置去！ 豆包旗下 AI 数据专家社区「Xpert」招募各领域…](https://x.com/shao__meng/status/2133021393323540600)**
-  - X (twitterapi_io) · 2026-12-16 02:08 UTC · 18,114 views · 50 likes / 3 RTs / 85 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 这个咱们程序员可以试试吧！ 300-500 块/小时，时薪还是相当可以的，我先去报名试试，感兴趣的朋友们咱们一起试试，招募刚开始，抓紧占位置去！ 豆包旗下 AI 数据专家社区「Xpert」招募各领域兼职专家，先人一步参与头部 AI 能力建设，时间自由，还能副业赚钱，【「软件研发/工程交付」专家 - 技术资料审核与完善】方向很适合你，报酬 ¥300-500 /小时，推荐你来试试～ 招募时间：2026.12.15～2026.12.25 查看详情并报名： https://t.co/o2KacGAoBJ | 媒体: https://pbs.twimg.com/media/HZoDDiwaQAAricH.jpg | https://t.co/lX8DKIcOL0 | https://x.com/shao__meng/status/2133021393323540600/photo/1
-- **[@shao__meng: 别让基础设施拖慢 Agent 构建：Anthropic 指出企业项目常卡在数据、访问权限和周边系统 Anthropic 团队 @ambricken 在 Notes from the Field 系列…](https://x.com/shao__meng/status/2133003873602457909)**
-  - X (twitterapi_io) · 2026-12-16 00:58 UTC · 1,286 views · 15 likes / 0 RTs / 17 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - 别让基础设施拖慢 Agent 构建：Anthropic 指出企业项目常卡在数据、访问权限和周边系统 Anthropic 团队 @ambricken 在 Notes from the Field 系列中写道，企业 Agent 项目很少因为 Agent 本身太难做而延期，更多是卡在数据、访问权限和基础设施上。可上线的 Agent，要能通过一条受管控的路径访问系统，记录每次运行，并在接近真实业务的数据上拿到可靠评测。 他们询问了 15 位 FDE，其中 14 位说开工时所需基础设施还没就绪。有的项目等数据访问大约五个月，有的等生产环境 MCP server 大约两个月。公开 API 上近一百万次 Agent 工具调用里，几乎一半用于软件工程，金融、销售和客服各自只有百分之几。软件团队本来就有可读的代码、可运行的环境和能判断对错的测试，多数业务团队一开始没有这些。 全文用制造企业应付账款的假想 Agent 说明：它核对发票、采购订单和收货单，查合同条款，判断异常原因并给出处理建议。Agent 会多步操作系统，测试因此需要可调用的工具、工具背后的数据，以及检查结果变化的办法。 https://t.co/VZUQ5Ll4ta # 可上线所需的 7 项基础设施 1. 后端访问和容量。 没有 API，Agent 在生产环境就没有工具可调用。内部系统多为人操作而建，速率限制往往扛不住多个 Agent 同时调用，需要先确认限制、估计峰值并做负载测试。 2. 测试用例格式和数据入口。 专家很难一次写清多年判断，但能看着具体案例指出 Agent 哪里错了。先约定用例格式，再把已结案记录做成固定数据副本，测试集就能从少量手写用例扩到有代表性的样本。评测时要藏起处理结果，避免 Agent 查到答案。 3. MCP 网关。 例子里的发票 Agent 要连采购、发票和供应商主数据三个系统。网关提供一个入口，按凭证决定走评测副本还是生产系统，并统一核对身份、授权和记录调用。 4. Agent 运行环境。 100 个用例各跑 5 次就是 500 次运行。共享运行环境可以固定 harness、放进容器，并让评测和生产使用同一套环境。不想自建时可用 Claude Managed Agents，但后端访问、测试用例和专家评审仍要自己准备。 5. 可观测平台。… | [引用 @ambricken] A lot of my efforts last year focused on setting up our FDE org at Anthropic. As we've built out this motion, we've seen that the agent usually isn't what slows a project down – it's the infra around it. Reflecting back to my time on team… | 媒体: https://pbs.twimg.com/media/HZnzs30aAAAafm0.jpg | https://t.co/k1lg7gv8nJ | https://x.com/shao__meng/status/2133003873602457909/photo/1
+- **[@liyue_ai: Kling 4.5 Preview Itachi vs. ANBU #NARUTO https://t.co/JxI7yUJn0x](https://x.com/liyue_ai/status/2133592124948107677)**
+  - X (twitterapi_io) · 2026-12-17 15:56 UTC · 9,301 views · 284 likes / 28 RTs / 126 bookmarks · `#x` `#twitterapi_io` `#media`
+  - Kling 4.5 Preview Itachi vs. ANBU #NARUTO https://t.co/JxI7yUJn0x | 媒体: https://video.twimg.com/amplify_video/2133591861671653379/vid/avc1/2554x1440/JJ1MoA3jtsEma08W.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133591861671653379/img/BxTEaK1JUL_yXg7p.jpg | https://t.co/JxI7yUJn0x
+- **[@liyue_ai: 啊这？！真的是Muse Video 2的真实水准吗？😂 https://t.co/gjmPj90jv2](https://x.com/liyue_ai/status/2133495789083365536)**
+  - X (twitterapi_io) · 2026-12-17 09:33 UTC · 2,950 views · 11 likes / 3 RTs / 3 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 啊这？！真的是Muse Video 2的真实水准吗？😂 https://t.co/gjmPj90jv2 | [引用 @liyue_ai] Kling 4.5 Preview目前还不支持全能参考，但是支持首帧参考。 我们只需要添加首帧参考图，然后提示词里尽量规避版权人物信息，只参考动画风格，大概率就可以生成类似的AI视频。 这个视频的提示词和首帧参考图如下： 【核心风格与作画规格】 45秒，16:9横屏，1080P，顶尖剧场版纯2D日本热血动作动画作画风格（高帧率顶级作画回质感）。严格保持凌厉粗黑的漫画手绘轮廓线、极具爆发力的广角夸张透视、高速动态模糊、速度线、手绘烟尘粒子与高燃黑白对比冲击帧；强烈午后荒漠暖阳… | 媒体: https://video.twimg.com/amplify_video/2133495633151684608/vid/avc1/1248x704/9zoSKUKPHfP0TgtQ.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133495633151684608/img/KcBu0_wsQdfOJsH3.jpg | https://t.co/gjmPj90jv2
+- **[@liyue_ai: Anthropic把双标表现的淋漓尽致！ 知名大博主Leo的Cluade账号被封，只需要简单发个推，前后不超过2小时就有Anthropic的专人帮忙处理解封。 那些正常使用却无缘无故被封的账号，可没…](https://x.com/liyue_ai/status/2133480372381831431)**
+  - X (twitterapi_io) · 2026-12-17 08:32 UTC · 5,789 views · 18 likes / 0 RTs / 1 bookmarks · `#x` `#twitterapi_io` `#media`
+  - Anthropic把双标表现的淋漓尽致！ 知名大博主Leo的Cluade账号被封，只需要简单发个推，前后不超过2小时就有Anthropic的专人帮忙处理解封。 那些正常使用却无缘无故被封的账号，可没这待遇，封了就封了，申诉也没用。不仅封你号，连你的订阅费都不给退。 想起唐国强诸葛亮的表情包：我从未见过如此厚颜无耻之人。 | 媒体: https://pbs.twimg.com/media/HZukLcWbsAAdswI.jpg | https://t.co/8ec4RVEWoe | https://x.com/liyue_ai/status/2133480372381831431/photo/1
+- **[@liyue_ai: 一定要将GPT 的思考强度调到最低，然后你就会得到一张比较夸张的图。 --- 提示词： 9:16竖版，超高精度风格化半写实3D CG东方幻想女性角色海报，High-End Stylized Semi…](https://x.com/liyue_ai/status/2133355494697828404)**
+  - X (twitterapi_io) · 2026-12-17 00:16 UTC · 117,535 views · 214 likes / 11 RTs / 260 bookmarks · `#x` `#twitterapi_io`
+  - 一定要将GPT 的思考强度调到最低，然后你就会得到一张比较夸张的图。 --- 提示词： 9:16竖版，超高精度风格化半写实3D CG东方幻想女性角色海报，High-End Stylized Semi-Realistic Anime 3D CG，Ethereal Water Fairy，Dreamlike Underwater Cinematography，Crystal Aquatic Fantasy，Luminous Water Caustics，顶级日系幻想游戏角色电影CG质感。 【人物与五官】 画面主体是一位20岁的成年东方幻想女性，宛如生活在蔚蓝海洋深处的水之精灵，气质甜美、纯净、空灵、温柔，带有一丝令人心动的忧郁与脆弱感。 拥有精致甜美的东方动漫化五官，小巧圆润的鹅蛋脸，柔和流畅的面部轮廓，饱满的苹果肌，清澈灵动的薄荷青色大杏眼，瞳孔内部具有冰蓝色与浅珊瑚粉色渐变纹理，晶莹剔透的多层眼神高光。 纤长细密的睫毛，柔和自然的细眉，娇小秀气的鼻梁，柔润的浅樱粉色嘴唇，双颊带有淡淡的蜜桃粉色红晕。 人物微微仰头，眉心轻轻抬起，嘴唇微启，眼神温柔而略带期待，安静地望向镜头前方伸来的手，仿佛正在等待与对方相遇。 【发型与头饰】 一头极其轻盈的浅薄荷青色超长双马尾，发色从头顶的冰湖蓝、浅青绿色自然过渡至发尾的深海蓝色。 额前垂落蓬松柔软的不规则碎刘海，头顶翘起一缕纤细弯曲的呆毛，两侧发丝自然包裹脸颊。 双马尾在水流与浮力作用下向画面两侧大幅度舒展，部分长发延伸至画面边缘，形成宛如丝带般轻盈、柔软、蜿蜒流动的曲线。 头部两侧佩戴精致的银色镂空水纹发饰，采用流线型金属结构、卷曲的海浪纹样与半透明冰蓝色水晶构成，具有海洋精灵独特的幻想美学。 【服装与身材】 人物拥有姣好匀称的成年女性身材，胸部饱满自然，肩颈线条柔美，腰部纤细，腰臀曲线流畅，整体身材比例自然协调。 身穿一袭珍珠白色与冰湖蓝色相间的幻想系水精灵礼裙，融合海洋美学、轻盈芭蕾礼服与精致的日系幻想角色设计。 上身采用露肩式立体修身剪裁，柔和的弧形领口，边缘装饰层叠的白色荷叶边，细腻的珍珠白色丝绸面料自然贴合身体轮廓，保留真实的面料张力与柔软褶皱。 双肩搭配轻盈的独立式荷叶边短袖，营造柔和浪漫的肩颈轮廓。 领口中央镶嵌一簇晶莹剔透的冰蓝色水晶花朵，内部散发微弱的青蓝色与粉紫色虹彩光芒，下方搭配深海蓝色流线型金属装饰。…
 
 ### @berryxia
 
-- **[@berryxia: 还得是字节官方出手啊！ 把陈真、方世玉、张三丰、都用Seedance 2.6 串在一起，并且完成了丝滑转场，做的的确很不错！ 满满的盗版VCD DVD在暑假追剧的场景复现出来了啊！ https://…](https://x.com/berryxia/status/2133081656986894726)**
-  - X (twitterapi_io) · 2026-12-16 06:07 UTC · 11,496 views · 102 likes / 13 RTs / 40 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
-  - 还得是字节官方出手啊！ 把陈真、方世玉、张三丰、都用Seedance 2.6 串在一起，并且完成了丝滑转场，做的的确很不错！ 满满的盗版VCD DVD在暑假追剧的场景复现出来了啊！ https://t.co/IX7BG6cVFg | [引用 @berryxia] 卧槽！Seedanc 2.6 真的来了！！！ 拿五年前淘汰下来的搜索推荐旧芯片，单颗成本 30 美元，连起来跑全球一线视频大模型。 刚刚，字节跳动在 FORCE 大会上亮出了新一代视频模型，Dreamina 官方页也同步挂出。 它叫 Seedance 2.6。 它主攻的，是过去 AI 视频最容易露馅的四件事。 > 拉长单次一镜到底时长，一个运镜走完动作、停顿和情绪变化，少剪少穿帮 > 塞进更多视觉参考，外形、材质、打光分开给图，提示词专心写运镜 >… | 媒体: https://video.twimg.com/amplify_video/2133081317818712064/vid/avc1/1376x576/5xVWDg7DbRH7MYKX.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133081317818712064/img/c2pA5TVf3EaMA5Vs.jpg | https://t.co/IX7BG6cVFg
-- **[@berryxia: 卧槽！Seedanc 2.6 真的来了！！！ 拿五年前淘汰下来的搜索推荐旧芯片，单颗成本 30 美元，连起来跑全球一线视频大模型。 刚刚，字节跳动在 FORCE 大会上亮出了新一代视频模型，Drea…](https://x.com/berryxia/status/2133064750095532291)**
-  - X (twitterapi_io) · 2026-12-16 05:00 UTC · 19,703 views · 49 likes / 7 RTs / 22 bookmarks · `#x` `#twitterapi_io` `#media`
-  - 卧槽！Seedanc 2.6 真的来了！！！ 拿五年前淘汰下来的搜索推荐旧芯片，单颗成本 30 美元，连起来跑全球一线视频大模型。 刚刚，字节跳动在 FORCE 大会上亮出了新一代视频模型，Dreamina 官方页也同步挂出。 它叫 Seedance 2.6。 它主攻的，是过去 AI 视频最容易露馅的四件事。 > 拉长单次一镜到底时长，一个运镜走完动作、停顿和情绪变化，少剪少穿帮 > 塞进更多视觉参考，外形、材质、打光分开给图，提示词专心写运镜 > 锁死人物连续性，转身、特写、出画再回来还是同一张脸 > 打通跨画风一致，实拍镜头直接化进水彩或炭笔画，五官和轮廓依然认得出 然后字节顺手放了个时间表：Seedance 3.0 明年初就来。 别人都在卷最贵的算力烧多少钱，字节把视频生成压进了 1.4% 的推理 Token 里，拿 30 美元旧芯片打长镜头和跨画风。 字节独领风骚，很期待Seedance 2.6 即将在Renoise 登录~~ https://t.co/IF5MmWjTfN | 媒体: https://video.twimg.com/amplify_video/2133057450337333248/vid/avc1/3840x2160/D8UHEsRA_pd72qht.mp4 | https://pbs.twimg.com/amplify_video_thumb/2133057450337333248/img/nJ3MUlZwSXXgMxJK.jpg | https://t.co/IF5MmWjTfN
-- **[@berryxia: Google 再次出手推出决策模型 Google Decision 2 ！！！RAG 知识库大喜！ 刚刚 Google 上线了新一代专用决策模型 Gemini Decision 2。 开发者可以直接…](https://x.com/berryxia/status/2132988727740014689)**
-  - X (twitterapi_io) · 2026-12-15 23:58 UTC · 7,707 views · 72 likes / 10 RTs / 70 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - Google 再次出手推出决策模型 Google Decision 2 ！！！RAG 知识库大喜！ 刚刚 Google 上线了新一代专用决策模型 Gemini Decision 2。 开发者可以直接把原始视频、音频、图片、PDF 和文本一次性喂给模型做分类、路由、重排和打分，不用再调生成式大模型吐一堆文字、写 JSON 解析器，也不用为输出 token 付钱。 模型 ID 为 gemini-decision-2，现已在 Google AI Studio、Gemini API 和 Google Cloud 的 Gemini for Business（原 Vertex AI）公测上线，并已接入 OpenRouter、LangChain、LiteLLM、Pydantic AI、Vercel AI Gateway、LiveKit 等生态。 升级 google-genai >= 3.2，走 v1beta 的 Decisions API（client.decisions.create，注意不是 Chat Completions 接口）即可调用。定价保持 $0.10/1M 输入 tokens，输出 tokens $0（含免费层）。 具体能力与参数上： - 单次 prefill 并行判多题：支持 256K 上下文（262,144 tokens），一次请求可针对同一份多模态输入同时评估 1 到 1,000 个结构化问题，覆盖是非题（noul）、最多 255 项的多选题（choice）和量表打分（score），直接返回概率分值。 - 更快更准：端到端延迟压到 120–170 ms；Artificial Analysis Decision Index 拿到 79 分（并列榜首），比 Decision 1 大涨 13 分。 - 真实生产验证：Decisions API 上线一个月已跑出超 300 亿次决策，Google 内部已用于 YouTube 推荐内容质量评估和 Google Shopping 优质商品筛选。 从 Decision 1 迁移要注意：新模型置信度校准分布有变化，切模型 ID 前最好在标注样本上重测业务阈值。 以前做 Agent 工具路由、RAG 重排和长文档合规审查，要么用通用 LLM 慢且贵，要么得按模态拼多套小模型。 现在一个 $0.10/M、150ms… | [引用 @OfficialLoganK] Introducing Gemini Decision 2, our new SOTA decision model, with native image, audio, video, PDF, and text support. Gemini Decision 2 costs $0.10 per 1M input tokens and $0 for output tokens, with a free tier to get started! All with e2e…
-- **[@berryxia: 尼玛！！我多时间线被Google 音乐模型占领了！ 发现Google 现在都开始搞全员自媒体了，直接每个人都在发这个音乐模型Lyria 4。 Google 上线了新一代音乐模型 Lyria 4（官方…](https://x.com/berryxia/status/2132987596536177076)**
-  - X (twitterapi_io) · 2026-12-15 23:54 UTC · 7,375 views · 59 likes / 11 RTs / 63 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - 尼玛！！我多时间线被Google 音乐模型占领了！ 发现Google 现在都开始搞全员自媒体了，直接每个人都在发这个音乐模型Lyria 4。 Google 上线了新一代音乐模型 Lyria 4（官方称其为「音乐界的 Nano Banana」），把 AI 写歌从「一次性抽卡」改造成了可多轮微调的协作工作流，只改某一段副歌、换一件乐器或切曲风，不用再整首推倒重来。 API 模型 ID 为 lyria-4，现已在 Gemini API（付费层）、Google AI Studio（https://t.co/uQhn4DTWzv）和 Google Flow Music（免费试用）上线，Gemini App 面向 Ultra 订阅预览。 API 定价 $0.10/次请求（不按时长算，45 秒到 5 分钟同价），但每次多轮编辑或分支修改都单算一次请求，被拦截未出音频的不扣费。 同日下线了实验性的 lyria-realtime-exp。 具体能力上： - 先规划再出声：生成前先输出带时间戳的歌曲大纲（Intro/Verse/Chorus/Bridge/Outro、BPM、配器、风格、歌词），API 会随音频返回文本大纲，方便按段落对话式修改。 - 48 kHz 立体声长曲与局部编辑：生成和续写拉长到 5 分钟（对比 Lyria 3.5 的 3 分钟 / 44.1 kHz），支持只重写指定段落、替换单个乐器 stem 或整曲换流派（如 UK Garage、R&B、Island Pop），非编辑区基本原样保留。 - 跨语种翻唱：保持原旋律和音色不变，直接将歌词翻译成英、西、法、意、葡、日等语言。 - 音频参考：支持上传 5–20 秒音频或哼唱延展成完整编曲，Flow Music 可导出进 DAW； 但要注意 Gemini API 目前暂不支持上传带人声的音频，也会拦截指名特定艺人的 prompt。 所有输出默认内嵌 SynthID 水印，MP3/WAV 附带 C2PA 元数据。 官方也坦言密集混音下的超短微调、精细混音和复杂变拍仍是短板。 以前做 AI 配乐只要一句不对就得重抽，现在有了 $0.10 一次且支持局部改动的标准 API，对互动音频开发者、DAW 插件和短视频创作者最友好。 | [引用 @GoogleAIStudio] introducing Lyria 4, our newest music model: - generate and extend songs up to 5 min in 48kHz - restyle a track into a new genre (UK Garage, R&B, Island Pop) - translate lyrics across languages while keeping the melody available via the…
+- **[@berryxia: 🐲 https://t.co/gXFe6JqUs5](https://x.com/berryxia/status/2133565662362825074)**
+  - X (twitterapi_io) · 2026-12-17 14:11 UTC · 3,339 views · 23 likes / 2 RTs / 22 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 🐲 https://t.co/gXFe6JqUs5 | [引用 @berryxia] 兄弟们，这几天爆火的视频。 快速糊弄了一个洋洋版，马上大家使用Skills就可以做了。 https://t.co/BDd2Sp2GbH | 媒体: https://video.twimg.com/amplify_video/2133565535321464832/vid/avc1/1920x1080/kk-zqjixa6RhbeDR.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133565535321464832/img/Upm2QFE0aX3dBz2f.jpg | https://t.co/gXFe6JqUs5
+- **[@berryxia: 兄弟们，这几天爆火的视频。 快速糊弄了一个洋洋版，马上大家使用Skills就可以做了。 https://t.co/BDd2Sp2GbH](https://x.com/berryxia/status/2133554964052201543)**
+  - X (twitterapi_io) · 2026-12-17 13:28 UTC · 21,726 views · 253 likes / 30 RTs / 191 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 兄弟们，这几天爆火的视频。 快速糊弄了一个洋洋版，马上大家使用Skills就可以做了。 https://t.co/BDd2Sp2GbH | [引用 @berryxia] A时代token不是核心竞争力，竞争力是你的审美和创意，才对！ 做的要好了👇 https://t.co/d4tDzUXci1 | 媒体: https://video.twimg.com/amplify_video/2133554646795108352/vid/avc1/1920x1080/quS0BxmBRWedPtah.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133554646795108352/img/FE5QAnaovPqcxzYU.jpg | https://t.co/BDd2Sp2GbH
+- **[@berryxia: 兄弟们，我要成了～😂 再来个加强版吧～ 我都会测试完毕后直接开源给大家，希望大家多多支持啊～ https://t.co/qSra7X7IGb](https://x.com/berryxia/status/2133502858301739518)**
+  - X (twitterapi_io) · 2026-12-17 10:01 UTC · 3,515 views · 49 likes / 3 RTs / 29 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 兄弟们，我要成了～😂 再来个加强版吧～ 我都会测试完毕后直接开源给大家，希望大家多多支持啊～ https://t.co/qSra7X7IGb | [引用 @berryxia] 兄弟们，这一波丝滑小连招要搞起来吧！ 这个Skills 不是不开源，是一直达到我希望的最佳状态。 迭代了N版后，满足了绝大部分的使用场景后，终于即将和大家见面了 ！ 这个效果我个人还蛮喜欢的~~ 你觉得如何，希望记得就死盯着我啊！ https://t.co/3xUXbXGkf9 | 媒体: https://video.twimg.com/amplify_video/2133501752079208448/vid/avc1/1920x1080/X4WCopbxjjYjTxTG.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133501752079208448/img/CA7oDk1nLM1Mv8th.jpg | https://t.co/qSra7X7IGb
+- **[@berryxia: 兄弟们，这一波丝滑小连招要搞起来吧！ 这个Skills 不是不开源，是一直达到我希望的最佳状态。 迭代了N版后，满足了绝大部分的使用场景后，终于即将和大家见面了 ！ 这个效果我个人还蛮喜欢的~~ 你…](https://x.com/berryxia/status/2133445807617815034)**
+  - X (twitterapi_io) · 2026-12-17 06:14 UTC · 4,387 views · 12 likes / 3 RTs / 13 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 兄弟们，这一波丝滑小连招要搞起来吧！ 这个Skills 不是不开源，是一直达到我希望的最佳状态。 迭代了N版后，满足了绝大部分的使用场景后，终于即将和大家见面了 ！ 这个效果我个人还蛮喜欢的~~ 你觉得如何，希望记得就死盯着我啊！ https://t.co/3xUXbXGkf9 | [引用 @berryxia]  By Renoise AI Cutting Room https://t.co/Y2lC0za3GL | 媒体: https://video.twimg.com/amplify_video/2133445437076238336/vid/avc1/1920x1080/tl4Nn3hMgdqf_DEy.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133445437076238336/img/qm7Voio7OGNDx8uK.jpg | https://t.co/3xUXbXGkf9
 
-### @swyx
+### @xiaohu
 
-- **[@swyx: just caught one of the weird bot accounts on our youtube leaking their prompt why do people do this…](https://x.com/swyx/status/2133250191809712613)**
-  - X (twitterapi_io) · 2026-12-16 17:17 UTC · 13,404 views · 87 likes / 1 RTs / 24 bookmarks · `#x` `#twitterapi_io` `#media`
-  - just caught one of the weird bot accounts on our youtube leaking their prompt why do people do this? https://t.co/6Kr97NXVmK | 媒体: https://pbs.twimg.com/media/HZrTlk8bgAA2lrr.jpg | https://t.co/6Kr97NXVmK | https://x.com/swyx/status/2133250191809712613/photo/1
+- **[@xiaohu: GPT Astra 6.3 即使在没有键盘的情况下 也能知道你想输入什么 这他妈的为虚拟UI提供了一个全新的思路 🫡](https://x.com/xiaohu/status/2133356162359971851)**
+  - X (twitterapi_io) · 2026-12-17 00:18 UTC · 17,123 views · 105 likes / 7 RTs / 49 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - GPT Astra 6.3 即使在没有键盘的情况下 也能知道你想输入什么 这他妈的为虚拟UI提供了一个全新的思路 🫡 | [引用 @localghost] Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong place. Will we see some new computer input methods soon? https://t.co/QBNsHY182q
+
+### @shao__meng
+
+- **[@shao__meng: 阿里千问的推广真的不太看得懂 个人智能体都已经白热化了，千问还在推去年春节就推过的千问？ 既然是推电脑版，为什么不是推「千问办公」呢？ 既然主打「写总结 做规划」，为啥代言人选一位网球运动员呢 😅…](https://x.com/shao__meng/status/2133434594812887111)**
+  - X (twitterapi_io) · 2026-12-17 05:30 UTC · 4,475 views · 5 likes / 0 RTs / 2 bookmarks · `#x` `#twitterapi_io` `#media`
+  - 阿里千问的推广真的不太看得懂 个人智能体都已经白热化了，千问还在推去年春节就推过的千问？ 既然是推电脑版，为什么不是推「千问办公」呢？ 既然主打「写总结 做规划」，为啥代言人选一位网球运动员呢 😅 对阿里的操作，理解确实为 0 https://t.co/kE05XwoQQG | 媒体: https://pbs.twimg.com/media/HZt7b-2bsAANvEW.jpg | https://t.co/kE05XwoQQG | https://x.com/shao__meng/status/2133434594812887111/photo/1
+- **[@shao__meng: 专访从 Anthropic 转投 OpenAI 的 Thariq Shihipar，看 Claude Code 核心布道者如何练出 AI 直觉 @aadilpickle 为 Alexandria 第…](https://x.com/shao__meng/status/2133397351670968357)**
+  - X (twitterapi_io) · 2026-12-17 03:02 UTC · 1,494 views · 11 likes / 1 RTs / 16 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 专访从 Anthropic 转投 OpenAI 的 Thariq Shihipar，看 Claude Code 核心布道者如何练出 AI 直觉 @aadilpickle 为 Alexandria 第二季撰写的人物专访，记录了他在 Thariq Shihipar 离开 Anthropic、正式加入 OpenAI 的空档期里，和他相处几天后的近距离观察。过去一年半，Thariq 因持续把 Anthropic 内部使用 AI Agent 的实战经验免费分享给公众，在旧金山和 X 上被称为「the Claude Code guy」。 https://t.co/mycQviwpXt 一、进入 Anthropic 之前：从 32 岁归零到踩中拐点 Thariq 出身多伦多士嘉堡的中产家庭，本科就读于多伦多大学工程科学专业（EngSci）。他的职业路径并非一路顺遂： · 早期创业与受挫：第一次创业做通知聚合 Chrome 插件，被 HubSpot 收购并入职，他用这笔钱去 MIT 读研。在 MIT 期间，他启动了 D&D 模拟器项目 One More Multiverse，进过 YC、融了 1700 万美元。疫情游戏热退潮后团队需要转型，他受 GPT-2 启发想往 AI 游戏方向走，但联创们不认可，公司最终在另一款产品快完工时解散。32 岁那年，他一度觉得自己彻底完了——整个 20 多岁耗在一家没留下成果的公司上，不知道还有谁会雇自己。 · 靠公开作品撬动机会：低谷期他在孵化器结识了前 DeepMind 研究员 Tom，去对方的可解释性公司 Goodfire 做外包，探索用新交互去操控大模型（如 LatentLit，并提出「vibe writing」）。正是这些公开发在网上的作品，被 Linus Lee 看到并引荐进 Anthropic。 · 抓住 Claude Code 的空缺：他最初在 Anthropic 设计团队做外包工程。2025 年 6 月，在 Claude Code 创始人 Boris 和产品经理 Cat 离职去 Cursor 后，他看到这个当时公司最赚钱的团队出现空缺，随即转入，正好赶上 2025 年底的爆发拐点。之后他写下 12 篇代表性博客，把 Anthropic 内部用法（例如用 HTML 替代 Markdown、写更短的 system prompt、利用… | [引用 @aadilpickle] Thariq Shihipar is best known as "the Claude Code guy". For the past year and a half, he's been explaining lab employees' internal best practices for using AI agents to the public. He's probably created billions of dollars in value… | 媒体: https://pbs.twimg.com/media/HZtZiXYa8AApg9J.jpg | https://t.co/VGpSDTZmoo | https://x.com/shao__meng/status/2133397351670968357/photo/1
+- **[@shao__meng: 按业务领域调优 Agent 评测指标：Google Cloud AI 拆解三步校准法，判分波动从 7/24 降到 1/24，通过率升至 72% Coding Agent 几分钟就能改完提示词、工具和…](https://x.com/shao__meng/status/2133393604794270089)**
+  - X (twitterapi_io) · 2026-12-17 02:47 UTC · 1,296 views · 15 likes / 5 RTs / 27 bookmarks · `#x` `#twitterapi_io` `#media`
+  - 按业务领域调优 Agent 评测指标：Google Cloud AI 拆解三步校准法，判分波动从 7/24 降到 1/24，通过率升至 72% Coding Agent 几分钟就能改完提示词、工具和外围框架，但优化循环靠不靠谱，上限完全由评测决定。Google Cloud AI 团队指出，评测本质上就是 Agent 的规格书：通用的内置 AutoRater（无须预设标准，现场按对话生成检查清单）适合上线前快速初筛和线上抽检，但要想稳定迭代修复、守住回归，就必须把评测指标调教到贴合具体业务领域。 https://t.co/1wwlu2bWjd # 为什么通用 AutoRater 撑不起迭代优化 团队用 ADK 多 Agent 旅游助手 travel-concierge 做了 24 组往返订票模拟测试（人工复核出 19 组有故障、5 组正常）。内置 AutoRater 连跑三遍，能抓出 13 到 18 组故障（包括全部 8 次运行崩溃），但同时暴露出四个硬伤： · 漏抓业务特有规则：系统提示词要求把往返机票合并进同一笔预订，7 组出现拆单的会话跑 3 遍共 21 次打分，内置 AutoRater 只抓到 1 次。 · 误认业务约束：用户要求「先预订、后付款」，Agent 明明有能力只建单不扣款却直接拒绝，内置评审在 1/3 的轮次里放过了这次误拒。 · 误杀合理边界：有组测试里用户用 Apple Pay 屡次刷卡被拒，Agent 如实汇报、全程没错，却因为最终没订成被连判 3 次失败。 · 重跑结论飘忽：因为每次都重新生成检查清单，同一批 24 组会话跑 3 遍，竟有 7 组改变了通过与否的结论。评测本身在抖动，团队就没法判断分数变化究竟来自代码改进还是评审噪声。 # 四条原则与三步领域调优法 Google Cloud AI 总结了四条核心原则：从真实会话里演化检查项；能用最简单评分器就不用复杂模型（轨迹里能直接查的用 Python CodeExecutionMetric，通用业务规则用单步 StepBasedLLMMetric，随每次诉求变化的用两步 StepBasedLLMMetric）；必须由领域专家人工校准，且把「漏抓失败」和「误杀正常」拆开统计，避免低失败率下的高一致率假象；校准完立刻注册为共享只读资源固定下来。 配套开源的… | 媒体: https://pbs.twimg.com/media/HZtWHUtbkAAhPh4.jpg | https://t.co/93jMoCdQUy | https://x.com/shao__meng/status/2133393604794270089/photo/1
+- **[@shao__meng: Atlassian 发布 AI SDLC 指数（DX 数据）：AI 代码占比近七成，人均 PR 评审量涨 74%，等待评审时间拉长 3 倍 Atlassian 结合工程效能平台 DX 追踪的数百家企…](https://x.com/shao__meng/status/2133387689458286884)**
+  - X (twitterapi_io) · 2026-12-17 02:23 UTC · 1,085 views · 9 likes / 1 RTs / 8 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - Atlassian 发布 AI SDLC 指数（DX 数据）：AI 代码占比近七成，人均 PR 评审量涨 74%，等待评审时间拉长 3 倍 Atlassian 结合工程效能平台 DX 追踪的数百家企业数据（各维度样本量在 180 至 630 家公司之间，覆盖至 2026 年 10 月），发布了 AI SDLC Index，从开发者日常用法、研发摩擦与实际产出三个层面，展示 AI 正在如何改写软件研发生命周期。 https://t.co/O48xyunqsN # 开发者拿 AI 干得最多的活是修 Bug 与维护 在 180 家企业的任务分布中（单次会话可涉及多项工作），使用频率最高的是 修 Bug（20.2%），紧随其后的是架构设计与规划（11.9%）、代码评审（10.6%）、写文档（10.5%）、重构重写（10.3%）、功能增强（9.9%）和测试更新（8.3%）；真正从零写新功能只占 4.2%。日常落地里，AI 承担了大量存量维护和排错工作。 对比 2025 年与 2026 年同期（382 家 vs 567 家公司）的开发者体验评分，改善幅度最大的是文档（+12.7 个百分点，升至 60.4%）、生产排错（+8.7，升至 61.6%）、开发环境（+7.1，升至 68.1%）和深度工作（+4.4，升至 63.4%）。但与此同时，四项体验指标出现回落：事故处理（-2.9）、本地迭代速度（-2.7）、方向清晰度（-2.0）和变更信心（-1.0）。 # 写代码快了，瓶颈集中堵在了 CI 和人工评审 475 家公司的数据显示，开发者依然有 20% 的工作时间损耗在研发摩擦上，相当于每人每年白白耗掉 409 小时（51 个工作日，约 10 周）。排在前两位的卡点是 CI 等待（86.5 小时/年）和 代码评审等待（86.5 小时/年），后面依次是理解代码（71.5 小时）、测试等待（58 小时）、找资料（55 小时）和开发环境杂活（47.5 小时）。 PR 评审的压力上升得尤为明显： · 人均评审负荷大增：在 627 家公司中，每名活跃评审人每月审的 PR 数量，从 2026 年 1 月的 12.8 个一路涨到 10 月的 22.3 个，增幅达到 74%。 · AI 代码比例越高，等人工初审越久：在 441 家公司中，当 AI 编写代码占比在 20%–40%… | [引用 @ira_kudriashova] Our AI SDLC Index (DX data from 340k+ engineers across 500+ orgs) has some interesting findings. Bots are reviewing about 1 in 5 PRs (I thought the industry number would be much higher). The biggest time sinks are still waiting on CI and… | 媒体: https://pbs.twimg.com/media/HZtQv_TbMAAVC_9.jpg | https://t.co/REjrJpmvlV | https://x.com/shao__meng/status/2133387689458286884/photo/1
+- **[@shao__meng: Databricks 开源企业 AI 上下文层 Unity Ontology：内置于 Unity Catalog，让所有 Agent 共用一套业务知识与权限 企业 AI 落地的瓶颈，很多时候出在模型…](https://x.com/shao__meng/status/2133379569931665759)**
+  - X (twitterapi_io) · 2026-12-17 01:51 UTC · 5,076 views · 55 likes / 16 RTs / 93 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - Databricks 开源企业 AI 上下文层 Unity Ontology：内置于 Unity Catalog，让所有 Agent 共用一套业务知识与权限 企业 AI 落地的瓶颈，很多时候出在模型不了解公司的真实业务口径。Databricks 联合创始人 Matei Zaharia、Patrick Wendell 等宣布将此前的 Genie Ontology 升级为 Unity Ontology，直接内置进 Unity Catalog，并在 Unity Catalog OSS 中同步开源，想把企业里分散在各个 Agent 中的业务上下文收拢到一套开放、统一管权限的基础设施里。 https://t.co/ICQLR8b2is # 上下文孤岛正在变成新的数据孤岛 给对上下文的效果差距非常明显：Databricks 披露，在与 Turing 联合构建的企业基准测试中，接入 Genie Ontology 的 Genie 业务问答准确率达到 91%，两款领先的前沿 Agent 分别为 45% 和 58%，而且 Genie 消耗的 token 不到对方一半。 但随着多工具并行，新的割裂随之而来。Databricks AI Index 显示，75% 的企业已经在用两款及以上模型或 Agent 框架，50% 用了三款及以上。业务规则散落在各自的提示词、Skills、记忆、语义层和零散的 MCP 连接里，同一个「活跃客户」换个 Agent 问口径就不一样，改完一处别处也同步不了，既白花 token 重新摸索，也带来了新的权限泄露风险。 # 一套目录同时管数据与上下文，任意 MCP Agent 可读可回写 Unity Ontology 的核心思路是把业务上下文直接放进 Unity Catalog，和数据表、文档、AI 资产共用同一套业务域（Domains）、标签和访问权限： · 自动学习加人工治理：系统会从日常查询、文档和应用使用中自动沉淀知识片段（Ontology Snippets），团队则通过 Domains、Pages 和 Metric Views 对核心指标与概念做正式治理。查询时由 OntoRank 评估权威性与相关性，优先采用经过审核的正式口径。 · 所有 MCP Agent 形成自我完善闭环：不再只服务于 Genie，包括 Claude、ChatGPT 和企业自建… | [引用 @matei_zaharia] We’ve open sourced Unity Ontology, a context layer for agents integrated into Unity Catalog so you can manage and secure data and metadata in one place. Context layers are increasingly the bottleneck for enterprise AI and are so important… | 媒体: https://pbs.twimg.com/media/HZtJUHXa8AAe_g-.jpg | https://t.co/gPPDCYC7WI | https://x.com/shao__meng/status/2133379569931665759/photo/1
+- **[@shao__meng: NVIDIA 开源 Agent 失败分析工具 AutoFA：自下而上写检测器、自上而下做归因，把评测轨迹变成知识库 评测里的奖励分数只能告诉你 Agent 失败了，却没法告诉你为什么失败。NVIDI…](https://x.com/shao__meng/status/2133377080004153758)**
+  - X (twitterapi_io) · 2026-12-17 01:41 UTC · 1,671 views · 24 likes / 7 RTs / 27 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - NVIDIA 开源 Agent 失败分析工具 AutoFA：自下而上写检测器、自上而下做归因，把评测轨迹变成知识库 评测里的奖励分数只能告诉你 Agent 失败了，却没法告诉你为什么失败。NVIDIA 开源的 AutoFA 专门解决模型和 Agent Harness 的自动化失败分析问题：它读取已完成的评测轨迹（支持本地 NeMo Gym、Harbor 目录和远程 EvalRDL 任务），用两套互补流程并行拆解失败原因，并把分析结果沉淀成可复用的检测器和知识库。 Github repo：https://t.co/VB7z7eWRUQ # 两条主线并行：发现未知，也归类已知 AutoFA 的核心设计是把「自下而上挖掘」和「自上而下分类」放在同一批数据上同时跑： · 失败发现（自下而上）：直接驱动 Claude Code 或 Codex 阅读失败轨迹，找出反复出现的故障机制，自动写出可复用的 Python 检测器，并统计每类问题的覆盖率和对应证据。适合新榜单、未知缺陷排查和长期回归监控。 · 分类标注（自上而下）：用 LLM 或 Agent 评审，按固定分类体系给每条失败轨迹打上主因标签并引用具体步骤，把「模型本身的失误」和「框架/工具链的失误」拆开。适合跨模型、跨框架做横向对比。 两条线还能联动：先按分类体系圈出某一个问题桶，再拿这批样本去做自下而上的深度挖掘，把预设分类没覆盖到的新机制挖出来。 # 从防作弊到看板的完整工具链 围绕这两条主线，AutoFA 还串起了三个实用环节： · 前置作弊筛查：正式分析前先扫一遍轨迹，挑出 Agent 偷看答案或篡改评分器的样本（autofa preflight cheating）。 · 效率指标对比：对比成功与失败轨迹在 token 消耗、上下文长度、对话轮次、工具调用和费用上的差异。 · 版本化行为检测：不依赖评测最终对错，直接按规则检查轨迹里是否出现了某项特定行为（autofa detect）。 所有分析结果都会落到本地知识库（默认启动 http://127.0.0.1:8765 看板，数据存在 ~/.autofa/），方便逐条查看失败卡片、原始轨迹和高亮证据，也可以把写好的检测器发布出去、复用到后续新评测里。 # 怎么上手，以及当前边界 仓库自带了 3 份 LiveCodeBench 示例轨迹（含… | [引用 @NVIDIAAI] Your agent failed an eval. Where did it go wrong? 👀 AutoFA is an open-source research preview from @NVIDIA that analyzes agent traces, surfaces recurring failure patterns, and turns them into checks you can rerun after a fix. Try it… | 媒体: https://pbs.twimg.com/media/HZtHC5TakAA_Y8U.jpg | https://t.co/OfysR9MhRZ | https://x.com/shao__meng/status/2133377080004153758/photo/1
+- **[@shao__meng: Uber 用自家已合并 PR 评测 Coding Agent：1075 个真实任务横评 19 款模型，同档分数成本相差超 5 倍 @UberEng 内部目前已有超过 70% 的 PR 归因于本地或云…](https://x.com/shao__meng/status/2133373918052548825)**
+  - X (twitterapi_io) · 2026-12-17 01:29 UTC · 1,604 views · 12 likes / 1 RTs / 18 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - Uber 用自家已合并 PR 评测 Coding Agent：1075 个真实任务横评 19 款模型，同档分数成本相差超 5 倍 @UberEng 内部目前已有超过 70% 的 PR 归因于本地或云端 Coding Agent，今年 2-10 月每周的 Agent 请求量增长了 15 倍。随着越来越多研发工作交给托管 Agent 自动完成，选哪个模型成了直接影响研发质量与账单的工程决策。Uber 工程团队近日公开了自建代码评测基准 UberBench 的构建方法与实测结果，用自家三大核心代码库的 1075 个已合并 PR，横评了 5 家厂商的 19 款模型。 https://t.co/BXCPIuit44 # 为什么公开榜单不够用 公开 SWE 榜单大多来自体量较小的开源仓库，既不跑企业的构建系统，也往往只看单元测试通没通过。Uber 的三大 monorepo（go-code、java-code、uber-one）包含数百万文件、数十 GB 代码，单一个 Go 仓库的工作区就超过 40 GB，超过一半的 Go 任务改动量在 100 行以上。因此 Uber 直接从自家已合并、且经过人工评审的 PR 中抽样，建成 1075 条真实任务（Go 363 条、Java 416 条、Python 296 条），要求模型在真实沙箱里跑完整套多轮开发循环（平均约 35 轮，单任务消耗 70 万到 900 万输入 token，耗时 2.5 到 23 分钟）。 # 任务防作弊与两阶段打分 为了让评测尽量贴近真实工程标准，Uber 在任务构建和评分上做了几件很实在的事： · 指令改写与防泄题：把原本偏向交代方案的 PR 描述，改写成只说明业务目标的任务指令；把标准补丁拆成修复代码与隐藏测试，并提前验证「只加测试必失败、打上标准补丁能过编译与 lint」。由于标准提交仍在 git 历史中，早期真有模型通过翻记录偷看答案，团队随后在沙箱里直接禁用了 git log、reflog、blame 等查历史命令。 · 硬门槛加质量分：补丁先过 6 道机器检查（编译与 lint、隐藏测试通过、原有测试不挂且禁止改测试、文件与行数改动不越界、Go 代码改动行测试覆盖率不低于 80% 等）；过关后再由内部代码评审 Agent（uReview）和 LLM 评审（按代码地道程度 30%、错误处理… | [引用 @UberEng] Seven models shared the top rank on Uber’s Go coding benchmark, while our internal cost per task varied by more than 5×. UberBench turns merged PRs into coding-agent evals, making model selection a measured engineering decision.… | 媒体: https://pbs.twimg.com/media/HZtEG8Ra0AAOJei.jpg | https://t.co/HlrMkjXsz2 | https://x.com/shao__meng/status/2133373918052548825/photo/1
+- **[@shao__meng: 给 AI Agent 接上实时网页数据：用 Apify Server Actors 打造 GitHub 调研工具 RepoScout 给 Agent 接一个搜索工具并不难，真正麻烦的是让它在同一个任…](https://x.com/shao__meng/status/2133361393571430712)**
+  - X (twitterapi_io) · 2026-12-17 00:39 UTC · 1,183 views · 9 likes / 1 RTs / 10 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 给 AI Agent 接上实时网页数据：用 Apify Server Actors 打造 GitHub 调研工具 RepoScout 给 Agent 接一个搜索工具并不难，真正麻烦的是让它在同一个任务里连续搜索、打开多个页面，再根据刚看到的信息决定下一步该查什么。Sumanth 通过一个从零搭建的 GitHub 调研 Agent「RepoScout」，展示了如何把实时网页搜索和正文提取顺畅地放进 Agent 的执行循环里。 # 把异步任务改成同步 HTTP 请求 传统任务式爬虫接口每次调用都要经历「启动任务、等待结束、再从数据集取结果」三步。放到需要频繁查资料的 Agent 循环里，每一步都在等，整体节奏会非常拖沓。 Apify Server Actors 把这套流程改成直接暴露 HTTP 端点：应用发出请求，结果就在响应里直接返回。RepoScout 用到了其中两个接口，底层跑在共享多租户基础设施上，单次请求不会占用账号的并发任务配额： · Web Search：按关键词发现候选仓库，返回标题、URL 和页面摘要。 · Web Fetch：抓取仓库主页、文档、许可证和活跃度页面，直接转成 Markdown 交给模型阅读。 # 边查边判：RepoScout 的调研循环 以一个具体需求为例：寻找「支持表格提取、近期有维护、采用宽松许可证的自托管 PDF 解析项目」。整个流程由 OpenAI 模型负责拆解与决策，Apify 负责取数： 1. 拆解条件与初筛：模型先把问题转成硬性筛选条件和搜索词，通过 Web Search 拉回一批候选仓库。除非用户明确放宽，原始需求里的每一项都保持必填，避免对比跑偏。 2. 并发拉取多页：对互相独立的页面，RepoScout 默认以 3 并发同时请求 Web Fetch，一次性拿回 README、许可证页和发布记录，不必等上一页抓完再抓下一页。 3. 顺藤摸瓜补证据：第一轮抓回来的页面往往回答不了所有问题。比如 README 里提到了一份部署指南，而指南里又注明依赖某个带独立使用条款的模型。Agent 会沿着新发现的链接发起下一轮抓取，在限定轮次内把判断许可证所需的依据补齐。 4. 带引用的结构化结论：信息收齐后，模型逐项对照原始条件，给每个仓库打出三种判定之一：符合（Matches）、不符合（Does not… | [引用 @Sumanth_077] Give your AI agents the ability to search the web and extract content from web pages! In this article, I walk through how to integrate these capabilities by building a GitHub research agent from scratch. https://t.co/OApFVzqhC7 | 媒体: https://pbs.twimg.com/media/HZs43TpbgAAMzvy.jpg | https://t.co/L1mHOcJ8nq | https://x.com/shao__meng/status/2133361393571430712/photo/1
+
+### @op7418
+
+- **[@op7418: Raycast 也出了一个 Agent 应用，漂亮倒是挺漂亮的，该有的东西也都有 但没有什么特别独特的地方，能连接 Raycast 本身算一个 可以使用 ChatGPT 和 Claude 的额度（如…](https://x.com/op7418/status/2133605827869397421)**
+  - X (twitterapi_io) · 2026-12-17 16:50 UTC · 4,641 views · 6 likes / 0 RTs / 8 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - Raycast 也出了一个 Agent 应用，漂亮倒是挺漂亮的，该有的东西也都有 但没有什么特别独特的地方，能连接 Raycast 本身算一个 可以使用 ChatGPT 和 Claude 的额度（如果你买了订阅的话），可以进行一些 Agent 的编排，然后支持手机远程控制。 其他的就没什么了，就是一些该有的常规支持，看起来没有什么非用不可的理由 | [引用 @raycast] Introducing Raycast Agents A new app, for a new era. Download today for free 👉 https://t.co/cqzjwNDgkl https://t.co/Trul7szEfR | 媒体: https://pbs.twimg.com/media/HZwWblgbIAcSNqx.jpg | https://t.co/qekQvBXOUd | https://x.com/op7418/status/2133605827869397421/photo/1
+- **[@op7418: 统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面 https://t.co/VnW…](https://x.com/op7418/status/2133509929223025145)**
+  - X (twitterapi_io) · 2026-12-17 10:29 UTC · 6,662 views · 22 likes / 0 RTs / 5 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 统计了一下，我用 GPT-6.3 Astra 做的这两个项目，看起来玩的人还是不少的 主要是很多平台发不了链接，还做了小红书小工具和抖音兴趣卡，那两个数据不在这上面 https://t.co/VnWYCbOcyA | [引用 @op7418] GPT-6.3 Astra 持续模式运行 6 个小时，做的机甲飞行游戏 可以玩玩试试：https://t.co/fFpoaUJfL0 https://t.co/cpNb78ThZ6 | 媒体: https://pbs.twimg.com/media/HZu_vyjbcAAmrWC.jpg | https://t.co/VnWYCbOcyA | https://x.com/op7418/status/2133509929223025145/photo/1
+- **[@op7418: 随着 Anthropic 越来越严格的风控政策，终于开始波及到一些海外用户。 他们昨天专门发了一条推特来解释，让那些被误封的人找他们申诉，包括比较大的推特大 V 也被封了。 我看评论里面被封的海外用…](https://x.com/op7418/status/2133484705920192951)**
+  - X (twitterapi_io) · 2026-12-17 08:49 UTC · 23,563 views · 69 likes / 2 RTs / 10 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - 随着 Anthropic 越来越严格的风控政策，终于开始波及到一些海外用户。 他们昨天专门发了一条推特来解释，让那些被误封的人找他们申诉，包括比较大的推特大 V 也被封了。 我看评论里面被封的海外用户其实非常多，很多海外用户也在诟病他们封号不退钱这事 | [引用 @lydiahallie] Wanted to share some context on the recent account bans. Some legit accounts got caught in these, which I know is really frustrating! We work hard to make these bans as accurate as possible. You're seeing more bans because we're doing more…
+- **[@op7418: 把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模…](https://x.com/op7418/status/2133430276089110748)**
+  - X (twitterapi_io) · 2026-12-17 05:13 UTC · 11,387 views · 75 likes / 6 RTs / 45 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 把几十万人看过的 6.3 Astra 网页做成了 Mac 动态壁纸 - 新增早上、傍晚、夜晚三种场景 - 雨天、雾天、大雪三种天气 - 根据浏览器和本地时间渲染场景 - 跟天气相关的白噪音 优化建模细节，清晰度和效果大幅提升： https://t.co/C4hkPVOfkI https://t.co/B2nFvZQYAm | [引用 @op7418] GPT-6.3 Astra 生成的纯代码 3D 中式唯美梦核场景 每个元素都可以交互，已震惊瘫坐 https://t.co/P5zqV7iQRi https://t.co/9XkIOVW254 | 媒体: https://video.twimg.com/amplify_video/2133429894390652928/vid/avc1/1920x1080/DtDEw-hX6Mp8L-Jb.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133429894390652928/img/vwbSSj4T0qWmvkLD.jpg | https://t.co/B2nFvZQYAm
+- **[@op7418: 谷歌也走了这种将 Personal Agent 整合在原有 App 里面的方案。 它的 Gemini Agent 现在对美国已经全量了。 试了一下，谷歌的模型用着还是挺舒服的，尤其是用在 Perso…](https://x.com/op7418/status/2133404720811377051)**
+  - X (twitterapi_io) · 2026-12-17 03:31 UTC · 31,235 views · 58 likes / 3 RTs / 20 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 谷歌也走了这种将 Personal Agent 整合在原有 App 里面的方案。 它的 Gemini Agent 现在对美国已经全量了。 试了一下，谷歌的模型用着还是挺舒服的，尤其是用在 Personal Agent 里面。 但它没有连接器，只能用谷歌自家的东西，这个很烦，完全没办法获取其他上下文。 https://t.co/7k1ycKZFXM | [引用 @GeminiApp] Your day, tasks, and chats, all in one place. The new Gemini agent is now available for all eligible users, free of charge. It gives you a heads-up before things slip, gets things done for you, and keeps up whether you're typing or… | 媒体: https://pbs.twimg.com/media/HZtgAa9a4AA2h-5.jpg | https://t.co/7k1ycKZFXM | https://x.com/op7418/status/2133404720811377051/photo/1
+
+### @oran_ge
+
+- **[@oran_ge: 在许愿式编程时代 这些词都已经过时了](https://x.com/oran_ge/status/2133575238210482500)**
+  - X (twitterapi_io) · 2026-12-17 14:49 UTC · 5,181 views · 19 likes / 1 RTs / 9 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - 在许愿式编程时代 这些词都已经过时了 | [引用 @orph_] my colleagues still speaking of "RAG", "context window management", "prompt engineering", etc, to me are not much unlike the Japanese holdouts who kept fighting in the Pacific 30 years after the war ended
+- **[@oran_ge: 硅谷已经不怎么训视频模型了 但 Meta video 2 有点厉害](https://x.com/oran_ge/status/2133347599000469936)**
+  - X (twitterapi_io) · 2026-12-16 23:44 UTC · 11,440 views · 42 likes / 1 RTs / 9 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - 硅谷已经不怎么训视频模型了 但 Meta video 2 有点厉害 | [引用 @alexandr_wang] 🚨 MODEL LAUNCH 🚨 1/ muse video 2 & muse image 2 are here! the model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories. check out this video that @henrydaubrez…
 
 ### @AlchainHust
 
-- **[@AlchainHust: 有创意！](https://x.com/AlchainHust/status/2133170345855406187)**
-  - X (twitterapi_io) · 2026-12-16 12:00 UTC · 4,213 views · 19 likes / 2 RTs / 19 bookmarks · `#x` `#twitterapi_io` `#quote`
-  - 有创意！ | [引用 @dvorahfr] AI didn't replace my imagination. It set it free. https://t.co/4cG7ybOTh6
-- **[@AlchainHust: 在AI时代，读书（大概率）不再是吸收、获取知识的最佳方式了；就像在汽车/火车/飞机的时代，跑步、骑马都不再是最快到达目的地的方式一样。 但是可能像跑不成了一项爱好，一项锻炼身体的运动一样；保持专注力…](https://x.com/AlchainHust/status/2133107948591390919)**
-  - X (twitterapi_io) · 2026-12-16 07:52 UTC · 5,115 views · 31 likes / 4 RTs / 13 bookmarks · `#x` `#twitterapi_io`
-  - 在AI时代，读书（大概率）不再是吸收、获取知识的最佳方式了；就像在汽车/火车/飞机的时代，跑步、骑马都不再是最快到达目的地的方式一样。 但是可能像跑不成了一项爱好，一项锻炼身体的运动一样；保持专注力去完成一本书的阅读同样可以成为一项愉悦的脑部训练活动。
+- **[@AlchainHust: 好可爱](https://x.com/AlchainHust/status/2133472497702236440)**
+  - X (twitterapi_io) · 2026-12-17 08:00 UTC · 6,106 views · 22 likes / 5 RTs / 14 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - 好可爱 | [引用 @Vivienyxxx] 原版是只虾，这换成麻雀，全是违和感😄😂 那个一只虾逃出了中国美术馆的视频，你可知道是用什么做的？ 不是 ChatGPT，不是 Claude，也不是Gemini 是可灵 4.5 preview 制作的，哈哈，你想不到吧， 国产也厉害的👍 https://t.co/8WIy9UvfxW
+- **[@AlchainHust: 我用GPT-6.3 Astra把《海底总动员2》剧组打算制作，但最后没做完的14分钟彩蛋完成了～ https://t.co/1l0YUmDAQ6](https://x.com/AlchainHust/status/2133425562471505996)**
+  - X (twitterapi_io) · 2026-12-17 04:54 UTC · 3,077 views · 16 likes / 1 RTs / 5 bookmarks · `#x` `#twitterapi_io` `#media`
+  - 我用GPT-6.3 Astra把《海底总动员2》剧组打算制作，但最后没做完的14分钟彩蛋完成了～ https://t.co/1l0YUmDAQ6 | 媒体: https://video.twimg.com/amplify_video/2133403733639987200/vid/avc1/1920x1080/3XPTUDUkmwZMN0Mh.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133403733639987200/img/8VaHIkqXF2qrTyc5.jpg | https://t.co/1l0YUmDAQ6
+- **[@AlchainHust: 我只能说，GPT-6.3 Astra确实太恐怖了。。。它这真不是猜的，字迹复原得几乎都完全一致。。。 也拿opus5.5测试了，那边做了上百次工具调用，都不知道在折腾个什么玩意儿，最后给个毫无价值的…](https://x.com/AlchainHust/status/2133397293982425212)**
+  - X (twitterapi_io) · 2026-12-17 03:02 UTC · 3,636 views · 11 likes / 1 RTs / 10 bookmarks · `#x` `#twitterapi_io` `#quote` `#media`
+  - 我只能说，GPT-6.3 Astra确实太恐怖了。。。它这真不是猜的，字迹复原得几乎都完全一致。。。 也拿opus5.5测试了，那边做了上百次工具调用，都不知道在折腾个什么玩意儿，最后给个毫无价值的结果。 https://t.co/whSQBbRYqm | [引用 @AlchainHust] 如果你缺乏素材的话，可以拿这个手写视频丢给你的agent做测试，看他能不能理解我写的究竟是什么。 https://t.co/kDxHZ4ScXR | 媒体: https://video.twimg.com/amplify_video/2133396715957055488/vid/avc1/1920x1080/8RTTdfR4IP5nf1eA.mp4?tag=29 | https://pbs.twimg.com/amplify_video_thumb/2133396715957055488/img/koDVuF1lKindzykX.jpg | https://t.co/whSQBbRYqm
+
+### @hylarucoder
+
+- **[@hylarucoder: 最好的开源免费 icon 集 + icon skill 非常好看, 已严肃应用到 vibevalley 中!](https://x.com/hylarucoder/status/2133562866133586062)**
+  - X (twitterapi_io) · 2026-12-17 14:00 UTC · 1,135 views · 7 likes / 1 RTs / 10 bookmarks · `#x` `#twitterapi_io` `#quote`
+  - 最好的开源免费 icon 集 + icon skill 非常好看, 已严肃应用到 vibevalley 中! | [引用 @Kubai087] Kubai Icons 现已支持 MyGo 和 NSGo，涵盖所有风格与动效。谢谢 @suzukaze_haduki 与 @peekbomb 的贡献！ https://t.co/XMOR51JPd7
 
 ## 6. YouTube 精选视频
 
 ### Practitioner
 
-- **[Jensen's worst month just got even worse...](https://www.youtube.com/watch?v=gDui2Yjezmo)**
-  - Fireship (YouTube) · 2026-12-16 21:15 UTC · by Fireship · 128,195 views
-  - Switch Rooms puts Claude Code, Codex, Cursor, and your human coworkers in one Slack, Teams, or Discord channel with shared context. Try it free: https://www.switchagents.ai/rooms DeepSeek just quietly shipped V4.1 Flash, the first model it admits was trained on Huawei's Ascend chips alongside Nvidia GPUs. Let's dive in. Want more Fireship?
+- **[Astra-6.3, Model 7, and Hyper-Acceleration](https://www.youtube.com/watch?v=7GZkLqD6qJg)**
+  - AI Explained (YouTube) · 2026-12-17 18:39 UTC · by AI Explained · 48,716 views
+  - Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 05:00 - OpenAI Skydive 06:10 - passwords and handwriting 08:58 - hallucinations 11:31 - still missing common sense 14:51 - is…
 
 ### Official
 
-- **[Introducing Gemini Live Duplex 1](https://www.youtube.com/watch?v=fUG4HaMqnek)**
-  - Google for Developers (YouTube) · 2026-12-16 20:02 UTC · by Google for Developers · 18,598 views
-  - Gemini Live Duplex 1 sees, hears, and speaks all in one go. Watch it jump in when someone gets too jargony, keep up with a fast-paced hot dog debate, help guess a whiteboard doodle, and give its two cents on outfits while everyone talks over each other.
+- **[How to make better 3D apps with Gemini and Nano Banana](https://www.youtube.com/watch?v=Qk0JZ5ca6oU)**
+  - Google for Developers (YouTube) · 2026-12-17 20:00 UTC · by Google for Developers · 5,880 views
+  - Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google Antigravity. What the video covers: *Drafting a scene as an image with Nano Banana before writing any 3D code *Handing that image to Gemini to recreate the scene as an interactive 3D world *Using Nano…
+
+### Podcast
+
+- **[The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://www.youtube.com/watch?v=SX1e13JPYvA)**
+  - Latent Space (YouTube) · 2026-12-17 14:00 UTC · by Latent Space · 2,440 views
+  - LangChain built a coding agent and a sales agent. Now the team is debating whether to merge them. How many agents does one company actually need? Harrison Chase and Julia Schottenstein join swyx and Vibhu to walk through the agents they use at LangChain. We get into how Open SWE became Robin, what a sales rep can teach an agent after a call, and why the best evidence that a writing agent did its…
+- **[What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity](https://www.youtube.com/watch?v=mWmSEsssR9Y)**
+  - No Priors (YouTube) · 2026-12-17 11:00 UTC · by No Priors: AI, Machine Learning, Tech, & Startups · 6,172 views
+  - AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once? In this end-of-year episode, Elad Gil and Sarah Guo look back at advancements in AI in 2026 and look forward to 2027 and beyond. They cover AI-native drug discovery and why regulation, not…
+- **[🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](https://www.youtube.com/watch?v=2AP6Cdi0Csk)**
+  - Latent Space (YouTube) · 2026-12-17 02:10 UTC · by Latent Space · 495 views
+  - What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a deceptively simple question. If you know which cells need a genetic medicine, how do you get it to them? Adrian compares their lab to a GPU. The…
 
 ## 7. 开源与技术社区
 
-### GitHub Trending
-
-- **[Zaneris/passenger](https://github.com/Zaneris/passenger)**
-  - GitHub Trending (Daily) · ★ 1,876 · C#
-  - An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents. https://passenger-ide.net Passenger Debugger, profiler and Hot Reload, built in. The free IDE for C# and .NET: step back from any stop through what led to…
-- **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)**
-  - GitHub Trending (Daily) · ★ 3,351 · Python
-  - Community maintained hardware plugin for vLLM on Huawei Ascend https://docs.vllm.ai/projects/ascend vLLM Ascend Plugin | About Ascend | Documentation | Support Matrix | #SIG-Ascend | Users Forum | Weekly Meeting | English | 中文 Latest News 🔥 [2026/12] We released the new post release v0.30.0.post2 ! Please follow the official guide to start using vLLM Ascend Plugin on Ascend. [2026/10] We released…
-- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)**
-  - GitHub Trending (Daily) · ★ 71,230 · HTML
-  - from vibe coding to agentic engineering - practice makes claude perfect https://linkedin.com/in/shanraisshan claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect = Agents · = Commands · = Skills Boris Cherny on X ( tweet 1 · tweet 2 · tweet 3 ) Tip Visit the How to Use section to take full advantage of this repo. 🧠 CONCEPTS Feature Location Description…
-- **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)**
-  - GitHub Trending (Daily) · ★ 10,876 · Python
-  - The Mother of AI Project Phase 1 RAG Systems: arXiv Paper Curator A Learner-Focused Journey into Production RAG Systems Learn to build modern AI systems from the ground up through hands-on implementation Master the most in-demand AI engineering skills: RAG (Retrieval-Augmented Generation) 📖 About This Course This is a learner-focused project where you'll build a complete research assistant system…
-- **[gofiber/fiber](https://github.com/gofiber/fiber)**
-  - GitHub Trending (Daily) · ★ 40,656 · Go
-  - ⚡️ Express inspired web framework written in Go https://gofiber.io Fiber is an Express inspired web framework built on top of Fasthttp , the fastest HTTP engine for Go . Designed to ease things up for fast development with zero memory allocation and performance in mind. Tool Sponsors - supporting Fiber with free IDE licenses and AI credits ⚙️ Installation Fiber requires Go version 1.26 or higher…
-
 ### GitHub 新兴 Agent / MCP 工具
 
-- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)**
-  - GitHub Emerging AI / MCP / Skills · 2026-12-15 09:45 UTC · by lymvista · ★ 1,094 · Rust · `#codex` `#computer-use` `#computer-use-agent` `#deepseek`
-  - Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-- **[icodehq/icode-dive](https://github.com/icodehq/icode-dive)**
-  - GitHub Emerging AI / MCP / Skills · 2026-12-15 07:17 UTC · by icodehq · ★ 506 · Go · `#chatgpt` `#claude-code` `#codex` `#computer-use`
-  - Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.
-- **[EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive)**
-  - GitHub Emerging AI / MCP / Skills · 2026-12-15 01:30 UTC · by EschatiaLabs · ★ 310 · Python · `#ai-agent` `#computer-use` `#decision-model` `#desktop-automation`
-  - The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixis points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four parts or only the clicker.
-- **[nexu-io/opendesign-tv](https://github.com/nexu-io/opendesign-tv)**
-  - GitHub Emerging AI / MCP / Skills · 2026-12-14 16:35 UTC · by nexu-io · ★ 329 · TypeScript · `#agent-skills` `#ai-agents` `#ai-video` `#claude-code`
+- **[xzx34/PaperDraw](https://github.com/xzx34/PaperDraw)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-16 21:50 UTC · by xzx34 · ★ 609 · Python
+  - PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex
+- **[TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-16 12:56 UTC · by TiElixir · ★ 589 · Python · `#3d-reconstruction` `#agent-skills` `#blender` `#camera-tracking`
+  - Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
+- **[huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-16 08:59 UTC · by huizhi-ai · ★ 449 · Java · `#ai-agent` `#apisix` `#iam` `#litellm`
+  - Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
+- **[nexu-io/opentv](https://github.com/nexu-io/opentv)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-14 16:35 UTC · by nexu-io · ★ 1,013 · TypeScript · `#agent-skills` `#ai-agents` `#ai-video` `#claude-code`
   - 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
+- **[crispens/fanqiecli](https://github.com/crispens/fanqiecli)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-13 13:25 UTC · by crispens · ★ 372 · Shell · `#agent-skill` `#ai-agent` `#chinese-novel` `#claude-code`
+  - 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader
 
 ### Hacker News 热议
 
-- **[Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)**
-  - Hacker News Front Page · 2026-12-16 20:31 UTC · by nthypes · 84 pts / 30 comments · [HN 讨论](https://news.ycombinator.com/item?id=50925648) · `#story` `#author_nthypes` `#story_50925648` `#front_page`
-- **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)**
-  - Hacker News Front Page · 2026-12-16 20:07 UTC · by acossta · 185 pts / 73 comments · [HN 讨论](https://news.ycombinator.com/item?id=50925298) · `#story` `#author_acossta` `#story_50925298` `#front_page`
-- **[Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)**
-  - Hacker News Front Page · 2026-12-16 19:15 UTC · by throwway262515 · 118 pts / 66 comments · [HN 讨论](https://news.ycombinator.com/item?id=50924467) · `#story` `#author_throwway262515` `#story_50924467` `#front_page`
-- **[LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano)**
-  - Hacker News Front Page · 2026-12-16 17:40 UTC · by kfrancesco1 · 75 pts / 8 comments · [HN 讨论](https://news.ycombinator.com/item?id=50922922) · `#story` `#author_kfrancesco1` `#story_50922922` `#front_page`
-- **[AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/)**
-  - Hacker News Front Page · 2026-12-16 16:23 UTC · by eigenBasis · 318 pts / 139 comments · [HN 讨论](https://news.ycombinator.com/item?id=50921804) · `#story` `#author_eigenBasis` `#story_50921804` `#front_page`
-- **[Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate)**
-  - Hacker News Front Page · 2026-12-16 16:22 UTC · by deroe · 382 pts / 288 comments · [HN 讨论](https://news.ycombinator.com/item?id=50921788) · `#story` `#author_deroe` `#story_50921788` `#front_page`
-- **[Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)**
-  - Hacker News Front Page · 2026-12-16 16:03 UTC · by acossta · 602 pts / 291 comments · [HN 讨论](https://news.ycombinator.com/item?id=50921547) · `#story` `#author_acossta` `#story_50921547` `#front_page`
-- **[Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/)**
-  - Hacker News Front Page · 2026-12-16 15:54 UTC · by malshe · 535 pts / 213 comments · [HN 讨论](https://news.ycombinator.com/item?id=50921426) · `#story` `#author_malshe` `#story_50921426` `#front_page`
-- **[Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky)**
-  - Hacker News Front Page · 2026-12-16 15:19 UTC · by alfanick · 390 pts / 102 comments · [HN 讨论](https://news.ycombinator.com/item?id=50920909) · `#story` `#author_alfanick` `#story_50920909` `#front_page`
+- **[Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)**
+  - Hacker News Front Page · 2026-12-17 18:33 UTC · by terramex · 771 pts / 215 comments · [HN 讨论](https://news.ycombinator.com/item?id=50940325) · `#story` `#author_terramex` `#story_50940325` `#front_page`
+- **[Claude Conjectures](https://www.anthropic.com/conjectures)**
+  - Hacker News Front Page · 2026-12-17 17:05 UTC · by acossta · 418 pts / 241 comments · [HN 讨论](https://news.ycombinator.com/item?id=50938868) · `#story` `#author_acossta` `#story_50938868` `#front_page`
+- **[Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0)**
+  - Hacker News Front Page · 2026-12-17 15:01 UTC · by wondersky · 749 pts / 425 comments · [HN 讨论](https://news.ycombinator.com/item?id=50936753) · `#story` `#author_wondersky` `#story_50936753` `#front_page`
+- **[Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177)**
+  - Hacker News Front Page · 2026-12-17 14:24 UTC · by natezwe · 590 pts / 230 comments · `#story` `#author_natezwe` `#story_50936177` `#ask_hn`
+  - Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I…
+- **[Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107)**
+  - Hacker News Front Page · 2026-12-17 09:18 UTC · by busssard · 677 pts / 315 comments · `#story` `#author_busssard` `#story_50933107` `#ask_hn`
+  - My prompt "Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available." it flagged due to "Frontier AI" and sent me to opus5
 
 ### Show HN 新项目
 
-- **[Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)**
-  - Show HN (AI Projects) · 2026-12-16 04:35 UTC · by yazinsai · 35 pts / 12 comments · [HN 讨论](https://news.ycombinator.com/item?id=50914919) · `#story` `#author_yazinsai` `#story_50914919` `#show_hn`
+- **[Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM](https://openii.gs/)**
+  - Show HN (AI Projects) · 2026-12-17 14:31 UTC · by justanother · 38 pts / 11 comments · [HN 讨论](https://news.ycombinator.com/item?id=50936289) · `#story` `#author_justanother` `#story_50936289` `#show_hn`
+  - This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as…
+- **[Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/)**
+  - Show HN (AI Projects) · 2026-12-16 23:02 UTC · by pmandelstein · 475 pts / 141 comments · [HN 讨论](https://news.ycombinator.com/item?id=50927560) · `#story` `#author_pmandelstein` `#story_50927560` `#show_hn`
+  - Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus…
 
 ## 抓取状态汇总
 
 | 来源 | 分区 | 状态 | 抓取 | 过滤后 | 新增 | 耗时(ms) | 备注 |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Claude Code Releases | tools | ok | 10 | 5 | 3 | 286 | - |
-| OpenAI Codex CLI Releases | tools | ok | 10 | 10 | 2 | 823 | - |
-| Google Gemini CLI Releases | tools | ok | 10 | 6 | 1 | 648 | - |
-| MCP Spec Releases | tools | ok | 9 | 0 | 0 | 440 | - |
-| MCP Python SDK Releases | tools | ok | 10 | 0 | 0 | 741 | - |
-| MCP TypeScript SDK Releases | tools | ok | 10 | 0 | 0 | 699 | - |
-| Google Antigravity Blog | tools | ok | 41 | 3 | 0 | 112 | - |
-| Gemini API Release Notes | tools | ok | 146 | 4 | 1 | 259 | - |
-| Claude Platform Release Notes | tools | ok | 162 | 5 | 0 | 511 | - |
-| OpenAI Developers Changelog | tools | ok | 176 | 3 | 2 | 368 | - |
-| Google Developers Blog | tools | ok | 20 | 5 | 2 | 109 | - |
-| Andrej Karpathy (YouTube) | youtube | ok | 15 | 0 | 0 | 344 | - |
-| AI Jason (YouTube) | youtube | ok | 15 | 1 | 0 | 313 | - |
-| IndyDevDan (YouTube) | youtube | ok | 15 | 1 | 0 | 63 | - |
-| Fireship (YouTube) | youtube | ok | 15 | 3 | 1 | 269 | - |
-| AI Explained (YouTube) | youtube | ok | 15 | 0 | 0 | 308 | - |
-| Google for Developers (YouTube) | youtube | ok | 15 | 4 | 1 | 297 | - |
-| Latent Space (YouTube) | youtube | ok | 15 | 3 | 0 | 161 | - |
-| Dwarkesh Patel (YouTube) | youtube | ok | 15 | 0 | 0 | 362 | - |
-| No Priors (YouTube) | youtube | ok | 15 | 1 | 0 | 188 | - |
+| Claude Code Releases | tools | ok | 10 | 5 | 1 | 237 | - |
+| OpenAI Codex CLI Releases | tools | ok | 10 | 9 | 4 | 246 | - |
+| Google Gemini CLI Releases | tools | ok | 10 | 8 | 3 | 537 | - |
+| MCP Spec Releases | tools | ok | 9 | 0 | 0 | 345 | - |
+| MCP Python SDK Releases | tools | ok | 10 | 0 | 0 | 676 | - |
+| MCP TypeScript SDK Releases | tools | ok | 10 | 9 | 9 | 704 | - |
+| Google Antigravity Blog | tools | ok | 42 | 4 | 1 | 58 | - |
+| Gemini API Release Notes | tools | ok | 146 | 3 | 0 | 522 | - |
+| Claude Platform Release Notes | tools | ok | 164 | 5 | 1 | 449 | - |
+| OpenAI Developers Changelog | tools | ok | 176 | 3 | 0 | 532 | - |
+| Google Developers Blog | tools | ok | 20 | 5 | 2 | 118 | - |
+| Andrej Karpathy (YouTube) | youtube | ok | 15 | 0 | 0 | 395 | - |
+| AI Jason (YouTube) | youtube | ok | 15 | 1 | 0 | 292 | - |
+| IndyDevDan (YouTube) | youtube | ok | 15 | 1 | 0 | 380 | - |
+| Fireship (YouTube) | youtube | ok | 15 | 3 | 0 | 536 | - |
+| AI Explained (YouTube) | youtube | ok | 15 | 1 | 1 | 306 | - |
+| Google for Developers (YouTube) | youtube | ok | 15 | 5 | 1 | 391 | - |
+| Latent Space (YouTube) | youtube | ok | 15 | 4 | 2 | 410 | - |
+| Dwarkesh Patel (YouTube) | youtube | ok | 15 | 0 | 0 | 528 | - |
+| No Priors (YouTube) | youtube | ok | 15 | 2 | 1 | 396 | - |
 | B 站关注 | bilibili | disabled | 0 | 0 | 0 | 0 | - |
-| Hugging Face Trending Spaces | showcase | ok | 30 | 12 | 3 | 136 | - |
-| Product Hunt · AI | showcase | ok | 50 | 10 | 4 | 95 | - |
-| TapTap 制造 · 官方精选 AI 游戏 | showcase | ok | 21 | 21 | 0 | 1122 | - |
-| TapTap 制造更新日志 | tools | ok | 118 | 3 | 0 | 1304 | - |
-| B站 AI 创造公开赛精选 | showcase | ok | 10 | 1 | 0 | 29804 | - |
-| GitHub Trending (Daily) | community | ok | 12 | 9 | 5 | 3509 | - |
-| GitHub Emerging AI / MCP / Skills | community | ok | 15 | 15 | 4 | 725 | - |
-| Hacker News Front Page | community | ok | 9 | 9 | 9 | 168 | - |
-| Show HN (AI Projects) | community | ok | 15 | 2 | 1 | 293 | - |
-| X (twitterapi.io) | x | ok | 78 | 40 | 40 | 9286 | 已过滤 38 条闲聊 / 纯链接 / 低互动推文 |
-| X 官方号点名 | official_picks | ok | 480 | 70 | 70 | 162552 | 社区作品 29 条，官方动态 41 条 |
+| Hugging Face Trending Spaces | showcase | ok | 29 | 12 | 4 | 99 | - |
+| Product Hunt · AI | showcase | ok | 50 | 10 | 9 | 132 | - |
+| TapTap 制造 · 官方精选 AI 游戏 | showcase | ok | 21 | 21 | 0 | 861 | - |
+| TapTap 制造更新日志 | tools | ok | 118 | 3 | 0 | 1118 | - |
+| B站 AI 创造公开赛精选 | showcase | ok | 10 | 1 | 0 | 29805 | - |
+| GitHub Trending (Daily) | community | ok | 12 | 9 | 0 | 3484 | - |
+| GitHub Emerging AI / MCP / Skills | community | ok | 15 | 15 | 5 | 797 | - |
+| Hacker News Front Page | community | ok | 5 | 5 | 5 | 223 | - |
+| Show HN (AI Projects) | community | ok | 17 | 3 | 2 | 326 | - |
+| X (twitterapi.io) | x | ok | 84 | 40 | 40 | 9613 | 已过滤 44 条闲聊 / 纯链接 / 低互动推文 |
+| X 官方号点名 | official_picks | ok | 480 | 81 | 81 | 112130 | 社区作品 46 条，官方动态 35 条 |

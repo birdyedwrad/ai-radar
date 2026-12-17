@@ -1,0 +1,844 @@
+{
+ "date": "2026-12-18",
+ "overview": "GPT-6.3 Astra 与 Muse Video 2 带动 3D 游戏及一镜到底短片爆发，Claude Code 桌面端支持运行中插话。",
+ "window_text": "最近 48 小时（截止 2026-12-17 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "零基础用 GPT-6.3 Astra 14 小时做出虚幻 5.9 蜘蛛视角 3D 游戏",
+   "summary": "零虚幻引擎经验，通过 Codex 调用 GPT-6.3 Astra，14 小时搭建出包含精细环境、物理效果、可交互物体和蜘蛛视角的 3D 游戏原型。",
+   "how": "在 Codex 中使用 GPT-6.3 Astra（Ultra 档位）配合 Unreal Engine 5.9 开发。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "适合作为 AI 游戏选题，验证零基础做 3D 原型上限。",
+   "source": "@hakimieiqbal",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/hakimieiqbal/status/2133534695644184996"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2133644166940778537"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "GPT-6.3 Astra (Codex)",
+    "虚幻引擎 5.9 搭 3D 场景与物理"
+   ],
+   "platform": "X",
+   "plain": "作者完全不会虚幻引擎，靠 AI 编程工具花 14 小时做出了能玩、带物理交互的 3D 蜘蛛视角游戏原型。",
+   "relevance": "想做 AI 游戏或 3D 交互原型，零基础也能用对话跑通。",
+   "level": "入门",
+   "ts": "2026-12-17T19:23:00+00:00",
+   "score": 792.239,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Muse Video 2 做出《清明上河图》30 秒真人古代追捕一镜到底",
+   "summary": "还原汴京街市、虹桥、船工与酒楼，呈现捕头追击黑衣人的 30 秒一镜到底惊险画面，获 Meta 官方回复点赞。",
+   "how": "在 Higgsfield 上使用 Muse Video 2 生成。",
+   "endorsement": "@AIatMeta（回复）：我们已经准备好迎接完整版电影了。",
+   "why": "国风叙事短片与一镜到底运镜的直接灵感。",
+   "source": "@PixelAigc",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/PixelAigc/status/2133535741456109790"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/AIatMeta/status/2133610142583443763"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Higgsfield 平台",
+    "Muse Video 2 生成 30 秒一镜到底"
+   ],
+   "platform": "X",
+   "plain": "用 Meta 新视频模型生成 30 秒不切镜头的古代街市追捕短片，细节和动作连贯度很高。",
+   "relevance": "做历史或国风题材短片、B 站创意视频可以直接参考。",
+   "level": "入门",
+   "ts": "2026-12-17T17:07:00+00:00",
+   "score": 14.2775,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "GPT-6.3 在浏览器里做出风速 270 km/h 的龙卷风物理模拟",
+   "summary": "开源浏览器端龙卷风模拟，基于大气物理研究，模拟强烈旋转上升气流、气压骤降及高达 270 km/h 的风速。",
+   "how": "使用 GPT-6.3 深入大气物理研究并构建开源浏览器模拟。",
+   "endorsement": "@OpenAIDevs 转发，未附评论。",
+   "why": "开源可交互的物理视觉效果，适合科普选题。",
+   "source": "@BlendiByl",
+   "uses": [
+    "游戏",
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/BlendiByl/status/2133409253071171844"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/OpenAIDevs/status/2133636309348704465"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "GPT-6.3 物理研究",
+    "浏览器端龙卷风模拟"
+   ],
+   "platform": "X",
+   "plain": "不用下载软件，打开网页就能看高还原度的龙卷风旋转上升气流和气压变化模拟。",
+   "relevance": "做科普讲解视频或网页交互视觉时可直接引用。",
+   "level": "入门",
+   "ts": "2026-12-17T18:51:00+00:00",
+   "score": 831.622,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Muse Video 2 打造《沙丘》同人概念短片",
+   "summary": "使用 Higgsfield 上的 Muse Video 2 制作《沙丘：Muse 崛起》概念视频，画面质感获官方认可。",
+   "how": "在 Higgsfield 上使用 Muse Video 2 生成。",
+   "endorsement": "@AIatMeta（回复）：绝对的电影级质感。",
+   "why": "直观感受新视频模型的科幻大片生成上限。",
+   "source": "@maxxmalist",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/maxxmalist/status/2133372969779134661"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/AIatMeta/status/2133609250689798453"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Muse Video 2 生成沙丘风格短片"
+   ],
+   "platform": "X",
+   "plain": "用新视频模型生成的科幻大片质感短片，Meta 官方亲自下场夸赞电影感。",
+   "relevance": "了解 Muse Video 2 的影视级画面表现力。",
+   "level": "入门",
+   "ts": "2026-12-17T17:04:00+00:00",
+   "score": 344.289,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Grog3D：上传几张普通照片就能在线生成完整 3D 场景",
+   "summary": "Hugging Face 热门 Space，支持从一张或多张未标定相机位姿的普通照片重建完整 3D 场景。",
+   "how": "基于 Gradio 部署在 Hugging Face Spaces。",
+   "endorsement": "",
+   "why": "免费在线试用的图生 3D 场景工具。",
+   "source": "facebook/grog3d",
+   "uses": [
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/facebook/grog3d"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "单张或多张无位姿照片",
+    "Grog3D 重建完整 3D 场景"
+   ],
+   "platform": "Hugging Face",
+   "plain": "Meta 在 Hugging Face 放出的免费在线工具，丢几张普通照片就能还原出完整的 3D 空间。",
+   "relevance": "做 3D 场景参考或网页 3D 展示时可直接试用。",
+   "level": "入门",
+   "ts": "2026-12-17T09:46:00+00:00",
+   "score": 50.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Krea 2 Turbo 改图工具：用一句话修图并保持原风格",
+   "summary": "Hugging Face Spaces 上的图像编辑应用，支持通过提示词编辑单张图片并保持整体视觉风格一致。",
+   "how": "基于 Gradio 构建的在线图像编辑 Space。",
+   "endorsement": "",
+   "why": "日常做视觉设计和海报微调可直接上手。",
+   "source": "CodeGiant01/Krea2T-Revamped",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/CodeGiant01/Krea2T-Revamped"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "上传单张图片",
+    "输入提示词",
+    "保持风格一致修图"
+   ],
+   "platform": "Hugging Face",
+   "plain": "免费在线修图小工具，打字告诉它怎么改，能尽量保留原图画风和主体不变。",
+   "relevance": "做海报、分镜微调时很顺手的轻量修图工具。",
+   "level": "入门",
+   "ts": "2026-12-08T21:45:00+00:00",
+   "score": 45.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Clueso AI：像聊天一样打字就能剪辑视频",
+   "summary": "Product Hunt 推荐的 AI 视频编辑产品，主打通过自然语言对话直接编辑任意视频。",
+   "how": "",
+   "endorsement": "",
+   "why": "对话式剪辑降低视频后期门槛。",
+   "source": "Product Hunt · Neel Balar",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/clueso"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "导入视频",
+    "聊天对话剪辑视频"
+   ],
+   "platform": "Product Hunt",
+   "plain": "Product Hunt 新上榜的视频工具，不用学复杂时间线，直接打字跟它说怎么剪。",
+   "relevance": "剪辑 B 站讲解视频或快速出粗剪版时省事。",
+   "level": "入门",
+   "ts": "2026-12-16T14:23:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "opentv：开源 AI 短剧与动态漫画工作流，内置 200+ 模板",
+   "summary": "GitHub 获 1,013 星的开源项目，定位为 Higgsfield 与 LibTV 替代品，提供 200+ 一键二创模板，适配 Claude Code、Codex、DeepSeek。",
+   "how": "TypeScript 编写，支持 20 多种编码 Agent 及低成本模型。",
+   "endorsement": "",
+   "why": "剧本转短片、动态漫工作流可直接拆解复用。",
+   "source": "nexu-io/opentv",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [
+    "DeepSeek"
+   ],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/nexu-io/opentv"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "200+ 短剧与漫剧模板",
+    "接入 Claude Code / Codex 一键二创"
+   ],
+   "platform": "GitHub",
+   "plain": "把做爆款短剧和动态漫画的流程开源了，内置 200 多个模板，还能接 AI 编程工具批量跑。",
+   "relevance": "做 B 站短片、动态漫或想把剧本直接转成视频的绝佳参考。",
+   "level": "开发者",
+   "ts": "2026-12-14T16:35:00+00:00",
+   "score": 50.650000000000006,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "blender-anything：手机拍一段实景，直接按真实尺寸还原进 Blender",
+   "summary": "GitHub 获 589 星的 Agent Skill，支持从手机拍摄的视频进行相机追踪与 3D 重建，并按真实物理尺寸导入 Blender。",
+   "how": "Python 编写的 Agent Skill，结合相机追踪与尺寸测量。",
+   "endorsement": "",
+   "why": "Blender 自动化与实景转 3D 场景的高效工具。",
+   "source": "TiElixir/blender-anything",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/TiElixir/blender-anything"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "手机拍摄实景视频",
+    "blender-anything 测量尺寸",
+    "还原为 Blender 真实比例场景"
+   ],
+   "platform": "GitHub",
+   "plain": "用手机拍一段房间或街道视频，这个工具能先测出尺寸，再帮你把 3D 场景按真实大小放进 Blender。",
+   "relevance": "做 3D 场景搭建、实景融合动画时能省大量建模时间。",
+   "level": "开发者",
+   "ts": "2026-12-16T12:56:00+00:00",
+   "score": 29.450000000000003,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "80 岁非程序员用 iPad 和 Claude 做出哲学互动网站 WisdomTable",
+   "summary": "Show HN 热门项目，作者曾是裁缝和禅修者，非程序员背景，完全通过与 Claude 对话在 iPad 上构建完成。",
+   "how": "在 iPad 上持续与 Claude 对话迭代完成。",
+   "endorsement": "",
+   "why": "很有温度的 B 站人物/趋势选题素材。",
+   "source": "pmandelstein",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://wisdomtable.ai/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50927560"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "与 Claude 对话打磨设计",
+    "iPad 端构建个人网页项目"
+   ],
+   "platform": "网站",
+   "plain": "一位 80 岁不懂代码的老人，在 iPad 上靠跟 Claude 聊天打磨了几个月，做出了自己的互动网站。",
+   "relevance": "不会写代码也能靠对话做出完整网页产品的真实案例。",
+   "level": "入门",
+   "ts": "2026-12-16T23:02:00+00:00",
+   "score": 1425.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "长会话做完满意视频后，让模型把试错经验沉淀成可复用 Skill",
+   "summary": "针对长会话经验无法带入新会话的痛点，建议在产出满意结果后，让模型把边界条件、判断标准和约定总结成 Skill 文件。",
+   "how": "长会话末尾让模型整理操作手册 → 存为 Skill 供后续会话调用。",
+   "endorsement": "",
+   "why": "直接解决你打磨视频与设计 Skill 时的经验流失问题。",
+   "source": "@dotey",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2133377437467554103"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "跟 AI 聊了很久才调出一个好视频，别关掉窗口就丢了，让它把踩过的坑和规矩写成说明书存下来。",
+   "relevance": "做 motion-studio 或脚本动画时，能避免每次开新对话都从头调教。",
+   "level": "进阶",
+   "ts": "2026-12-17T01:43:00+00:00",
+   "score": 252.4305,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "游戏特效工作流：Nano Banana 3 出图 → Muse Video 2 转视频 → Astra 6.3 写特效",
+   "summary": "分享游戏开发特效流：Nano Banana 3 生成关键帧，Muse Video 2 约 2 分钟生成 5 段视频快速试错，确定后再用 GPT-6.3 Astra 转为实时游戏特效。",
+   "how": "Nano Banana 3 → Muse Video 2 → GPT-6.3 Astra。",
+   "endorsement": "",
+   "why": "把视频生成当成低成本动态预览，值得借鉴到动画分镜。",
+   "source": "@kevin_t_ngo",
+   "uses": [
+    "游戏",
+    "动画视频"
+   ],
+   "models": [
+    "Gemini",
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/kevin_t_ngo/status/2133664950212342063"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "先用画图模型出关键帧，再用视频模型快速看动态效果，满意后再让编程模型写成游戏里能实时跑的特效。",
+   "relevance": "做游戏特效或动态视觉原型时，试错速度极快。",
+   "level": "进阶",
+   "ts": "2026-12-17T20:45:00+00:00",
+   "score": 389.641,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Google 官方教程：用 Nano Banana 配合 Gemini 提升 3D 应用质感",
+   "summary": "Google DeepMind 工程师分享在 Google AI Studio 和 Antigravity 中，如何先用 Nano Banana 构思场景图像再生成 3D 应用。",
+   "how": "Nano Banana 生成场景概念图 → Gemini / Antigravity 编写 3D 应用。",
+   "endorsement": "",
+   "why": "和你的 ai-design 先定视觉再写页面的思路高度契合。",
+   "source": "Google for Developers",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "Google 官方演示了三个技巧，比如先用画图模型出场景概念图，再让 Gemini 照着图写 3D 网页代码。",
+   "relevance": "做有明确视觉风格的 3D 网页时，先出图再写代码效果更稳。",
+   "level": "进阶",
+   "ts": "2026-12-17T20:00:00+00:00",
+   "score": 2.94,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Jane Street 开源 socratic-tutor：用苏格拉底追问法学透视频教程",
+   "summary": "简街资本开源的 AI Skill 插件，通过先摸底拆解 4-10 个子技能并持续追问的方式，防止模型在聊天中跑偏。",
+   "how": "安装 socratic-tutor Skill 插件，按进度条分步追问学习。",
+   "endorsement": "",
+   "why": "可作为学习新工具或设计教学视频互动环节的 Skill 参考。",
+   "source": "@dotey",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2133399528870986168"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "看教程总是“一看就会、一做就废”，这个开源插件会在学习前先摸底，再用连续追问逼你自己想明白。",
+   "relevance": "学新工具或整理 B 站教学大纲时，拿来当助教很好用。",
+   "level": "进阶",
+   "ts": "2026-12-17T03:10:00+00:00",
+   "score": 1119.0215,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 桌面端支持在任务运行中直接发消息追问",
+   "summary": "Claude Code 桌面端更新：任务执行期间可直接发送消息询问进度或追加要求，模型会快速回复且不中断当前任务。",
+   "how": "更新 Claude Code 桌面应用即可使用。",
+   "endorsement": "",
+   "why": "大幅提升日常用 Claude Code 做项目时的交互流畅度。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2133656801111679125"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "以前 Claude Code 干活时只能干等，现在桌面版支持边干活边回复你，不用打断它就能问进度或加需求。",
+   "relevance": "用 Claude Code 跑长任务时，随时能插话微调，不用重头再来。",
+   "level": "入门",
+   "ts": "2026-12-17T20:13:00+00:00",
+   "score": 7404.292,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude 桌面端新增 Quick Write：在任意软件里按快捷键说话就能输入",
+   "summary": "Claude 桌面端推出 Quick Write（Beta），支持 60 种语言听写和 50 种语言语音模式，Free 到 Ultra 档位均可用。",
+   "how": "在 Claude 桌面应用设置中开启 Quick Write。",
+   "endorsement": "",
+   "why": "写剧本、写文案时非常顺手的全局语音输入入口。",
+   "source": "@claudeai",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/claudeai/status/2133624240683589660"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "不用切回 Claude 窗口，在电脑任何软件里按住快捷键说话，就能直接听写或让它帮你起草回复，支持 60 种语言。",
+   "relevance": "写中文剧本、回消息或记灵感时，直接口述就能生成文字。",
+   "level": "入门",
+   "ts": "2026-12-17T18:03:00+00:00",
+   "score": 16445.482,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.352：支持多分支代码审查与单参数权限控制",
+   "summary": "新增 /code-review --stack 审查堆叠分支并按分支分组反馈，设置文件支持对 MCP 工具的单个参数配置 deny 和 ask 规则。",
+   "how": "",
+   "endorsement": "",
+   "why": "持续跟进主力编程 Agent 的权限与审查能力。",
+   "source": "Claude Code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "开发者更新：一条命令就能一次审查一串关联的代码分支，还能精细限制工具的某个具体参数。",
+   "relevance": "了解即可，偏团队代码协作与权限安全。",
+   "level": "开发者",
+   "ts": "2026-12-17T18:35:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex 0.179.0：新增快捷键一键隐藏双侧边栏专注对话",
+   "summary": "发布 0.179.0，新增 Ctrl+X o 隐藏双侧栏、选择模式下支持 Vim 移动复制文本及固定云端任务。",
+   "how": "",
+   "endorsement": "",
+   "why": "提升 Codex 终端使用体验的小技巧。",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Codex 命令行工具更新，按 Ctrl+X 再按 o 就能隐藏两边栏，专心看对话内容且不丢草稿。",
+   "relevance": "用 Codex 时界面更清爽，适合长时间对话。",
+   "level": "开发者",
+   "ts": "2026-12-17T22:54:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Anthropic 团队：Agent 的目标不是自动化创意，而是开启全新的创作过程",
+   "summary": "指出 Agent 正在改变游戏、音乐、2D 美术、动画和视频创作，创作者自带草图与审美才能做出非廉价感的作品。",
+   "how": "",
+   "endorsement": "",
+   "why": "和你的创作定位一致，可作为视频开篇观点。",
+   "source": "@trq212",
+   "uses": [
+    "趋势",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/trq212/status/2133367730829152601"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "AI 不应该只是批量生产廉价内容，创作者应该把自己的草图和审美带进去，用 Agent 实现以前做不到的玩法。",
+   "relevance": "做 B 站内容和视觉设计时，审美和原创草图才是核心壁垒。",
+   "level": "入门",
+   "ts": "2026-12-17T01:04:00+00:00",
+   "score": 2962.477,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "“大睡理论”：模型进步太快，有些功能不如等一个月再做",
+   "summary": "引用 Claude Code 团队成员观察：随着模型能力快速提升，团队开始有意识地将部分功能延后到下一代模型发布后实现。",
+   "how": "",
+   "endorsement": "",
+   "why": "做个人项目和 Skill 时很有启发的省力心法。",
+   "source": "@dotey",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/dotey/status/2133389276293345319"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "现在很多团队发现，与其今天费劲写复杂功能，不如先放一放，等下个月新模型出来可能一句话就搞定了。",
+   "relevance": "做小工具时别过度设计，把精力留在最核心的创意和界面上。",
+   "level": "入门",
+   "ts": "2026-12-17T02:30:00+00:00",
+   "score": 260.6845,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.352 新增 /code-review --stack 审查堆叠分支及 MCP 单参数权限规则；桌面端支持任务运行中发消息追问。",
+   "tip": "更新桌面端后，跑长任务时直接发消息问进度或加需求，不会打断当前执行。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "0.179.0 新增 Ctrl+X o 隐藏双侧栏、选择模式 Vim 快捷键复制及固定云端任务。",
+   "tip": "在对话界面按 Ctrl+X 再按 o，可隐藏两侧边栏专注阅读且保留草稿。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "Antigravity CLI (agy) 推出 Agent View，支持跨仓库、分支和 SSH 主机并行查看多个 Agent。",
+   "tip": "同时跑多个仓库或分支任务时，用 Agent View 集中管理。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://antigravity.google/blog/agent-view-in-antigravity-cli"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "v0.75.0-preview.1 与 v0.74.1 发布，修复历史工具响应折叠与上下文标签截断问题。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "TypeScript SDK v2.6.0 发布，实验性支持 Events 订阅、异步 Tasks 轮询及 extensions: [skills]。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "把长会话打磨好的 motion-studio 动画经验沉淀成新 Skill",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "在刚做出满意动画的 Claude Code 会话末尾输入：「把刚才我们试错摸清的边界、排版约定和避坑点，整理成一份可直接复用的 Skill 文档」。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/dotey/status/2133377437467554103"
+    }
+   ]
+  },
+  {
+   "title": "用《清明上河图》一镜到底和 14 小时 3D 游戏做一期 B 站选题",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开两条 X 原帖保存演示视频，用「零基础 14 小时做出 3D 游戏，30 秒《清明上河图》一镜到底」作开头对比。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/PixelAigc/status/2133535741456109790"
+    }
+   ]
+  },
+  {
+   "title": "用手机拍一段桌面或房间视频，实测 blender-anything 还原真实比例 3D 场景",
+   "use": "3D",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "打开 https://github.com/TiElixir/blender-anything 按 README 安装 Skill，导入一段 10 秒手机实景视频测试。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/TiElixir/blender-anything"
+    }
+   ]
+  },
+  {
+   "title": "开启 Claude 桌面端 Quick Write，口述测试中文剧本台词起草",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "更新 Claude 桌面端并在设置里打开 Quick Write，在任意文本编辑器中按住快捷键口述一段中文台词测试识别率。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/claudeai/status/2133624240683589660"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "GPT-6.3 Astra 搭配虚幻引擎 5.9 做出可玩 3D 蜘蛛视角游戏",
+   "Muse Video 2 跑出《清明上河图》30 秒古代追捕一镜到底",
+   "开源短剧工作流 opentv、手机拍场景转 Blender 的 blender-anything 走红"
+  ],
+  "tips": [
+   "Claude Code 桌面端可在任务运行中直接发消息追问不打断",
+   "长会话做完满意视频后，让模型把试错经验沉淀成可复用 Skill",
+   "Nano Banana 3 出关键帧 → Muse Video 2 转动态 → Astra 6.3 写游戏特效"
+  ],
+  "agents": [
+   "Claude Code v2.1.352 新增 /code-review --stack 审查堆叠分支",
+   "OpenAI Codex 0.179.0 新增 Ctrl+X o 隐藏侧栏专注对话",
+   "Antigravity CLI 推出 Agent View 方便并行管理多仓库多分支任务"
+  ]
+ },
+ "routes": [
+  "Nano Banana 3 出关键帧 → Muse Video 2 转动态 → GPT-6.3 Astra 写游戏实时特效",
+  "GPT-6.3 Astra + Codex → 虚幻引擎 5.9 搭建可玩 3D 原型",
+  "手机拍摄实景 → blender-anything 测量尺寸并还原为 Blender 真实比例场景"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 25329,
+  "completion_tokens": 8548,
+  "total_tokens": 33877,
+  "est_usd": 0.1021
+ }
+}
