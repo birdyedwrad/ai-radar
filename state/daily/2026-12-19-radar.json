@@ -1,0 +1,830 @@
+{
+ "date": "2026-12-19",
+ "overview": "Gemini Helium 正式上线并刷屏 3D/游戏作品；Claude Code 与 Antigravity 迎来实用工作流更新。",
+ "window_text": "最近 48 小时（截止 2026-12-18 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "3小时做出 60 帧太空站网页游戏 HELIOS STATION",
+   "summary": "作者在 Antigravity 中使用 Gemini Helium 作为并行子智能体，约 3 小时构建出基于 Three.js 的 60FPS 网页游戏。",
+   "how": "在 Antigravity 中调用 Gemini Helium 并行处理任务，输出 Three.js 浏览器端代码。",
+   "endorsement": "@googledevs（回复）：感谢早期反馈以及与我们一起构建，Ashutosh！🙌",
+   "why": "3 小时出 60 帧 3D 游戏，非常适合做 B 站实测视频。",
+   "source": "@ai_for_success",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/ai_for_success/status/2133966732952043903"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/googledevs/status/2134055053963284631"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Antigravity 辅助开发",
+    "Gemini Helium 写逻辑",
+    "Three.js 浏览器 60FPS 运行"
+   ],
+   "platform": "X",
+   "plain": "作者用 Google 的编程工具在 3 小时内做出了一个能直接在浏览器玩的 60 帧 3D 太空站游戏。",
+   "relevance": "适合你做 AI 游戏选题或周末快速复刻小游戏 Demo。",
+   "level": "入门",
+   "ts": "2026-12-18T22:35:00+00:00",
+   "score": 105.4785,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "医院夜班打僵尸版“切水果”游戏",
+   "summary": "作者用 Tripo H 3.5 和 Nano banana 3 配合 Frankstein Agents，制作了一款第三人称医院夜班打僵尸的趣味游戏。",
+   "how": "简短提示词起步，用 Tripo H 3.5 生成 3D 模型、Nano banana 3 辅助，再通过 Agent 组装。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "展示 Tripo 3D 资产直接进游戏项目的完整玩法。",
+   "source": "@luccacerf",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [
+    "Tripo",
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/luccacerf/status/2131196313026920475"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2133882522023117161"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Tripo H 3.5 生成 3D 资产",
+    "Nano banana 3 辅助生成",
+    "Frankstein Agents 组装"
+   ],
+   "platform": "X",
+   "plain": "下班后用 AI 拼出来的 3D 僵尸游戏，玩家扮演医院前台保安，把涌进来的僵尸切开。",
+   "relevance": "结合 3D 生成做创意小游戏，非常符合你的游戏与 3D 兴趣。",
+   "level": "入门",
+   "ts": "2026-12-18T11:10:00+00:00",
+   "score": 209.2725,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code 并行开发时的 3 轮自审技巧",
+   "summary": "DecagonAI 工程师分享工作流：通过一个 Skill 让 Claude 在提交前自动审查自己的改动并修复问题，最多循环 3 轮。",
+   "how": "编写或调用自审 Skill，设定最多 3 轮自动 Review 与 Fix。",
+   "endorsement": "",
+   "why": "直接提升 Claude Code 多任务并行时的代码质量。",
+   "source": "@ClaudeDevs",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/ClaudeDevs/status/2134051927558324657"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "同时做多个功能时，让 Claude 先自己检查并修改代码最多 3 轮，最后你再看，省下大量审查时间。",
+   "relevance": "能直接改善你用 Claude Code 做小项目时的验收效率。",
+   "level": "进阶",
+   "ts": "2026-12-18T22:23:00+00:00",
+   "score": 653.4365,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "55 分钟做出会开花的 3D 变形玻璃心",
+   "summary": "作者使用 /swarm 模式全部调度 Gemini Helium，以 250-300 tok/s 的速度迭代 55 分钟，用 three.js 完成 3D 变形玻璃心。",
+   "how": "使用 /swarm 多智能体并发，配合 Gemini Helium 快速迭代 three.js 渲染代码。",
+   "endorsement": "@googledevs（官方精选）：绽放花朵的 3D 变形玻璃心",
+   "why": "视觉效果惊艳，适合参考其 3D 网页动效做法。",
+   "source": "@thtbee_",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/thtbee_/status/2133983841396396076"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/googledevs/status/2134033059976806577"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Gemini Helium /swarm 多智能体",
+    "three.js 渲染 3D 玻璃心"
+   ],
+   "platform": "X",
+   "plain": "用 AI 在网页里做了一个会变形、还会开出花朵的 3D 透明玻璃心脏特效。",
+   "relevance": "可以作为网页视觉设计或 SVG/3D 动画的灵感参考。",
+   "level": "入门",
+   "ts": "2026-12-18T21:08:00+00:00",
+   "score": 201.1785,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "12 分钟、1.8 美元生成带瀑布的 3D 体素灯塔岛",
+   "summary": "作者用 gemini-helium 耗时 12 分 05 秒，输出 115,435 tokens（成本 1.80 美元），生成了带瀑布的 3D 体素灯塔岛。",
+   "how": "单次长输出调用 gemini-helium，速度达 175.7-191.5 tok/s。",
+   "endorsement": "@googledevs（官方精选）：带瀑布的 3D 体素灯塔岛",
+   "why": "成本与耗时数据透明，适合做 3D 生成效率对比。",
+   "source": "@auricxofficial",
+   "uses": [
+    "3D"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/auricxofficial/status/2133922961237369156"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/googledevs/status/2134033058634641709"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Gemini Helium 生成 11.5 万 tokens"
+   ],
+   "platform": "X",
+   "plain": "只花了 12 分钟和不到 2 美元，就让 AI 写出了一个带瀑布的 3D 像素风灯塔小岛场景。",
+   "relevance": "了解当前模型生成大型 3D 场景的成本与速度极限。",
+   "level": "入门",
+   "ts": "2026-12-18T21:08:00+00:00",
+   "score": 145.6145,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用 Tripo 批量生成 96 个木偶，在 Vision Pro 演莎士比亚",
+   "summary": "作者结合 Tripo API 与本地大模型，生成包括熊在内的 96 个木偶和道具模型，并在自定义 Unreal Engine 中搬上 Vision Pro。",
+   "how": "通过 Tripo API 批量生成并绑定骨骼动画，由 LLM 编排《冬天的故事》剧本演出。",
+   "endorsement": "@tripoai 转发，未附评论。",
+   "why": "3D 资产批量生成+绑定的真实短片制作案例。",
+   "source": "@iBrews",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Tripo"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/iBrews/status/2133629108357648624"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/tripoai/status/2133786001449554005"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Tripo API 生成 96 个木偶道具",
+    "本地大模型编排",
+    "Unreal Engine 移植 Vision Pro"
+   ],
+   "platform": "X",
+   "plain": "作者让 AI 批量做了 96 个 3D 木偶和道具，在苹果头显里演了一出莎士比亚木偶戏。",
+   "relevance": "批量生成 3D 角色与道具做短片/戏剧的思路很有启发。",
+   "level": "开发者",
+   "ts": "2026-12-18T04:46:00+00:00",
+   "score": 12.5805,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "艺术家用 Claude Code 写 3D 织物物理模拟",
+   "summary": "艺术家 Boris Acket 在创作 EINDER 系列装置时，使用 Claude Code 构建 3D 模拟以测试织物运动轨迹。",
+   "how": "用 Claude Code 编写 3D 物理模拟脚本。",
+   "endorsement": "",
+   "why": "契合你用 AI 工具辅助视觉与动画设计的方向。",
+   "source": "@claudeai",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://x.com/claudeai/status/2133949120301912506"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Claude Code 编写 3D 织物物理模拟"
+   ],
+   "platform": "X",
+   "plain": "艺术家在挂起真实布料装置前，先用 Claude Code 写了个 3D 模拟程序来预览布料怎么飘动。",
+   "relevance": "非程序员用 Claude Code 做视觉/动效预览的绝佳范例。",
+   "level": "入门",
+   "ts": "2026-12-18T15:34:00+00:00",
+   "score": 4056.158,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Diffusers.js：直接在浏览器里生成图片、视频和音乐",
+   "summary": "Hugging Face 热门 Space，利用 WebGPU 在浏览器端直接运行图像、视频与音乐生成模型。",
+   "how": "基于 WebGPU 内核在浏览器静态页面中运行推理。",
+   "endorsement": "",
+   "why": "零门槛在线试用，适合做 B 站前端 AI 能力展示。",
+   "source": "webgpu-kernels/diffusers.js",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "WebGPU 浏览器本地运行"
+   ],
+   "platform": "Hugging Face",
+   "plain": "不用装任何软件也不用配服务器，打开网页就能用显卡在本地生成图片、视频和音乐。",
+   "relevance": "打开就能试的多模态本地生成工具，适合快速找素材。",
+   "level": "入门",
+   "ts": "2026-12-15T19:56:00+00:00",
+   "score": 32.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Neural Canvas：AI 边跟你聊天边画画，随时打断改画面",
+   "summary": "Product Hunt 新上榜 AI 产品，支持 AI 在对话过程中实时绘图，并允许用户随时干预后续走向。",
+   "how": "",
+   "endorsement": "",
+   "why": "实时对话+绘图的交互形式很有创意。",
+   "source": "Product Hunt / Sergii Alekseev",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/neural-canvas-3"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "一个交互式画板，AI 会一边说话一边画图，你可以随时插话改变接下来画什么。",
+   "relevance": "适合你做视觉分镜或板书讲义时的交互灵感。",
+   "level": "入门",
+   "ts": "2026-12-17T23:41:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "ulpaso：用 AI 写歌并支持分轨逐条编辑",
+   "summary": "Product Hunt 热门 AI 音乐工具，支持生成歌曲后按音轨（track by track）进行精细编辑。",
+   "how": "",
+   "endorsement": "",
+   "why": "解决 AI 音乐生成后无法局部修改的痛点。",
+   "source": "Product Hunt / Minkyu Lee",
+   "uses": [
+    "动画视频",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/ulpaso-2"
+    }
+   ],
+   "top": false,
+   "category": "音乐",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "不仅能用 AI 生成整首歌，还能把人声、鼓点等音轨拆开单独修改。",
+   "relevance": "做短片或游戏配乐时，分轨编辑比抽卡更可控。",
+   "level": "入门",
+   "ts": "2026-12-17T14:27:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.353 发布：MCP 技能正式可用",
+   "summary": "v2.1.353 正式支持来自 MCP 服务器的 Skills；claude -p --output-format json 新增 earlier_results 字段；新增 ctrl+x d 跳过拦截并继续。",
+   "how": "",
+   "endorsement": "",
+   "why": "主力编程工具的重要版本更新。",
+   "source": "anthropics/claude-code",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Claude Code 正式开放外部工具技能，并新增快捷键让你一键跳过被拦截的命令。",
+   "relevance": "你日常用的 Claude Code 迎来了实用功能和 5 倍存储空间。",
+   "level": "开发者",
+   "ts": "2026-12-18T20:34:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Antigravity 远程体验更新：CLI 可用 /btw 随时插话提问",
+   "summary": "Antigravity 推出 5 项远程更新：侧边栏远程控制会话、语音听写、Web 端实时语音、增强文件查看器，以及 CLI 中的 /btw 旁支提问命令。",
+   "how": "在远程会话的 CLI 中直接输入 /btw 加你的问题即可。",
+   "endorsement": "",
+   "why": "非常实用的 Agent 交互细节改进。",
+   "source": "@antigravity",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/antigravity/status/2133725794681725145"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "在命令行里跑任务时，输入 /btw 就能在不打断 AI 干活的情况下问它一个旁支问题。",
+   "relevance": "用 Antigravity 跑长任务时不用干等，随时能问新问题。",
+   "level": "进阶",
+   "ts": "2026-12-18T00:47:00+00:00",
+   "score": 4072.4115,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini Helium 上线 Antigravity 与 API：省 40% 输出且快 2 倍",
+   "summary": "Gemini Helium 在高思考模式下智能度追平 Hydrogen，但输出 tokens 减少超 40%，编程轮次提速最高 2 倍，已在 Antigravity 和 API 免费/付费层全面上线。",
+   "how": "",
+   "endorsement": "",
+   "why": "高频工作流和工具调用的新主力模型。",
+   "source": "Google Antigravity / Gemini API",
+   "uses": [
+    "工作流",
+    "游戏"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://antigravity.google/blog/gemini-helium-in-google-antigravity"
+    },
+    {
+     "label": "API 日志",
+     "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-18"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Google 新模型 Helium 上线了，写代码速度翻倍，而且废话少了 40% 以上。",
+   "relevance": "在 Antigravity 里写代码和跑多步任务会明显变快。",
+   "level": "入门",
+   "ts": "2026-12-18T16:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "GPT-Live-1.2 支持实时视频输入，已接入 Codex 与 ChatGPT",
+   "summary": "GPT-Live-1.2 支持在语音通话中通过 WebRTC 传入实时视频流，并新增 10 种内置音色，现已用于 ChatGPT 和 Codex 的语音功能。",
+   "how": "在 v1/live/sessions 中将 session.model 设为 gpt-live-1.2 并在 WebRTC 中包含视频。",
+   "endorsement": "",
+   "why": "多模态实时交互的新能力，适合做小工具。",
+   "source": "@OpenAIDevs",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://developers.openai.com/changelog#2026-12-18"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "OpenAI 的实时语音模型现在能看懂摄像头画面了，可以一边看你屏幕或东西一边对话。",
+   "relevance": "在 Codex 里用语音沟通时，模型也能同步理解画面。",
+   "level": "开发者",
+   "ts": "2026-12-18T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini CLI v0.76.0-nightly：修复 MCP 发现超时",
+   "summary": "v0.76.0-nightly 修复了 MCP 发现错误快速失败与超时分离问题，并确保 Browser Agent 遵循 settings.json 覆盖配置。",
+   "how": "",
+   "endorsement": "",
+   "why": "Gemini CLI 的日常稳定性修复。",
+   "source": "google-gemini/gemini-cli",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Gemini CLI",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Google 的命令行编程工具修复了连接外部工具时的卡顿和配置不生效问题。",
+   "relevance": "了解即可，若用 Gemini CLI 可关注后续稳定版。",
+   "level": "开发者",
+   "ts": "2026-12-18T01:11:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "OpenClaw 接入 Hugging Face Llama App，支持 Mac 一键跑本地模型",
+   "summary": "OpenClaw 宣布支持 Hugging Face 的 Llama App，用户可通过 GUI 或 CLI 在 Mac 上挑选、下载并直接调用开源模型。",
+   "how": "在 Llama App 中下载适配 Mac 的开源模型，通过 GUI 或 CLI 接入 OpenClaw。",
+   "endorsement": "@huggingface（回复）：@openclaw @Llama_app 🤗🦞",
+   "why": "本地开源模型工作流又少了一步折腾。",
+   "source": "@openclaw",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/openclaw/status/2133697106905030806"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/huggingface/status/2133850764179120420"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "现在可以通过图形界面或命令行，直接在 Mac 上下载开源模型并接入 OpenClaw 使用。",
+   "relevance": "想在本地免费跑开源模型做实验时，配置门槛更低了。",
+   "level": "进阶",
+   "ts": "2026-12-18T09:03:00+00:00",
+   "score": 207.2665,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Persistent 持久化模式极度消耗额度",
+   "summary": "用户指出 Persistent 模式单次调用并不比 High/xhigh 贵，但它会持续运行不停止，导致一条提示词触发数千次调用。",
+   "how": "",
+   "endorsement": "@thsottiaux（回复）：Persistent 就是持久化。微不足道的震惊。",
+   "why": "实操中极易踩坑的额度消耗提醒。",
+   "source": "@AdamHoltererer",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://x.com/AdamHoltererer/status/2133996118807835046"
+    },
+    {
+     "label": "官方原帖",
+     "url": "https://x.com/thsottiaux/status/2134015428137558171"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "开启持久化模式后，AI 不会停下来，一条指令会变成几千次调用，很快就会把额度烧光。",
+   "relevance": "开长任务模式前注意看额度，避免不知不觉用超。",
+   "level": "进阶",
+   "ts": "2026-12-18T19:58:00+00:00",
+   "score": 291.8385,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 基准测试的谎言（HN 热议 450 赞）",
+   "summary": "文章深入剖析了 AI 基准测试（Benchmarks）中的误导性与局限性，在 HN 获得 450 分与 168 条评论。",
+   "how": "",
+   "endorsement": "",
+   "why": "优质的 B 站内容选题与行业观察视角。",
+   "source": "hamel.dev / Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50948647"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一篇拆解当前 AI 跑分榜单水分的长文在 Hacker News 引发热议。",
+   "relevance": "适合作为 B 站科普选题，聊聊为什么不能只看跑分选模型。",
+   "level": "入门",
+   "ts": "2026-12-18T08:44:00+00:00",
+   "score": 1350.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 时代，开源协议（LICENCE）还有意义吗？",
+   "summary": "HN 讨论贴探讨在 AI 大规模抓取数据的背景下，传统开源与内容许可协议在法律与社会层面的实际约束力。",
+   "how": "",
+   "endorsement": "",
+   "why": "高共鸣的社区讨论，适合做趋势了解。",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50954030"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "既然各大实验室都在无视版权抓取人类代码和艺术作品训练，普通人还有必要遵守协议吗？",
+   "relevance": "做内容创作和开源小工具时值得了解的版权趋势。",
+   "level": "入门",
+   "ts": "2026-12-18T16:59:00+00:00",
+   "score": 351.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.353：MCP 技能正式可用，Projects 存储扩至 50GB，新增 ctrl+x d 跳过拦截。",
+   "tip": "并行开发时可配一个自审 Skill，让 Claude 先自己 Review 并修复最多 3 轮再人工看。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "全面接入 Gemini Helium（提速 2 倍、省 40% tokens），并推出 5 项远程交互更新。",
+   "tip": "在远程 CLI 会话中运行 /btw，可以不中断正在干活的 Agent 直接提问。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://antigravity.google/blog/gemini-helium-in-google-antigravity"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "CLI 密集发布 rust-v0.180.0-alpha.4 至 alpha.9；语音能力升级至 GPT-Live-1.2。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "v0.76.0-nightly：修复 MCP 发现超时及 Browser Agent 配置覆盖问题。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Claude 平台测试支持从 MCP 工具直接返回图片（mcp-client-2026-11-21）。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://docs.claude.com/en/release-notes/overview#2026-12-18"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "在 Antigravity 里用 Gemini Helium 复刻一个 3D 网页小游戏",
+   "use": "游戏",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开 Antigravity 切换模型为 Gemini Helium，参考 HELIOS STATION 的提示词让它用 Three.js 写一个可玩的 60FPS 太空小游戏，顺便录屏做 B 站实测。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/ai_for_success/status/2133966732952043903"
+    }
+   ]
+  },
+  {
+   "title": "给 Claude Code 加上“3 轮自审”工作流",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "点开 @ClaudeDevs 的推文参考做法，对 Claude Code 说：「帮我写一个自审 Skill，每次改完代码后自动 Review 并修复问题，最多循环 3 轮再通知我。」",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://x.com/ClaudeDevs/status/2134051927558324657"
+    }
+   ]
+  },
+  {
+   "title": "试用浏览器端免安装多模态工具 Diffusers.js 与 Neural Canvas",
+   "use": "动画视频",
+   "direction": "做小工具",
+   "time": "30 分钟",
+   "first_step": "在浏览器打开 Diffusers.js 的 HF Space 测试本地生图/视频速度，再去 Product Hunt 体验 Neural Canvas 的边聊边画交互，为下次视觉短片找灵感。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js"
+    }
+   ]
+  },
+  {
+   "title": "策划一期“为什么 AI 跑分榜越来越不可信”的 B 站视频",
+   "use": "趋势",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "阅读 hamel.dev 的《Lies, Damned Lies, and AI Benchmarks》原文，提炼 3 个跑分误区作为视频开头钩子，结合今天 Gemini Helium 实测写一版中文口播脚本。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://hamel.dev/blog/posts/benchmarks/"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Gemini Helium 带动了一批 3D 场景与 60FPS 网页游戏快速落地",
+   "Tripo 3D 资产生成结合游戏引擎，跑通了打僵尸与 Vision Pro 木偶戏",
+   "HF Spaces 出现纯浏览器 WebGPU 跑图/视频/音乐的零配置工具"
+  ],
+  "tips": [
+   "Claude Code 可配置自审 Skill，最多自动修 3 轮再交由人工看",
+   "Antigravity CLI 新增 /btw 命令，不打断运行中的 Agent 随时提问",
+   "Persistent 持久化模式会无限循环调用，极易瞬间烧光额度"
+  ],
+  "agents": [
+   "Claude Code v2.1.353 正式支持 MCP 技能，Projects 存储扩至 50GB",
+   "Antigravity 全面接入 Gemini Helium，新增远程控制与语音输入",
+   "Codex CLI 密集发布 0.180.0-alpha.4 至 alpha.9"
+  ]
+ },
+ "routes": [
+  "Antigravity 辅助开发 → Gemini Helium 写逻辑 → Three.js 浏览器运行",
+  "Tripo 生成 3D 资产 → 本地/云端大模型编排 → 游戏引擎渲染",
+  "Claude Code 编写代码 → 3D 物理/织物模拟"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 21635,
+  "completion_tokens": 8446,
+  "total_tokens": 31641,
+  "est_usd": 0.1075
+ }
+}

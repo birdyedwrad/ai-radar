@@ -1,133 +1,128 @@
-**早报日期：2026-12-18｜最近 48 小时（截止 2026-12-17 23:18 UTC）｜今日总览：GPT-6.3 Astra 与 Muse Video 2 带动 3D 游戏及一镜到底短片爆发，Claude Code 桌面端支持运行中插话。**
+**早报日期：2026-12-19｜最近 48 小时（截止 2026-12-18 23:18 UTC）｜今日总览：Gemini Helium 正式上线并刷屏 3D/游戏作品；Claude Code 与 Antigravity 迎来实用工作流更新。**
 
 ## 作品墙
 
-- **[@hakimieiqbal · 游戏 · 3D · GPT · Codex] 零基础用 GPT-6.3 Astra 14 小时做出虚幻 5.9 蜘蛛视角 3D 游戏**
-  - **内容**：零虚幻引擎经验，通过 Codex 调用 GPT-6.3 Astra，14 小时搭建出包含精细环境、物理效果、可交互物体和蜘蛛视角的 3D 游戏原型。
-  - **怎么做的**：在 Codex 中使用 GPT-6.3 Astra（Ultra 档位）配合 Unreal Engine 5.9 开发。
-  - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：适合作为 AI 游戏选题，验证零基础做 3D 原型上限。
-  - [作品](https://x.com/hakimieiqbal/status/2133534695644184996) [官方原帖](https://x.com/OpenAIDevs/status/2133644166940778537)
-- **[@PixelAigc · 动画视频] Muse Video 2 做出《清明上河图》30 秒真人古代追捕一镜到底**
-  - **内容**：还原汴京街市、虹桥、船工与酒楼，呈现捕头追击黑衣人的 30 秒一镜到底惊险画面，获 Meta 官方回复点赞。
-  - **怎么做的**：在 Higgsfield 上使用 Muse Video 2 生成。
-  - **官方怎么说**：@AIatMeta（回复）：我们已经准备好迎接完整版电影了。
-  - **为什么推给你**：国风叙事短片与一镜到底运镜的直接灵感。
-  - [作品](https://x.com/PixelAigc/status/2133535741456109790) [官方原帖](https://x.com/AIatMeta/status/2133610142583443763)
-- **[@BlendiByl · 游戏 · 小工具 · GPT] GPT-6.3 在浏览器里做出风速 270 km/h 的龙卷风物理模拟**
-  - **内容**：开源浏览器端龙卷风模拟，基于大气物理研究，模拟强烈旋转上升气流、气压骤降及高达 270 km/h 的风速。
-  - **怎么做的**：使用 GPT-6.3 深入大气物理研究并构建开源浏览器模拟。
-  - **官方怎么说**：@OpenAIDevs 转发，未附评论。
-  - **为什么推给你**：开源可交互的物理视觉效果，适合科普选题。
-  - [作品](https://x.com/BlendiByl/status/2133409253071171844) [官方原帖](https://x.com/OpenAIDevs/status/2133636309348704465)
-- **[@maxxmalist · 动画视频] Muse Video 2 打造《沙丘》同人概念短片**
-  - **内容**：使用 Higgsfield 上的 Muse Video 2 制作《沙丘：Muse 崛起》概念视频，画面质感获官方认可。
-  - **怎么做的**：在 Higgsfield 上使用 Muse Video 2 生成。
-  - **官方怎么说**：@AIatMeta（回复）：绝对的电影级质感。
-  - **为什么推给你**：直观感受新视频模型的科幻大片生成上限。
-  - [作品](https://x.com/maxxmalist/status/2133372969779134661) [官方原帖](https://x.com/AIatMeta/status/2133609250689798453)
-- **[facebook/grog3d · 3D] Grog3D：上传几张普通照片就能在线生成完整 3D 场景**
-  - **内容**：Hugging Face 热门 Space，支持从一张或多张未标定相机位姿的普通照片重建完整 3D 场景。
-  - **怎么做的**：基于 Gradio 部署在 Hugging Face Spaces。
-  - **为什么推给你**：免费在线试用的图生 3D 场景工具。
-  - [作品](https://huggingface.co/spaces/facebook/grog3d)
-- **[CodeGiant01/Krea2T-Revamped · 动画视频 · 小工具] Krea 2 Turbo 改图工具：用一句话修图并保持原风格**
-  - **内容**：Hugging Face Spaces 上的图像编辑应用，支持通过提示词编辑单张图片并保持整体视觉风格一致。
-  - **怎么做的**：基于 Gradio 构建的在线图像编辑 Space。
-  - **为什么推给你**：日常做视觉设计和海报微调可直接上手。
-  - [作品](https://huggingface.co/spaces/CodeGiant01/Krea2T-Revamped)
-- **[Product Hunt · Neel Balar · 动画视频 · 工作流] Clueso AI：像聊天一样打字就能剪辑视频**
-  - **内容**：Product Hunt 推荐的 AI 视频编辑产品，主打通过自然语言对话直接编辑任意视频。
-  - **为什么推给你**：对话式剪辑降低视频后期门槛。
-  - [作品](https://www.producthunt.com/products/clueso)
-- **[nexu-io/opentv · 动画视频 · 小工具 · DeepSeek · Claude Code · Codex] opentv：开源 AI 短剧与动态漫画工作流，内置 200+ 模板**
-  - **内容**：GitHub 获 1,013 星的开源项目，定位为 Higgsfield 与 LibTV 替代品，提供 200+ 一键二创模板，适配 Claude Code、Codex、DeepSeek。
-  - **怎么做的**：TypeScript 编写，支持 20 多种编码 Agent 及低成本模型。
-  - **为什么推给你**：剧本转短片、动态漫工作流可直接拆解复用。
-  - [GitHub](https://github.com/nexu-io/opentv)
-- **[TiElixir/blender-anything · 3D · 工作流] blender-anything：手机拍一段实景，直接按真实尺寸还原进 Blender**
-  - **内容**：GitHub 获 589 星的 Agent Skill，支持从手机拍摄的视频进行相机追踪与 3D 重建，并按真实物理尺寸导入 Blender。
-  - **怎么做的**：Python 编写的 Agent Skill，结合相机追踪与尺寸测量。
-  - **为什么推给你**：Blender 自动化与实景转 3D 场景的高效工具。
-  - [GitHub](https://github.com/TiElixir/blender-anything)
-- **[pmandelstein · 小工具 · 趋势 · Claude] 80 岁非程序员用 iPad 和 Claude 做出哲学互动网站 WisdomTable**
-  - **内容**：Show HN 热门项目，作者曾是裁缝和禅修者，非程序员背景，完全通过与 Claude 对话在 iPad 上构建完成。
-  - **怎么做的**：在 iPad 上持续与 Claude 对话迭代完成。
-  - **为什么推给你**：很有温度的 B 站人物/趋势选题素材。
-  - [作品](https://wisdomtable.ai/) [HN讨论](https://news.ycombinator.com/item?id=50927560)
+- **[@ai_for_success · 游戏 · Gemini · Antigravity] 3小时做出 60 帧太空站网页游戏 HELIOS STATION**
+  - **内容**：作者在 Antigravity 中使用 Gemini Helium 作为并行子智能体，约 3 小时构建出基于 Three.js 的 60FPS 网页游戏。
+  - **怎么做的**：在 Antigravity 中调用 Gemini Helium 并行处理任务，输出 Three.js 浏览器端代码。
+  - **官方怎么说**：@googledevs（回复）：感谢早期反馈以及与我们一起构建，Ashutosh！🙌
+  - **为什么推给你**：3 小时出 60 帧 3D 游戏，非常适合做 B 站实测视频。
+  - [作品](https://x.com/ai_for_success/status/2133966732952043903) [官方原帖](https://x.com/googledevs/status/2134055053963284631)
+- **[@luccacerf · 游戏 · 3D · Tripo · Gemini] 医院夜班打僵尸版“切水果”游戏**
+  - **内容**：作者用 Tripo H 3.5 和 Nano banana 3 配合 Frankstein Agents，制作了一款第三人称医院夜班打僵尸的趣味游戏。
+  - **怎么做的**：简短提示词起步，用 Tripo H 3.5 生成 3D 模型、Nano banana 3 辅助，再通过 Agent 组装。
+  - **官方怎么说**：@tripoai 转发，未附评论。
+  - **为什么推给你**：展示 Tripo 3D 资产直接进游戏项目的完整玩法。
+  - [作品](https://x.com/luccacerf/status/2131196313026920475) [官方原帖](https://x.com/tripoai/status/2133882522023117161)
+- **[@thtbee_ · 3D · 动画视频 · Gemini] 55 分钟做出会开花的 3D 变形玻璃心**
+  - **内容**：作者使用 /swarm 模式全部调度 Gemini Helium，以 250-300 tok/s 的速度迭代 55 分钟，用 three.js 完成 3D 变形玻璃心。
+  - **怎么做的**：使用 /swarm 多智能体并发，配合 Gemini Helium 快速迭代 three.js 渲染代码。
+  - **官方怎么说**：@googledevs（官方精选）：绽放花朵的 3D 变形玻璃心
+  - **为什么推给你**：视觉效果惊艳，适合参考其 3D 网页动效做法。
+  - [作品](https://x.com/thtbee_/status/2133983841396396076) [官方原帖](https://x.com/googledevs/status/2134033059976806577)
+- **[@auricxofficial · 3D · Gemini] 12 分钟、1.8 美元生成带瀑布的 3D 体素灯塔岛**
+  - **内容**：作者用 gemini-helium 耗时 12 分 05 秒，输出 115,435 tokens（成本 1.80 美元），生成了带瀑布的 3D 体素灯塔岛。
+  - **怎么做的**：单次长输出调用 gemini-helium，速度达 175.7-191.5 tok/s。
+  - **官方怎么说**：@googledevs（官方精选）：带瀑布的 3D 体素灯塔岛
+  - **为什么推给你**：成本与耗时数据透明，适合做 3D 生成效率对比。
+  - [作品](https://x.com/auricxofficial/status/2133922961237369156) [官方原帖](https://x.com/googledevs/status/2134033058634641709)
+- **[@iBrews · 3D · 动画视频 · Tripo] 用 Tripo 批量生成 96 个木偶，在 Vision Pro 演莎士比亚**
+  - **内容**：作者结合 Tripo API 与本地大模型，生成包括熊在内的 96 个木偶和道具模型，并在自定义 Unreal Engine 中搬上 Vision Pro。
+  - **怎么做的**：通过 Tripo API 批量生成并绑定骨骼动画，由 LLM 编排《冬天的故事》剧本演出。
+  - **官方怎么说**：@tripoai 转发，未附评论。
+  - **为什么推给你**：3D 资产批量生成+绑定的真实短片制作案例。
+  - [作品](https://x.com/iBrews/status/2133629108357648624) [官方原帖](https://x.com/tripoai/status/2133786001449554005)
+- **[@claudeai · 3D · 动画视频 · Claude · Claude Code] 艺术家用 Claude Code 写 3D 织物物理模拟**
+  - **内容**：艺术家 Boris Acket 在创作 EINDER 系列装置时，使用 Claude Code 构建 3D 模拟以测试织物运动轨迹。
+  - **怎么做的**：用 Claude Code 编写 3D 物理模拟脚本。
+  - **为什么推给你**：契合你用 AI 工具辅助视觉与动画设计的方向。
+  - [作品](https://x.com/claudeai/status/2133949120301912506)
+- **[webgpu-kernels/diffusers.js · 动画视频 · 小工具] Diffusers.js：直接在浏览器里生成图片、视频和音乐**
+  - **内容**：Hugging Face 热门 Space，利用 WebGPU 在浏览器端直接运行图像、视频与音乐生成模型。
+  - **怎么做的**：基于 WebGPU 内核在浏览器静态页面中运行推理。
+  - **为什么推给你**：零门槛在线试用，适合做 B 站前端 AI 能力展示。
+  - [作品](https://huggingface.co/spaces/webgpu-kernels/diffusers.js)
+- **[Product Hunt / Sergii Alekseev · 动画视频 · 小工具] Neural Canvas：AI 边跟你聊天边画画，随时打断改画面**
+  - **内容**：Product Hunt 新上榜 AI 产品，支持 AI 在对话过程中实时绘图，并允许用户随时干预后续走向。
+  - **为什么推给你**：实时对话+绘图的交互形式很有创意。
+  - [作品](https://www.producthunt.com/products/neural-canvas-3)
+- **[Product Hunt / Minkyu Lee · 动画视频 · 游戏] ulpaso：用 AI 写歌并支持分轨逐条编辑**
+  - **内容**：Product Hunt 热门 AI 音乐工具，支持生成歌曲后按音轨（track by track）进行精细编辑。
+  - **为什么推给你**：解决 AI 音乐生成后无法局部修改的痛点。
+  - [作品](https://www.producthunt.com/products/ulpaso-2)
 
 ## 技巧
 
-- **[@dotey · 工作流 · 小工具] 长会话做完满意视频后，让模型把试错经验沉淀成可复用 Skill**
-  - **内容**：针对长会话经验无法带入新会话的痛点，建议在产出满意结果后，让模型把边界条件、判断标准和约定总结成 Skill 文件。
-  - **怎么做的**：长会话末尾让模型整理操作手册 → 存为 Skill 供后续会话调用。
-  - **为什么推给你**：直接解决你打磨视频与设计 Skill 时的经验流失问题。
-  - [原文](https://x.com/dotey/status/2133377437467554103)
-- **[@kevin_t_ngo · 游戏 · 动画视频 · Gemini · GPT] 游戏特效工作流：Nano Banana 3 出图 → Muse Video 2 转视频 → Astra 6.3 写特效**
-  - **内容**：分享游戏开发特效流：Nano Banana 3 生成关键帧，Muse Video 2 约 2 分钟生成 5 段视频快速试错，确定后再用 GPT-6.3 Astra 转为实时游戏特效。
-  - **怎么做的**：Nano Banana 3 → Muse Video 2 → GPT-6.3 Astra。
-  - **为什么推给你**：把视频生成当成低成本动态预览，值得借鉴到动画分镜。
-  - [原文](https://x.com/kevin_t_ngo/status/2133664950212342063)
-- **[Google for Developers · 3D · 工作流 · Gemini · Antigravity] Google 官方教程：用 Nano Banana 配合 Gemini 提升 3D 应用质感**
-  - **内容**：Google DeepMind 工程师分享在 Google AI Studio 和 Antigravity 中，如何先用 Nano Banana 构思场景图像再生成 3D 应用。
-  - **怎么做的**：Nano Banana 生成场景概念图 → Gemini / Antigravity 编写 3D 应用。
-  - **为什么推给你**：和你的 ai-design 先定视觉再写页面的思路高度契合。
-  - [观看](https://www.youtube.com/watch?v=Qk0JZ5ca6oU)
-- **[@dotey · 工作流 · 小工具] Jane Street 开源 socratic-tutor：用苏格拉底追问法学透视频教程**
-  - **内容**：简街资本开源的 AI Skill 插件，通过先摸底拆解 4-10 个子技能并持续追问的方式，防止模型在聊天中跑偏。
-  - **怎么做的**：安装 socratic-tutor Skill 插件，按进度条分步追问学习。
-  - **为什么推给你**：可作为学习新工具或设计教学视频互动环节的 Skill 参考。
-  - [原文](https://x.com/dotey/status/2133399528870986168)
+- **[@ClaudeDevs · 工作流 · 小工具 · Claude · Claude Code] Claude Code 并行开发时的 3 轮自审技巧**
+  - **内容**：DecagonAI 工程师分享工作流：通过一个 Skill 让 Claude 在提交前自动审查自己的改动并修复问题，最多循环 3 轮。
+  - **怎么做的**：编写或调用自审 Skill，设定最多 3 轮自动 Review 与 Fix。
+  - **为什么推给你**：直接提升 Claude Code 多任务并行时的代码质量。
+  - [原文](https://x.com/ClaudeDevs/status/2134051927558324657)
+- **[@antigravity · 工作流 · Antigravity] Antigravity 远程体验更新：CLI 可用 /btw 随时插话提问**
+  - **内容**：Antigravity 推出 5 项远程更新：侧边栏远程控制会话、语音听写、Web 端实时语音、增强文件查看器，以及 CLI 中的 /btw 旁支提问命令。
+  - **怎么做的**：在远程会话的 CLI 中直接输入 /btw 加你的问题即可。
+  - **为什么推给你**：非常实用的 Agent 交互细节改进。
+  - [原文](https://x.com/antigravity/status/2133725794681725145)
+- **[@openclaw · 工作流 · 小工具] OpenClaw 接入 Hugging Face Llama App，支持 Mac 一键跑本地模型**
+  - **内容**：OpenClaw 宣布支持 Hugging Face 的 Llama App，用户可通过 GUI 或 CLI 在 Mac 上挑选、下载并直接调用开源模型。
+  - **怎么做的**：在 Llama App 中下载适配 Mac 的开源模型，通过 GUI 或 CLI 接入 OpenClaw。
+  - **官方怎么说**：@huggingface（回复）：@openclaw @Llama_app 🤗🦞
+  - **为什么推给你**：本地开源模型工作流又少了一步折腾。
+  - [原文](https://x.com/openclaw/status/2133697106905030806) [官方原帖](https://x.com/huggingface/status/2133850764179120420)
 
 ## 更新
 
-- **[@ClaudeDevs · 工作流 · Claude · Claude Code] Claude Code 桌面端支持在任务运行中直接发消息追问**
-  - **内容**：Claude Code 桌面端更新：任务执行期间可直接发送消息询问进度或追加要求，模型会快速回复且不中断当前任务。
-  - **怎么做的**：更新 Claude Code 桌面应用即可使用。
-  - **为什么推给你**：大幅提升日常用 Claude Code 做项目时的交互流畅度。
-  - [原文](https://x.com/ClaudeDevs/status/2133656801111679125)
-- **[@claudeai · 工作流 · Claude] Claude 桌面端新增 Quick Write：在任意软件里按快捷键说话就能输入**
-  - **内容**：Claude 桌面端推出 Quick Write（Beta），支持 60 种语言听写和 50 种语言语音模式，Free 到 Ultra 档位均可用。
-  - **怎么做的**：在 Claude 桌面应用设置中开启 Quick Write。
-  - **为什么推给你**：写剧本、写文案时非常顺手的全局语音输入入口。
-  - [原文](https://x.com/claudeai/status/2133624240683589660)
-- **[Claude Code · 工作流 · Claude Code · MCP] Claude Code v2.1.352：支持多分支代码审查与单参数权限控制**
-  - **内容**：新增 /code-review --stack 审查堆叠分支并按分支分组反馈，设置文件支持对 MCP 工具的单个参数配置 deny 和 ask 规则。
-  - **为什么推给你**：持续跟进主力编程 Agent 的权限与审查能力。
-  - [GitHub](https://github.com/anthropics/claude-code/releases/tag/v2.1.352)
-- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex 0.179.0：新增快捷键一键隐藏双侧边栏专注对话**
-  - **内容**：发布 0.179.0，新增 Ctrl+X o 隐藏双侧栏、选择模式下支持 Vim 移动复制文本及固定云端任务。
-  - **为什么推给你**：提升 Codex 终端使用体验的小技巧。
-  - [GitHub](https://github.com/openai/codex/releases/tag/rust-v0.179.0)
+- **[anthropics/claude-code · 工作流 · 小工具 · Claude · Claude Code · MCP] Claude Code v2.1.353 发布：MCP 技能正式可用**
+  - **内容**：v2.1.353 正式支持来自 MCP 服务器的 Skills；claude -p --output-format json 新增 earlier_results 字段；新增 ctrl+x d 跳过拦截并继续。
+  - **为什么推给你**：主力编程工具的重要版本更新。
+  - [GitHub](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)
+- **[Google Antigravity / Gemini API · 工作流 · 游戏 · Gemini · Antigravity] Gemini Helium 上线 Antigravity 与 API：省 40% 输出且快 2 倍**
+  - **内容**：Gemini Helium 在高思考模式下智能度追平 Hydrogen，但输出 tokens 减少超 40%，编程轮次提速最高 2 倍，已在 Antigravity 和 API 免费/付费层全面上线。
+  - **为什么推给你**：高频工作流和工具调用的新主力模型。
+  - [原文](https://antigravity.google/blog/gemini-helium-in-google-antigravity) [API 日志](https://ai.google.dev/gemini-api/docs/changelog#2026-12-18)
+- **[@OpenAIDevs · 小工具 · 工作流 · GPT · Codex] GPT-Live-1.2 支持实时视频输入，已接入 Codex 与 ChatGPT**
+  - **内容**：GPT-Live-1.2 支持在语音通话中通过 WebRTC 传入实时视频流，并新增 10 种内置音色，现已用于 ChatGPT 和 Codex 的语音功能。
+  - **怎么做的**：在 v1/live/sessions 中将 session.model 设为 gpt-live-1.2 并在 WebRTC 中包含视频。
+  - **为什么推给你**：多模态实时交互的新能力，适合做小工具。
+  - [原文](https://developers.openai.com/changelog#2026-12-18)
+- **[google-gemini/gemini-cli · 工作流 · Gemini · Gemini CLI · MCP] Gemini CLI v0.76.0-nightly：修复 MCP 发现超时**
+  - **内容**：v0.76.0-nightly 修复了 MCP 发现错误快速失败与超时分离问题，并确保 Browser Agent 遵循 settings.json 覆盖配置。
+  - **为什么推给你**：Gemini CLI 的日常稳定性修复。
+  - [GitHub](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf)
 
 ## 观点
 
-- **[@trq212 · 趋势 · 动画视频] Anthropic 团队：Agent 的目标不是自动化创意，而是开启全新的创作过程**
-  - **内容**：指出 Agent 正在改变游戏、音乐、2D 美术、动画和视频创作，创作者自带草图与审美才能做出非廉价感的作品。
-  - **为什么推给你**：和你的创作定位一致，可作为视频开篇观点。
-  - [原文](https://x.com/trq212/status/2133367730829152601)
-- **[@dotey · 趋势] “大睡理论”：模型进步太快，有些功能不如等一个月再做**
-  - **内容**：引用 Claude Code 团队成员观察：随着模型能力快速提升，团队开始有意识地将部分功能延后到下一代模型发布后实现。
-  - **为什么推给你**：做个人项目和 Skill 时很有启发的省力心法。
-  - [原文](https://x.com/dotey/status/2133389276293345319)
+- **[@AdamHoltererer · 工作流] Persistent 持久化模式极度消耗额度**
+  - **内容**：用户指出 Persistent 模式单次调用并不比 High/xhigh 贵，但它会持续运行不停止，导致一条提示词触发数千次调用。
+  - **官方怎么说**：@thsottiaux（回复）：Persistent 就是持久化。微不足道的震惊。
+  - **为什么推给你**：实操中极易踩坑的额度消耗提醒。
+  - [原文](https://x.com/AdamHoltererer/status/2133996118807835046) [官方原帖](https://x.com/thsottiaux/status/2134015428137558171)
+- **[hamel.dev / Hacker News · 趋势] AI 基准测试的谎言（HN 热议 450 赞）**
+  - **内容**：文章深入剖析了 AI 基准测试（Benchmarks）中的误导性与局限性，在 HN 获得 450 分与 168 条评论。
+  - **为什么推给你**：优质的 B 站内容选题与行业观察视角。
+  - [原文](https://hamel.dev/blog/posts/benchmarks/) [HN讨论](https://news.ycombinator.com/item?id=50948647)
+- **[Hacker News · 趋势] AI 时代，开源协议（LICENCE）还有意义吗？**
+  - **内容**：HN 讨论贴探讨在 AI 大规模抓取数据的背景下，传统开源与内容许可协议在法律与社会层面的实际约束力。
+  - **为什么推给你**：高共鸣的社区讨论，适合做趋势了解。
+  - [HN讨论](https://news.ycombinator.com/item?id=50954030)
 
 ## Agent 工具动态
 
-- **Claude Code**：v2.1.352 新增 /code-review --stack 审查堆叠分支及 MCP 单参数权限规则；桌面端支持任务运行中发消息追问。；技巧：更新桌面端后，跑长任务时直接发消息问进度或加需求，不会打断当前执行。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.352)
-- **Codex**：0.179.0 新增 Ctrl+X o 隐藏双侧栏、选择模式 Vim 快捷键复制及固定云端任务。；技巧：在对话界面按 Ctrl+X 再按 o，可隐藏两侧边栏专注阅读且保留草稿。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.179.0)
-- **Antigravity**：Antigravity CLI (agy) 推出 Agent View，支持跨仓库、分支和 SSH 主机并行查看多个 Agent。；技巧：同时跑多个仓库或分支任务时，用 Agent View 集中管理。 [原文](https://antigravity.google/blog/agent-view-in-antigravity-cli)
-- **Gemini CLI**：v0.75.0-preview.1 与 v0.74.1 发布，修复历史工具响应折叠与上下文标签截断问题。 [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1)
-- **MCP**：TypeScript SDK v2.6.0 发布，实验性支持 Events 订阅、异步 Tasks 轮询及 extensions: [skills]。 [原文](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0)
+- **Claude Code**：v2.1.353：MCP 技能正式可用，Projects 存储扩至 50GB，新增 ctrl+x d 跳过拦截。；技巧：并行开发时可配一个自审 Skill，让 Claude 先自己 Review 并修复最多 3 轮再人工看。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)
+- **Antigravity**：全面接入 Gemini Helium（提速 2 倍、省 40% tokens），并推出 5 项远程交互更新。；技巧：在远程 CLI 会话中运行 /btw，可以不中断正在干活的 Agent 直接提问。 [原文](https://antigravity.google/blog/gemini-helium-in-google-antigravity)
+- **Codex**：CLI 密集发布 rust-v0.180.0-alpha.4 至 alpha.9；语音能力升级至 GPT-Live-1.2。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9)
+- **Gemini CLI**：v0.76.0-nightly：修复 MCP 发现超时及 Browser Agent 配置覆盖问题。 [原文](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf)
+- **MCP**：Claude 平台测试支持从 MCP 工具直接返回图片（mcp-client-2026-11-21）。 [原文](https://docs.claude.com/en/release-notes/overview#2026-12-18)
 
 ## 我能怎么用
 
-1. **把长会话打磨好的 motion-studio 动画经验沉淀成新 Skill**（改进工作流；30 分钟）
-   - **第一步**：在刚做出满意动画的 Claude Code 会话末尾输入：「把刚才我们试错摸清的边界、排版约定和避坑点，整理成一份可直接复用的 Skill 文档」。
-2. **用《清明上河图》一镜到底和 14 小时 3D 游戏做一期 B 站选题**（内容选题；半天）
-   - **第一步**：打开两条 X 原帖保存演示视频，用「零基础 14 小时做出 3D 游戏，30 秒《清明上河图》一镜到底」作开头对比。
-3. **用手机拍一段桌面或房间视频，实测 blender-anything 还原真实比例 3D 场景**（做小工具；半天）
-   - **第一步**：打开 https://github.com/TiElixir/blender-anything 按 README 安装 Skill，导入一段 10 秒手机实景视频测试。
-4. **开启 Claude 桌面端 Quick Write，口述测试中文剧本台词起草**（改进工作流；30 分钟）
-   - **第一步**：更新 Claude 桌面端并在设置里打开 Quick Write，在任意文本编辑器中按住快捷键口述一段中文台词测试识别率。
+1. **在 Antigravity 里用 Gemini Helium 复刻一个 3D 网页小游戏**（内容选题；半天）
+   - **第一步**：打开 Antigravity 切换模型为 Gemini Helium，参考 HELIOS STATION 的提示词让它用 Three.js 写一个可玩的 60FPS 太空小游戏，顺便录屏做 B 站实测。
+2. **给 Claude Code 加上“3 轮自审”工作流**（改进工作流；30 分钟）
+   - **第一步**：点开 @ClaudeDevs 的推文参考做法，对 Claude Code 说：「帮我写一个自审 Skill，每次改完代码后自动 Review 并修复问题，最多循环 3 轮再通知我。」
+3. **试用浏览器端免安装多模态工具 Diffusers.js 与 Neural Canvas**（做小工具；30 分钟）
+   - **第一步**：在浏览器打开 Diffusers.js 的 HF Space 测试本地生图/视频速度，再去 Product Hunt 体验 Neural Canvas 的边聊边画交互，为下次视觉短片找灵感。
+4. **策划一期“为什么 AI 跑分榜越来越不可信”的 B 站视频**（内容选题；半天）
+   - **第一步**：阅读 hamel.dev 的《Lies, Damned Lies, and AI Benchmarks》原文，提炼 3 个跑分误区作为视频开头钩子，结合今天 Gemini Helium 实测写一版中文口播脚本。
 
 > 自动核验：出处与数字均能在原始素材中找到
