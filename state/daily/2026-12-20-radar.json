@@ -1,0 +1,717 @@
+{
+ "date": "2026-12-20",
+ "overview": "今天重点看用 AI 做动效视频、3D 建模和聊几句做 3D 游戏的新工具，以及 Claude 科研限制引发的社区争议。",
+ "window_text": "最近 48 小时（截止 2026-12-19 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "Cinetic v3：让编程助手直接导演 60 帧动效短片",
+   "summary": "GitHub 今日热门项目（5,247 星），这是一个专为编程助手设计的动态设计技能，支持 60 秒 1080p60 视频、字幕和片尾字幕生成。",
+   "how": "基于 TypeScript 开发，作为编程助手的 motion design skill，只需提供发布、功能演示或解说简报即可生成。",
+   "endorsement": "",
+   "why": "直接契合 B 站内容创作与 SVG/代码视频需求",
+   "source": "Leonxlnx/cinetic",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Leonxlnx/cinetic"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "输入视频简报",
+    "编程助手调用 Cinetic v3",
+    "生成 1080p60 动效视频"
+   ],
+   "platform": "GitHub",
+   "plain": "给你的 AI 编程助手一段文字说明，它就能直接写出带字幕和配音的 60 帧高清宣传片。",
+   "relevance": "非常适合用来做 B 站产品介绍、功能演示或代码讲解类的开场短片。",
+   "level": "进阶",
+   "ts": "",
+   "score": 262.35,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "craft-flow：为 Antigravity 打造的本地 AI 视频工作室",
+   "summary": "专为 Google Antigravity 设计的 AI 原生创意工作室，支持本地编辑图层、SVG 文字和时间线，并已开启 Lyria 4 音乐预览。",
+   "how": "基于 JavaScript，无需 API 密钥或浏览器插件，直接调用 Google Flow 额度生成素材。",
+   "endorsement": "",
+   "why": "结合了你常用的 Antigravity 与 SVG 动画编辑",
+   "source": "ZSeven-W/craft-flow",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/ZSeven-W/craft-flow"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "使用 Google Flow 额度",
+    "craft-flow 生成图片与视频",
+    "本地编辑图层、SVG 文字与时间线"
+   ],
+   "platform": "GitHub",
+   "plain": "不用申请额外接口，直接用 Google 现成额度就能生成图片和视频，还能在本地像剪辑软件一样改图层和文字。",
+   "relevance": "你平时用 Antigravity 和 SVG 动画，这个工具能直接接进你的视觉与短片制作流程。",
+   "level": "进阶",
+   "ts": "2026-12-14T08:46:00+00:00",
+   "score": 20.400000000000002,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Gamabl：通过聊天直接制作并游玩 3D 游戏",
+   "summary": "Product Hunt 新上架的 AI 应用，主打通过对话交互来生成和游玩 3D 游戏。",
+   "how": "",
+   "endorsement": "",
+   "why": "零门槛体验 AI 做 3D 游戏，适合做视频选题",
+   "source": "Shaun Gill",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/gamabl"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "不用写代码，像聊天一样说出你的想法，就能直接做出一个 3D 游戏并马上玩起来。",
+   "relevance": "可以用来快速验证游戏创意，或者拍一期“只靠聊天做 3D 游戏”的 B 站实测视频。",
+   "level": "入门",
+   "ts": "2026-12-18T04:53:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "bob：仅 1 MB 的零依赖 AI 3D 建模与渲染工具",
+   "summary": "GitHub 新兴项目（1,159 星），为 AI 助手提供 3D 建模、布光和路径追踪能力，整个程序只有一个 1.08 MB 的 Python 文件且无外部依赖。",
+   "how": "基于 Python 实现的 1.08 MB 单文件工具，无第三方依赖。",
+   "endorsement": "",
+   "why": "极简的 AI 3D 建模方案，适合折腾小项目",
+   "source": "Bndrwe/bob",
+   "uses": [
+    "3D",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Bndrwe/bob"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "AI 助手调用 1.08 MB 单文件",
+    "执行 3D 建模、布光与路径追踪"
+   ],
+   "platform": "GitHub",
+   "plain": "一个只有 1 兆大小的轻量小工具，不用装任何复杂软件，就能让 AI 助手帮你做 3D 建模和打光渲染。",
+   "relevance": "做 3D 场景或海报概念图时，比配置庞大的传统 3D 软件轻便得多。",
+   "level": "开发者",
+   "ts": "2026-12-18T20:56:00+00:00",
+   "score": 57.95,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Ichi Go：一句话生成 3D 房屋与施工许可图纸",
+   "summary": "Product Hunt 新上架的 AI 建筑工具，支持从提示词直接生成 3D 房屋模型与许可图纸。",
+   "how": "",
+   "endorsement": "",
+   "why": "了解 AI 在 3D 建筑生成上的实用化落地",
+   "source": "Tim Raiter",
+   "uses": [
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/ichi-go"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "输入一段文字描述，就能自动生成立体的 3D 房屋模型，甚至连报建用的图纸也能一起做出来。",
+   "relevance": "如果需要为短片或游戏快速搭建建筑场景，可以看看它的生成效果。",
+   "level": "入门",
+   "ts": "2026-12-18T04:14:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Spitball：把团队头脑风暴直接变成可运行原型",
+   "summary": "Product Hunt 新上架应用，主打将团队头脑风暴内容直接转化为可工作的产品原型。",
+   "how": "",
+   "endorsement": "",
+   "why": "适合快速验证产品与视觉原型想法",
+   "source": "nathan gonzalez",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/spitball"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "把大家开会讨论的零散点子丢进去，它能直接帮你拼出一个能点开看、能交互的网页原型。",
+   "relevance": "写剧本或策划新工具前，可以用来快速把脑子里的想法变成可视化草稿。",
+   "level": "入门",
+   "ts": "2026-12-18T05:07:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Suzu Transcribe：把一首歌拆成全乐器乐谱",
+   "summary": "Product Hunt 新上架的 AI 音频工具，可将歌曲自动转录为各个乐器的独立乐谱。",
+   "how": "",
+   "endorsement": "",
+   "why": "视频配乐与音频拆解的实用小工具",
+   "source": "Alex Chien",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/suzu-transcribe"
+    }
+   ],
+   "top": false,
+   "category": "音乐",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "上传一首歌，它能自动听出里面的各种乐器，并把每种乐器的乐谱分别扒出来。",
+   "relevance": "做视频配乐或音乐类内容时，想参考某首歌的编曲结构会很方便。",
+   "level": "入门",
+   "ts": "2026-12-18T01:10:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "anarlog：本地优先的开源 AI 会议笔记本",
+   "summary": "GitHub 热门开源项目（11,069 星），采用 Rust/GPUI 和本地 SQLite 构建，支持自带密钥，作为 Granola 的本地开源替代品。",
+   "how": "基于 Rust 和 GPUI 开发原生桌面端，使用本地 SQLite 存储数据。",
+   "endorsement": "",
+   "why": "高星开源本地工具，适合保护创作与沟通隐私",
+   "source": "fastrepl/anarlog",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/fastrepl/anarlog"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个装在自己电脑上的会议记录工具，不用拉机器人进群，数据全存在本地，保护隐私。",
+   "relevance": "如果你经常和人语音对剧本或讨论项目，不想把录音传到云端，可以试试它。",
+   "level": "入门",
+   "ts": "",
+   "score": 553.45,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "ML News：由 AI 助手自动发现内容的机器学习资讯站",
+   "summary": "Show HN 新项目，每天由 AI 助手自动搜集有趣的机器学习论文、观点文章、教程和 YouTube 视频。",
+   "how": "",
+   "endorsement": "",
+   "why": "可作为日常内容选题的辅助信息源",
+   "source": "FailMore",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://mlnews.fyi/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50962553"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一个每天让 AI 自动去网上找最新机器学习论文、文章和视频并整理出来的资讯网站。",
+   "relevance": "可以作为你做 B 站 AI 选题时的信息源补充，看看它每天抓到了什么新东西。",
+   "level": "入门",
+   "ts": "2026-12-19T07:25:00+00:00",
+   "score": 99.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex CLI 发布 rust-v0.180.0-alpha.10",
+   "summary": "OpenAI Codex CLI 发布了 0.180.0-alpha.10 测试版。",
+   "how": "",
+   "endorsement": "",
+   "why": "关注你常用的 Codex 工具最新动态",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的命令行编程助手 Codex 放出了最新的测试版本更新。",
+   "relevance": "如果你日常在用 Codex 写代码或做小工具，可以留意这个新版本的稳定性。",
+   "level": "开发者",
+   "ts": "2026-12-19T06:57:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "MCP Python SDK v2.4.0：新增 OAuth 与 Skills 支持",
+   "summary": "MCP Python SDK 2.4.0 引入了内置 OAuth 客户端、实验性 Agent Skills 支持、自定义协议扩展点和中间件，支持 Python 3.15 并放弃 Python 3.10。",
+   "how": "",
+   "endorsement": "",
+   "why": "Agent 工具生态的核心协议更新",
+   "source": "MCP Protocol & SDKs",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "AI 助手连接外部工具的标准组件更新了，现在自带登录验证功能，还开始支持给助手安装“技能包”。",
+   "relevance": "以后你给 Claude Code 或其他助手做自定义小工具时，接外部账号会更省事。",
+   "level": "开发者",
+   "ts": "2026-12-19T12:58:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "TinySearch：专为 AI 助手设计的网页搜索接口",
+   "summary": "Product Hunt 新上架工具，提供专为 AI Agents 构建的网页搜索接口。",
+   "how": "",
+   "endorsement": "",
+   "why": "给自制 AI 小工具补充联网搜索能力",
+   "source": "Lily Nguyen",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/tinysearch"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "一个专门给 AI 助手用的网页搜索工具，让 AI 在联网查资料时更快更准。",
+   "relevance": "如果你在自己搭工作流或做小工具，需要让 AI 自动上网搜资料，可以看看这个。",
+   "level": "开发者",
+   "ts": "2026-12-18T05:44:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "rustyard：自带 MCP 服务的开源 Rust 应用商店",
+   "summary": "GitHub 新兴项目，提供开源跨平台 Rust 应用商店与包管理器，内置面向 AI 助手的 MCP 服务器与 REST API。",
+   "how": "",
+   "endorsement": "",
+   "why": "MCP 生态向包管理与应用商店延伸的案例",
+   "source": "rustyardorg/rustyard",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/rustyardorg/rustyard"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个免费的 Rust 软件应用商店，而且自带了让 AI 助手直接调用它的接口。",
+   "relevance": "了解即可，主要面向 Rust 开发者和需要让 AI 自动装软件的场景。",
+   "level": "开发者",
+   "ts": "2026-12-14T13:17:00+00:00",
+   "score": 32.45,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "HN 热议：别直接按 Claude 官方接口费率付费",
+   "summary": "Hacker News 热门文章（83 赞），探讨 Claude 接口的计费问题与替代使用思路。",
+   "how": "",
+   "endorsement": "",
+   "why": "关系到日常使用 Claude 的成本控制",
+   "source": "lukasschwab",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50971112"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一篇登上 HN 首页的博客，讨论为什么直接按官方接口费率使用 Claude 很不划算。",
+   "relevance": "如果你平时高频用 Claude 做设计或写脚本，可以点进去看看别人是怎么省钱的。",
+   "level": "进阶",
+   "ts": "2026-12-19T22:47:00+00:00",
+   "score": 249.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Unity Catalog：开源的多模态数据与 AI 治理目录",
+   "summary": "GitHub 今日热门项目（4,222 星），提供面向数据、AI 和 Agents 的开放多模态治理与本体平台。",
+   "how": "",
+   "endorsement": "",
+   "why": "了解大型 AI 数据治理的开源趋势",
+   "source": "unitycatalog/unitycatalog",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/unitycatalog/unitycatalog"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个帮企业统一管理各种数据、AI 模型和权限的开源平台。",
+   "relevance": "了解即可，偏企业级数据架构，个人创作通常用不到。",
+   "level": "开发者",
+   "ts": "",
+   "score": 211.10000000000002,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "科研人员吐槽：Opus 5.5 拒绝处理任何“生物相关”代码",
+   "summary": "HN 高赞讨论（893 赞 / 308 评论），作者表示在生物医学计算研究中使用 Claude For Science 时频繁遭到模型拒绝。",
+   "how": "",
+   "endorsement": "",
+   "why": "极佳的 B 站热点话题：AI 过度审查对科研的影响",
+   "source": "f6v",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50968353"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "一位生物医学博士后在 HN 上发帖，说 Claude Opus 5.5 把正常的血细胞分析代码也当成危险内容拒绝执行。",
+   "relevance": "写剧本或做内容时如果碰到敏感词被模型误杀，这就是典型的“过度安全对齐”案例，很适合做一期吐槽选题。",
+   "level": "入门",
+   "ts": "2026-12-19T18:29:00+00:00",
+   "score": 2679.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "社区出现“MIT + 禁止 Claude”开源协议（MITNC-1.0）",
+   "summary": "HN 首页高热项目（1,529 赞 / 389 评论），推出名为 MITNC-1.0 的 MIT + NO CLAUDE 协议。",
+   "how": "",
+   "endorsement": "",
+   "why": "开源社区与 AI 厂商冲突的标志性事件",
+   "source": "the-shop/mitnc",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50966598"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "有开发者专门写了一个新开源协议，意思是谁都可以用我的代码，唯独禁止 Claude 相关用途。",
+   "relevance": "了解即可，反映了开源社区对部分 AI 厂商态度的强烈反弹。",
+   "level": "入门",
+   "ts": "2026-12-19T16:14:00+00:00",
+   "score": 4587.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "HN 热议：Anthropic 正成为科学自由的最大威胁之一",
+   "summary": "HN 首页最热讨论（1,808 赞 / 661 评论），围绕 Anthropic 在科研场景下的限制政策展开激烈争论。",
+   "how": "",
+   "endorsement": "",
+   "why": "今天社区讨论度最高的 AI 趋势话题",
+   "source": "@mark_k",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://twitter.com/mark_k/status/2134189805395120497"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50965083"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "一篇在 X 上引发广泛转发、并在 HN 获得上千点赞的观点，批评 Anthropic 的限制策略正在阻碍正常的科学研究。",
+   "relevance": "和前面 Opus 5.5 拒绝生物代码的消息连在一起看，能作为 B 站 AI 行业观察视频的完整素材。",
+   "level": "入门",
+   "ts": "2026-12-19T14:06:00+00:00",
+   "score": 5424.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Codex",
+   "change": "发布 rust-v0.180.0-alpha.10 测试版。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Python SDK 升级至 v2.4.0，新增内置 OAuth 客户端、实验性 Agent Skills 支持及扩展中间件，放弃 Python 3.10。",
+   "tip": "开发自定义 MCP 工具时可直接调用 mcp.client.oauth 处理鉴权。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "社区推出本地创意工作室 craft-flow，支持调用 Google Flow 额度在本地编辑图层、SVG 文字与时间线。",
+   "tip": "无需 API 密钥或浏览器插件即可在本地剪辑 AI 生成的视频与音乐素材。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/ZSeven-W/craft-flow"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 Cinetic v3 给下一个 B 站视频做一条 60 帧开场动效",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "半天",
+   "first_step": "打开 https://github.com/Leonxlnx/cinetic 查看安装方式，准备一段 50 字的视频简介交给你的编程助手。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/Leonxlnx/cinetic"
+    }
+   ]
+  },
+  {
+   "title": "实测“只靠聊天做 3D 游戏”并录成 B 站短片",
+   "use": "游戏",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "打开 https://www.producthunt.com/products/gamabl 试用 Gamabl，记录从输入第一句话到能玩的全过程。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://www.producthunt.com/products/gamabl"
+    }
+   ]
+  },
+  {
+   "title": "在 Antigravity 里试用 craft-flow 编辑 SVG 与视频时间线",
+   "use": "动画视频",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "访问 https://github.com/ZSeven-W/craft-flow 拉取项目，测试用 Google Flow 额度生成素材并叠加 SVG 文字。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/ZSeven-W/craft-flow"
+    }
+   ]
+  },
+  {
+   "title": "整理“Opus 5.5 拒绝生物代码与 MITNC 协议”事件作为行业观察选题",
+   "use": "趋势",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "浏览 https://news.ycombinator.com/item?id=50968353 和 https://github.com/the-shop/mitnc，提炼 3 个核心争议点。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://news.ycombinator.com/item?id=50968353"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Cinetic v3 和 craft-flow 分别支持用编程助手做发布片和用 Google Flow 额度剪辑视频",
+   "Gamabl 支持通过聊天直接制作和游玩 3D 游戏，Ichi Go 可用提示词生成 3D 房屋",
+   "Bndrwe/bob 仅用 1.08 MB 单文件为 AI 助手提供 3D 建模与光线追踪能力"
+  ],
+  "tips": [
+   "HN 热帖讨论如何避免直接支付高昂的 Claude 接口费用",
+   "MCP Python SDK 2.4.0 新增 OAuth 客户端和实验性 Agent Skills 支持"
+  ],
+  "agents": [
+   "Codex 发布 rust-v0.180.0-alpha.10",
+   "MCP Python SDK 升级至 v2.4.0，引入扩展接口与中间件",
+   "Antigravity 迎来本地创意工作室 craft-flow，支持图层与时间线编辑"
+  ]
+ },
+ "routes": [
+  "输入项目简报 → 编程助手调用 Cinetic v3 → 生成 1080p60 动效发布片",
+  "使用 Google Flow 额度 → craft-flow 本地编辑图层、SVG 文字与时间线 → 生成视频与音乐"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 5828,
+  "completion_tokens": 6424,
+  "total_tokens": 13421,
+  "est_usd": 0.0657
+ }
+}
