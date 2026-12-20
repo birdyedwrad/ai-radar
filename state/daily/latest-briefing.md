@@ -1,108 +1,82 @@
-**早报日期：2026-12-20｜最近 48 小时（截止 2026-12-19 23:18 UTC）｜今日总览：今天重点看用 AI 做动效视频、3D 建模和聊几句做 3D 游戏的新工具，以及 Claude 科研限制引发的社区争议。**
+**早报日期：2026-12-21｜最近 48 小时（截止 2026-12-20 23:18 UTC）｜今日总览：今天社区聚焦本地运行 AI 与技能库，Codex 连发两个 alpha 版本，HN 热议 Gemini 聊天标题泄露。**
 
 ## 作品墙
 
-- **[Leonxlnx/cinetic · 动画视频 · 工作流] Cinetic v3：让编程助手直接导演 60 帧动效短片**
-  - **内容**：GitHub 今日热门项目（5,247 星），这是一个专为编程助手设计的动态设计技能，支持 60 秒 1080p60 视频、字幕和片尾字幕生成。
-  - **怎么做的**：基于 TypeScript 开发，作为编程助手的 motion design skill，只需提供发布、功能演示或解说简报即可生成。
-  - **为什么推给你**：直接契合 B 站内容创作与 SVG/代码视频需求
-  - [GitHub](https://github.com/Leonxlnx/cinetic)
-- **[ZSeven-W/craft-flow · 动画视频 · 工作流 · Antigravity] craft-flow：为 Antigravity 打造的本地 AI 视频工作室**
-  - **内容**：专为 Google Antigravity 设计的 AI 原生创意工作室，支持本地编辑图层、SVG 文字和时间线，并已开启 Lyria 4 音乐预览。
-  - **怎么做的**：基于 JavaScript，无需 API 密钥或浏览器插件，直接调用 Google Flow 额度生成素材。
-  - **为什么推给你**：结合了你常用的 Antigravity 与 SVG 动画编辑
-  - [GitHub](https://github.com/ZSeven-W/craft-flow)
-- **[Shaun Gill · 游戏 · 3D] Gamabl：通过聊天直接制作并游玩 3D 游戏**
-  - **内容**：Product Hunt 新上架的 AI 应用，主打通过对话交互来生成和游玩 3D 游戏。
-  - **为什么推给你**：零门槛体验 AI 做 3D 游戏，适合做视频选题
-  - [作品](https://www.producthunt.com/products/gamabl)
-- **[Bndrwe/bob · 3D · 小工具] bob：仅 1 MB 的零依赖 AI 3D 建模与渲染工具**
-  - **内容**：GitHub 新兴项目（1,159 星），为 AI 助手提供 3D 建模、布光和路径追踪能力，整个程序只有一个 1.08 MB 的 Python 文件且无外部依赖。
-  - **怎么做的**：基于 Python 实现的 1.08 MB 单文件工具，无第三方依赖。
-  - **为什么推给你**：极简的 AI 3D 建模方案，适合折腾小项目
-  - [GitHub](https://github.com/Bndrwe/bob)
-- **[Tim Raiter · 3D] Ichi Go：一句话生成 3D 房屋与施工许可图纸**
-  - **内容**：Product Hunt 新上架的 AI 建筑工具，支持从提示词直接生成 3D 房屋模型与许可图纸。
-  - **为什么推给你**：了解 AI 在 3D 建筑生成上的实用化落地
-  - [作品](https://www.producthunt.com/products/ichi-go)
-- **[nathan gonzalez · 小工具 · 工作流] Spitball：把团队头脑风暴直接变成可运行原型**
-  - **内容**：Product Hunt 新上架应用，主打将团队头脑风暴内容直接转化为可工作的产品原型。
-  - **为什么推给你**：适合快速验证产品与视觉原型想法
-  - [作品](https://www.producthunt.com/products/spitball)
-- **[Alex Chien · 动画视频 · 小工具] Suzu Transcribe：把一首歌拆成全乐器乐谱**
-  - **内容**：Product Hunt 新上架的 AI 音频工具，可将歌曲自动转录为各个乐器的独立乐谱。
-  - **为什么推给你**：视频配乐与音频拆解的实用小工具
-  - [作品](https://www.producthunt.com/products/suzu-transcribe)
-- **[fastrepl/anarlog · 工作流 · 小工具] anarlog：本地优先的开源 AI 会议笔记本**
-  - **内容**：GitHub 热门开源项目（11,069 星），采用 Rust/GPUI 和本地 SQLite 构建，支持自带密钥，作为 Granola 的本地开源替代品。
-  - **怎么做的**：基于 Rust 和 GPUI 开发原生桌面端，使用本地 SQLite 存储数据。
-  - **为什么推给你**：高星开源本地工具，适合保护创作与沟通隐私
-  - [GitHub](https://github.com/fastrepl/anarlog)
-- **[FailMore · 工作流 · 趋势] ML News：由 AI 助手自动发现内容的机器学习资讯站**
-  - **内容**：Show HN 新项目，每天由 AI 助手自动搜集有趣的机器学习论文、观点文章、教程和 YouTube 视频。
-  - **为什么推给你**：可作为日常内容选题的辅助信息源
-  - [作品](https://mlnews.fyi/) [HN讨论](https://news.ycombinator.com/item?id=50962553)
+- **[HiveForensics-AI/knolo-core · 工作流 · 小工具 · MCP] 无需向量数据库的本地 AI 知识共享框架 knolo-core**
+  - **内容**：开源的 AI Agent 知识共享框架，将知识打包为可验证的便携镜像，本地优先且结果确定，无需向量数据库。
+  - **怎么做的**：使用 JavaScript 编写，支持按摘要固定版本并在本地通过 MCP 挂载。
+  - **为什么推给你**：本地轻量管理设计资料与剧本设定，方便在多个工具间复用。
+  - [GitHub](https://github.com/HiveForensics-AI/knolo-core)
+- **[@PETER (Product Hunt) · 小工具 · 工作流] Tarry：完全运行在你自己电脑上的个人 AI 助手**
+  - **内容**：Product Hunt 新上线的 AI 应用，主打在用户自己的个人电脑上本地运行个人助手。
+  - **为什么推给你**：适合需要本地隐私保护的日常辅助场景。
+  - [作品](https://www.producthunt.com/products/tarry)
+- **[antirez/ds4 · 小工具 · 趋势 · DeepSeek] antirez 开源 DeepSeek 4 本地推理引擎 ds4**
+  - **内容**：DwarfStar (ds4) 是专为 DeepSeek 4 Flash 和 PRO 打造的原生本地推理引擎，旨在让消费级硬件也能高效运行大模型。
+  - **怎么做的**：使用 C 语言编写，支持 Metal、CUDA 和 ROCm 硬件加速。
+  - **为什么推给你**：消费级硬件本地跑大模型的新选择，适合关注本地工作流。
+  - [GitHub](https://github.com/antirez/ds4)
+- **[HKUDS/Vibe-Trading · 趋势] 个人交易助手 Vibe-Trading 登上 GitHub 热榜**
+  - **内容**：港大团队开源的个人交易 Agent，主打通过一条命令为 AI 助手赋予完整的交易分析与执行能力。
+  - **怎么做的**：基于 Python 开发，提供多语言文档与技术报告。
+  - **为什么推给你**：了解社区如何用单命令封装复杂垂直领域的 Agent。
+  - [GitHub](https://github.com/HKUDS/Vibe-Trading)
+- **[0x4m4/hexstrike-ai · 趋势 · Claude · GPT · MCP] HexStrike AI：让 AI 自动调用 150+ 安全工具**
+  - **内容**：开源的高级 MCP 服务器，允许 Claude、GPT 等模型自主运行 150 多种网络安全工具进行自动化渗透测试与漏洞发现。
+  - **怎么做的**：基于 Python 构建，通过 MCP 协议连接大模型与安全工具。
+  - **为什么推给你**：展示 MCP 在连接大量专业命令行工具上的扩展能力。
+  - [GitHub](https://github.com/0x4m4/hexstrike-ai)
+- **[Sudhendra/pretrain-index · 趋势 · 小工具 · MCP] pretrain-index：大模型预训练知识库与轻量图谱**
+  - **内容**：Markdown 优先的预训练知识库与轻量级图谱，收录 354 份规范、1,450 条关联边、24 家前沿实验室及 1,104 个已验证信源。
+  - **怎么做的**：使用 TypeScript 构建，提供 REST/Scalar API 与 MCP 接口。
+  - **为什么推给你**：适合做技术向内容选题时快速检索大模型信源。
+  - [GitHub](https://github.com/Sudhendra/pretrain-index)
+- **[deepseek-ai/3fs · 趋势 · DeepSeek] DeepSeek 开源高性能分布式文件系统 3FS**
+  - **内容**：DeepSeek 开源的高性能分布式文件系统 3FS 登上 Hacker News 首页，获得 226 点赞与 46 条讨论。
+  - **为什么推给你**：关注 DeepSeek 团队在底层基础设施上的开源动作。
+  - [GitHub](https://github.com/deepseek-ai/3fs) [HN讨论](https://news.ycombinator.com/item?id=50979897)
 
 ## 技巧
 
-- **[Lily Nguyen · 小工具 · 工作流] TinySearch：专为 AI 助手设计的网页搜索接口**
-  - **内容**：Product Hunt 新上架工具，提供专为 AI Agents 构建的网页搜索接口。
-  - **为什么推给你**：给自制 AI 小工具补充联网搜索能力
-  - [作品](https://www.producthunt.com/products/tinysearch)
-- **[lukasschwab · 工作流 · Claude] HN 热议：别直接按 Claude 官方接口费率付费**
-  - **内容**：Hacker News 热门文章（83 赞），探讨 Claude 接口的计费问题与替代使用思路。
-  - **为什么推给你**：关系到日常使用 Claude 的成本控制
-  - [原文](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) [HN讨论](https://news.ycombinator.com/item?id=50971112)
+- **[sickn33/agentic-awesome-skills · 工作流 · 小工具 · Claude Code · Codex · Cursor · Gemini CLI · MCP] 3,800+ 个可复用 AI 技能库，支持 Claude Code 与 Codex**
+  - **内容**：收录超过 3,823 个可复用 AI Agent 技能，新增 AAS Core 支持本地目录发现、自主选择与计划预览，兼容命令行、插件与扩展接口。
+  - **怎么做的**：支持 Claude Code、Codex、Cursor 和 Gemini CLI，可通过命令行或 MCP 接入。
+  - **为什么推给你**：直接扩充你日常使用的 AI 编程工具技能库，省去重复写提示词。
+  - [GitHub](https://github.com/sickn33/agentic-awesome-skills)
 
 ## 更新
 
-- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex CLI 发布 rust-v0.180.0-alpha.10**
-  - **内容**：OpenAI Codex CLI 发布了 0.180.0-alpha.10 测试版。
-  - **为什么推给你**：关注你常用的 Codex 工具最新动态
-  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10)
-- **[MCP Protocol & SDKs · 工作流 · 小工具 · MCP] MCP Python SDK v2.4.0：新增 OAuth 与 Skills 支持**
-  - **内容**：MCP Python SDK 2.4.0 引入了内置 OAuth 客户端、实验性 Agent Skills 支持、自定义协议扩展点和中间件，支持 Python 3.15 并放弃 Python 3.10。
-  - **为什么推给你**：Agent 工具生态的核心协议更新
-  - [原文](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0)
-- **[rustyardorg/rustyard · 小工具 · MCP] rustyard：自带 MCP 服务的开源 Rust 应用商店**
-  - **内容**：GitHub 新兴项目，提供开源跨平台 Rust 应用商店与包管理器，内置面向 AI 助手的 MCP 服务器与 REST API。
-  - **为什么推给你**：MCP 生态向包管理与应用商店延伸的案例
-  - [GitHub](https://github.com/rustyardorg/rustyard)
-- **[unitycatalog/unitycatalog · 趋势] Unity Catalog：开源的多模态数据与 AI 治理目录**
-  - **内容**：GitHub 今日热门项目（4,222 星），提供面向数据、AI 和 Agents 的开放多模态治理与本体平台。
-  - **为什么推给你**：了解大型 AI 数据治理的开源趋势
-  - [GitHub](https://github.com/unitycatalog/unitycatalog)
+- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex 连发 0.180.0-alpha.11 与 alpha.12**
+  - **内容**：OpenAI Codex CLI 在 12 月 20 日连续发布了 rust-v0.180.0-alpha.11 和 0.180.0-alpha.12 两个预览版本。
+  - **为什么推给你**：跟踪常用 AI 编程工具的 Rust 版本迭代节奏。
+  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12)
 
 ## 观点
 
-- **[f6v · 趋势 · Claude] 科研人员吐槽：Opus 5.5 拒绝处理任何“生物相关”代码**
-  - **内容**：HN 高赞讨论（893 赞 / 308 评论），作者表示在生物医学计算研究中使用 Claude For Science 时频繁遭到模型拒绝。
-  - **为什么推给你**：极佳的 B 站热点话题：AI 过度审查对科研的影响
-  - [HN讨论](https://news.ycombinator.com/item?id=50968353)
-- **[the-shop/mitnc · 趋势 · Claude] 社区出现“MIT + 禁止 Claude”开源协议（MITNC-1.0）**
-  - **内容**：HN 首页高热项目（1,529 赞 / 389 评论），推出名为 MITNC-1.0 的 MIT + NO CLAUDE 协议。
-  - **为什么推给你**：开源社区与 AI 厂商冲突的标志性事件
-  - [GitHub](https://github.com/the-shop/mitnc) [HN讨论](https://news.ycombinator.com/item?id=50966598)
-- **[@mark_k · 趋势] HN 热议：Anthropic 正成为科学自由的最大威胁之一**
-  - **内容**：HN 首页最热讨论（1,808 赞 / 661 评论），围绕 Anthropic 在科研场景下的限制政策展开激烈争论。
-  - **为什么推给你**：今天社区讨论度最高的 AI 趋势话题
-  - [原文](https://twitter.com/mark_k/status/2134189805395120497) [HN讨论](https://news.ycombinator.com/item?id=50965083)
+- **[Hacker News · 趋势 · Gemini] 开发者发现可实时获取所有人的 Gemini 聊天标题**
+  - **内容**：一篇关于获取所有人 Gemini 聊天标题实时数据流的漏洞披露文章登上 HN 首页，引发 70 条评论讨论。
+  - **为什么推给你**：提醒创作者在使用云端 AI 工具时注意隐私与未公开创意的保护。
+  - [原文](https://paul.koeck.dev/writeups/gemini-chat-titles) [HN讨论](https://news.ycombinator.com/item?id=50980867)
+- **[LEXUGE/robotic · 趋势 · Claude] 如何屏蔽 Anthropic 爬虫访问你的网站**
+  - **内容**：在 GitHub 上提供屏蔽 Anthropic 流量的工具项目登上 HN 首页，引发 1,333 点赞和 568 条激烈讨论。
+  - **为什么推给你**：反映创作者与站长对 AI 爬虫抓取数据的持续博弈。
+  - [GitHub](https://github.com/LEXUGE/robotic) [HN讨论](https://news.ycombinator.com/item?id=50976255)
+- **[Hacker News · 趋势] Cloudflare 拦截试图躲避浏览器指纹追踪的用户**
+  - **内容**：关于 Cloudflare 拦截试图规避指纹识别用户的截图讨论登上 HN 首页，获 629 点赞与 319 条评论。
+  - **为什么推给你**：使用自动化工具抓取网页设计素材时需留意反爬策略升级。
+  - [原文](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) [HN讨论](https://news.ycombinator.com/item?id=50975635)
 
 ## Agent 工具动态
 
-- **Codex**：发布 rust-v0.180.0-alpha.10 测试版。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10)
-- **MCP**：Python SDK 升级至 v2.4.0，新增内置 OAuth 客户端、实验性 Agent Skills 支持及扩展中间件，放弃 Python 3.10。；技巧：开发自定义 MCP 工具时可直接调用 mcp.client.oauth 处理鉴权。 [原文](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0)
-- **Antigravity**：社区推出本地创意工作室 craft-flow，支持调用 Google Flow 额度在本地编辑图层、SVG 文字与时间线。；技巧：无需 API 密钥或浏览器插件即可在本地剪辑 AI 生成的视频与音乐素材。 [原文](https://github.com/ZSeven-W/craft-flow)
+- **Codex**：连发 rust-v0.180.0-alpha.11 与 0.180.0-alpha.12 两个预览版，持续推进 Rust 版 CLI 迭代。；技巧：可搭配 agentic-awesome-skills 技能库直接扩展 Codex 的可用任务模板。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12)
 
 ## 我能怎么用
 
-1. **用 Cinetic v3 给下一个 B 站视频做一条 60 帧开场动效**（改进工作流；半天）
-   - **第一步**：打开 https://github.com/Leonxlnx/cinetic 查看安装方式，准备一段 50 字的视频简介交给你的编程助手。
-2. **实测“只靠聊天做 3D 游戏”并录成 B 站短片**（内容选题；30 分钟）
-   - **第一步**：打开 https://www.producthunt.com/products/gamabl 试用 Gamabl，记录从输入第一句话到能玩的全过程。
-3. **在 Antigravity 里试用 craft-flow 编辑 SVG 与视频时间线**（做小工具；半天）
-   - **第一步**：访问 https://github.com/ZSeven-W/craft-flow 拉取项目，测试用 Google Flow 额度生成素材并叠加 SVG 文字。
-4. **整理“Opus 5.5 拒绝生物代码与 MITNC 协议”事件作为行业观察选题**（内容选题；30 分钟）
-   - **第一步**：浏览 https://news.ycombinator.com/item?id=50968353 和 https://github.com/the-shop/mitnc，提炼 3 个核心争议点。
+1. **给 Claude Code 或 Codex 装上现成技能库**（改进工作流；30 分钟）
+   - **第一步**：打开 https://github.com/sickn33/agentic-awesome-skills 查看支持 Claude Code / Codex 的安装说明并挑 2 个技能试用。
+2. **用 knolo-core 打包一份本地设计或剧本设定集**（做小工具；半天）
+   - **第一步**：克隆 https://github.com/HiveForensics-AI/knolo-core，把你常用的配色或剧本设定文档打包并在本地通过 MCP 挂载测试。
+3. **围绕「AI 对话隐私与反爬虫」做一期 B 站科普选题**（内容选题；半天）
+   - **第一步**：结合 Gemini 聊天标题泄露事件与 HN 热议的屏蔽 Anthropic 爬虫项目，拟定一个「你的 AI 对话到底安不安全」的视频开头。
 
 > 自动核验：出处与数字均能在原始素材中找到

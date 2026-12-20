@@ -1,0 +1,512 @@
+{
+ "date": "2026-12-21",
+ "overview": "今天社区聚焦本地运行 AI 与技能库，Codex 连发两个 alpha 版本，HN 热议 Gemini 聊天标题泄露。",
+ "window_text": "最近 48 小时（截止 2026-12-20 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "tip",
+   "title": "3,800+ 个可复用 AI 技能库，支持 Claude Code 与 Codex",
+   "summary": "收录超过 3,823 个可复用 AI Agent 技能，新增 AAS Core 支持本地目录发现、自主选择与计划预览，兼容命令行、插件与扩展接口。",
+   "how": "支持 Claude Code、Codex、Cursor 和 Gemini CLI，可通过命令行或 MCP 接入。",
+   "endorsement": "",
+   "why": "直接扩充你日常使用的 AI 编程工具技能库，省去重复写提示词。",
+   "source": "sickn33/agentic-awesome-skills",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/sickn33/agentic-awesome-skills"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个现成的 AI 技能大合集，装上就能让编程助手直接学会几千种新本领。",
+   "relevance": "你在用 Claude Code 做网页或动画时能直接复用现成技能。",
+   "level": "进阶",
+   "ts": "",
+   "score": 2636.7000000000003,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "无需向量数据库的本地 AI 知识共享框架 knolo-core",
+   "summary": "开源的 AI Agent 知识共享框架，将知识打包为可验证的便携镜像，本地优先且结果确定，无需向量数据库。",
+   "how": "使用 JavaScript 编写，支持按摘要固定版本并在本地通过 MCP 挂载。",
+   "endorsement": "",
+   "why": "本地轻量管理设计资料与剧本设定，方便在多个工具间复用。",
+   "source": "HiveForensics-AI/knolo-core",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/HiveForensics-AI/knolo-core"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [
+    "打包知识为镜像",
+    "通过摘要固定版本",
+    "本地通过 MCP 挂载"
+   ],
+   "platform": "GitHub",
+   "plain": "把资料打包成便携的知识包，AI 助手不用联网或建复杂数据库就能直接读取。",
+   "relevance": "适合你把设计规范或剧本设定打包，随时喂给不同的 AI 工具。",
+   "level": "开发者",
+   "ts": "",
+   "score": 38.800000000000004,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "开发者发现可实时获取所有人的 Gemini 聊天标题",
+   "summary": "一篇关于获取所有人 Gemini 聊天标题实时数据流的漏洞披露文章登上 HN 首页，引发 70 条评论讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "提醒创作者在使用云端 AI 工具时注意隐私与未公开创意的保护。",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50980867"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "有人发现了一个漏洞，能实时看到其他用户跟 Gemini 聊天的标题列表。",
+   "relevance": "用 AI 写剧本或创意时，注意别把敏感信息直接写进对话标题。",
+   "level": "入门",
+   "ts": "2026-12-20T19:52:00+00:00",
+   "score": 759.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Tarry：完全运行在你自己电脑上的个人 AI 助手",
+   "summary": "Product Hunt 新上线的 AI 应用，主打在用户自己的个人电脑上本地运行个人助手。",
+   "how": "",
+   "endorsement": "",
+   "why": "适合需要本地隐私保护的日常辅助场景。",
+   "source": "@PETER (Product Hunt)",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/tarry"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "本地运行个人 AI 助手"
+   ],
+   "platform": "Product Hunt",
+   "plain": "一个装在自己电脑上的私人 AI 助手，不用把数据传到别人的服务器。",
+   "relevance": "如果你在意剧本或素材隐私，可以留意这类本地助手。",
+   "level": "入门",
+   "ts": "2026-12-20T06:19:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex 连发 0.180.0-alpha.11 与 alpha.12",
+   "summary": "OpenAI Codex CLI 在 12 月 20 日连续发布了 rust-v0.180.0-alpha.11 和 0.180.0-alpha.12 两个预览版本。",
+   "how": "",
+   "endorsement": "",
+   "why": "跟踪常用 AI 编程工具的 Rust 版本迭代节奏。",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的命令行编程助手 Codex 连续发布了两个早期测试版本。",
+   "relevance": "如果你在用 Codex 辅助写代码或做小工具，可以关注近期更新。",
+   "level": "开发者",
+   "ts": "2026-12-20T22:34:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "antirez 开源 DeepSeek 4 本地推理引擎 ds4",
+   "summary": "DwarfStar (ds4) 是专为 DeepSeek 4 Flash 和 PRO 打造的原生本地推理引擎，旨在让消费级硬件也能高效运行大模型。",
+   "how": "使用 C 语言编写，支持 Metal、CUDA 和 ROCm 硬件加速。",
+   "endorsement": "",
+   "why": "消费级硬件本地跑大模型的新选择，适合关注本地工作流。",
+   "source": "antirez/ds4",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [
+    "DeepSeek"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/antirez/ds4"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "C 语言原生推理引擎",
+    "支持 Metal / CUDA / ROCm"
+   ],
+   "platform": "GitHub",
+   "plain": "Redis 作者写了一个轻量工具，让普通消费级电脑也能流畅跑 DeepSeek 4 模型。",
+   "relevance": "以后在自己电脑上离线跑大模型写台词或改文案会更轻松。",
+   "level": "开发者",
+   "ts": "",
+   "score": 1252.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "个人交易助手 Vibe-Trading 登上 GitHub 热榜",
+   "summary": "港大团队开源的个人交易 Agent，主打通过一条命令为 AI 助手赋予完整的交易分析与执行能力。",
+   "how": "基于 Python 开发，提供多语言文档与技术报告。",
+   "endorsement": "",
+   "why": "了解社区如何用单命令封装复杂垂直领域的 Agent。",
+   "source": "HKUDS/Vibe-Trading",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/HKUDS/Vibe-Trading"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "一条命令赋予 Agent 交易能力"
+   ],
+   "platform": "GitHub",
+   "plain": "一个帮你自动盯盘和做交易决策的 AI 助手，一条命令就能启动。",
+   "relevance": "了解即可，属于垂直金融领域的 Agent 应用。",
+   "level": "开发者",
+   "ts": "",
+   "score": 2051.5,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "HexStrike AI：让 AI 自动调用 150+ 安全工具",
+   "summary": "开源的高级 MCP 服务器，允许 Claude、GPT 等模型自主运行 150 多种网络安全工具进行自动化渗透测试与漏洞发现。",
+   "how": "基于 Python 构建，通过 MCP 协议连接大模型与安全工具。",
+   "endorsement": "",
+   "why": "展示 MCP 在连接大量专业命令行工具上的扩展能力。",
+   "source": "0x4m4/hexstrike-ai",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude",
+    "GPT"
+   ],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/0x4m4/hexstrike-ai"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "通过 MCP 桥接 150+ 安全工具"
+   ],
+   "platform": "GitHub",
+   "plain": "一个让 AI 助手直接操作一百多种网络安全检测工具的扩展桥梁。",
+   "relevance": "了解即可，偏网络安全测试领域。",
+   "level": "开发者",
+   "ts": "",
+   "score": 807.3000000000001,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "pretrain-index：大模型预训练知识库与轻量图谱",
+   "summary": "Markdown 优先的预训练知识库与轻量级图谱，收录 354 份规范、1,450 条关联边、24 家前沿实验室及 1,104 个已验证信源。",
+   "how": "使用 TypeScript 构建，提供 REST/Scalar API 与 MCP 接口。",
+   "endorsement": "",
+   "why": "适合做技术向内容选题时快速检索大模型信源。",
+   "source": "Sudhendra/pretrain-index",
+   "uses": [
+    "趋势",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Sudhendra/pretrain-index"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Markdown 知识库",
+    "REST API 与 MCP 接口"
+   ],
+   "platform": "GitHub",
+   "plain": "一份整理了 24 家前沿实验室大模型预训练资料的在线知识库。",
+   "relevance": "做 B 站科普视频查大模型技术背景时可以当参考资料库。",
+   "level": "开发者",
+   "ts": "2026-12-19T21:14:00+00:00",
+   "score": 37.7,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "DeepSeek 开源高性能分布式文件系统 3FS",
+   "summary": "DeepSeek 开源的高性能分布式文件系统 3FS 登上 Hacker News 首页，获得 226 点赞与 46 条讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "关注 DeepSeek 团队在底层基础设施上的开源动作。",
+   "source": "deepseek-ai/3fs",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "DeepSeek"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/deepseek-ai/3fs"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50979897"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "高性能分布式文件系统"
+   ],
+   "platform": "GitHub",
+   "plain": "DeepSeek 开源了一套专门用来高速读写海量训练数据的文件管理系统。",
+   "relevance": "了解即可，属于底层基础设施开源。",
+   "level": "开发者",
+   "ts": "2026-12-20T18:22:00+00:00",
+   "score": 678.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "如何屏蔽 Anthropic 爬虫访问你的网站",
+   "summary": "在 GitHub 上提供屏蔽 Anthropic 流量的工具项目登上 HN 首页，引发 1,333 点赞和 568 条激烈讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "反映创作者与站长对 AI 爬虫抓取数据的持续博弈。",
+   "source": "LEXUGE/robotic",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/LEXUGE/robotic"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50976255"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个专门教网站主怎么把 Claude 背后公司的网页抓取程序拦在门外的项目。",
+   "relevance": "如果你有自己的作品集网站且不想被 AI 抓取，可以留意。",
+   "level": "开发者",
+   "ts": "2026-12-20T12:37:00+00:00",
+   "score": 3999.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Cloudflare 拦截试图躲避浏览器指纹追踪的用户",
+   "summary": "关于 Cloudflare 拦截试图规避指纹识别用户的截图讨论登上 HN 首页，获 629 点赞与 319 条评论。",
+   "how": "",
+   "endorsement": "",
+   "why": "使用自动化工具抓取网页设计素材时需留意反爬策略升级。",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50975635"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "网络安全服务商 Cloudflare 被曝出开始拦截那些刻意隐藏浏览器特征的访客。",
+   "relevance": "了解即可，做网页自动化或爬虫时可能会遇到拦截。",
+   "level": "入门",
+   "ts": "2026-12-20T11:13:00+00:00",
+   "score": 1887.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Codex",
+   "change": "连发 rust-v0.180.0-alpha.11 与 0.180.0-alpha.12 两个预览版，持续推进 Rust 版 CLI 迭代。",
+   "tip": "可搭配 agentic-awesome-skills 技能库直接扩展 Codex 的可用任务模板。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "给 Claude Code 或 Codex 装上现成技能库",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/sickn33/agentic-awesome-skills 查看支持 Claude Code / Codex 的安装说明并挑 2 个技能试用。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/sickn33/agentic-awesome-skills"
+    }
+   ]
+  },
+  {
+   "title": "用 knolo-core 打包一份本地设计或剧本设定集",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "克隆 https://github.com/HiveForensics-AI/knolo-core，把你常用的配色或剧本设定文档打包并在本地通过 MCP 挂载测试。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/HiveForensics-AI/knolo-core"
+    }
+   ]
+  },
+  {
+   "title": "围绕「AI 对话隐私与反爬虫」做一期 B 站科普选题",
+   "use": "趋势",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "结合 Gemini 聊天标题泄露事件与 HN 热议的屏蔽 Anthropic 爬虫项目，拟定一个「你的 AI 对话到底安不安全」的视频开头。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Product Hunt 上线本地个人助手 Tarry，主打在自己电脑上跑 AI",
+   "GitHub 热榜涌现本地推理引擎 ds4 与无向量库知识打包工具 knolo-core",
+   "DeepSeek 开源高性能分布式文件系统 3FS 登上 HN 首页"
+  ],
+  "tips": [
+   "agentic-awesome-skills 汇总 3,823+ 个可复用技能，支持 Claude Code 与 Codex",
+   "OpenAI Codex 连续发布 0.180.0-alpha.11 与 alpha.12 两个预览版"
+  ],
+  "agents": [
+   "Codex 发布 0.180.0-alpha.11 与 alpha.12，持续推进 Rust 版命令行工具迭代"
+  ]
+ },
+ "routes": [
+  "本地知识打包 → 通过 MCP 挂载 → 供 AI 助手直接调用"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 5124,
+  "completion_tokens": 4336,
+  "total_tokens": 10097,
+  "est_usd": 0.045
+ }
+}
