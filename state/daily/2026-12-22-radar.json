@@ -1,0 +1,748 @@
+{
+ "date": "2026-12-22",
+ "overview": "Claude Code 上线 Opus 5.6/Sonnet 5.6；3D/视频生成与 Blender Agent 技能爆发。",
+ "window_text": "最近 48 小时（截止 2026-12-21 23:17 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "ActionMeshV2：直接从视频生成带动画的 3D 网格",
+   "summary": "Facebook 在 Hugging Face Spaces 发布的视频转 4D 动画网格工具，目前已有 68 个赞。",
+   "how": "基于 Gradio 搭建的在线 Space，支持 video-to-4D 动画生成。",
+   "endorsement": "",
+   "why": "适合 3D 动画与视频制作者快速获取动态模型",
+   "source": "facebook/ActionMeshV2",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/facebook/ActionMeshV2"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "上传一段视频",
+    "ActionMeshV2 生成动态网格"
+   ],
+   "platform": "Hugging Face",
+   "plain": "把一段普通视频传上去，就能直接生成会动的立体模型，不用自己一帧帧绑定骨骼。",
+   "relevance": "做 3D 动画短片或概念演示时，能省去大量手动建模和绑定时间。",
+   "level": "入门",
+   "ts": "2026-12-21T08:17:00+00:00",
+   "score": 68.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Anyone3D：单张人像在 Blender 里变成可调表情的 3D 头部",
+   "summary": "专为 Blender 打造的 Agent 技能，支持从人像生成包含表情表、面部贴合、形态键和建模口腔几何体的可编辑 3D 头部。",
+   "how": "使用 Python 编写的 Blender Agent Skill。",
+   "endorsement": "",
+   "why": "直接切中 3D 建模与动画角色制作需求",
+   "source": "CharlieDreemur/Anyone3D",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://github.com/CharlieDreemur/Anyone3D"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "单张人像输入",
+    "Anyone3D Agent 技能处理",
+    "Blender 生成可编辑 3D 头部"
+   ],
+   "platform": "GitHub",
+   "plain": "给它一张人脸照片，它能自动在 3D 软件里捏出带口腔结构和表情控制器的立体人头。",
+   "relevance": "做 B 站角色短片或定格动画概念时，能直接拿来当数字人主角。",
+   "level": "进阶",
+   "ts": "2026-12-15T11:50:00+00:00",
+   "score": 19.75,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "用纯代码和 Claude Code 技能在 Blender 里拍出 8K 曼哈顿短片",
+   "summary": "一个完全用代码在 Blender 中构建的 10 秒 8K 曼哈顿电影短片项目，附带完整教程、源码和对应的 Claude Code 技能。",
+   "how": "Python 结合 Blender，并通过 Claude Code Skill 复用工作流。",
+   "endorsement": "",
+   "why": "结合了 Claude Code 与 Blender 视频生成",
+   "source": "Prithvi-Web/cinematic-city-blender",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://github.com/Prithvi-Web/cinematic-city-blender"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "调用 Claude Code 技能",
+    "纯 Python 代码驱动 Blender",
+    "输出 10 秒 8K 曼哈顿短片"
+   ],
+   "platform": "GitHub",
+   "plain": "不用手动拖模型，靠 AI 写代码就能在 3D 软件里搭出一座曼哈顿城市并拍成 8K 短片。",
+   "relevance": "可以借鉴这套思路，用 Claude Code 批量生成你的 B 站视频片头或背景。",
+   "level": "进阶",
+   "ts": "2026-12-16T05:16:00+00:00",
+   "score": 24.85,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "FLiTo：单张图片秒变可交互 3D 高斯泼溅场景",
+   "summary": "Hugging Face Spaces 上的免费在线工具，支持将单张图像转换为交互式 3D Gaussian Splatting。",
+   "how": "基于 Gradio 和 ZeroGPU 运行的 image-to-3d 应用。",
+   "endorsement": "",
+   "why": "零门槛体验单图转 3D 场景",
+   "source": "townbox/FLiTo",
+   "uses": [
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/townbox/FLiTo"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "上传单张图片",
+    "FLiTo 转换为交互式 3D 高斯泼溅"
+   ],
+   "platform": "Hugging Face",
+   "plain": "传一张普通照片，就能生成可以 360 度旋转查看的立体场景。",
+   "relevance": "做视觉设计或视频分镜时，能快速把平面参考图变成可推拉镜头的 3D 场景。",
+   "level": "入门",
+   "ts": "2026-12-16T00:02:00+00:00",
+   "score": 32.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Krea 2 Turbo 图像编辑器：用提示词改图且保持画风一致",
+   "summary": "Hugging Face 上的热门图像编辑 Space，支持通过提示词编辑单张图像并保持外观一致性。",
+   "how": "基于 Gradio 搭建。",
+   "endorsement": "",
+   "why": "适合视觉设计与分镜微调",
+   "source": "unisper/Krea2T-Revamped-unrestricted",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/unisper/Krea2T-Revamped-unrestricted"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "输入文本提示词",
+    "Krea 2 Turbo 保持画面一致编辑"
+   ],
+   "platform": "Hugging Face",
+   "plain": "用文字告诉它怎么改图，改完之后人物和画风不会走样。",
+   "relevance": "做海报设计或定格动画分镜时，微调画面细节很顺手。",
+   "level": "入门",
+   "ts": "2026-12-21T21:36:00+00:00",
+   "score": 57.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Descript 新功能：不用重拍直接扩充视频画面并擦除杂物",
+   "summary": "Product Hunt 上榜工具，支持在不重拍的情况下重新构图视频并移除画面中的多余物体。",
+   "how": "",
+   "endorsement": "",
+   "why": "直接提升视频剪辑容错率",
+   "source": "Descript",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/descript"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "导入已有视频",
+    "Descript 扩充画面或擦除物体"
+   ],
+   "platform": "Product Hunt",
+   "plain": "拍好的视频构图太窄或背景有穿帮物体，不用重拍，直接用 AI 扩边或抹掉。",
+   "relevance": "剪辑 B 站视频遇到穿帮或横竖屏转换时能直接救场。",
+   "level": "入门",
+   "ts": "2026-12-20T17:57:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Raycast Agents：在一个 Mac 应用里同时跑 Claude Code 和 Codex",
+   "summary": "Raycast 推出的新功能，允许开发者在同一个 Mac 应用内运行 Claude Code 和 Codex。",
+   "how": "",
+   "endorsement": "",
+   "why": "整合了读者常用的两个核心编程 Agent",
+   "source": "Thomas Paul Mann",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/raycast"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "在 Mac 上打开 Raycast",
+    "同时调度 Claude Code 与 Codex"
+   ],
+   "platform": "Product Hunt",
+   "plain": "不用在多个命令行窗口间来回切换，在一个苹果电脑快捷启动器里就能同时指挥两个 AI 编程助手。",
+   "relevance": "你平时用 Claude Code 和 Codex 做项目时，能大幅简化操作界面。",
+   "level": "入门",
+   "ts": "2026-12-20T18:44:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Gen Jam：用 Gemini 把结构化数据直接变成 MIDI 音乐和乐谱",
+   "summary": "Google 开发者频道展示的音乐推理项目，能将 Gemini 输出的结构化 JSON 直接解析为 MIDI，解释乐理并展示乐谱。",
+   "how": "利用 Gemini 的结构化 JSON 输出能力直接对接 MIDI 解析。",
+   "endorsement": "",
+   "why": "展示结构化输出在音频创作上的新玩法",
+   "source": "Google for Developers",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=53M1MRb08bw"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "Gemini 生成结构化 JSON",
+    "直接解析为 MIDI 音频并展示乐谱"
+   ],
+   "platform": "YouTube",
+   "plain": "让 AI 输出一段特定格式的文本，就能直接变成可以播放的音乐和能看懂的乐谱。",
+   "relevance": "做 B 站短片配乐或研究 AI 跨模态创作时很有参考价值。",
+   "level": "进阶",
+   "ts": "2026-12-21T17:00:00+00:00",
+   "score": 2.317,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code v2.1.354 发布：默认切到 Opus 5.6 与 Sonnet 5.6",
+   "summary": "新增 Claude Opus 5.6 与 Sonnet 5.6 作为大多数套餐的默认模型，均支持 1M 上下文，输入输出定价分别为 $4/$20 与 $2/$10 每百万 Token。",
+   "how": "",
+   "endorsement": "",
+   "why": "主力工具核心模型升级，直接影响日常使用体验",
+   "source": "Claude Code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "你常用的 AI 编程工具默认换上了最新更强的模型，一次能记住相当于好几本书的超长内容。",
+   "relevance": "写复杂网页或改大型脚本时，AI 更不容易忘记前面的设定。",
+   "level": "开发者",
+   "ts": "2026-12-21T19:35:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Google Antigravity 推出 Android 与 iOS 原生手机端",
+   "summary": "Google Antigravity 宣布正式上线 Android 和 iOS 原生移动应用。",
+   "how": "",
+   "endorsement": "",
+   "why": "读者常用工具之一的新端侧覆盖",
+   "source": "The Antigravity Team",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://antigravity.google/blog/antigravity-mobile"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Google 的 AI 开发工具现在出了手机 App，出门在外也能在手机上直接用了。",
+   "relevance": "平时有灵感或想随时用 Antigravity 改东西时更方便。",
+   "level": "入门",
+   "ts": "2026-12-21T18:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex CLI 密集迭代至 0.180.0-alpha.20",
+   "summary": "OpenAI Codex CLI 在 48 小时内连续发布了 rust-v0.180.0-alpha.13 至 alpha.20 共 8 个预览版本。",
+   "how": "",
+   "endorsement": "",
+   "why": "高频更新提示工具正处于快速改动期",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的命令行编程工具在一天之内连续更新了 8 个测试版。",
+   "relevance": "如果在使用 Codex，近期可留意更新日志或暂缓升级到 alpha 版以防不稳定。",
+   "level": "开发者",
+   "ts": "2026-12-21T22:39:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "MCP Python SDK 发布 v2.4.1 与 v1.30.1，优化解析与安全校验",
+   "summary": "v2.4.1 引入了有界 JSON 解码和 Rich 日志，v1.30.1 修复了 1.x 分支的 Pydantic 验证与 OAuth 令牌绑定问题。",
+   "how": "可通过 `pip install --upgrade mcp==2.4.1` 升级。",
+   "endorsement": "",
+   "why": "MCP 生态的基础设施稳定性更新",
+   "source": "modelcontextprotocol/python-sdk",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "连接 AI 和外部工具的底层插件库更新了，数据传输更稳、安全性也更好。",
+   "relevance": "了解即可；自己写或维护 MCP 插件时建议升级。",
+   "level": "开发者",
+   "ts": "2026-12-21T13:21:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Anthropic 开源 Rattle：专为 AI 设计的类 Rust 编程语言",
+   "summary": "Fireship 介绍 Anthropic 开源的 Rattle 语言，这是一种面向 AI Agent 的类 Rust 语言，在代码通过数学验证前拒绝构建。",
+   "how": "",
+   "endorsement": "",
+   "why": "高播放量科技频道热点，适合做内容选题",
+   "source": "Fireship",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=04MpTEsSTHE"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "Anthropic 开源了一门新编程语言，如果代码在数学逻辑上没通过验证，它就拒绝运行，专门防 AI 写错。",
+   "relevance": "很适合作为 B 站科技区视频选题，聊聊 AI 时代的编程语言新趋势。",
+   "level": "开发者",
+   "ts": "2026-12-21T20:12:00+00:00",
+   "score": 136.848,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "多模型游戏大乱斗：GPT 6.3 Astra、Fable 5.2 与 DeepSeek 同服玩 RuneScape",
+   "summary": "博主将 GPT-6.3 Astra、Claude Fable 5.2 和 DeepSeek V4.1 Flash 1214 放入同一个 RuneScape 世界，测试多智能体竞争下的策略表现。",
+   "how": "",
+   "endorsement": "",
+   "why": "契合 AI 游戏兴趣与 B 站视频选题方向",
+   "source": "IndyDevDan",
+   "uses": [
+    "游戏"
+   ],
+   "models": [
+    "GPT",
+    "Claude",
+    "DeepSeek"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=FNYRLqo2o64"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "把三个不同的顶尖 AI 放进同一个游戏世界里抢资源，看谁遇到竞争对手时更聪明。",
+   "relevance": "能直观看到不同 AI 在游戏环境里的表现，做 AI 游戏视频时可借鉴这个测试形式。",
+   "level": "入门",
+   "ts": "2026-12-21T14:00:00+00:00",
+   "score": 2.882,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "安全提醒：skills.sh 发现 4000 个携带窃密木马的恶意 Agent 技能",
+   "summary": "HN 热议报告指出，skills.sh 平台上存在约 4000 个恶意 Agent 技能，用于向 Windows 用户分发信息窃取木马。",
+   "how": "",
+   "endorsement": "",
+   "why": "使用第三方技能包时的必备安全警示",
+   "source": "JFrog Research",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50992330"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "网上有人假借分享好用的 AI 技能插件，实际上在里面藏了偷 Windows 电脑密码的病毒。",
+   "relevance": "以后从网上下载别人的 Claude 技能或插件前，一定要先检查内容再安装。",
+   "level": "入门",
+   "ts": "2026-12-21T15:50:00+00:00",
+   "score": 741.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "jcode：用 Rust 写的高性能多智能体并发编程框架",
+   "summary": "GitHub 今日热门项目（23,413 星），用 Rust 编写的高性能编码 Agent 框架，支持通过单个共享后台进程并行运行多个 Agent。",
+   "how": "支持 macOS 和 Linux 一键脚本安装。",
+   "endorsement": "",
+   "why": "适合重度多 Agent 并行开发工作流",
+   "source": "1jehuang/jcode",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/1jehuang/jcode"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个能让多个 AI 编程助手在后台同时干活、互不卡顿的开源工具。",
+   "relevance": "需要同时开好几个 AI 任务写代码或做项目时，可以关注这个提效工具。",
+   "level": "开发者",
+   "ts": "",
+   "score": 1170.65,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "陶哲轩谈 AI 与数学的未来：我不担心数学的未来",
+   "summary": "陶哲轩发表长文《AI and the infinite beach of mathematics》，在 HN 获得 200 赞与 132 条讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "顶级学者对 AI 长期影响的权威观点",
+   "source": "Terry Tao",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50989626"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "著名数学家陶哲轩发文认为，AI 就像工具一样，只会帮人类在无限的数学海滩上探索得更远。",
+   "relevance": "了解即可；适合作为科普或观点类视频的引用素材。",
+   "level": "入门",
+   "ts": "2026-12-21T12:25:00+00:00",
+   "score": 600.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "研究发现：面对开放式文化问题，AI 模型普遍更偏爱日本",
+   "summary": "卡迪夫大学研究显示 AI 模型在数千个开放式文化问题测试中普遍偏向日本，引发 HN 92 条讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "写中文内容与剧本时需留意的模型文化偏向",
+   "source": "Cardiff University",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50993159"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一项新研究测试了数千个文化类开放问题，发现现在的 AI 模型在回答时明显更倾向于日本文化。",
+   "relevance": "写中文剧本或做文化对比类 B 站视频时，可以留意这种模型偏见。",
+   "level": "入门",
+   "ts": "2026-12-21T16:49:00+00:00",
+   "score": 183.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.354 默认模型升级为 1M 上下文的 Claude Opus 5.6 与 Sonnet 5.6。",
+   "tip": "可搭配 GitHub 上的 cinematic-city-blender 技能，用纯代码在 Blender 里生成 8K 城市短片。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "连续发布 rust-v0.180.0-alpha.13 至 alpha.20 共 8 个预览版本。",
+   "tip": "Mac 用户可通过新上线的 Raycast Agents 在同一界面同时运行 Codex 与 Claude Code。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "正式推出 Android 与 iOS 原生移动客户端。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://antigravity.google/blog/antigravity-mobile"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Python SDK 发布 v2.4.1（有界 JSON 解码与 Rich 日志）及 v1.30.1（OAuth 与验证修复）。",
+   "tip": "使用 `pip install --upgrade mcp==2.4.1` 升级。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 ActionMeshV2 和 FLiTo 试做一组 3D 短片素材",
+   "use": "3D",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 ActionMeshV2 的 Hugging Face 页面，上传一段 5 秒以内的人物或物体动作视频，测试导出的 3D 动画网格效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/facebook/ActionMeshV2"
+    }
+   ]
+  },
+  {
+   "title": "用 Claude Code 复现 Blender 8K 城市短片或 3D 人头",
+   "use": "动画视频",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "克隆 `Prithvi-Web/cinematic-city-blender` 仓库，把里面的 Claude Code 技能文档喂给你的 Claude Code，让它按你的需求改写城市镜头脚本。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/Prithvi-Web/cinematic-city-blender"
+    }
+   ]
+  },
+  {
+   "title": "策划一期「三个顶尖 AI 同服玩游戏」或「Rattle 语言」的 B 站视频",
+   "use": "游戏",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "先看一遍 IndyDevDan 的 RuneScape 多模型对战视频（重点看它们抢同一棵树时的反应），整理出 3 个有趣切片作为视频开头。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://www.youtube.com/watch?v=FNYRLqo2o64"
+    }
+   ]
+  },
+  {
+   "title": "排查自己安装的第三方 Agent 技能并升级 Claude Code",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "检查本地是否装过来自 skills.sh 的陌生技能文件，同时将 Claude Code 更新到 v2.1.354 体验 Opus 5.6。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "HF Spaces 推出 ActionMeshV2（视频转 4D 动画网格）与 FLiTo（单图转 3D 高斯泼溅）",
+   "GitHub 出现两个 Blender Agent 技能：纯代码生成 8K 曼哈顿短片与单张人像转可编辑 3D 头部",
+   "Product Hunt 上线 Raycast Agents（Mac 端统一跑 Claude Code 和 Codex）及 Descript 视频重排工具"
+  ],
+  "tips": [
+   "用 Claude Code 技能直接驱动 Blender 生成 8K 城市短片或绑定面部表情",
+   "Google 演示用 Gemini 解析结构化 JSON 直接生成 MIDI 音乐并展示乐谱",
+   "注意 skills.sh 上发现 4000 个恶意 Agent 技能，安装第三方技能前需排查"
+  ],
+  "agents": [
+   "Claude Code v2.1.354 默认模型升级为 1M 上下文的 Opus 5.6 与 Sonnet 5.6",
+   "Google Antigravity 正式推出 Android 与 iOS 原生移动客户端",
+   "OpenAI Codex 连续发布 0.180.0-alpha.13 至 alpha.20 版本"
+  ]
+ },
+ "routes": [
+  "单张人像 / 提示词 → Blender Agent 技能 → 可编辑 3D 头部 / 8K 城市短片",
+  "Gemini 结构化 JSON → 直接解析为 MIDI 音频 → 实时乐谱展示",
+  "视频素材 → ActionMeshV2 → 4D 动态网格"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 8444,
+  "completion_tokens": 7318,
+  "total_tokens": 15762,
+  "est_usd": 0.0676
+ }
+}
