@@ -1,0 +1,759 @@
+{
+ "date": "2026-12-23",
+ "overview": "AI 动画与设计工具大爆发：一站式动效工具箱和可拆图层的 Nano Banana 3 值得重点看。",
+ "window_text": "最近 48 小时（截止 2026-12-22 23:17 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "ai-motion-studio：专为编程助手打造的 AI 动效与 3D 工具箱",
+   "summary": "在 GitHub 新兴榜获得 446 星，将 Manim 等 38 个开源动态图形、3D、CAD 和音频工具接入编码代理。",
+   "how": "基于 Shell 脚本将 38 个开源工具 wired 给 coding agents。",
+   "endorsement": "",
+   "why": "直接扩充你的动效与视频自动化工具库。",
+   "source": "gmidave/ai-motion-studio",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://github.com/gmidave/ai-motion-studio"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "编码助手",
+    "ai-motion-studio",
+    "调用 38 个开源音视频与 3D 工具"
+   ],
+   "platform": "GitHub",
+   "plain": "把 38 个开源的视频、3D、配音和音效工具打包，直接让你的 AI 编程助手调用。",
+   "relevance": "跟你常用的 motion-studio 高度契合，能直接扩展视频和 3D 能力。",
+   "level": "进阶",
+   "ts": "2026-12-17T21:32:00+00:00",
+   "score": 22.3,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Eleven Lipsync：让视频里每个说话人的口型精准对齐配音",
+   "summary": "ElevenLabs 在 Product Hunt 推出的新工具，可将视频中各说话人的唇部动作与配音音频进行匹配。",
+   "how": "",
+   "endorsement": "",
+   "why": "解决短片配音口型对不上的痛点。",
+   "source": "Product Hunt / ElevenLabs",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/elevenlabs"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "上传配音音频",
+    "Eleven Lipsync",
+    "匹配说话人口型"
+   ],
+   "platform": "Product Hunt",
+   "plain": "给视频换配音时，自动让画面里每个人的嘴型跟新声音对上。",
+   "relevance": "做双语讲解或短片二次配音时非常实用。",
+   "level": "入门",
+   "ts": "2026-12-21T12:58:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Krea 2 Turbo Studio：保持画风一致的图片编辑与生成器",
+   "summary": "Hugging Face 热门 Space（61 likes），支持根据提示词编辑单张图像并保持视觉风格一致。",
+   "how": "基于 Gradio 部署在 Hugging Face Spaces。",
+   "endorsement": "",
+   "why": "打开即用的视觉改图工具。",
+   "source": "unisper/Krea2-Studio",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/unisper/Krea2-Studio"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "输入单张图片与提示词",
+    "Krea 2 Turbo Studio",
+    "保持风格一致地编辑或生成"
+   ],
+   "platform": "Hugging Face",
+   "plain": "在网页上直接用文字修改图片，而且改完后整体画风不会跑偏。",
+   "relevance": "做海报或分镜时用来快速改图很方便。",
+   "level": "入门",
+   "ts": "2026-12-22T20:31:00+00:00",
+   "score": 61.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Suno Studio 2.1：增强对视频、人声与创作工具的控制",
+   "summary": "Suno 在 Product Hunt 发布 2.1 版本，提供更多针对视频、人声和工具的控制能力。",
+   "how": "",
+   "endorsement": "",
+   "why": "提升短片配乐的可控性。",
+   "source": "Product Hunt / Suno",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/suno"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "AI 音乐平台 Suno 升级，现在对视频搭配和人声细节有更细的控制。",
+   "relevance": "做 B 站短片背景音乐和人声配乐时可以试试。",
+   "level": "入门",
+   "ts": "2026-12-21T19:59:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Hyvector：用 AI 辅助打造的现代网页端 SVG 矢量编辑器",
+   "summary": "作者耗时六年并在 AI 大幅辅助下完成的 2D 矢量图形编辑器，在 Show HN 获得 43 分。",
+   "how": "",
+   "endorsement": "",
+   "why": "契合你的 SVG 动画与视觉设计工作。",
+   "source": "jansan / Show HN",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://news.ycombinator.com/item?id=51003559"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "一个历时六年打磨、在 AI 帮助下完成的在线矢量图编辑工具。",
+   "relevance": "你平时做 SVG 动画和网页设计时多了一个新编辑器。",
+   "level": "入门",
+   "ts": "2026-12-22T08:44:00+00:00",
+   "score": 129.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Distilled KokoroTTS：仅 0.7 MB 的超快免费语音合成工具",
+   "summary": "基于蒸馏版 KokoroTTS 的免费在线工具，体积仅 0.7 MB，生成速度达实时播放的 600–1200 倍。",
+   "how": "",
+   "endorsement": "",
+   "why": "极轻量且快速的免费配音工具。",
+   "source": "mesmertech / Show HN",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://mesmer.tools/free-tools/tts-generator"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51000025"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一个体积不到 1 兆的网页配音工具，生成语音的速度比实时播放快几百倍。",
+   "relevance": "写完中文或英文脚本后可以零成本快速试听配音效果。",
+   "level": "入门",
+   "ts": "2026-12-22T00:48:00+00:00",
+   "score": 693.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "阿波罗 11 号指挥中心混音：浏览器实时生成的专注背景音",
+   "summary": "在浏览器中实时生成音乐，并与阿波罗 11 号任务控制中心的真实录音混合，适合深度专注。",
+   "how": "",
+   "endorsement": "",
+   "why": "创作时的优质沉浸式背景音。",
+   "source": "prototo3 / Show HN",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://apollo.rokas.dev/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51006898"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "打开网页就能听，把浏览器实时生成的轻音乐和阿波罗 11 号登月真实通话混在一起。",
+   "relevance": "写剧本或剪辑视频时当专注白噪音很合适。",
+   "level": "入门",
+   "ts": "2026-12-22T14:07:00+00:00",
+   "score": 189.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "ox：发一条报错短信就能自动收到代码修改请求",
+   "summary": "Product Hunt 上线的新工具，主打“发短信报 Bug，自动生成 Pull Request”。",
+   "how": "",
+   "endorsement": "",
+   "why": "简化小项目的远程修 Bug 流程。",
+   "source": "Product Hunt / shyam verma",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/ox"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "遇到程序 Bug 时直接发条消息，AI 就会帮你改好代码并提交修改。",
+   "relevance": "做小工具遇到报错时，不用守在电脑前也能修。",
+   "level": "开发者",
+   "ts": "2026-12-21T16:43:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "skyphone：用语音和文字实时遥控你的安卓手机",
+   "summary": "单文件 Rust 命令行工具，通过 WebRTC 将安卓屏幕实时传输给 ChatGPT 的 Skydive 引擎并执行指令。",
+   "how": "Rust CLI + ADB + WebRTC + ChatGPT Skydive。",
+   "endorsement": "",
+   "why": "展示手机端 AI 实时控制的新玩法。",
+   "source": "qybaihe/skyphone",
+   "uses": [
+    "小工具"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://github.com/qybaihe/skyphone"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "手机屏幕通过 WebRTC 推流",
+    "skyphone (Rust)",
+    "ChatGPT Skydive 实时执行语音或文字指令"
+   ],
+   "platform": "GitHub",
+   "plain": "一个电脑端小工具，能把安卓手机画面传给 ChatGPT，让它直接帮你点手机。",
+   "relevance": "了解即可，适合需要手机自动化操作的人。",
+   "level": "开发者",
+   "ts": "2026-12-20T16:38:00+00:00",
+   "score": 38.7,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Nano Banana 3 发布：支持一键拆图层与精准控制字体配色",
+   "summary": "Google 官方视频展示了 Nano Banana 3 的新能力：分离任意元素、将图片拆分为图层以及颜色和字体控制。",
+   "how": "",
+   "endorsement": "",
+   "why": "直接提升海报与 UI 视觉设计效率。",
+   "source": "Google for Developers",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=tEteIRs6ma8"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "Google 最新图像模型不仅能抠出任意物体，还能把整张图拆成独立图层，并控制文字和配色。",
+   "relevance": "做海报和网页视觉设计时，拆图层功能能省掉大量抠图时间。",
+   "level": "入门",
+   "ts": "2026-12-22T17:00:00+00:00",
+   "score": 9.155,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "MengTo/Skills：开源给设计师和独立开发者的 Agent 技能包",
+   "summary": "GitHub 日榜热门（13,128 星），提供适用于 Codex、Claude 和 Cursor 的技能包，覆盖落地页、游戏与短片制作。",
+   "how": "将开源的 Agent Skills 直接提供给 AI 编程助手使用。",
+   "endorsement": "",
+   "why": "完美匹配你的视觉设计、游戏与短片创作需求。",
+   "source": "MengTo/Skills",
+   "uses": [
+    "游戏",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Codex",
+    "Cursor"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/MengTo/Skills"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "DesignCode 创始人把做网页、游戏和短片的 AI 提示词与技能模板全部开源了。",
+   "relevance": "你可以直接把这些技能喂给 Codex 或 Claude，做出更好看的页面和游戏。",
+   "level": "进阶",
+   "ts": "",
+   "score": 656.4000000000001,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "scenario-labs/skills：用 MCP 驱动 Blender、Unity 等制作 3D 与音视频",
+   "summary": "GitHub 日榜项目（5,963 星），通过 Scenario MCP 保持角色与品牌一致性，并驱动 Blender、Maya、ZBrush、Unreal 和 Unity。",
+   "how": "通过 Scenario MCP 连接各类 3D 与游戏引擎。",
+   "endorsement": "",
+   "why": "打通 AI 生成与专业 3D 软件的自动化流程。",
+   "source": "scenario-labs/skills",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/scenario-labs/skills"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一套专门的技能包，让 AI 助手能自动选模型、先算价格，并直接操作 Blender 等专业 3D 软件。",
+   "relevance": "做 3D 场景和游戏素材时，能让角色和品牌风格保持统一。",
+   "level": "开发者",
+   "ts": "",
+   "score": 298.15000000000003,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "unrefuse：当 Claude Code 拒绝回答时自动切换模型",
+   "summary": "Show HN 热门项目（136 分），支持 Pi、Claude Code 和 OpenCode，在触发模型拒答时自动切换。",
+   "how": "",
+   "endorsement": "",
+   "why": "解决近期模型拒答率上升导致的开发中断问题。",
+   "source": "day50-dev/unrefuse",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/day50-dev/unrefuse"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51001491"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个给 AI 编程助手装的小插件，遇到模型“耍脾气拒答”时自动帮你换另一个工具继续干活。",
+   "relevance": "用 Claude Code 写东西或做项目被卡住时能派上用场。",
+   "level": "开发者",
+   "ts": "2026-12-22T03:39:00+00:00",
+   "score": 408.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "t3code：用手机扫码在 30 秒内接管 Claude Code 或 Codex",
+   "summary": "GitHub 新兴项目（460 星），提供云端终端与扫码配对功能，可在手机或任意电脑上接管运行中的会话。",
+   "how": "云端终端 + 扫码配对。",
+   "endorsement": "",
+   "why": "提升使用 Claude Code 和 Codex 的灵活性。",
+   "source": "bharinosha/t3code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/bharinosha/t3code"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "出门在外时，用手机扫个码就能远程继续操作电脑上正在跑的 AI 编程任务。",
+   "relevance": "不用一直坐在电脑前等 AI 跑完代码了。",
+   "level": "进阶",
+   "ts": "2026-12-18T20:07:00+00:00",
+   "score": 23.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 发布 v2.1.356，专注修复 Bug 与提升稳定性",
+   "summary": "2026-12-22 连续发布 v2.1.355 与 v2.1.356，更新日志均为 Bug 修复与可靠性改进。",
+   "how": "",
+   "endorsement": "",
+   "why": "保持主力编程工具处于最新稳定状态。",
+   "source": "Claude Code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Anthropic 的命令行编程助手连发两个小版本，主要是修补问题、让运行更稳。",
+   "relevance": "日常使用 Claude Code 建议更新一下。",
+   "level": "开发者",
+   "ts": "2026-12-22T18:45:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex CLI 密集迭代至 rust-v0.181.0-alpha.3",
+   "summary": "OpenAI Codex CLI 在 12 月 22 日连续发布 0.180.0-alpha.23 至 0.181.0-alpha.3 共十个测试版本。",
+   "how": "",
+   "endorsement": "",
+   "why": "跟踪 Codex CLI 的活跃开发进度。",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的命令行编程工具正在高频更新测试版，一天内连发十个版本。",
+   "relevance": "了解即可，除非你在测试最新 alpha 版。",
+   "level": "开发者",
+   "ts": "2026-12-22T22:56:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "HN 热议：因为安全护栏变化，大家从 Claude Code 迁往了哪里？",
+   "summary": "Ask HN 获 1240 分与 507 条评论，作者因近期护栏调整不再信任模型写安全代码，询问社区迁移方案。",
+   "how": "",
+   "endorsement": "",
+   "why": "紧跟社区真实痛点，适合做内容选题。",
+   "source": "fnoef / Hacker News",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51002896"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "很多开发者吐槽最近 Claude 管得太严、不太敢用来写安全代码，开始讨论换用什么替代工具。",
+   "relevance": "这是个很好的 B 站视频选题角度，聊聊大家对 AI 限制变多的真实反应。",
+   "level": "入门",
+   "ts": "2026-12-22T07:21:00+00:00",
+   "score": 3720.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Fireship 实测 Opus 与 Sonnet 5.6：能力很强，但拒绝清单也变长了",
+   "summary": "播放量超 30 万的视频，评测 Opus 和 Sonnet 5.6 的实际表现以及不断增长的拒答清单。",
+   "how": "",
+   "endorsement": "",
+   "why": "直观了解最新模型的边界与社区槽点。",
+   "source": "Fireship",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "知名技术博主实测 Anthropic 最新模型，发现它虽然厉害，但拒绝回答的问题越来越多。",
+   "relevance": "可以看看他怎么吐槽和演示，作为你做技术科普视频的参考。",
+   "level": "入门",
+   "ts": "2026-12-22T20:12:00+00:00",
+   "score": 153.183,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Sergey Levine 访谈：大模型公司会吞并机器人行业吗？",
+   "summary": "Physical Intelligence 联合创始人 Sergey Levine 在 Dwarkesh Patel 播客中讨论大厂与机器人行业的未来。",
+   "how": "",
+   "endorsement": "",
+   "why": "把握具身智能与大模型竞争的长期趋势。",
+   "source": "Dwarkesh Patel",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=ZEheHVY89Iw"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "机器人与强化学习领域的大牛做客播客，探讨未来机器人赛道会不会被几家 AI 巨头通吃。",
+   "relevance": "了解即可，适合当长视频背景音拓展视野。",
+   "level": "入门",
+   "ts": "2026-12-22T17:45:00+00:00",
+   "score": 46.295,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "发布 v2.1.356，修复 Bug 并提升稳定性；同时社区因护栏变化热议替代方案。",
+   "tip": "遇到拒答卡壳时，可配合 unrefuse 插件自动切换模型，或用 t3code 手机远程接管。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "CLI 密集更新至 rust-v0.181.0-alpha.3，一天内连发十个 alpha 版本。",
+   "tip": "可搭配 MengTo/Skills 开源技能包，直接用于生成网页、游戏和短片项目。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Google 公开基于 ADK 与 Remote MCP 的企业级数据平台实践；社区推出 Scenario MCP。",
+   "tip": "通过 scenario-labs/skills 让编码助手经由 Scenario MCP 驱动 Blender、Unity 等 3D 工具。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/scenario-labs/skills"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "把 MengTo 的设计与游戏技能包导入你的 AI 编程工具",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/MengTo/Skills ，挑一个落地页或游戏技能模板喂给 Claude Code 或 Codex 试跑一次。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/MengTo/Skills"
+    }
+   ]
+  },
+  {
+   "title": "用 Nano Banana 3 的拆图层功能做一张海报素材",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "观看 https://www.youtube.com/watch?v=tEteIRs6ma8 里的图层拆分演示，找一张复杂背景图测试分层导出效果。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://www.youtube.com/watch?v=tEteIRs6ma8"
+    }
+   ]
+  },
+  {
+   "title": "拍一期《AI 越变越保守？开发者开始逃离 Claude Code》",
+   "use": "趋势",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "整理 HN 原帖 https://news.ycombinator.com/item?id=51002896 的高赞评论，结合 Fireship 的实测槽点写出 3 分钟口播脚本。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://news.ycombinator.com/item?id=51002896"
+    }
+   ]
+  },
+  {
+   "title": "探索 ai-motion-studio 的 38 个开源音视频工具",
+   "use": "3D",
+   "direction": "做小工具",
+   "time": "一个周末",
+   "first_step": "打开 https://github.com/gmidave/ai-motion-studio ，看它如何把 Manim 和 3D 工具接入 coding agent，挑 2 个集成到你自己的 motion-studio 里。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/gmidave/ai-motion-studio"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "ai-motion-studio 把 38 个开源音视频与 3D 工具接进了编程助手",
+   "Eleven Lipsync 和 Suno Studio 2.1 分别强化了配音对口型与视频控制",
+   "Show HN 出现 0.7 MB 的超轻量语音合成和浏览器端 SVG 编辑器"
+  ],
+  "tips": [
+   "MengTo 和 Scenario Labs 开源了面向设计、游戏与 3D 流程的 Agent 技能包",
+   "unrefuse 插件可在 Claude Code 触发拒答时自动切换模型",
+   "t3code 支持用手机或任意电脑在 30 秒内接管运行中的编程会话"
+  ],
+  "agents": [
+   "Claude Code 发布 v2.1.356，专注修复 Bug 与提升稳定性",
+   "OpenAI Codex 连续推出 rust-v0.181.0-alpha.3 等多个测试版",
+   "Google 分享了用 ADK 和 Remote MCP 搭建数据中心供应链平台的实践"
+  ]
+ },
+ "routes": [
+  "Coding Agent → Scenario MCP → 驱动 Blender / Maya / Unreal 生成 3D 与视频",
+  "编码助手 → ai-motion-studio → 串联 38 个开源音视频与 CAD 工具"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 10131,
+  "completion_tokens": 6415,
+  "total_tokens": 17745,
+  "est_usd": 0.0723
+ }
+}

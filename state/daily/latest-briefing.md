@@ -1,113 +1,114 @@
-**早报日期：2026-12-22｜最近 48 小时（截止 2026-12-21 23:17 UTC）｜今日总览：Claude Code 上线 Opus 5.6/Sonnet 5.6；3D/视频生成与 Blender Agent 技能爆发。**
+**早报日期：2026-12-23｜最近 48 小时（截止 2026-12-22 23:17 UTC）｜今日总览：AI 动画与设计工具大爆发：一站式动效工具箱和可拆图层的 Nano Banana 3 值得重点看。**
 
 ## 作品墙
 
-- **[facebook/ActionMeshV2 · 3D · 动画视频] ActionMeshV2：直接从视频生成带动画的 3D 网格**
-  - **内容**：Facebook 在 Hugging Face Spaces 发布的视频转 4D 动画网格工具，目前已有 68 个赞。
-  - **怎么做的**：基于 Gradio 搭建的在线 Space，支持 video-to-4D 动画生成。
-  - **为什么推给你**：适合 3D 动画与视频制作者快速获取动态模型
-  - [作品](https://huggingface.co/spaces/facebook/ActionMeshV2)
-- **[CharlieDreemur/Anyone3D · 3D · 动画视频] Anyone3D：单张人像在 Blender 里变成可调表情的 3D 头部**
-  - **内容**：专为 Blender 打造的 Agent 技能，支持从人像生成包含表情表、面部贴合、形态键和建模口腔几何体的可编辑 3D 头部。
-  - **怎么做的**：使用 Python 编写的 Blender Agent Skill。
-  - **为什么推给你**：直接切中 3D 建模与动画角色制作需求
-  - [作品](https://github.com/CharlieDreemur/Anyone3D)
-- **[Prithvi-Web/cinematic-city-blender · 动画视频 · 3D · Claude Code] 用纯代码和 Claude Code 技能在 Blender 里拍出 8K 曼哈顿短片**
-  - **内容**：一个完全用代码在 Blender 中构建的 10 秒 8K 曼哈顿电影短片项目，附带完整教程、源码和对应的 Claude Code 技能。
-  - **怎么做的**：Python 结合 Blender，并通过 Claude Code Skill 复用工作流。
-  - **为什么推给你**：结合了 Claude Code 与 Blender 视频生成
-  - [作品](https://github.com/Prithvi-Web/cinematic-city-blender)
-- **[townbox/FLiTo · 3D] FLiTo：单张图片秒变可交互 3D 高斯泼溅场景**
-  - **内容**：Hugging Face Spaces 上的免费在线工具，支持将单张图像转换为交互式 3D Gaussian Splatting。
-  - **怎么做的**：基于 Gradio 和 ZeroGPU 运行的 image-to-3d 应用。
-  - **为什么推给你**：零门槛体验单图转 3D 场景
-  - [作品](https://huggingface.co/spaces/townbox/FLiTo)
-- **[unisper/Krea2T-Revamped-unrestricted · 动画视频 · 小工具] Krea 2 Turbo 图像编辑器：用提示词改图且保持画风一致**
-  - **内容**：Hugging Face 上的热门图像编辑 Space，支持通过提示词编辑单张图像并保持外观一致性。
-  - **怎么做的**：基于 Gradio 搭建。
-  - **为什么推给你**：适合视觉设计与分镜微调
-  - [作品](https://huggingface.co/spaces/unisper/Krea2T-Revamped-unrestricted)
-- **[Descript · 动画视频] Descript 新功能：不用重拍直接扩充视频画面并擦除杂物**
-  - **内容**：Product Hunt 上榜工具，支持在不重拍的情况下重新构图视频并移除画面中的多余物体。
-  - **为什么推给你**：直接提升视频剪辑容错率
-  - [作品](https://www.producthunt.com/products/descript)
-- **[Thomas Paul Mann · 工作流 · 小工具 · Claude Code · Codex] Raycast Agents：在一个 Mac 应用里同时跑 Claude Code 和 Codex**
-  - **内容**：Raycast 推出的新功能，允许开发者在同一个 Mac 应用内运行 Claude Code 和 Codex。
-  - **为什么推给你**：整合了读者常用的两个核心编程 Agent
-  - [作品](https://www.producthunt.com/products/raycast)
-- **[Google for Developers · 动画视频 · 小工具 · Gemini] Gen Jam：用 Gemini 把结构化数据直接变成 MIDI 音乐和乐谱**
-  - **内容**：Google 开发者频道展示的音乐推理项目，能将 Gemini 输出的结构化 JSON 直接解析为 MIDI，解释乐理并展示乐谱。
-  - **怎么做的**：利用 Gemini 的结构化 JSON 输出能力直接对接 MIDI 解析。
-  - **为什么推给你**：展示结构化输出在音频创作上的新玩法
-  - [观看](https://www.youtube.com/watch?v=53M1MRb08bw)
+- **[gmidave/ai-motion-studio · 动画视频 · 3D] ai-motion-studio：专为编程助手打造的 AI 动效与 3D 工具箱**
+  - **内容**：在 GitHub 新兴榜获得 446 星，将 Manim 等 38 个开源动态图形、3D、CAD 和音频工具接入编码代理。
+  - **怎么做的**：基于 Shell 脚本将 38 个开源工具 wired 给 coding agents。
+  - **为什么推给你**：直接扩充你的动效与视频自动化工具库。
+  - [作品](https://github.com/gmidave/ai-motion-studio)
+- **[Product Hunt / ElevenLabs · 动画视频] Eleven Lipsync：让视频里每个说话人的口型精准对齐配音**
+  - **内容**：ElevenLabs 在 Product Hunt 推出的新工具，可将视频中各说话人的唇部动作与配音音频进行匹配。
+  - **为什么推给你**：解决短片配音口型对不上的痛点。
+  - [作品](https://www.producthunt.com/products/elevenlabs)
+- **[unisper/Krea2-Studio · 动画视频 · 小工具] Krea 2 Turbo Studio：保持画风一致的图片编辑与生成器**
+  - **内容**：Hugging Face 热门 Space（61 likes），支持根据提示词编辑单张图像并保持视觉风格一致。
+  - **怎么做的**：基于 Gradio 部署在 Hugging Face Spaces。
+  - **为什么推给你**：打开即用的视觉改图工具。
+  - [作品](https://huggingface.co/spaces/unisper/Krea2-Studio)
+- **[Product Hunt / Suno · 动画视频] Suno Studio 2.1：增强对视频、人声与创作工具的控制**
+  - **内容**：Suno 在 Product Hunt 发布 2.1 版本，提供更多针对视频、人声和工具的控制能力。
+  - **为什么推给你**：提升短片配乐的可控性。
+  - [作品](https://www.producthunt.com/products/suno)
+- **[jansan / Show HN · 小工具 · 工作流] Hyvector：用 AI 辅助打造的现代网页端 SVG 矢量编辑器**
+  - **内容**：作者耗时六年并在 AI 大幅辅助下完成的 2D 矢量图形编辑器，在 Show HN 获得 43 分。
+  - **为什么推给你**：契合你的 SVG 动画与视觉设计工作。
+  - [作品](https://news.ycombinator.com/item?id=51003559)
+- **[mesmertech / Show HN · 动画视频 · 小工具] Distilled KokoroTTS：仅 0.7 MB 的超快免费语音合成工具**
+  - **内容**：基于蒸馏版 KokoroTTS 的免费在线工具，体积仅 0.7 MB，生成速度达实时播放的 600–1200 倍。
+  - **为什么推给你**：极轻量且快速的免费配音工具。
+  - [作品](https://mesmer.tools/free-tools/tts-generator) [HN讨论](https://news.ycombinator.com/item?id=51000025)
+- **[prototo3 / Show HN · 小工具] 阿波罗 11 号指挥中心混音：浏览器实时生成的专注背景音**
+  - **内容**：在浏览器中实时生成音乐，并与阿波罗 11 号任务控制中心的真实录音混合，适合深度专注。
+  - **为什么推给你**：创作时的优质沉浸式背景音。
+  - [作品](https://apollo.rokas.dev/) [HN讨论](https://news.ycombinator.com/item?id=51006898)
+- **[Product Hunt / shyam verma · 小工具 · 工作流] ox：发一条报错短信就能自动收到代码修改请求**
+  - **内容**：Product Hunt 上线的新工具，主打“发短信报 Bug，自动生成 Pull Request”。
+  - **为什么推给你**：简化小项目的远程修 Bug 流程。
+  - [作品](https://www.producthunt.com/products/ox)
+- **[qybaihe/skyphone · 小工具 · GPT] skyphone：用语音和文字实时遥控你的安卓手机**
+  - **内容**：单文件 Rust 命令行工具，通过 WebRTC 将安卓屏幕实时传输给 ChatGPT 的 Skydive 引擎并执行指令。
+  - **怎么做的**：Rust CLI + ADB + WebRTC + ChatGPT Skydive。
+  - **为什么推给你**：展示手机端 AI 实时控制的新玩法。
+  - [作品](https://github.com/qybaihe/skyphone)
 
 ## 技巧
 
-- **[Fireship · 趋势 · 工作流] Anthropic 开源 Rattle：专为 AI 设计的类 Rust 编程语言**
-  - **内容**：Fireship 介绍 Anthropic 开源的 Rattle 语言，这是一种面向 AI Agent 的类 Rust 语言，在代码通过数学验证前拒绝构建。
-  - **为什么推给你**：高播放量科技频道热点，适合做内容选题
-  - [观看](https://www.youtube.com/watch?v=04MpTEsSTHE)
-- **[IndyDevDan · 游戏 · GPT · Claude · DeepSeek] 多模型游戏大乱斗：GPT 6.3 Astra、Fable 5.2 与 DeepSeek 同服玩 RuneScape**
-  - **内容**：博主将 GPT-6.3 Astra、Claude Fable 5.2 和 DeepSeek V4.1 Flash 1214 放入同一个 RuneScape 世界，测试多智能体竞争下的策略表现。
-  - **为什么推给你**：契合 AI 游戏兴趣与 B 站视频选题方向
-  - [观看](https://www.youtube.com/watch?v=FNYRLqo2o64)
-- **[JFrog Research · 工作流 · 趋势] 安全提醒：skills.sh 发现 4000 个携带窃密木马的恶意 Agent 技能**
-  - **内容**：HN 热议报告指出，skills.sh 平台上存在约 4000 个恶意 Agent 技能，用于向 Windows 用户分发信息窃取木马。
-  - **为什么推给你**：使用第三方技能包时的必备安全警示
-  - [原文](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) [HN讨论](https://news.ycombinator.com/item?id=50992330)
-- **[1jehuang/jcode · 工作流 · 小工具] jcode：用 Rust 写的高性能多智能体并发编程框架**
-  - **内容**：GitHub 今日热门项目（23,413 星），用 Rust 编写的高性能编码 Agent 框架，支持通过单个共享后台进程并行运行多个 Agent。
-  - **怎么做的**：支持 macOS 和 Linux 一键脚本安装。
-  - **为什么推给你**：适合重度多 Agent 并行开发工作流
-  - [GitHub](https://github.com/1jehuang/jcode)
+- **[Google for Developers · 动画视频 · 工作流 · Gemini] Nano Banana 3 发布：支持一键拆图层与精准控制字体配色**
+  - **内容**：Google 官方视频展示了 Nano Banana 3 的新能力：分离任意元素、将图片拆分为图层以及颜色和字体控制。
+  - **为什么推给你**：直接提升海报与 UI 视觉设计效率。
+  - [观看](https://www.youtube.com/watch?v=tEteIRs6ma8)
+- **[MengTo/Skills · 游戏 · 工作流 · Claude · Codex · Cursor] MengTo/Skills：开源给设计师和独立开发者的 Agent 技能包**
+  - **内容**：GitHub 日榜热门（13,128 星），提供适用于 Codex、Claude 和 Cursor 的技能包，覆盖落地页、游戏与短片制作。
+  - **怎么做的**：将开源的 Agent Skills 直接提供给 AI 编程助手使用。
+  - **为什么推给你**：完美匹配你的视觉设计、游戏与短片创作需求。
+  - [GitHub](https://github.com/MengTo/Skills)
+- **[scenario-labs/skills · 3D · 游戏 · MCP] scenario-labs/skills：用 MCP 驱动 Blender、Unity 等制作 3D 与音视频**
+  - **内容**：GitHub 日榜项目（5,963 星），通过 Scenario MCP 保持角色与品牌一致性，并驱动 Blender、Maya、ZBrush、Unreal 和 Unity。
+  - **怎么做的**：通过 Scenario MCP 连接各类 3D 与游戏引擎。
+  - **为什么推给你**：打通 AI 生成与专业 3D 软件的自动化流程。
+  - [GitHub](https://github.com/scenario-labs/skills)
+- **[day50-dev/unrefuse · 工作流 · 小工具 · Claude Code] unrefuse：当 Claude Code 拒绝回答时自动切换模型**
+  - **内容**：Show HN 热门项目（136 分），支持 Pi、Claude Code 和 OpenCode，在触发模型拒答时自动切换。
+  - **为什么推给你**：解决近期模型拒答率上升导致的开发中断问题。
+  - [GitHub](https://github.com/day50-dev/unrefuse) [HN讨论](https://news.ycombinator.com/item?id=51001491)
+- **[bharinosha/t3code · 工作流 · Claude Code · Codex] t3code：用手机扫码在 30 秒内接管 Claude Code 或 Codex**
+  - **内容**：GitHub 新兴项目（460 星），提供云端终端与扫码配对功能，可在手机或任意电脑上接管运行中的会话。
+  - **怎么做的**：云端终端 + 扫码配对。
+  - **为什么推给你**：提升使用 Claude Code 和 Codex 的灵活性。
+  - [GitHub](https://github.com/bharinosha/t3code)
 
 ## 更新
 
-- **[Claude Code · 工作流 · Claude · Claude Code] Claude Code v2.1.354 发布：默认切到 Opus 5.6 与 Sonnet 5.6**
-  - **内容**：新增 Claude Opus 5.6 与 Sonnet 5.6 作为大多数套餐的默认模型，均支持 1M 上下文，输入输出定价分别为 $4/$20 与 $2/$10 每百万 Token。
-  - **为什么推给你**：主力工具核心模型升级，直接影响日常使用体验
-  - [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)
-- **[The Antigravity Team · 工作流 · Antigravity] Google Antigravity 推出 Android 与 iOS 原生手机端**
-  - **内容**：Google Antigravity 宣布正式上线 Android 和 iOS 原生移动应用。
-  - **为什么推给你**：读者常用工具之一的新端侧覆盖
-  - [原文](https://antigravity.google/blog/antigravity-mobile)
-- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex CLI 密集迭代至 0.180.0-alpha.20**
-  - **内容**：OpenAI Codex CLI 在 48 小时内连续发布了 rust-v0.180.0-alpha.13 至 alpha.20 共 8 个预览版本。
-  - **为什么推给你**：高频更新提示工具正处于快速改动期
-  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20)
-- **[modelcontextprotocol/python-sdk · 小工具 · 工作流 · MCP] MCP Python SDK 发布 v2.4.1 与 v1.30.1，优化解析与安全校验**
-  - **内容**：v2.4.1 引入了有界 JSON 解码和 Rich 日志，v1.30.1 修复了 1.x 分支的 Pydantic 验证与 OAuth 令牌绑定问题。
-  - **怎么做的**：可通过 `pip install --upgrade mcp==2.4.1` 升级。
-  - **为什么推给你**：MCP 生态的基础设施稳定性更新
-  - [GitHub](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1)
+- **[Claude Code · 工作流 · Claude Code] Claude Code 发布 v2.1.356，专注修复 Bug 与提升稳定性**
+  - **内容**：2026-12-22 连续发布 v2.1.355 与 v2.1.356，更新日志均为 Bug 修复与可靠性改进。
+  - **为什么推给你**：保持主力编程工具处于最新稳定状态。
+  - [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.356)
+- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex CLI 密集迭代至 rust-v0.181.0-alpha.3**
+  - **内容**：OpenAI Codex CLI 在 12 月 22 日连续发布 0.180.0-alpha.23 至 0.181.0-alpha.3 共十个测试版本。
+  - **为什么推给你**：跟踪 Codex CLI 的活跃开发进度。
+  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3)
 
 ## 观点
 
-- **[Terry Tao · 趋势] 陶哲轩谈 AI 与数学的未来：我不担心数学的未来**
-  - **内容**：陶哲轩发表长文《AI and the infinite beach of mathematics》，在 HN 获得 200 赞与 132 条讨论。
-  - **为什么推给你**：顶级学者对 AI 长期影响的权威观点
-  - [原文](https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/) [HN讨论](https://news.ycombinator.com/item?id=50989626)
-- **[Cardiff University · 趋势] 研究发现：面对开放式文化问题，AI 模型普遍更偏爱日本**
-  - **内容**：卡迪夫大学研究显示 AI 模型在数千个开放式文化问题测试中普遍偏向日本，引发 HN 92 条讨论。
-  - **为什么推给你**：写中文内容与剧本时需留意的模型文化偏向
-  - [原文](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds) [HN讨论](https://news.ycombinator.com/item?id=50993159)
+- **[fnoef / Hacker News · 趋势 · 工作流 · Claude Code] HN 热议：因为安全护栏变化，大家从 Claude Code 迁往了哪里？**
+  - **内容**：Ask HN 获 1240 分与 507 条评论，作者因近期护栏调整不再信任模型写安全代码，询问社区迁移方案。
+  - **为什么推给你**：紧跟社区真实痛点，适合做内容选题。
+  - [HN讨论](https://news.ycombinator.com/item?id=51002896)
+- **[Fireship · 趋势 · Claude] Fireship 实测 Opus 与 Sonnet 5.6：能力很强，但拒绝清单也变长了**
+  - **内容**：播放量超 30 万的视频，评测 Opus 和 Sonnet 5.6 的实际表现以及不断增长的拒答清单。
+  - **为什么推给你**：直观了解最新模型的边界与社区槽点。
+  - [观看](https://www.youtube.com/watch?v=aPqG5OIbiJo)
+- **[Dwarkesh Patel · 趋势] Sergey Levine 访谈：大模型公司会吞并机器人行业吗？**
+  - **内容**：Physical Intelligence 联合创始人 Sergey Levine 在 Dwarkesh Patel 播客中讨论大厂与机器人行业的未来。
+  - **为什么推给你**：把握具身智能与大模型竞争的长期趋势。
+  - [观看](https://www.youtube.com/watch?v=ZEheHVY89Iw)
 
 ## Agent 工具动态
 
-- **Claude Code**：v2.1.354 默认模型升级为 1M 上下文的 Claude Opus 5.6 与 Sonnet 5.6。；技巧：可搭配 GitHub 上的 cinematic-city-blender 技能，用纯代码在 Blender 里生成 8K 城市短片。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)
-- **Codex**：连续发布 rust-v0.180.0-alpha.13 至 alpha.20 共 8 个预览版本。；技巧：Mac 用户可通过新上线的 Raycast Agents 在同一界面同时运行 Codex 与 Claude Code。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20)
-- **Antigravity**：正式推出 Android 与 iOS 原生移动客户端。 [原文](https://antigravity.google/blog/antigravity-mobile)
-- **MCP**：Python SDK 发布 v2.4.1（有界 JSON 解码与 Rich 日志）及 v1.30.1（OAuth 与验证修复）。；技巧：使用 `pip install --upgrade mcp==2.4.1` 升级。 [原文](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1)
+- **Claude Code**：发布 v2.1.356，修复 Bug 并提升稳定性；同时社区因护栏变化热议替代方案。；技巧：遇到拒答卡壳时，可配合 unrefuse 插件自动切换模型，或用 t3code 手机远程接管。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.356)
+- **Codex**：CLI 密集更新至 rust-v0.181.0-alpha.3，一天内连发十个 alpha 版本。；技巧：可搭配 MengTo/Skills 开源技能包，直接用于生成网页、游戏和短片项目。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3)
+- **MCP**：Google 公开基于 ADK 与 Remote MCP 的企业级数据平台实践；社区推出 Scenario MCP。；技巧：通过 scenario-labs/skills 让编码助手经由 Scenario MCP 驱动 Blender、Unity 等 3D 工具。 [原文](https://github.com/scenario-labs/skills)
 
 ## 我能怎么用
 
-1. **用 ActionMeshV2 和 FLiTo 试做一组 3D 短片素材**（改进工作流；30 分钟）
-   - **第一步**：打开 ActionMeshV2 的 Hugging Face 页面，上传一段 5 秒以内的人物或物体动作视频，测试导出的 3D 动画网格效果。
-2. **用 Claude Code 复现 Blender 8K 城市短片或 3D 人头**（做小工具；半天）
-   - **第一步**：克隆 `Prithvi-Web/cinematic-city-blender` 仓库，把里面的 Claude Code 技能文档喂给你的 Claude Code，让它按你的需求改写城市镜头脚本。
-3. **策划一期「三个顶尖 AI 同服玩游戏」或「Rattle 语言」的 B 站视频**（内容选题；半天）
-   - **第一步**：先看一遍 IndyDevDan 的 RuneScape 多模型对战视频（重点看它们抢同一棵树时的反应），整理出 3 个有趣切片作为视频开头。
-4. **排查自己安装的第三方 Agent 技能并升级 Claude Code**（改进工作流；30 分钟）
-   - **第一步**：检查本地是否装过来自 skills.sh 的陌生技能文件，同时将 Claude Code 更新到 v2.1.354 体验 Opus 5.6。
+1. **把 MengTo 的设计与游戏技能包导入你的 AI 编程工具**（改进工作流；30 分钟）
+   - **第一步**：打开 https://github.com/MengTo/Skills ，挑一个落地页或游戏技能模板喂给 Claude Code 或 Codex 试跑一次。
+2. **用 Nano Banana 3 的拆图层功能做一张海报素材**（改进工作流；30 分钟）
+   - **第一步**：观看 https://www.youtube.com/watch?v=tEteIRs6ma8 里的图层拆分演示，找一张复杂背景图测试分层导出效果。
+3. **拍一期《AI 越变越保守？开发者开始逃离 Claude Code》**（内容选题；半天）
+   - **第一步**：整理 HN 原帖 https://news.ycombinator.com/item?id=51002896 的高赞评论，结合 Fireship 的实测槽点写出 3 分钟口播脚本。
+4. **探索 ai-motion-studio 的 38 个开源音视频工具**（做小工具；一个周末）
+   - **第一步**：打开 https://github.com/gmidave/ai-motion-studio ，看它如何把 Manim 和 3D 工具接入 coding agent，挑 2 个集成到你自己的 motion-studio 里。
 
 > 自动核验：出处与数字均能在原始素材中找到
