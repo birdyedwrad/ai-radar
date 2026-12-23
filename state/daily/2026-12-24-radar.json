@@ -1,0 +1,671 @@
+{
+ "date": "2026-12-24",
+ "overview": "今天能直接玩的 AI 作品不少，浏览器本地生成音乐、用 Claude Code 逐帧剪视频、手机远程指挥编程 Agent 都在其中。",
+ "window_text": "最近 48 小时（截止 2026-12-23 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "Songpress Studio：浏览器里免费本地生成音乐",
+   "summary": "Hugging Face 热门空间项目，主打 100% 在浏览器本地免费生成音乐。",
+   "how": "",
+   "endorsement": "",
+   "why": "短片配乐和音效的零成本本地新选择。",
+   "source": "webml-community",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/webml-community/songpress-studio"
+    }
+   ],
+   "top": true,
+   "category": "音乐",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "plain": "打开网页就能免费生成音乐，所有计算都在你自己的电脑里完成，不用联网排队。",
+   "relevance": "做 B 站短片或动画时，能直接拿来生成免费背景音乐。",
+   "level": "入门",
+   "ts": "2026-12-17T05:26:00+00:00",
+   "score": 44.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "pi-H3：2 到 4 步快速生成视频的测试空间",
+   "summary": "基于 Minimax H3 Video 的 Gradio 在线应用，无需 VAE 解码器即可在 2–4 步内生成视频。",
+   "how": "Minimax H3 Video",
+   "endorsement": "",
+   "why": "视频生成新模型实测，步数极少速度快。",
+   "source": "gabrielpor",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/gabrielpor/pi-H3ROS"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [],
+   "platform": "Hugging Face",
+   "plain": "一个在线视频生成工具，不用经过复杂的解码步骤，2 到 4 步就能出视频。",
+   "relevance": "适合测试快速生成动画短片片段的效果。",
+   "level": "入门",
+   "ts": "2026-12-12T15:43:00+00:00",
+   "score": 41.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "hyperframes：用 Claude Code 逐帧剪辑 AI 视频",
+   "summary": "开源 AI 视频编辑器，支持在帧级时间线上用 Claude Code 编辑素材、创作和重制视频。",
+   "how": "Claude Code",
+   "endorsement": "",
+   "why": "把你常用的编程工具直接变成视频剪辑台。",
+   "source": "binkljinokef/hyperframes",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/binkljinokef/hyperframes"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个开源的视频剪辑工具，能让你直接用 Claude Code 按每一帧来剪辑和重制视频。",
+   "relevance": "非常契合你用 AI 做短片、动效和讲解视频的日常。",
+   "level": "进阶",
+   "ts": "2026-12-17T03:57:00+00:00",
+   "score": 18.55,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Cubicles：用 AI 圆梦做出的消除类网页小游戏",
+   "summary": "Show HN 展示的网页小游戏，作者借助 AI 完成了 15 年前的设计构想。",
+   "how": "",
+   "endorsement": "",
+   "why": "直观感受个人用 AI 做出完整可玩小游戏的效果。",
+   "source": "karimmaassen",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://karimmaassen.com/cubicles/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51021826"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一个受经典游戏《耀西的饼干》启发的网页消除小游戏，作者构思了 15 年终于靠 AI 做了出来。",
+   "relevance": "能直接打开试玩，还能当作 AI 做小游戏的灵感参考。",
+   "level": "入门",
+   "ts": "2026-12-23T11:58:00+00:00",
+   "score": 147.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Bob：能让 AI Agent 直接驱动的开源 3D 引擎",
+   "summary": "Product Hunt 上线项目，提供开源 3D 引擎并支持由 AI Agent 驱动。",
+   "how": "",
+   "endorsement": "",
+   "why": "AI 驱动 3D 场景和游戏开发的新基础设施。",
+   "source": "Nico Lumma",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/bob-6"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "一个开源的 3D 引擎，专门设计成可以让 AI 助手直接控制和搭建 3D 内容。",
+   "relevance": "如果你对 AI 自动化做 3D 场景感兴趣，可以留意这个工具。",
+   "level": "开发者",
+   "ts": "2026-12-22T21:58:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Playyy：在同一块 AI 画布上做海报、PPT 和网页",
+   "summary": "Product Hunt 上线的设计工具，支持在同一个 AI 画布上创建可编辑的设计稿、演示文稿和网站。",
+   "how": "",
+   "endorsement": "",
+   "why": "可编辑的 AI 视觉设计画布，适合快速出稿。",
+   "source": "Zac Zuo",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/playyy"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "一个在线 AI 设计画布，做出来的海报、幻灯片和网页全都可以继续手动修改。",
+   "relevance": "和你的视觉设计需求很搭，能用来辅助做网页或海报初稿。",
+   "level": "入门",
+   "ts": "2026-12-22T07:01:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Cherrypick：把参考图变成 AI 能听懂的设计指令",
+   "summary": "Product Hunt 上线工具，可将视觉参考图转化为 AI 就绪的设计指令。",
+   "how": "",
+   "endorsement": "",
+   "why": "解决看中好设计却不知道怎么跟 AI 描述的痛点。",
+   "source": "Tolgahan Bora",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/cherrypick-2"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "看到喜欢的视觉参考图，它能帮你直接翻译成 AI 能看懂的设计提示词。",
+   "relevance": "配合你的 ai-design 技能做视觉风格复刻时非常顺手。",
+   "level": "入门",
+   "ts": "2026-12-22T13:29:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Devin for iPhone and iPad：用手机遥控编程助手干活",
+   "summary": "Devin 推出 iOS 与 iPadOS 客户端，支持在移动端启动、引导和合并编程 Agent 的工作。",
+   "how": "",
+   "endorsement": "",
+   "why": "移动端远程指挥 AI 写代码的新体验。",
+   "source": "Nico Lumma",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/devin-by-cognition"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "在 iPhone 或 iPad 上就能启动、指挥编程助手写代码，还能直接合并完成的工作。",
+   "relevance": "出门在外突然想到小工具点子时，能用手机先让 AI 跑起来。",
+   "level": "入门",
+   "ts": "2026-12-22T21:58:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "用 Gemini Neon 和 Antigravity 打造口袋 AI 创意硬件",
+   "summary": "Google DeepMind 的 Thor Schaeff 展示如何用 Gemini Neon 和 Google Antigravity 将 ESP32 电子墨水屏开发板改造成语音交互的口袋创意 AI 设备，说出提示词即可回应图像、语音或歌曲。",
+   "how": "Gemini Neon + Google Antigravity + ESP32 电子墨水屏开发板",
+   "endorsement": "",
+   "why": "官方手把手演示 Antigravity 玩法，软硬结合题材很吸睛。",
+   "source": "Google for Developers",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Antigravity"
+   ],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=2wvRG12xP1c"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "Google 官方演示如何用 Antigravity 配合 Gemini Neon，把一块带墨水屏的小电路板变成能听懂人话、会画画唱歌的口袋玩具。",
+   "relevance": "既有现成的工具组合，也很适合拍成一期好玩的 B 站软硬件结合视频。",
+   "level": "进阶",
+   "ts": "2026-12-23T20:00:00+00:00",
+   "score": 4.3095,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "gamedev-craft：给 Claude Code 和 Codex 用的游戏开发技能包",
+   "summary": "基于真实游戏开发和上线经验总结的 AI 编程 Agent 游戏开发技能与指南，兼容 Claude Code 和 Codex。",
+   "how": "Claude Code / Codex",
+   "endorsement": "",
+   "why": "直接提升你用 AI 编程工具做游戏的实战能力。",
+   "source": "ndragun92/gamedev-craft",
+   "uses": [
+    "游戏",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/ndragun92/gamedev-craft"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一套整理好的游戏开发指南和技能包，直接喂给 Claude Code 或 Codex，让它们写游戏少踩坑。",
+   "relevance": "想用 AI 做小游戏时，直接装上就能提升成品率。",
+   "level": "进阶",
+   "ts": "2026-12-17T20:44:00+00:00",
+   "score": 16.85,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "transitions.dev：自带 43 种网页动效的 UI 动画技能",
+   "summary": "提供 43+ 精心设计的 CSS 过渡动画和交互模式，支持直接复制代码或作为 UI 动效 Agent 技能接入工作流。",
+   "how": "",
+   "endorsement": "",
+   "why": "丰富你的网页视觉和动效素材库。",
+   "source": "Jakubantalik/transitions.dev",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Jakubantalik/transitions.dev"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个网页动效库，里面有 43 种现成的过渡动画，还能作为技能包直接接进你的工作流里。",
+   "relevance": "做网页设计和 SVG/CSS 动效时能直接抄作业。",
+   "level": "进阶",
+   "ts": "",
+   "score": 394.70000000000005,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "ui-ux-pro-max-skill：跨平台专业 UI/UX 设计技能包",
+   "summary": "GitHub 热榜项目，为跨平台专业 UI/UX 设计提供设计智能的 AI 技能包，支持简体中文等多语言。",
+   "how": "",
+   "endorsement": "",
+   "why": "直接补强 AI 工具的审美和界面设计能力。",
+   "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个专门教 AI 做专业界面设计的技能包，今天在 GitHub 热度很高。",
+   "relevance": "适合用来增强你做网页、海报和 UI 时的设计质量。",
+   "level": "进阶",
+   "ts": "",
+   "score": 8423.9,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Lelu：给 Claude Code 和 Codex 加上安全护栏",
+   "summary": "Product Hunt 上线工具，为 Claude Code、Codex 等 AI Agent 提供安全护栏（Guardrails）。",
+   "how": "",
+   "endorsement": "",
+   "why": "保护本地项目文件不被 AI 误操作。",
+   "source": "Abenezer",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.producthunt.com/products/lelu-ai"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "一个专门看着 AI 编程助手的工具，防止 Claude Code 或 Codex 在干活时不小心删库或乱改东西。",
+   "relevance": "平时放手让 AI 改项目时，多一层安全保障。",
+   "level": "开发者",
+   "ts": "2026-12-23T06:23:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Claude Code 发布 v2.1.357 修复漏洞",
+   "summary": "发布 v2.1.357 版本，包含错误修复与稳定性改进。",
+   "how": "",
+   "endorsement": "",
+   "why": "主力编程工具的常规稳定性更新。",
+   "source": "Claude Code",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Claude Code 更新到了 v2.1.357，主要是修补了一些问题并让运行更稳定。",
+   "relevance": "日常使用顺手升级一下即可。",
+   "level": "开发者",
+   "ts": "2026-12-23T03:05:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex 连续发布 0.181.0-alpha.4 至 alpha.13",
+   "summary": "OpenAI Codex CLI 连续发布 rust-v0.181.0-alpha.4 到 alpha.13 共 10 个测试版本。",
+   "how": "",
+   "endorsement": "",
+   "why": "了解 Codex 的最新开发节奏。",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI Codex 在一天之内连发了 10 个测试版更新，迭代非常频繁。",
+   "relevance": "如果你在用 Codex，可以留意近期测试版的快速变化。",
+   "level": "开发者",
+   "ts": "2026-12-23T22:33:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "HN 热议：我们正在进入“软件奇点”",
+   "summary": "Hacker News 热门文章《We are entering the software singularity》引发 184 赞和 250 条评论。",
+   "how": "",
+   "endorsement": "",
+   "why": "适合做一期深度观点向 B 站视频的讨论素材。",
+   "source": "borischerny.com",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=50999769"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一篇探讨 AI 让软件开发速度产生质变的文章在 Hacker News 上引发了 250 多条讨论。",
+   "relevance": "了解即可，能帮你把握行业对 AI 编程的整体判断，也可做视频选题参考。",
+   "level": "入门",
+   "ts": "2026-12-22T00:22:00+00:00",
+   "score": 552.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "HN 吐槽：OpenAI 模型也在“变笨”",
+   "summary": "作者在测试圣诞节 CTF 挑战时发现，即使开启 Daybreak，6.1-Sol 仍拒绝破解 XOR 加密，引发社区对模型限制过严的讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "社区对主流模型拒绝率上升的一线吐槽。",
+   "source": "stackghost",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51027707"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "有开发者在打圣诞节解谜比赛时发现，即便是 OpenAI 的 6.1-Sol 模型也开始拒绝破解简单的加密题目了。",
+   "relevance": "了解即可，写剧本或做技术测试时如果发现模型偷懒，不是你一个人的错觉。",
+   "level": "入门",
+   "ts": "2026-12-23T19:26:00+00:00",
+   "score": 798.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "v2.1.357：修复漏洞并提升稳定性。",
+   "tip": "可配合 hyperframes 项目在帧级时间线上剪辑视频，或安装 gamedev-craft 技能包辅助做游戏。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "rust-v0.181.0-alpha.4 至 alpha.13：一天内密集发布 10 个测试版。",
+   "tip": "同样支持接入 gamedev-craft 游戏开发技能包和 Lelu 安全护栏。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13"
+    }
+   ]
+  },
+  {
+   "agent": "Antigravity",
+   "change": "Google 官方发布新视频教程，展示配合 Gemini Neon 开发 ESP32 口袋创意硬件。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.youtube.com/watch?v=2wvRG12xP1c"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 Songpress Studio 为下一支 B 站短片生成免费本地配乐",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://huggingface.co/spaces/webml-community/songpress-studio，直接在浏览器里试着生成几段不同风格的背景音乐。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/webml-community/songpress-studio"
+    }
+   ]
+  },
+  {
+   "title": "让 Claude Code 帮你用 hyperframes 试剪一段短视频",
+   "use": "动画视频",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "打开 https://github.com/binkljinokef/hyperframes 查看安装说明，然后对 Claude Code 说：“帮我把这个项目跑起来，并试着剪辑一段 10 秒的素材”。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/binkljinokef/hyperframes"
+    }
+   ]
+  },
+  {
+   "title": "把 Cherrypick 和 transitions.dev 接入你的视觉设计流程",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "访问 https://www.producthunt.com/products/cherrypick-2 和 https://github.com/Jakubantalik/transitions.dev，挑一个你喜欢的过渡动画代码放进你的 ai-design 参考库。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/Jakubantalik/transitions.dev"
+    }
+   ]
+  },
+  {
+   "title": "策划一期“用 Antigravity 做一个口袋 AI 硬件”的 B 站视频",
+   "use": "小工具",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "先花 10 分钟看完 Google 官方视频 https://www.youtube.com/watch?v=2wvRG12xP1c，记下“说话就能出图和唱歌的口袋玩具”这个演示亮点作为视频开头。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://www.youtube.com/watch?v=2wvRG12xP1c"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "HF Spaces 有浏览器本地免费生成音乐的 Songpress Studio 和 2-4 步生成视频的 pi-H3",
+   "Product Hunt 扎堆上了 AI 设计工具 Playyy、Cherrypick 和开源 3D 引擎 Bob",
+   "Show HN 有人用 AI 做出了 15 年前构思的消除类网页游戏 Cubicles"
+  ],
+  "tips": [
+   "Google 演示了用 Gemini Neon 配合 Antigravity 把小硬件变成语音交互的 AI 玩具",
+   "GitHub 热榜出现多个专门给 Agent 用的 UI/动效技能包和游戏开发指南"
+  ],
+  "agents": [
+   "Claude Code 发布 v2.1.357 修复漏洞并提升稳定性",
+   "OpenAI Codex 连续密集发布 0.181.0-alpha.4 到 alpha.13",
+   "Product Hunt 出现针对 Claude Code 和 Codex 的安全护栏工具 Lelu"
+  ]
+ },
+ "routes": [
+  "Gemini Neon → Google Antigravity → ESP32 硬件",
+  "Claude Code → hyperframes → 逐帧视频剪辑"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 8690,
+  "completion_tokens": 6054,
+  "total_tokens": 14744,
+  "est_usd": 0.0584
+ }
+}

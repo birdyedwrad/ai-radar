@@ -1,114 +1,104 @@
-**早报日期：2026-12-23｜最近 48 小时（截止 2026-12-22 23:17 UTC）｜今日总览：AI 动画与设计工具大爆发：一站式动效工具箱和可拆图层的 Nano Banana 3 值得重点看。**
+**早报日期：2026-12-24｜最近 48 小时（截止 2026-12-23 23:18 UTC）｜今日总览：今天能直接玩的 AI 作品不少，浏览器本地生成音乐、用 Claude Code 逐帧剪视频、手机远程指挥编程 Agent 都在其中。**
 
 ## 作品墙
 
-- **[gmidave/ai-motion-studio · 动画视频 · 3D] ai-motion-studio：专为编程助手打造的 AI 动效与 3D 工具箱**
-  - **内容**：在 GitHub 新兴榜获得 446 星，将 Manim 等 38 个开源动态图形、3D、CAD 和音频工具接入编码代理。
-  - **怎么做的**：基于 Shell 脚本将 38 个开源工具 wired 给 coding agents。
-  - **为什么推给你**：直接扩充你的动效与视频自动化工具库。
-  - [作品](https://github.com/gmidave/ai-motion-studio)
-- **[Product Hunt / ElevenLabs · 动画视频] Eleven Lipsync：让视频里每个说话人的口型精准对齐配音**
-  - **内容**：ElevenLabs 在 Product Hunt 推出的新工具，可将视频中各说话人的唇部动作与配音音频进行匹配。
-  - **为什么推给你**：解决短片配音口型对不上的痛点。
-  - [作品](https://www.producthunt.com/products/elevenlabs)
-- **[unisper/Krea2-Studio · 动画视频 · 小工具] Krea 2 Turbo Studio：保持画风一致的图片编辑与生成器**
-  - **内容**：Hugging Face 热门 Space（61 likes），支持根据提示词编辑单张图像并保持视觉风格一致。
-  - **怎么做的**：基于 Gradio 部署在 Hugging Face Spaces。
-  - **为什么推给你**：打开即用的视觉改图工具。
-  - [作品](https://huggingface.co/spaces/unisper/Krea2-Studio)
-- **[Product Hunt / Suno · 动画视频] Suno Studio 2.1：增强对视频、人声与创作工具的控制**
-  - **内容**：Suno 在 Product Hunt 发布 2.1 版本，提供更多针对视频、人声和工具的控制能力。
-  - **为什么推给你**：提升短片配乐的可控性。
-  - [作品](https://www.producthunt.com/products/suno)
-- **[jansan / Show HN · 小工具 · 工作流] Hyvector：用 AI 辅助打造的现代网页端 SVG 矢量编辑器**
-  - **内容**：作者耗时六年并在 AI 大幅辅助下完成的 2D 矢量图形编辑器，在 Show HN 获得 43 分。
-  - **为什么推给你**：契合你的 SVG 动画与视觉设计工作。
-  - [作品](https://news.ycombinator.com/item?id=51003559)
-- **[mesmertech / Show HN · 动画视频 · 小工具] Distilled KokoroTTS：仅 0.7 MB 的超快免费语音合成工具**
-  - **内容**：基于蒸馏版 KokoroTTS 的免费在线工具，体积仅 0.7 MB，生成速度达实时播放的 600–1200 倍。
-  - **为什么推给你**：极轻量且快速的免费配音工具。
-  - [作品](https://mesmer.tools/free-tools/tts-generator) [HN讨论](https://news.ycombinator.com/item?id=51000025)
-- **[prototo3 / Show HN · 小工具] 阿波罗 11 号指挥中心混音：浏览器实时生成的专注背景音**
-  - **内容**：在浏览器中实时生成音乐，并与阿波罗 11 号任务控制中心的真实录音混合，适合深度专注。
-  - **为什么推给你**：创作时的优质沉浸式背景音。
-  - [作品](https://apollo.rokas.dev/) [HN讨论](https://news.ycombinator.com/item?id=51006898)
-- **[Product Hunt / shyam verma · 小工具 · 工作流] ox：发一条报错短信就能自动收到代码修改请求**
-  - **内容**：Product Hunt 上线的新工具，主打“发短信报 Bug，自动生成 Pull Request”。
-  - **为什么推给你**：简化小项目的远程修 Bug 流程。
-  - [作品](https://www.producthunt.com/products/ox)
-- **[qybaihe/skyphone · 小工具 · GPT] skyphone：用语音和文字实时遥控你的安卓手机**
-  - **内容**：单文件 Rust 命令行工具，通过 WebRTC 将安卓屏幕实时传输给 ChatGPT 的 Skydive 引擎并执行指令。
-  - **怎么做的**：Rust CLI + ADB + WebRTC + ChatGPT Skydive。
-  - **为什么推给你**：展示手机端 AI 实时控制的新玩法。
-  - [作品](https://github.com/qybaihe/skyphone)
+- **[webml-community · 动画视频 · 小工具] Songpress Studio：浏览器里免费本地生成音乐**
+  - **内容**：Hugging Face 热门空间项目，主打 100% 在浏览器本地免费生成音乐。
+  - **为什么推给你**：短片配乐和音效的零成本本地新选择。
+  - [作品](https://huggingface.co/spaces/webml-community/songpress-studio)
+- **[gabrielpor · 动画视频] pi-H3：2 到 4 步快速生成视频的测试空间**
+  - **内容**：基于 Minimax H3 Video 的 Gradio 在线应用，无需 VAE 解码器即可在 2–4 步内生成视频。
+  - **怎么做的**：Minimax H3 Video
+  - **为什么推给你**：视频生成新模型实测，步数极少速度快。
+  - [作品](https://huggingface.co/spaces/gabrielpor/pi-H3ROS)
+- **[binkljinokef/hyperframes · 动画视频 · 工作流 · Claude Code] hyperframes：用 Claude Code 逐帧剪辑 AI 视频**
+  - **内容**：开源 AI 视频编辑器，支持在帧级时间线上用 Claude Code 编辑素材、创作和重制视频。
+  - **怎么做的**：Claude Code
+  - **为什么推给你**：把你常用的编程工具直接变成视频剪辑台。
+  - [GitHub](https://github.com/binkljinokef/hyperframes)
+- **[karimmaassen · 游戏] Cubicles：用 AI 圆梦做出的消除类网页小游戏**
+  - **内容**：Show HN 展示的网页小游戏，作者借助 AI 完成了 15 年前的设计构想。
+  - **为什么推给你**：直观感受个人用 AI 做出完整可玩小游戏的效果。
+  - [作品](https://karimmaassen.com/cubicles/) [HN讨论](https://news.ycombinator.com/item?id=51021826)
+- **[Nico Lumma · 3D · 游戏] Bob：能让 AI Agent 直接驱动的开源 3D 引擎**
+  - **内容**：Product Hunt 上线项目，提供开源 3D 引擎并支持由 AI Agent 驱动。
+  - **为什么推给你**：AI 驱动 3D 场景和游戏开发的新基础设施。
+  - [作品](https://www.producthunt.com/products/bob-6)
+- **[Zac Zuo · 小工具 · 工作流] Playyy：在同一块 AI 画布上做海报、PPT 和网页**
+  - **内容**：Product Hunt 上线的设计工具，支持在同一个 AI 画布上创建可编辑的设计稿、演示文稿和网站。
+  - **为什么推给你**：可编辑的 AI 视觉设计画布，适合快速出稿。
+  - [作品](https://www.producthunt.com/products/playyy)
+- **[Tolgahan Bora · 工作流 · 小工具] Cherrypick：把参考图变成 AI 能听懂的设计指令**
+  - **内容**：Product Hunt 上线工具，可将视觉参考图转化为 AI 就绪的设计指令。
+  - **为什么推给你**：解决看中好设计却不知道怎么跟 AI 描述的痛点。
+  - [作品](https://www.producthunt.com/products/cherrypick-2)
+- **[Nico Lumma · 工作流] Devin for iPhone and iPad：用手机遥控编程助手干活**
+  - **内容**：Devin 推出 iOS 与 iPadOS 客户端，支持在移动端启动、引导和合并编程 Agent 的工作。
+  - **为什么推给你**：移动端远程指挥 AI 写代码的新体验。
+  - [作品](https://www.producthunt.com/products/devin-by-cognition)
 
 ## 技巧
 
-- **[Google for Developers · 动画视频 · 工作流 · Gemini] Nano Banana 3 发布：支持一键拆图层与精准控制字体配色**
-  - **内容**：Google 官方视频展示了 Nano Banana 3 的新能力：分离任意元素、将图片拆分为图层以及颜色和字体控制。
-  - **为什么推给你**：直接提升海报与 UI 视觉设计效率。
-  - [观看](https://www.youtube.com/watch?v=tEteIRs6ma8)
-- **[MengTo/Skills · 游戏 · 工作流 · Claude · Codex · Cursor] MengTo/Skills：开源给设计师和独立开发者的 Agent 技能包**
-  - **内容**：GitHub 日榜热门（13,128 星），提供适用于 Codex、Claude 和 Cursor 的技能包，覆盖落地页、游戏与短片制作。
-  - **怎么做的**：将开源的 Agent Skills 直接提供给 AI 编程助手使用。
-  - **为什么推给你**：完美匹配你的视觉设计、游戏与短片创作需求。
-  - [GitHub](https://github.com/MengTo/Skills)
-- **[scenario-labs/skills · 3D · 游戏 · MCP] scenario-labs/skills：用 MCP 驱动 Blender、Unity 等制作 3D 与音视频**
-  - **内容**：GitHub 日榜项目（5,963 星），通过 Scenario MCP 保持角色与品牌一致性，并驱动 Blender、Maya、ZBrush、Unreal 和 Unity。
-  - **怎么做的**：通过 Scenario MCP 连接各类 3D 与游戏引擎。
-  - **为什么推给你**：打通 AI 生成与专业 3D 软件的自动化流程。
-  - [GitHub](https://github.com/scenario-labs/skills)
-- **[day50-dev/unrefuse · 工作流 · 小工具 · Claude Code] unrefuse：当 Claude Code 拒绝回答时自动切换模型**
-  - **内容**：Show HN 热门项目（136 分），支持 Pi、Claude Code 和 OpenCode，在触发模型拒答时自动切换。
-  - **为什么推给你**：解决近期模型拒答率上升导致的开发中断问题。
-  - [GitHub](https://github.com/day50-dev/unrefuse) [HN讨论](https://news.ycombinator.com/item?id=51001491)
-- **[bharinosha/t3code · 工作流 · Claude Code · Codex] t3code：用手机扫码在 30 秒内接管 Claude Code 或 Codex**
-  - **内容**：GitHub 新兴项目（460 星），提供云端终端与扫码配对功能，可在手机或任意电脑上接管运行中的会话。
-  - **怎么做的**：云端终端 + 扫码配对。
-  - **为什么推给你**：提升使用 Claude Code 和 Codex 的灵活性。
-  - [GitHub](https://github.com/bharinosha/t3code)
+- **[Google for Developers · 动画视频 · 小工具 · Gemini · Antigravity] 用 Gemini Neon 和 Antigravity 打造口袋 AI 创意硬件**
+  - **内容**：Google DeepMind 的 Thor Schaeff 展示如何用 Gemini Neon 和 Google Antigravity 将 ESP32 电子墨水屏开发板改造成语音交互的口袋创意 AI 设备，说出提示词即可回应图像、语音或歌曲。
+  - **怎么做的**：Gemini Neon + Google Antigravity + ESP32 电子墨水屏开发板
+  - **为什么推给你**：官方手把手演示 Antigravity 玩法，软硬结合题材很吸睛。
+  - [观看](https://www.youtube.com/watch?v=2wvRG12xP1c)
+- **[ndragun92/gamedev-craft · 游戏 · 工作流 · Claude Code · Codex] gamedev-craft：给 Claude Code 和 Codex 用的游戏开发技能包**
+  - **内容**：基于真实游戏开发和上线经验总结的 AI 编程 Agent 游戏开发技能与指南，兼容 Claude Code 和 Codex。
+  - **怎么做的**：Claude Code / Codex
+  - **为什么推给你**：直接提升你用 AI 编程工具做游戏的实战能力。
+  - [GitHub](https://github.com/ndragun92/gamedev-craft)
+- **[Jakubantalik/transitions.dev · 动画视频 · 工作流] transitions.dev：自带 43 种网页动效的 UI 动画技能**
+  - **内容**：提供 43+ 精心设计的 CSS 过渡动画和交互模式，支持直接复制代码或作为 UI 动效 Agent 技能接入工作流。
+  - **为什么推给你**：丰富你的网页视觉和动效素材库。
+  - [GitHub](https://github.com/Jakubantalik/transitions.dev)
+- **[nextlevelbuilder/ui-ux-pro-max-skill · 工作流 · 小工具] ui-ux-pro-max-skill：跨平台专业 UI/UX 设计技能包**
+  - **内容**：GitHub 热榜项目，为跨平台专业 UI/UX 设计提供设计智能的 AI 技能包，支持简体中文等多语言。
+  - **为什么推给你**：直接补强 AI 工具的审美和界面设计能力。
+  - [GitHub](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- **[Abenezer · 工作流 · Claude Code · Codex] Lelu：给 Claude Code 和 Codex 加上安全护栏**
+  - **内容**：Product Hunt 上线工具，为 Claude Code、Codex 等 AI Agent 提供安全护栏（Guardrails）。
+  - **为什么推给你**：保护本地项目文件不被 AI 误操作。
+  - [原文](https://www.producthunt.com/products/lelu-ai)
 
 ## 更新
 
-- **[Claude Code · 工作流 · Claude Code] Claude Code 发布 v2.1.356，专注修复 Bug 与提升稳定性**
-  - **内容**：2026-12-22 连续发布 v2.1.355 与 v2.1.356，更新日志均为 Bug 修复与可靠性改进。
-  - **为什么推给你**：保持主力编程工具处于最新稳定状态。
-  - [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.356)
-- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex CLI 密集迭代至 rust-v0.181.0-alpha.3**
-  - **内容**：OpenAI Codex CLI 在 12 月 22 日连续发布 0.180.0-alpha.23 至 0.181.0-alpha.3 共十个测试版本。
-  - **为什么推给你**：跟踪 Codex CLI 的活跃开发进度。
-  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3)
+- **[Claude Code · 工作流 · Claude Code] Claude Code 发布 v2.1.357 修复漏洞**
+  - **内容**：发布 v2.1.357 版本，包含错误修复与稳定性改进。
+  - **为什么推给你**：主力编程工具的常规稳定性更新。
+  - [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.357)
+- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex 连续发布 0.181.0-alpha.4 至 alpha.13**
+  - **内容**：OpenAI Codex CLI 连续发布 rust-v0.181.0-alpha.4 到 alpha.13 共 10 个测试版本。
+  - **为什么推给你**：了解 Codex 的最新开发节奏。
+  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13)
 
 ## 观点
 
-- **[fnoef / Hacker News · 趋势 · 工作流 · Claude Code] HN 热议：因为安全护栏变化，大家从 Claude Code 迁往了哪里？**
-  - **内容**：Ask HN 获 1240 分与 507 条评论，作者因近期护栏调整不再信任模型写安全代码，询问社区迁移方案。
-  - **为什么推给你**：紧跟社区真实痛点，适合做内容选题。
-  - [HN讨论](https://news.ycombinator.com/item?id=51002896)
-- **[Fireship · 趋势 · Claude] Fireship 实测 Opus 与 Sonnet 5.6：能力很强，但拒绝清单也变长了**
-  - **内容**：播放量超 30 万的视频，评测 Opus 和 Sonnet 5.6 的实际表现以及不断增长的拒答清单。
-  - **为什么推给你**：直观了解最新模型的边界与社区槽点。
-  - [观看](https://www.youtube.com/watch?v=aPqG5OIbiJo)
-- **[Dwarkesh Patel · 趋势] Sergey Levine 访谈：大模型公司会吞并机器人行业吗？**
-  - **内容**：Physical Intelligence 联合创始人 Sergey Levine 在 Dwarkesh Patel 播客中讨论大厂与机器人行业的未来。
-  - **为什么推给你**：把握具身智能与大模型竞争的长期趋势。
-  - [观看](https://www.youtube.com/watch?v=ZEheHVY89Iw)
+- **[borischerny.com · 趋势] HN 热议：我们正在进入“软件奇点”**
+  - **内容**：Hacker News 热门文章《We are entering the software singularity》引发 184 赞和 250 条评论。
+  - **为什么推给你**：适合做一期深度观点向 B 站视频的讨论素材。
+  - [原文](https://borischerny.com/ai/2026/12/21/software-singularity.html) [HN讨论](https://news.ycombinator.com/item?id=50999769)
+- **[stackghost · 趋势 · GPT] HN 吐槽：OpenAI 模型也在“变笨”**
+  - **内容**：作者在测试圣诞节 CTF 挑战时发现，即使开启 Daybreak，6.1-Sol 仍拒绝破解 XOR 加密，引发社区对模型限制过严的讨论。
+  - **为什么推给你**：社区对主流模型拒绝率上升的一线吐槽。
+  - [HN讨论](https://news.ycombinator.com/item?id=51027707)
 
 ## Agent 工具动态
 
-- **Claude Code**：发布 v2.1.356，修复 Bug 并提升稳定性；同时社区因护栏变化热议替代方案。；技巧：遇到拒答卡壳时，可配合 unrefuse 插件自动切换模型，或用 t3code 手机远程接管。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.356)
-- **Codex**：CLI 密集更新至 rust-v0.181.0-alpha.3，一天内连发十个 alpha 版本。；技巧：可搭配 MengTo/Skills 开源技能包，直接用于生成网页、游戏和短片项目。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3)
-- **MCP**：Google 公开基于 ADK 与 Remote MCP 的企业级数据平台实践；社区推出 Scenario MCP。；技巧：通过 scenario-labs/skills 让编码助手经由 Scenario MCP 驱动 Blender、Unity 等 3D 工具。 [原文](https://github.com/scenario-labs/skills)
+- **Claude Code**：v2.1.357：修复漏洞并提升稳定性。；技巧：可配合 hyperframes 项目在帧级时间线上剪辑视频，或安装 gamedev-craft 技能包辅助做游戏。 [原文](https://github.com/anthropics/claude-code/releases/tag/v2.1.357)
+- **Codex**：rust-v0.181.0-alpha.4 至 alpha.13：一天内密集发布 10 个测试版。；技巧：同样支持接入 gamedev-craft 游戏开发技能包和 Lelu 安全护栏。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13)
+- **Antigravity**：Google 官方发布新视频教程，展示配合 Gemini Neon 开发 ESP32 口袋创意硬件。 [原文](https://www.youtube.com/watch?v=2wvRG12xP1c)
 
 ## 我能怎么用
 
-1. **把 MengTo 的设计与游戏技能包导入你的 AI 编程工具**（改进工作流；30 分钟）
-   - **第一步**：打开 https://github.com/MengTo/Skills ，挑一个落地页或游戏技能模板喂给 Claude Code 或 Codex 试跑一次。
-2. **用 Nano Banana 3 的拆图层功能做一张海报素材**（改进工作流；30 分钟）
-   - **第一步**：观看 https://www.youtube.com/watch?v=tEteIRs6ma8 里的图层拆分演示，找一张复杂背景图测试分层导出效果。
-3. **拍一期《AI 越变越保守？开发者开始逃离 Claude Code》**（内容选题；半天）
-   - **第一步**：整理 HN 原帖 https://news.ycombinator.com/item?id=51002896 的高赞评论，结合 Fireship 的实测槽点写出 3 分钟口播脚本。
-4. **探索 ai-motion-studio 的 38 个开源音视频工具**（做小工具；一个周末）
-   - **第一步**：打开 https://github.com/gmidave/ai-motion-studio ，看它如何把 Manim 和 3D 工具接入 coding agent，挑 2 个集成到你自己的 motion-studio 里。
+1. **用 Songpress Studio 为下一支 B 站短片生成免费本地配乐**（改进工作流；30 分钟）
+   - **第一步**：打开 https://huggingface.co/spaces/webml-community/songpress-studio，直接在浏览器里试着生成几段不同风格的背景音乐。
+2. **让 Claude Code 帮你用 hyperframes 试剪一段短视频**（做小工具；半天）
+   - **第一步**：打开 https://github.com/binkljinokef/hyperframes 查看安装说明，然后对 Claude Code 说：“帮我把这个项目跑起来，并试着剪辑一段 10 秒的素材”。
+3. **把 Cherrypick 和 transitions.dev 接入你的视觉设计流程**（改进工作流；30 分钟）
+   - **第一步**：访问 https://www.producthunt.com/products/cherrypick-2 和 https://github.com/Jakubantalik/transitions.dev，挑一个你喜欢的过渡动画代码放进你的 ai-design 参考库。
+4. **策划一期“用 Antigravity 做一个口袋 AI 硬件”的 B 站视频**（内容选题；半天）
+   - **第一步**：先花 10 分钟看完 Google 官方视频 https://www.youtube.com/watch?v=2wvRG12xP1c，记下“说话就能出图和唱歌的口袋玩具”这个演示亮点作为视频开头。
 
 > 自动核验：出处与数字均能在原始素材中找到
