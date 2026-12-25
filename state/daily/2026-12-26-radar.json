@@ -1,0 +1,733 @@
+{
+ "date": "2026-12-26",
+ "overview": "今天像素风 3D、游戏音效和可视化 Skill 扎堆，Codex CLI 连发两版更新。",
+ "window_text": "最近 48 小时（截止 2026-12-25 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "ChatGPT 与 Codex 上线游戏及视频音效生成",
+   "summary": "在 ChatGPT 和 Codex 中直接生成适用于游戏、视频和动画的逼真音效。",
+   "how": "在 ChatGPT 或 Codex 中直接调用音效生成功能。",
+   "endorsement": "",
+   "why": "直接省去在 B 站短片和游戏原型里找免费音效的时间。",
+   "source": "Shivam👾",
+   "uses": [
+    "动画视频",
+    "游戏"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/chatgpt"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [
+    "ChatGPT / Codex 生成音效",
+    "用于游戏、视频与动画"
+   ],
+   "platform": "Product Hunt",
+   "plain": "可以直接让 ChatGPT 或 Codex 帮你生成游戏、视频和动画里用的逼真音效。",
+   "relevance": "你做 B 站短片或小游戏时，配音和音效可以直接一步生成。",
+   "level": "入门",
+   "ts": "2026-12-24T10:32:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "dotta-experiments：用 Claude Code 做 3D 像素风模型",
+   "summary": "一个用于实现 hi-bit 风格的 Claude Code Skill，用 WebGPU 和 Three.js 将真实 3D 物体渲染为锐利的像素艺术，内置武士刀、可拆解手枪和 F-35 战机。",
+   "how": "基于 Claude Code Skill，结合 WebGPU 与 Three.js。",
+   "endorsement": "",
+   "why": "把你常用的 AI 编程工具直接变成 3D 像素风素材生成器。",
+   "source": "aimrdy/dotta-experiments",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://github.com/aimrdy/dotta-experiments"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "Claude Code Skill",
+    "WebGPU + Three.js 渲染",
+    "生成 3D 像素风模型"
+   ],
+   "platform": "GitHub",
+   "plain": "给 Claude Code 装上这个技能，就能用网页 3D 技术画出精致的像素风立体物品，比如武士刀和飞机。",
+   "relevance": "很适合你做风格化网页、动画短片素材或像素风小游戏。",
+   "level": "进阶",
+   "ts": "2026-12-24T06:10:00+00:00",
+   "score": 15.350000000000001,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Microsprite：支持 MCP 的像素画编辑器",
+   "summary": "Show HN 推出的像素画编辑器，支持导出到 Godot 和 Phaser 游戏引擎，并内置 MCP 支持。",
+   "how": "支持 Godot/Phaser 导出，并提供 MCP 接口。",
+   "endorsement": "",
+   "why": "兼具像素绘制与 MCP 联动，适合用 AI 辅助做游戏美术。",
+   "source": "mighil",
+   "uses": [
+    "游戏",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://microsprite.com/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51051388"
+    }
+   ],
+   "top": true,
+   "category": "游戏",
+   "pipeline": [
+    "Microsprite 绘制像素画",
+    "通过 MCP 联动",
+    "导出至 Godot / Phaser"
+   ],
+   "platform": "网站",
+   "plain": "一个网页像素画工具，画完能直接导出给游戏引擎用，还能让 AI 助手帮你操作。",
+   "relevance": "你想做像素风小游戏或动画精灵图时，能和 AI 工具配合使用。",
+   "level": "入门",
+   "ts": "2026-12-25T17:03:00+00:00",
+   "score": 135.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "NeuTTS Mini 1：带词级时间轴的 9 语种快语音",
+   "summary": "Hugging Face Spaces 热门项目，支持九种语言的快速语音合成，并输出词级时间戳。",
+   "how": "基于 Gradio 部署在 Hugging Face Spaces。",
+   "endorsement": "",
+   "why": "带词级时间戳的配音工具能直接服务于视频字幕对齐。",
+   "source": "neuphonic/neutts-mini-1",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/neuphonic/neutts-mini-1"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "NeuTTS Mini 1 语音合成"
+   ],
+   "platform": "Hugging Face",
+   "plain": "一个在线免费试用的语音合成工具，支持九种语言，还能精确标出每个词的时间点。",
+   "relevance": "你做 B 站视频配音和自动对齐字幕时会很顺手。",
+   "level": "入门",
+   "ts": "2026-12-24T12:37:00+00:00",
+   "score": 36.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "DeepFakeShield：图片视频深度伪造与活体检测",
+   "summary": "Hugging Face Spaces 上线深伪检测工具，支持图片、视频的深度伪造识别与人脸活体检测。",
+   "how": "部署于 Hugging Face Spaces。",
+   "endorsement": "",
+   "why": "可作为 B 站 AI 安全与鉴伪类视频的现成演示案例。",
+   "source": "DeepFakeShield",
+   "uses": [
+    "动画视频",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/DeepFakeShield/Deepfake-Detection-Image-Video-Face-Liveness"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "DeepFakeShield 检测"
+   ],
+   "platform": "Hugging Face",
+   "plain": "上传图片或视频，就能帮你检测里面的人脸是不是 AI 换脸或伪造的。",
+   "relevance": "做 B 站 AI 科普或辟谣选题时，可以当成现成的演示工具。",
+   "level": "入门",
+   "ts": "2026-12-25T00:20:00+00:00",
+   "score": 87.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Apps in ElevenCreative：把重复创作变成一键工具",
+   "summary": "ElevenLabs 推出的功能，将创作者日常重复的创意工作流转化为一键式应用。",
+   "how": "在 ElevenCreative 平台内将重复步骤封装为 App。",
+   "endorsement": "",
+   "why": "和你的 Skill 思路一致，适合沉淀日常创作流程。",
+   "source": "Kshitij Mishra",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "ElevenCreative 封装重复创作流程"
+   ],
+   "platform": "Product Hunt",
+   "plain": "可以把你平时反复做的创意工作流程，直接打包成一个点一下就能用的小工具。",
+   "relevance": "适合把你写剧本、做视觉的固定步骤固化成一键工具。",
+   "level": "入门",
+   "ts": "2026-12-24T13:52:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "HeyMint：住在 Mac 刘海屏里的开源语音助手",
+   "summary": "Product Hunt 推出的开源语音助手，常驻于 Mac 屏幕刘海区域。",
+   "how": "开源桌面应用，适配 macOS 刘海屏交互。",
+   "endorsement": "",
+   "why": "有趣的桌面交互形态，可作为小工具设计灵感。",
+   "source": "Shiv Awasthi",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/hey-mint"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "HeyMint Mac 刘海屏语音交互"
+   ],
+   "platform": "Product Hunt",
+   "plain": "一个开源软件，把语音助手藏在 Mac 屏幕顶部的刘海里，随时呼出对话。",
+   "relevance": "Mac 用户日常写稿或查资料时多了一种轻量的语音交互方式。",
+   "level": "入门",
+   "ts": "2026-12-24T21:16:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "PixelArt Studio：开源像素游戏引擎与发布平台",
+   "summary": "Show HN 推出的开源像素游戏开发框架，采用 Rust 引擎与 Lua 逻辑，支持一键发布，并让 AI 自动标记和隐藏克隆换皮游戏以鼓励原创。",
+   "how": "Rust 游戏引擎 + Lua 脚本逻辑 + AI 克隆检测。",
+   "endorsement": "",
+   "why": "用 AI 反制换皮的社区机制值得做游戏和内容时留意。",
+   "source": "legocoder",
+   "uses": [
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://pixelart.studio/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51048456"
+    }
+   ],
+   "top": false,
+   "category": "游戏",
+   "pipeline": [
+    "Rust 游戏引擎",
+    "Lua 编写逻辑",
+    "AI 检测克隆并一键发布"
+   ],
+   "platform": "网站",
+   "plain": "一个免费开源的像素游戏制作工具，能一键发布，还会让 AI 检查你的游戏是不是抄袭换皮。",
+   "relevance": "想低成本做像素小游戏并发布试玩时可以参考。",
+   "level": "进阶",
+   "ts": "2026-12-25T11:34:00+00:00",
+   "score": 219.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Walk-In Skill：让 AI 做出能“走进去”的 3D 网页",
+   "summary": "面向 Claude Code、Codex 和 Cursor 的免费 Skill，附带 6 个开源可漫游 3D 网站及其构建提示词。",
+   "how": "提供 Agent Skill 与 6 个开源示例的完整构建提示词。",
+   "endorsement": "",
+   "why": "直接提供可漫游网页的现成提示词，契合你的视觉设计需求。",
+   "source": "Motionsites-AI/walk-in-skill",
+   "uses": [
+    "3D",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://github.com/Motionsites-AI/walk-in-skill"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "Walk-In Skill",
+    "Claude Code / Codex / Cursor 生成"
+   ],
+   "platform": "GitHub",
+   "plain": "一个免费技能包，能让 Claude Code 等工具做出像 3D 空间一样可以走进去逛的网页。",
+   "relevance": "你做有明确视觉风格的网页或互动展示时，能直接借鉴里面的提示词。",
+   "level": "进阶",
+   "ts": "2026-12-21T04:40:00+00:00",
+   "score": 13.600000000000001,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Gemini DemoLab：Google 团队开源前端与创意 Skill 库",
+   "summary": "Gemini 团队开源的创意、前端与实验性 Agent Skill 库，包含用于复现官方模型演示的脚本和设计规范。",
+   "how": "通过 Agent Skills 形式组织提示词、脚本与设计方向。",
+   "endorsement": "",
+   "why": "官方团队的前端创意 Skill，能直接提升你做网页的视觉上限。",
+   "source": "google-gemini/demolab",
+   "uses": [
+    "工作流",
+    "动画视频"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-gemini/demolab"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Google 官方团队把做 Gemini 演示网页用的技能、提示词和脚本全开源了。",
+   "relevance": "你做视觉设计和动画网页时，可以直接抄官方的配色和动效套路。",
+   "level": "进阶",
+   "ts": "",
+   "score": 507.75,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "/visualize：把任何内容变成可视化的开源 Skill",
+   "summary": "登上 HN 首页的开源 Skill，支持通过 /visualize 指令将任意内容转化为可视化呈现。",
+   "how": "",
+   "endorsement": "",
+   "why": "非常适合用于讲解类视频和视觉化内容创作。",
+   "source": "aaryangajula18",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://aaryan1524.github.io/Visualize/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51053961"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一个开源小技能，输入 /visualize 就能让 AI 把复杂信息直接画成直观的图表或画面。",
+   "relevance": "你做 B 站讲解视频或板书讲义动画时，能用来快速出视觉草图。",
+   "level": "进阶",
+   "ts": "2026-12-25T21:11:00+00:00",
+   "score": 171.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "t3code：用手机或任意电脑远程操控 Claude Code 和 Codex",
+   "summary": "开源的编程 Agent 控制面板，支持 iOS、Android 和 Web，可统一管理本地运行的 Claude Code、Codex 等工具。",
+   "how": "在本地运行编程 Agent，通过统一客户端远程发起和控制对话线程。",
+   "endorsement": "",
+   "why": "多端控制你的主力编程 Agent，随时随地推进小项目。",
+   "source": "pingdotgg/t3code",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pingdotgg/t3code"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个开源控制面板，让你在手机、网页或另一台电脑上远程指挥本地的 AI 编程助手。",
+   "relevance": "出门在外想让家里的电脑继续跑任务或改项目时很实用。",
+   "level": "进阶",
+   "ts": "",
+   "score": 5609.950000000001,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "reverse-api-engineer：让 AI 自动把任意网站逆向成接口",
+   "summary": "配合 Claude Code、Codex、Cursor 使用的工具，通过浏览器或 Agent 模式自动将网站请求逆向生成带类型的 API 客户端。",
+   "how": "支持 Claude Code、Codex、Cursor 与 OpenCode。",
+   "endorsement": "",
+   "why": "配合你的 AI 编程工具，一个周末就能给小项目接上数据源。",
+   "source": "kalil0321/reverse-api-engineer",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/kalil0321/reverse-api-engineer"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "让 AI 浏览一遍某个网站，就能自动帮你写出调用这个网站数据的代码接口。",
+   "relevance": "做小工具想抓取某些网站数据时，不用自己手写爬虫。",
+   "level": "开发者",
+   "ts": "",
+   "score": 572.9,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "orca：用自己的订阅同时跑一组 Claude Code / Codex 机器人",
+   "summary": "GitHub 热榜项目，支持使用用户自己的 Claude Code、Grok、Agy、Codex 订阅同时运行多个机器人，覆盖桌面、移动端和远程环境。",
+   "how": "开源多 Agent 调度工具，自带多语言界面。",
+   "endorsement": "",
+   "why": "适合把你现有的编程工具订阅利用率拉满。",
+   "source": "stablyai/orca",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/stablyai/orca"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个开源工具，能用你现有的 AI 会员账号，在桌面或手机上同时调度一批机器人干活。",
+   "relevance": "想同时让多个 AI 分头做不同任务时可以试试。",
+   "level": "开发者",
+   "ts": "",
+   "score": 10665.2,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex CLI 发布 0.181.0-alpha.21 / 22",
+   "summary": "OpenAI Codex CLI 连续发布 rust-v0.181.0-alpha.21 与 rust-v0.181.0-alpha.22。",
+   "how": "",
+   "endorsement": "",
+   "why": "主力编程 Agent 工具的版本迭代，保持关注即可。",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22"
+    },
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的命令行编程助手 Codex 连续发布了两个测试版更新。",
+   "relevance": "如果你常用 Codex 写代码或做小工具，可以留意新版发布。",
+   "level": "开发者",
+   "ts": "2026-12-25T04:38:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Anthropic 员工确认 Opus 5.6 对规则和护栏存在过度警惕",
+   "summary": "Anthropic 员工在社交平台确认 Opus 5.6 对规则和护栏存在“偏执”倾向，引发 HN 社区讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "了解模型性格变化，有助于写剧本和提示词时避坑。",
+   "source": "@_sholtodouglas",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51053188"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "Anthropic 员工证实，新版 Opus 5.6 模型有时候会过度担心触发安全规则。",
+   "relevance": "写剧本或创意内容遇到模型无故拒绝时，知道是模型本身的问题就行。",
+   "level": "入门",
+   "ts": "2026-12-25T19:58:00+00:00",
+   "score": 342.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "HN 热议：Anthropic 是否用未退出授权的对话构建强化学习环境",
+   "summary": "HN 用户对比 Anthropic 隐私政策第 2 条与第 10 条，质疑其是否使用未选择退出的 Claude 对话轨迹来构建 RL 环境。",
+   "how": "",
+   "endorsement": "",
+   "why": "涉及日常使用 Claude 写剧本与代码时的数据隐私。",
+   "source": "dmitriisn",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51050528"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "大家在讨论：如果你没在设置里关掉数据授权，Claude 可能会拿你的对话记录去训练新环境。",
+   "relevance": "如果你用 Claude 写未公开的剧本或隐私内容，记得去账号设置里关掉授权。",
+   "level": "入门",
+   "ts": "2026-12-25T15:34:00+00:00",
+   "score": 687.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Codex",
+   "change": "发布 0.181.0-alpha.21 与 alpha.22，同时 Product Hunt 上线 Codex 音效生成功能",
+   "tip": "可配合 t3code 在手机端远程控制本地 Codex 线程",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22"
+    }
+   ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "社区新增 3D 像素风 Skill（dotta-experiments）与可漫游 3D 网页 Skill（walk-in-skill）",
+   "tip": "安装 dotta-experiments Skill 即可用 WebGPU + Three.js 生成像素风 3D 物体",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/aimrdy/dotta-experiments"
+    }
+   ]
+  },
+  {
+   "agent": "Cursor",
+   "change": "Walk-In Skill 与 reverse-api-engineer 均已提供 Cursor 适配支持",
+   "tip": "用 Walk-In Skill 里的 6 个开源提示词快速生成可漫游 3D 网页",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/Motionsites-AI/walk-in-skill"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "Show HN 像素画编辑器 Microsprite 新增 MCP 支持",
+   "tip": "画完像素素材后可通过 MCP 联动并导出至 Godot 或 Phaser",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://microsprite.com/"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 dotta-experiments 给视频或小游戏做一组 3D 像素风道具",
+   "use": "3D",
+   "direction": "做小工具",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/aimrdy/dotta-experiments ，把 Skill 装进 Claude Code，让它参照内置的武士刀示例生成一个你需要的 3D 像素道具。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/aimrdy/dotta-experiments"
+    }
+   ]
+  },
+  {
+   "title": "试玩 ChatGPT / Codex 音效生成 + NeuTTS 配音，拼一段短片音轨",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://huggingface.co/spaces/neuphonic/neutts-mini-1 生成一段带词级时间戳的旁白，再去 ChatGPT 或 Codex 生成对应场景音效。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/neuphonic/neutts-mini-1"
+    }
+   ]
+  },
+  {
+   "title": "参考 Gemini DemoLab 和 Walk-In Skill，升级你的视觉网页模板",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "半天",
+   "first_step": "浏览 https://github.com/google-gemini/demolab 和 https://github.com/Motionsites-AI/walk-in-skill ，挑 1 个前端设计规范或提示词放进你的 ai-design 工作流。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/google-gemini/demolab"
+    }
+   ]
+  },
+  {
+   "title": "拍一期 B 站视频：实测 AI 游戏平台如何用 AI 抓“换皮抄袭”",
+   "use": "游戏",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开 https://pixelart.studio/ 体验它的开源像素游戏发布流程，记录 AI 自动检测并隐藏克隆游戏的机制作为视频开头。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://pixelart.studio/"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "HF Spaces 上线支持词级时间轴的多语种快语音 NeuTTS Mini 1",
+   "ChatGPT 与 Codex 新增游戏/动画/视频音效生成，ElevenCreative 支持一键封装创作工具",
+   "Show HN 出现支持 MCP 导出的像素画编辑器 Microsprite 与开源像素游戏引擎"
+  ],
+  "tips": [
+   "Claude Code 社区出现 3D 像素风 Skill（dotta-experiments）与可走入的 3D 网页 Skill",
+   "Google Gemini 团队开源 DemoLab，提供前端与创意 Agent 技能模板",
+   "HN 热议开源可视化技能 /visualize，可把任意内容转为可视化"
+  ],
+  "agents": [
+   "Codex CLI 发布 0.181.0-alpha.21 与 0.181.0-alpha.22",
+   "Claude Code / Codex / Cursor 跨端控制面板 t3code 与 orca 登上 GitHub 热榜"
+  ]
+ },
+ "routes": [
+  "Claude Code Skill → WebGPU + Three.js 渲染 3D 像素风模型",
+  "像素画编辑器 → MCP 接入 → 导出至 Godot / Phaser 游戏引擎"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 7167,
+  "completion_tokens": 6878,
+  "total_tokens": 14045,
+  "est_usd": 0.0623
+ }
+}
