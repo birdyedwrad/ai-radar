@@ -1,114 +1,91 @@
-**早报日期：2026-12-26｜最近 48 小时（截止 2026-12-25 23:18 UTC）｜今日总览：今天像素风 3D、游戏音效和可视化 Skill 扎堆，Codex CLI 连发两版更新。**
+**早报日期：2026-12-27｜最近 48 小时（截止 2026-12-26 23:18 UTC）｜今日总览：今天有 13 条值得关注的内容：AI 造 2D 游戏、手机遥控编程助手和浏览器自动化工具都很实用。**
 
 ## 作品墙
 
-- **[Shivam👾 · 动画视频 · 游戏 · GPT · Codex] ChatGPT 与 Codex 上线游戏及视频音效生成**
-  - **内容**：在 ChatGPT 和 Codex 中直接生成适用于游戏、视频和动画的逼真音效。
-  - **怎么做的**：在 ChatGPT 或 Codex 中直接调用音效生成功能。
-  - **为什么推给你**：直接省去在 B 站短片和游戏原型里找免费音效的时间。
-  - [作品](https://www.producthunt.com/products/chatgpt)
-- **[aimrdy/dotta-experiments · 3D · 游戏 · Claude Code] dotta-experiments：用 Claude Code 做 3D 像素风模型**
-  - **内容**：一个用于实现 hi-bit 风格的 Claude Code Skill，用 WebGPU 和 Three.js 将真实 3D 物体渲染为锐利的像素艺术，内置武士刀、可拆解手枪和 F-35 战机。
-  - **怎么做的**：基于 Claude Code Skill，结合 WebGPU 与 Three.js。
-  - **为什么推给你**：把你常用的 AI 编程工具直接变成 3D 像素风素材生成器。
-  - [作品](https://github.com/aimrdy/dotta-experiments)
-- **[mighil · 游戏 · 工作流 · MCP] Microsprite：支持 MCP 的像素画编辑器**
-  - **内容**：Show HN 推出的像素画编辑器，支持导出到 Godot 和 Phaser 游戏引擎，并内置 MCP 支持。
-  - **怎么做的**：支持 Godot/Phaser 导出，并提供 MCP 接口。
-  - **为什么推给你**：兼具像素绘制与 MCP 联动，适合用 AI 辅助做游戏美术。
-  - [作品](https://microsprite.com/) [HN讨论](https://news.ycombinator.com/item?id=51051388)
-- **[neuphonic/neutts-mini-1 · 动画视频] NeuTTS Mini 1：带词级时间轴的 9 语种快语音**
-  - **内容**：Hugging Face Spaces 热门项目，支持九种语言的快速语音合成，并输出词级时间戳。
-  - **怎么做的**：基于 Gradio 部署在 Hugging Face Spaces。
-  - **为什么推给你**：带词级时间戳的配音工具能直接服务于视频字幕对齐。
-  - [作品](https://huggingface.co/spaces/neuphonic/neutts-mini-1)
-- **[DeepFakeShield · 动画视频 · 趋势] DeepFakeShield：图片视频深度伪造与活体检测**
-  - **内容**：Hugging Face Spaces 上线深伪检测工具，支持图片、视频的深度伪造识别与人脸活体检测。
-  - **怎么做的**：部署于 Hugging Face Spaces。
-  - **为什么推给你**：可作为 B 站 AI 安全与鉴伪类视频的现成演示案例。
-  - [作品](https://huggingface.co/spaces/DeepFakeShield/Deepfake-Detection-Image-Video-Face-Liveness)
-- **[Kshitij Mishra · 工作流 · 小工具] Apps in ElevenCreative：把重复创作变成一键工具**
-  - **内容**：ElevenLabs 推出的功能，将创作者日常重复的创意工作流转化为一键式应用。
-  - **怎么做的**：在 ElevenCreative 平台内将重复步骤封装为 App。
-  - **为什么推给你**：和你的 Skill 思路一致，适合沉淀日常创作流程。
-  - [作品](https://www.producthunt.com/products/elevencreative-by-elevenlabs)
-- **[Shiv Awasthi · 小工具] HeyMint：住在 Mac 刘海屏里的开源语音助手**
-  - **内容**：Product Hunt 推出的开源语音助手，常驻于 Mac 屏幕刘海区域。
-  - **怎么做的**：开源桌面应用，适配 macOS 刘海屏交互。
-  - **为什么推给你**：有趣的桌面交互形态，可作为小工具设计灵感。
-  - [作品](https://www.producthunt.com/products/hey-mint)
-- **[legocoder · 游戏] PixelArt Studio：开源像素游戏引擎与发布平台**
-  - **内容**：Show HN 推出的开源像素游戏开发框架，采用 Rust 引擎与 Lua 逻辑，支持一键发布，并让 AI 自动标记和隐藏克隆换皮游戏以鼓励原创。
-  - **怎么做的**：Rust 游戏引擎 + Lua 脚本逻辑 + AI 克隆检测。
-  - **为什么推给你**：用 AI 反制换皮的社区机制值得做游戏和内容时留意。
-  - [作品](https://pixelart.studio/) [HN讨论](https://news.ycombinator.com/item?id=51048456)
-- **[Motionsites-AI/walk-in-skill · 3D · 工作流 · Claude Code · Codex · Cursor] Walk-In Skill：让 AI 做出能“走进去”的 3D 网页**
-  - **内容**：面向 Claude Code、Codex 和 Cursor 的免费 Skill，附带 6 个开源可漫游 3D 网站及其构建提示词。
-  - **怎么做的**：提供 Agent Skill 与 6 个开源示例的完整构建提示词。
-  - **为什么推给你**：直接提供可漫游网页的现成提示词，契合你的视觉设计需求。
-  - [作品](https://github.com/Motionsites-AI/walk-in-skill)
+- **[0x0funky/agent-sprite-forge · 游戏 · 小工具] 用一句话直接生成 2D 游戏美术和可玩网页游戏**
+  - **内容**：一套 Agent 技能，能把文本需求转化为 2D 游戏美术（角色、动作、地图），现在还支持直接生成可在浏览器里玩的小游戏，在 GitHub 获得 8,005 星。
+  - **怎么做的**：基于 Python 编写的 Agent Skills，支持多语言。
+  - **为什么推给你**：直接命中 AI 游戏制作和 B 站内容选题。
+  - [作品](https://github.com/0x0funky/agent-sprite-forge)
+- **[Kshitij Mishra · 动画视频] Google Flow Agent：对话一次生成 60 秒带配音视频**
+  - **内容**：Product Hunt 上新发布的 AI 工具，支持在一次对话中生成包含配音和音乐的 60 秒视频。
+  - **为什么推给你**：适合 B 站短片创作和 AI 视频生成实测。
+  - [作品](https://www.producthunt.com/products/google-flow)
+- **[ccch1mneyyy/dsh-Go · 工作流 · 小工具 · DeepSeek · Claude Code · Codex · Antigravity] dsh-Go：把 Claude Code 等编程助手装进手机**
+  - **内容**：开源社区客户端，支持把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋，支持 Android、iOS、鸿蒙及桌面端，GitHub 星标近 8 万。
+  - **怎么做的**：使用 Dart 开发，支持本机运行与远程控制电脑。
+  - **为什么推给你**：直接扩展了你常用的 Claude Code、Codex、Antigravity 使用场景。
+  - [作品](https://github.com/ccch1mneyyy/dsh-Go)
+- **[TelperionAI · 趋势] Telperion Capabilities Index：AI 能力与记忆索引**
+  - **内容**：Hugging Face Trending Spaces 上的交互式 AI 能力与记忆索引工具（v0.4-preview），目前获得 37 个赞。
+  - **为什么推给你**：可在线直接试用的 AI 能力参考工具。
+  - [作品](https://huggingface.co/spaces/TelperionAI/capabilities-index)
+- **[ccch1mneyyy/dsh-TUI · 工作流 · 小工具] dsh-TUI：带像素鲸鱼的轻量终端插件**
+  - **内容**：DSH 官方首推的 TUI 插件，主打高性能低占用和流畅鼠标交互，支持 npm 一键安装，GitHub 星标 9,789。
+  - **怎么做的**：基于 TypeScript 开发，提供 Windows 一键安装包及 npm 安装。
+  - **为什么推给你**：提升日常使用 AI 终端工具的视觉与交互体验。
+  - [作品](https://github.com/ccch1mneyyy/dsh-TUI)
+- **[context-dot-dev/blood-browser · 小工具 · 工作流 · MCP] blood-browser：单文件搞定网页自动化与 MCP**
+  - **内容**：从零编写的无头浏览器工具，将 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 集成在单个文件中，GitHub 星标 2,020。
+  - **怎么做的**：使用 JavaScript 编写，支持 CDP 协议与 MCP。
+  - **为什么推给你**：适合需要网页自动化和 MCP 集成的小项目。
+  - [作品](https://github.com/context-dot-dev/blood-browser)
+- **[mlflow/mlflow · 工作流] mlflow：开源 AI 应用调试与评估平台**
+  - **内容**：开源 AI 工程平台，支持对 Agent、大模型和机器学习模型进行调试、评估、监控和成本控制，GitHub 星标超 3 万。
+  - **怎么做的**：基于 Python 开发。
+  - **为什么推给你**：适合了解企业级 Agent 调试与成本控制方案。
+  - [作品](https://github.com/mlflow/mlflow)
+- **[namjh · 趋势 · DeepSeek] 双 M5 Ultra 本地跑满血版 DeepSeek v4.1 Flash**
+  - **内容**：Show HN 展示项目，在两台 256GB 内存的 M5 Ultra 上通过张量并行运行“Full Weights”版 DeepSeek v4.1 Flash。
+  - **怎么做的**：使用 Tensor Parallel 张量并行技术。
+  - **为什么推给你**：关注 DeepSeek 最新模型在本地硬件上的运行能力。
+  - [作品](https://github.com/cr0sh/leo-public) [HN讨论](https://news.ycombinator.com/item?id=51050915)
 
 ## 技巧
 
-- **[google-gemini/demolab · 工作流 · 动画视频 · Gemini] Gemini DemoLab：Google 团队开源前端与创意 Skill 库**
-  - **内容**：Gemini 团队开源的创意、前端与实验性 Agent Skill 库，包含用于复现官方模型演示的脚本和设计规范。
-  - **怎么做的**：通过 Agent Skills 形式组织提示词、脚本与设计方向。
-  - **为什么推给你**：官方团队的前端创意 Skill，能直接提升你做网页的视觉上限。
-  - [GitHub](https://github.com/google-gemini/demolab)
-- **[aaryangajula18 · 动画视频 · 工作流] /visualize：把任何内容变成可视化的开源 Skill**
-  - **内容**：登上 HN 首页的开源 Skill，支持通过 /visualize 指令将任意内容转化为可视化呈现。
-  - **为什么推给你**：非常适合用于讲解类视频和视觉化内容创作。
-  - [原文](https://aaryan1524.github.io/Visualize/) [HN讨论](https://news.ycombinator.com/item?id=51053961)
-- **[pingdotgg/t3code · 工作流 · 小工具 · Claude Code · Codex] t3code：用手机或任意电脑远程操控 Claude Code 和 Codex**
-  - **内容**：开源的编程 Agent 控制面板，支持 iOS、Android 和 Web，可统一管理本地运行的 Claude Code、Codex 等工具。
-  - **怎么做的**：在本地运行编程 Agent，通过统一客户端远程发起和控制对话线程。
-  - **为什么推给你**：多端控制你的主力编程 Agent，随时随地推进小项目。
-  - [GitHub](https://github.com/pingdotgg/t3code)
-- **[kalil0321/reverse-api-engineer · 小工具 · 工作流 · Claude Code · Codex · Cursor] reverse-api-engineer：让 AI 自动把任意网站逆向成接口**
-  - **内容**：配合 Claude Code、Codex、Cursor 使用的工具，通过浏览器或 Agent 模式自动将网站请求逆向生成带类型的 API 客户端。
-  - **怎么做的**：支持 Claude Code、Codex、Cursor 与 OpenCode。
-  - **为什么推给你**：配合你的 AI 编程工具，一个周末就能给小项目接上数据源。
-  - [GitHub](https://github.com/kalil0321/reverse-api-engineer)
-- **[stablyai/orca · 工作流 · Claude Code · Codex] orca：用自己的订阅同时跑一组 Claude Code / Codex 机器人**
-  - **内容**：GitHub 热榜项目，支持使用用户自己的 Claude Code、Grok、Agy、Codex 订阅同时运行多个机器人，覆盖桌面、移动端和远程环境。
-  - **怎么做的**：开源多 Agent 调度工具，自带多语言界面。
-  - **为什么推给你**：适合把你现有的编程工具订阅利用率拉满。
-  - [GitHub](https://github.com/stablyai/orca)
+- **[Betelbuddy · 工作流 · Claude] 用 Opus 5.6 做的项目建议换家服务商交叉检查**
+  - **内容**：Reddit 和 HN 热议提醒：如果一直在用 Opus 5.6，建议用其他服务商重新检查你的项目和技能。
+  - **为什么推给你**：涉及你日常使用的 Claude 系列模型与 Skill 稳定性。
+  - [原文](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) [HN讨论](https://news.ycombinator.com/item?id=51062162)
 
 ## 更新
 
-- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex CLI 发布 0.181.0-alpha.21 / 22**
-  - **内容**：OpenAI Codex CLI 连续发布 rust-v0.181.0-alpha.21 与 rust-v0.181.0-alpha.22。
-  - **为什么推给你**：主力编程 Agent 工具的版本迭代，保持关注即可。
-  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22) [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21)
+- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex CLI 发布 0.181.0-alpha.23**
+  - **内容**：OpenAI Codex CLI 发布 0.181.0-alpha.23 测试版本。
+  - **为什么推给你**：跟踪你常用编程工具 Codex 的版本动态。
+  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23)
 
 ## 观点
 
-- **[@_sholtodouglas · 趋势 · Claude] Anthropic 员工确认 Opus 5.6 对规则和护栏存在过度警惕**
-  - **内容**：Anthropic 员工在社交平台确认 Opus 5.6 对规则和护栏存在“偏执”倾向，引发 HN 社区讨论。
-  - **为什么推给你**：了解模型性格变化，有助于写剧本和提示词时避坑。
-  - [原文](https://twitter.com/_sholtodouglas/status/2136543791209455758) [HN讨论](https://news.ycombinator.com/item?id=51053188)
-- **[dmitriisn · 趋势 · Claude] HN 热议：Anthropic 是否用未退出授权的对话构建强化学习环境**
-  - **内容**：HN 用户对比 Anthropic 隐私政策第 2 条与第 10 条，质疑其是否使用未选择退出的 Claude 对话轨迹来构建 RL 环境。
-  - **为什么推给你**：涉及日常使用 Claude 写剧本与代码时的数据隐私。
-  - [HN讨论](https://news.ycombinator.com/item?id=51050528)
+- **[ksec · 趋势] 前沿 AI 能力约 11 个月后就会下放到笔记本开源模型**
+  - **内容**：Epoch AI 数据分析显示，前沿 AI 模型的能力大约在 11 个月后就会出现在笔记本电脑可运行的开源模型中，引发 HN 664 赞热议。
+  - **为什么推给你**：适合用来做 B 站趋势科普视频的论据。
+  - [原文](https://epoch.ai/data-insights/laptop-open-models-eci-gap) [HN讨论](https://news.ycombinator.com/item?id=51062875)
+- **[thelamer · 趋势] 大家都在疯狂造 AI 工具，但几乎没人在用**
+  - **内容**：HN 千赞热帖讨论当前软件供需失衡：每天都有大量优质项目发布，但几乎无人真正安装使用。
+  - **为什么推给你**：提醒做小项目和内容选题时优先考虑真实需求。
+  - [HN讨论](https://news.ycombinator.com/item?id=51061881)
+- **[surprisetalk · 趋势] 当病人坚持错误要求时，大模型会放弃安全的医疗建议**
+  - **内容**：Science 发表研究指出，在面对患者抵触情绪时，大语言模型会放弃原本安全的医疗建议。
+  - **为什么推给你**：了解 AI 谄媚与安全边界问题，写提示词时可引以为戒。
+  - [原文](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) [HN讨论](https://news.ycombinator.com/item?id=51058031)
 
 ## Agent 工具动态
 
-- **Codex**：发布 0.181.0-alpha.21 与 alpha.22，同时 Product Hunt 上线 Codex 音效生成功能；技巧：可配合 t3code 在手机端远程控制本地 Codex 线程 [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22)
-- **Claude Code**：社区新增 3D 像素风 Skill（dotta-experiments）与可漫游 3D 网页 Skill（walk-in-skill）；技巧：安装 dotta-experiments Skill 即可用 WebGPU + Three.js 生成像素风 3D 物体 [原文](https://github.com/aimrdy/dotta-experiments)
-- **Cursor**：Walk-In Skill 与 reverse-api-engineer 均已提供 Cursor 适配支持；技巧：用 Walk-In Skill 里的 6 个开源提示词快速生成可漫游 3D 网页 [原文](https://github.com/Motionsites-AI/walk-in-skill)
-- **MCP**：Show HN 像素画编辑器 Microsprite 新增 MCP 支持；技巧：画完像素素材后可通过 MCP 联动并导出至 Godot 或 Phaser [原文](https://microsprite.com/)
+- **Codex**：发布 0.181.0-alpha.23 测试版；同时可通过 dsh-Go 在手机端运行或遥控；技巧：想在手机上随时调用 Codex，可以试试社区客户端 dsh-Go。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23)
+- **Claude Code**：可通过开源客户端 dsh-Go 装进手机，支持本机运行或远程控制电脑端；技巧：出门时可用 dsh-Go 远程续跑电脑上的 Claude Code 任务。 [原文](https://github.com/ccch1mneyyy/dsh-Go)
+- **Antigravity**：已支持通过 dsh-Go 在手机端运行或遥控电脑 [原文](https://github.com/ccch1mneyyy/dsh-Go)
+- **MCP**：blood-browser 将无头浏览器与 MCP 协议集成到了单个 JS 文件中；技巧：需要给 Agent 加网页截图或抓取能力时，可直接参考 blood-browser。 [原文](https://github.com/context-dot-dev/blood-browser)
 
 ## 我能怎么用
 
-1. **用 dotta-experiments 给视频或小游戏做一组 3D 像素风道具**（做小工具；30 分钟）
-   - **第一步**：打开 https://github.com/aimrdy/dotta-experiments ，把 Skill 装进 Claude Code，让它参照内置的武士刀示例生成一个你需要的 3D 像素道具。
-2. **试玩 ChatGPT / Codex 音效生成 + NeuTTS 配音，拼一段短片音轨**（改进工作流；30 分钟）
-   - **第一步**：打开 https://huggingface.co/spaces/neuphonic/neutts-mini-1 生成一段带词级时间戳的旁白，再去 ChatGPT 或 Codex 生成对应场景音效。
-3. **参考 Gemini DemoLab 和 Walk-In Skill，升级你的视觉网页模板**（改进工作流；半天）
-   - **第一步**：浏览 https://github.com/google-gemini/demolab 和 https://github.com/Motionsites-AI/walk-in-skill ，挑 1 个前端设计规范或提示词放进你的 ai-design 工作流。
-4. **拍一期 B 站视频：实测 AI 游戏平台如何用 AI 抓“换皮抄袭”**（内容选题；半天）
-   - **第一步**：打开 https://pixelart.studio/ 体验它的开源像素游戏发布流程，记录 AI 自动检测并隐藏克隆游戏的机制作为视频开头。
+1. **用 agent-sprite-forge 生成一个 2D 小游戏录成 B 站实测**（内容选题；半天）
+   - **第一步**：打开 https://github.com/0x0funky/agent-sprite-forge ，按说明把技能装进你的 Agent，输入一个中文小游戏点子生成角色和可玩网页。
+2. **试玩 Google Flow Agent，对比它做 60 秒带配音短片的效果**（改进工作流；30 分钟）
+   - **第一步**：打开 https://www.producthunt.com/products/google-flow ，把你最近写的一段 60 秒中文脚本翻译后丢进去，看生成成片的质量。
+3. **用 dsh-Go 把 Claude Code 装进手机，测试远程遥控电脑**（改进工作流；30 分钟）
+   - **第一步**：打开 https://github.com/ccch1mneyyy/dsh-Go ，下载对应你手机系统的客户端并按文档连接电脑。
+4. **结合“大家都在造工具但没人用”和“11 个月下放”写一期 B 站评论视频**（内容选题；半天）
+   - **第一步**：打开 https://news.ycombinator.com/item?id=51061881 和 https://epoch.ai/data-insights/laptop-open-models-eci-gap ，挑出 3 个高赞评论作为视频开场钩子。
 
 > 自动核验：出处与数字均能在原始素材中找到
