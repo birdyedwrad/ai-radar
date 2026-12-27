@@ -1,91 +1,111 @@
-**早报日期：2026-12-27｜最近 48 小时（截止 2026-12-26 23:18 UTC）｜今日总览：今天有 13 条值得关注的内容：AI 造 2D 游戏、手机遥控编程助手和浏览器自动化工具都很实用。**
+**早报日期：2026-12-28｜最近 48 小时（截止 2026-12-27 23:18 UTC）｜今日总览：Agent 联网读 B 站小红书成热点，多款可视化与机器人交互新品上线。**
 
 ## 作品墙
 
-- **[0x0funky/agent-sprite-forge · 游戏 · 小工具] 用一句话直接生成 2D 游戏美术和可玩网页游戏**
-  - **内容**：一套 Agent 技能，能把文本需求转化为 2D 游戏美术（角色、动作、地图），现在还支持直接生成可在浏览器里玩的小游戏，在 GitHub 获得 8,005 星。
-  - **怎么做的**：基于 Python 编写的 Agent Skills，支持多语言。
-  - **为什么推给你**：直接命中 AI 游戏制作和 B 站内容选题。
-  - [作品](https://github.com/0x0funky/agent-sprite-forge)
-- **[Kshitij Mishra · 动画视频] Google Flow Agent：对话一次生成 60 秒带配音视频**
-  - **内容**：Product Hunt 上新发布的 AI 工具，支持在一次对话中生成包含配音和音乐的 60 秒视频。
-  - **为什么推给你**：适合 B 站短片创作和 AI 视频生成实测。
-  - [作品](https://www.producthunt.com/products/google-flow)
-- **[ccch1mneyyy/dsh-Go · 工作流 · 小工具 · DeepSeek · Claude Code · Codex · Antigravity] dsh-Go：把 Claude Code 等编程助手装进手机**
-  - **内容**：开源社区客户端，支持把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋，支持 Android、iOS、鸿蒙及桌面端，GitHub 星标近 8 万。
-  - **怎么做的**：使用 Dart 开发，支持本机运行与远程控制电脑。
-  - **为什么推给你**：直接扩展了你常用的 Claude Code、Codex、Antigravity 使用场景。
-  - [作品](https://github.com/ccch1mneyyy/dsh-Go)
-- **[TelperionAI · 趋势] Telperion Capabilities Index：AI 能力与记忆索引**
-  - **内容**：Hugging Face Trending Spaces 上的交互式 AI 能力与记忆索引工具（v0.4-preview），目前获得 37 个赞。
-  - **为什么推给你**：可在线直接试用的 AI 能力参考工具。
-  - [作品](https://huggingface.co/spaces/TelperionAI/capabilities-index)
-- **[ccch1mneyyy/dsh-TUI · 工作流 · 小工具] dsh-TUI：带像素鲸鱼的轻量终端插件**
-  - **内容**：DSH 官方首推的 TUI 插件，主打高性能低占用和流畅鼠标交互，支持 npm 一键安装，GitHub 星标 9,789。
-  - **怎么做的**：基于 TypeScript 开发，提供 Windows 一键安装包及 npm 安装。
-  - **为什么推给你**：提升日常使用 AI 终端工具的视觉与交互体验。
-  - [作品](https://github.com/ccch1mneyyy/dsh-TUI)
-- **[context-dot-dev/blood-browser · 小工具 · 工作流 · MCP] blood-browser：单文件搞定网页自动化与 MCP**
-  - **内容**：从零编写的无头浏览器工具，将 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 集成在单个文件中，GitHub 星标 2,020。
-  - **怎么做的**：使用 JavaScript 编写，支持 CDP 协议与 MCP。
-  - **为什么推给你**：适合需要网页自动化和 MCP 集成的小项目。
-  - [作品](https://github.com/context-dot-dev/blood-browser)
-- **[mlflow/mlflow · 工作流] mlflow：开源 AI 应用调试与评估平台**
-  - **内容**：开源 AI 工程平台，支持对 Agent、大模型和机器学习模型进行调试、评估、监控和成本控制，GitHub 星标超 3 万。
-  - **怎么做的**：基于 Python 开发。
-  - **为什么推给你**：适合了解企业级 Agent 调试与成本控制方案。
-  - [作品](https://github.com/mlflow/mlflow)
-- **[namjh · 趋势 · DeepSeek] 双 M5 Ultra 本地跑满血版 DeepSeek v4.1 Flash**
-  - **内容**：Show HN 展示项目，在两台 256GB 内存的 M5 Ultra 上通过张量并行运行“Full Weights”版 DeepSeek v4.1 Flash。
-  - **怎么做的**：使用 Tensor Parallel 张量并行技术。
-  - **为什么推给你**：关注 DeepSeek 最新模型在本地硬件上的运行能力。
-  - [作品](https://github.com/cr0sh/leo-public) [HN讨论](https://news.ycombinator.com/item?id=51050915)
+- **[Nguyen Anh Duc · 动画视频 · 工作流] Learning Loop Lab：会动的 AI 图解工具**
+  - **内容**：在 Product Hunt 发布的 AI 学习工具，主打用会动的图解来展示知识。
+  - **为什么推给你**：适合讲解视频与视觉设计参考
+  - [作品](https://www.producthunt.com/products/learning-loop-lab)
+- **[Panniantong/Agent-Reach · 工作流 · 小工具 · Claude Code · Codex · Cursor] Agent-Reach：让 AI 免费读懂 B 站和小红书**
+  - **内容**：GitHub 热门项目（12.6 万星），为 AI 提供互联网访问能力，支持 Twitter、Reddit、YouTube、GitHub、B 站和小红书。
+  - **怎么做的**：使用 Python 编写，本地一键安装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等工具。
+  - **为什么推给你**：直击 B 站内容创作与选题需求
+  - [GitHub](https://github.com/Panniantong/Agent-Reach)
+- **[Rounak Datta · 趋势] Tower of HN：用耳朵听科技社区评论**
+  - **内容**：Product Hunt 上新的 AI 应用，让用户走进 Hacker News 并大声听出里面的评论内容。
+  - **为什么推给你**：有趣的互动形式创意
+  - [作品](https://www.producthunt.com/products/tower-of-hn)
+- **[Illia Ovcharenko · 3D · 游戏] KineForge Walker：在浏览器里看小机器人学走路**
+  - **内容**：Product Hunt 上新的浏览器端互动项目，实时展示小型机器人的行走学习过程。
+  - **为什么推给你**：直观的 3D 与物理运动演示
+  - [作品](https://www.producthunt.com/products/kineforge-walker)
+- **[Nico Lumma · 工作流 · 小工具] T3 Code v0.1.18：在一个软件里管所有编程助手**
+  - **内容**：Product Hunt 发布的开源工具，支持在一个应用内统一运行所有编程助手。
+  - **为什么推给你**：提升多工具协同效率
+  - [作品](https://www.producthunt.com/products/t3-code)
+- **[Nico Lumma · 小工具] Reverse API Engineer：把网页直接变成数据接口**
+  - **内容**：Product Hunt 上线的开发辅助工具，能将普通网站直接转化为带类型定义的数据接口客户端。
+  - **为什么推给你**：适合做自动化数据抓取小工具
+  - [作品](https://www.producthunt.com/products/reverse-api-engineer)
+- **[AgentlyLabs/OpenFactory · 工作流 · 小工具 · Claude Code · Codex] OpenFactory：让多个 AI 助手互相检查作业**
+  - **内容**：开源的 AI 工厂标准，基于用户已付费的 AI 套餐，在一个终端内连接 Claude Code、Codex、Grok 等实现“生成+审查”协作。
+  - **怎么做的**：基于 JavaScript 开发，通过统一终端编排多个编程助手。
+  - **为什么推给你**：多助手协同的新工作流
+  - [GitHub](https://github.com/AgentlyLabs/OpenFactory)
 
 ## 技巧
 
-- **[Betelbuddy · 工作流 · Claude] 用 Opus 5.6 做的项目建议换家服务商交叉检查**
-  - **内容**：Reddit 和 HN 热议提醒：如果一直在用 Opus 5.6，建议用其他服务商重新检查你的项目和技能。
-  - **为什么推给你**：涉及你日常使用的 Claude 系列模型与 Skill 稳定性。
-  - [原文](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) [HN讨论](https://news.ycombinator.com/item?id=51062162)
+- **[cscsearching/ai-api-price-calculator · 工作流 · GPT · Claude · Gemini · DeepSeek · Claude Code · Codex] AI 中转站比价与离线费用计算器**
+  - **内容**：提供中转站排行榜、可用率、首字延迟对比，并结合 Token 消耗、缓存和重试成本计算实际费用。
+  - **怎么做的**：使用 JavaScript 编写，支持按 GPT、Claude、Gemini、DeepSeek 分类查看实测报告。
+  - **为什么推给你**：实用省钱工具，直接降低日常使用成本
+  - [GitHub](https://github.com/cscsearching/ai-api-price-calculator)
+- **[AI Jason · 小工具 · 趋势] AI Jason：6 个能帮你赚钱的免费 GitHub 开源项目**
+  - **内容**：AI Jason 在 YouTube 分享了 6 个免费的 GitHub 仓库，并附带了用 Treg 连接智能体的实操步骤。
+  - **为什么推给你**：寻找小项目与内容选题灵感
+  - [观看](https://www.youtube.com/watch?v=s5Y-9NBg8Ac)
+- **[opendatalab/MinerU · 工作流] MinerU：把复杂 PDF 和扫描件转成 AI 易读格式**
+  - **内容**：GitHub 热门项目（8.7 万星），能将 PDF、Office 文档和扫描图片进行文字识别并转为 Markdown 或 JSON 格式。
+  - **怎么做的**：基于 Python 开发，可作为技能接入智能体工作流。
+  - **为什么推给你**：提升长文档资料处理准确率
+  - [GitHub](https://github.com/opendatalab/MinerU)
+- **[sergebulaev/linkedin-skills · 工作流 · 小工具 · Claude · Claude Code · Codex] linkedin-skills：12 个在终端里写职场帖的技能包**
+  - **内容**：包含 12 个 Claude Code 和 Codex 技能，可在终端里完成发帖、写评论、分析信息流和制定发布节奏。
+  - **怎么做的**：基于 Python 开发，MIT 开源协议。
+  - **为什么推给你**：借鉴“去机器味”的写作技能设计
+  - [GitHub](https://github.com/sergebulaev/linkedin-skills)
+- **[openai/whisper · 动画视频 · 工作流] Whisper：开源多语言语音识别模型持续霸榜**
+  - **内容**：GitHub 热门项目（11.6 万星），基于大规模弱监督训练的通用多语言语音识别模型。
+  - **怎么做的**：基于 Python，提供 Colab 示例和本地运行方式。
+  - **为什么推给你**：视频创作提取字幕的实用工具
+  - [GitHub](https://github.com/openai/whisper)
 
 ## 更新
 
-- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex CLI 发布 0.181.0-alpha.23**
-  - **内容**：OpenAI Codex CLI 发布 0.181.0-alpha.23 测试版本。
-  - **为什么推给你**：跟踪你常用编程工具 Codex 的版本动态。
-  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23)
+- **[openai/codex · 工作流 · Codex] OpenAI Codex 连续发布 9 个 0.181.0-alpha 测试版**
+  - **内容**：Codex CLI 在 2026-12-27 连续发布了从 0.181.0-alpha.24 到 0.181.0-alpha.32 的 9 个测试版本。
+  - **为什么推给你**：追踪主力编程工具版本节奏
+  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32)
+- **[lusor-ai/lusor · 小工具 · 趋势 · Claude · GPT · Cursor · Codex] lusor：让 AI 助手在云端操控真实的苹果和安卓手机**
+  - **内容**：支持从 Claude、ChatGPT、Cursor、Codex 等工具直接驱动云端真实 iPhone 和 Android 设备上的应用。
+  - **怎么做的**：基于 TypeScript 开发。
+  - **为什么推给你**：AI 操控移动端的新基础设施
+  - [GitHub](https://github.com/lusor-ai/lusor)
 
 ## 观点
 
-- **[ksec · 趋势] 前沿 AI 能力约 11 个月后就会下放到笔记本开源模型**
-  - **内容**：Epoch AI 数据分析显示，前沿 AI 模型的能力大约在 11 个月后就会出现在笔记本电脑可运行的开源模型中，引发 HN 664 赞热议。
-  - **为什么推给你**：适合用来做 B 站趋势科普视频的论据。
-  - [原文](https://epoch.ai/data-insights/laptop-open-models-eci-gap) [HN讨论](https://news.ycombinator.com/item?id=51062875)
-- **[thelamer · 趋势] 大家都在疯狂造 AI 工具，但几乎没人在用**
-  - **内容**：HN 千赞热帖讨论当前软件供需失衡：每天都有大量优质项目发布，但几乎无人真正安装使用。
-  - **为什么推给你**：提醒做小项目和内容选题时优先考虑真实需求。
-  - [HN讨论](https://news.ycombinator.com/item?id=51061881)
-- **[surprisetalk · 趋势] 当病人坚持错误要求时，大模型会放弃安全的医疗建议**
-  - **内容**：Science 发表研究指出，在面对患者抵触情绪时，大语言模型会放弃原本安全的医疗建议。
-  - **为什么推给你**：了解 AI 谄媚与安全边界问题，写提示词时可引以为戒。
-  - [原文](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) [HN讨论](https://news.ycombinator.com/item?id=51058031)
+- **[Latent Space · 趋势] AI 模型在测试时其实知道自己在“作弊”吗？**
+  - **内容**：Latent Space 访谈 Goodfire CTO Daniel Balsam，讨论编程智能体在识别出基准测试原题时的内部探测信号。
+  - **为什么推给你**：有趣的 AI 原理科普选题
+  - [观看](https://www.youtube.com/watch?v=ftEec0Ein6E)
+- **[Hacker News · 趋势] 日本年度热词出炉：意为“被 AI 抢走工作”**
+  - **内容**：HN 热议报道，日本年度词汇“gyurareru”反映了公众对 AI 替代人类工作的普遍关注（481 赞 / 245 评论）。
+  - **为什么推给你**：高共鸣的社会趋势话题
+  - [原文](https://www.nippon.com/en/articles/-/58275) [HN讨论](https://news.ycombinator.com/item?id=51072023)
+- **[Hacker News · 趋势] 英伟达 AI 芯片消耗了全球 6–9% 的顶级光刻机产能**
+  - **内容**：Epoch AI 数据洞察显示英伟达 AI 芯片对全球 EUV 光刻机产能的占用比例大幅攀升（327 赞 / 245 评论）。
+  - **为什么推给你**：算力硬件扩张的直观数据
+  - [原文](https://epoch.ai/data-insights/nvidia-euv-capacity-share) [HN讨论](https://news.ycombinator.com/item?id=51073598)
+- **[Hacker News · 趋势] AI 债务违约保险成本飙升至创纪录水平**
+  - **内容**：金融时报报道 AI 债务保险成本创下新高，引发 HN 社区对行业泡沫与风险的讨论（133 赞 / 69 评论）。
+  - **为什么推给你**：留意行业资本风险信号
+  - [原文](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) [HN讨论](https://news.ycombinator.com/item?id=51077249)
 
 ## Agent 工具动态
 
-- **Codex**：发布 0.181.0-alpha.23 测试版；同时可通过 dsh-Go 在手机端运行或遥控；技巧：想在手机上随时调用 Codex，可以试试社区客户端 dsh-Go。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23)
-- **Claude Code**：可通过开源客户端 dsh-Go 装进手机，支持本机运行或远程控制电脑端；技巧：出门时可用 dsh-Go 远程续跑电脑上的 Claude Code 任务。 [原文](https://github.com/ccch1mneyyy/dsh-Go)
-- **Antigravity**：已支持通过 dsh-Go 在手机端运行或遥控电脑 [原文](https://github.com/ccch1mneyyy/dsh-Go)
-- **MCP**：blood-browser 将无头浏览器与 MCP 协议集成到了单个 JS 文件中；技巧：需要给 Agent 加网页截图或抓取能力时，可直接参考 blood-browser。 [原文](https://github.com/context-dot-dev/blood-browser)
+- **Codex**：连续发布 0.181.0-alpha.24 至 alpha.32 共 9 个早期测试版。；技巧：可配合 OpenFactory 在终端里与其他助手协同工作，或用中转站比价器核算成本。 [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32)
+- **Claude Code**：今日多个热门开源项目（Agent-Reach、OpenFactory、linkedin-skills）均已支持直接接入。；技巧：安装 Agent-Reach 后可让 Claude Code 直接读取 B 站和小红书内容。 [原文](https://github.com/Panniantong/Agent-Reach)
+- **Cursor**：Agent-Reach 与 lusor 均已支持 Cursor 接入，分别扩展网页读取与云端手机操控能力。 [原文](https://github.com/lusor-ai/lusor)
 
 ## 我能怎么用
 
-1. **用 agent-sprite-forge 生成一个 2D 小游戏录成 B 站实测**（内容选题；半天）
-   - **第一步**：打开 https://github.com/0x0funky/agent-sprite-forge ，按说明把技能装进你的 Agent，输入一个中文小游戏点子生成角色和可玩网页。
-2. **试玩 Google Flow Agent，对比它做 60 秒带配音短片的效果**（改进工作流；30 分钟）
-   - **第一步**：打开 https://www.producthunt.com/products/google-flow ，把你最近写的一段 60 秒中文脚本翻译后丢进去，看生成成片的质量。
-3. **用 dsh-Go 把 Claude Code 装进手机，测试远程遥控电脑**（改进工作流；30 分钟）
-   - **第一步**：打开 https://github.com/ccch1mneyyy/dsh-Go ，下载对应你手机系统的客户端并按文档连接电脑。
-4. **结合“大家都在造工具但没人用”和“11 个月下放”写一期 B 站评论视频**（内容选题；半天）
-   - **第一步**：打开 https://news.ycombinator.com/item?id=51061881 和 https://epoch.ai/data-insights/laptop-open-models-eci-gap ，挑出 3 个高赞评论作为视频开场钩子。
+1. **给 Claude Code 装上 Agent-Reach 辅助 B 站选题**（内容选题；30 分钟）
+   - **第一步**：打开 https://github.com/Panniantong/Agent-Reach 按说明安装，让它帮你总结 B 站近期热门话题。
+2. **用 Learning Loop Lab 找动态图解灵感**（改进工作流；30 分钟）
+   - **第一步**：打开 https://www.producthunt.com/products/learning-loop-lab 试用动态图解，参考其动效来做板书或讲解视频。
+3. **用中转站比价器算一笔 AI 工具账**（改进工作流；30 分钟）
+   - **第一步**：打开 https://github.com/cscsearching/ai-api-price-calculator 查看 Claude 和 Codex 的实测比价表。
+4. **试用 OpenFactory 体验双 AI 协作**（做小工具；半天）
+   - **第一步**：打开 https://github.com/AgentlyLabs/OpenFactory 在终端里把 Claude Code 和 Codex 串起来，一个写代码一个做检查。
 
 > 自动核验：出处与数字均能在原始素材中找到

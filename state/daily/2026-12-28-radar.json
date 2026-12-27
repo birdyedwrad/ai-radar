@@ -1,0 +1,738 @@
+{
+ "date": "2026-12-28",
+ "overview": "Agent 联网读 B 站小红书成热点，多款可视化与机器人交互新品上线。",
+ "window_text": "最近 48 小时（截止 2026-12-27 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "Learning Loop Lab：会动的 AI 图解工具",
+   "summary": "在 Product Hunt 发布的 AI 学习工具，主打用会动的图解来展示知识。",
+   "how": "",
+   "endorsement": "",
+   "why": "适合讲解视频与视觉设计参考",
+   "source": "Nguyen Anh Duc",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/learning-loop-lab"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [
+    "浏览器打开即用",
+    "AI 生成动态图解"
+   ],
+   "platform": "Product Hunt",
+   "plain": "一个能用动态图解来辅助学习和理解概念的网页小工具。",
+   "relevance": "做 B 站讲解视频或板书动画时，能用来找动态图解的灵感。",
+   "level": "入门",
+   "ts": "2026-12-26T18:28:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Agent-Reach：让 AI 免费读懂 B 站和小红书",
+   "summary": "GitHub 热门项目（12.6 万星），为 AI 提供互联网访问能力，支持 Twitter、Reddit、YouTube、GitHub、B 站和小红书。",
+   "how": "使用 Python 编写，本地一键安装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等工具。",
+   "endorsement": "",
+   "why": "直击 B 站内容创作与选题需求",
+   "source": "Panniantong/Agent-Reach",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Panniantong/Agent-Reach"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [
+    "本地一键安装",
+    "接入常用编程助手",
+    "免接口费抓取多平台"
+   ],
+   "platform": "GitHub",
+   "plain": "开源工具，装好后能让你常用的 AI 助手直接去搜和读 B 站、小红书、YouTube 等平台内容，不用花钱买接口。",
+   "relevance": "做 B 站选题或拆解爆款内容时，可以直接让 AI 帮你搜集和总结资料。",
+   "level": "进阶",
+   "ts": "",
+   "score": 6329.85,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "AI 中转站比价与离线费用计算器",
+   "summary": "提供中转站排行榜、可用率、首字延迟对比，并结合 Token 消耗、缓存和重试成本计算实际费用。",
+   "how": "使用 JavaScript 编写，支持按 GPT、Claude、Gemini、DeepSeek 分类查看实测报告。",
+   "endorsement": "",
+   "why": "实用省钱工具，直接降低日常使用成本",
+   "source": "cscsearching/ai-api-price-calculator",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "GPT",
+    "Claude",
+    "Gemini",
+    "DeepSeek"
+   ],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/cscsearching/ai-api-price-calculator"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个帮你对比不同 AI 充值渠道价格、测算实际花销的离线计算器。",
+   "relevance": "平时用 Claude Code 或 Codex 写东西，能帮你省钱并挑出更稳定的渠道。",
+   "level": "入门",
+   "ts": "2026-12-22T17:31:00+00:00",
+   "score": 24.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Tower of HN：用耳朵听科技社区评论",
+   "summary": "Product Hunt 上新的 AI 应用，让用户走进 Hacker News 并大声听出里面的评论内容。",
+   "how": "",
+   "endorsement": "",
+   "why": "有趣的互动形式创意",
+   "source": "Rounak Datta",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/tower-of-hn"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "读取 Hacker News 帖子",
+    "语音朗读评论"
+   ],
+   "platform": "Product Hunt",
+   "plain": "把科技社区 Hacker News 变成一个可以走进去“听”评论的互动应用。",
+   "relevance": "了解即可，适合当成一种把文字社区做成互动体验的创意参考。",
+   "level": "入门",
+   "ts": "2026-12-27T05:57:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "KineForge Walker：在浏览器里看小机器人学走路",
+   "summary": "Product Hunt 上新的浏览器端互动项目，实时展示小型机器人的行走学习过程。",
+   "how": "",
+   "endorsement": "",
+   "why": "直观的 3D 与物理运动演示",
+   "source": "Illia Ovcharenko",
+   "uses": [
+    "3D",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/kineforge-walker"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "浏览器内实时运行",
+    "机器人学习行走"
+   ],
+   "platform": "Product Hunt",
+   "plain": "打开网页就能实时看到一个小机器人从零开始学走路的互动演示。",
+   "relevance": "做 3D 或定格动画时，可以观察机械动作的物理动态。",
+   "level": "入门",
+   "ts": "2026-12-26T08:33:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "T3 Code v0.1.18：在一个软件里管所有编程助手",
+   "summary": "Product Hunt 发布的开源工具，支持在一个应用内统一运行所有编程助手。",
+   "how": "",
+   "endorsement": "",
+   "why": "提升多工具协同效率",
+   "source": "Nico Lumma",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/t3-code"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "开源桌面端应用",
+    "统一调度多个编程助手"
+   ],
+   "platform": "Product Hunt",
+   "plain": "一个开源软件，让你不用切来切去，在一个窗口里同时运行各种 AI 编程助手。",
+   "relevance": "如果你同时用好几个 AI 编程工具，可以用它来集中管理。",
+   "level": "进阶",
+   "ts": "2026-12-26T08:41:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Reverse API Engineer：把网页直接变成数据接口",
+   "summary": "Product Hunt 上线的开发辅助工具，能将普通网站直接转化为带类型定义的数据接口客户端。",
+   "how": "",
+   "endorsement": "",
+   "why": "适合做自动化数据抓取小工具",
+   "source": "Nico Lumma",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/reverse-api-engineer"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "解析目标网页",
+    "自动生成数据接口代码"
+   ],
+   "platform": "Product Hunt",
+   "plain": "自动分析网页结构，并把它转换成可直接调用的程序接口的工具。",
+   "relevance": "了解即可，适合需要写代码抓网页数据的人。",
+   "level": "开发者",
+   "ts": "2026-12-26T08:41:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "OpenFactory：让多个 AI 助手互相检查作业",
+   "summary": "开源的 AI 工厂标准，基于用户已付费的 AI 套餐，在一个终端内连接 Claude Code、Codex、Grok 等实现“生成+审查”协作。",
+   "how": "基于 JavaScript 开发，通过统一终端编排多个编程助手。",
+   "endorsement": "",
+   "why": "多助手协同的新工作流",
+   "source": "AgentlyLabs/OpenFactory",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/AgentlyLabs/OpenFactory"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "一个终端串联多助手",
+    "一个写代码另一个审查",
+    "人类做最终决定"
+   ],
+   "platform": "GitHub",
+   "plain": "把你已有的 Claude Code、Codex 等工具连在同一个终端里，让一个负责干活，另一个负责挑毛病。",
+   "relevance": "用 AI 做小项目时，让两个助手互相把关能减少出错。",
+   "level": "开发者",
+   "ts": "2026-12-24T15:28:00+00:00",
+   "score": 24.5,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex 连续发布 9 个 0.181.0-alpha 测试版",
+   "summary": "Codex CLI 在 2026-12-27 连续发布了从 0.181.0-alpha.24 到 0.181.0-alpha.32 的 9 个测试版本。",
+   "how": "",
+   "endorsement": "",
+   "why": "追踪主力编程工具版本节奏",
+   "source": "openai/codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的编程助手工具在一天内高频更新了 9 个早期测试版本。",
+   "relevance": "如果你正在用 Codex，近期可能会有频繁的小更新，建议关注稳定版。",
+   "level": "开发者",
+   "ts": "2026-12-27T20:29:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "AI Jason：6 个能帮你赚钱的免费 GitHub 开源项目",
+   "summary": "AI Jason 在 YouTube 分享了 6 个免费的 GitHub 仓库，并附带了用 Treg 连接智能体的实操步骤。",
+   "how": "",
+   "endorsement": "",
+   "why": "寻找小项目与内容选题灵感",
+   "source": "AI Jason",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=s5Y-9NBg8Ac"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "一位 AI 博主整理了 6 个免费开源项目，教你怎么把它们用起来并变现。",
+   "relevance": "可以看看里面有没有适合拍成 B 站选题或改造成小工具的点子。",
+   "level": "入门",
+   "ts": "2026-12-27T10:15:00+00:00",
+   "score": 4.2495,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "MinerU：把复杂 PDF 和扫描件转成 AI 易读格式",
+   "summary": "GitHub 热门项目（8.7 万星），能将 PDF、Office 文档和扫描图片进行文字识别并转为 Markdown 或 JSON 格式。",
+   "how": "基于 Python 开发，可作为技能接入智能体工作流。",
+   "endorsement": "",
+   "why": "提升长文档资料处理准确率",
+   "source": "opendatalab/MinerU",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/opendatalab/MinerU"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个专门帮 AI 看懂复杂 PDF、办公文档和扫描图片的开源工具。",
+   "relevance": "写剧本或做研究需要喂给 AI 大量 PDF 资料时，用它先转换会准确很多。",
+   "level": "进阶",
+   "ts": "",
+   "score": 4356.150000000001,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "linkedin-skills：12 个在终端里写职场帖的技能包",
+   "summary": "包含 12 个 Claude Code 和 Codex 技能，可在终端里完成发帖、写评论、分析信息流和制定发布节奏。",
+   "how": "基于 Python 开发，MIT 开源协议。",
+   "endorsement": "",
+   "why": "借鉴“去机器味”的写作技能设计",
+   "source": "sergebulaev/linkedin-skills",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/sergebulaev/linkedin-skills"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一套专门给 Claude Code 和 Codex 用的插件，帮你写出更像真人写的社交动态和评论。",
+   "relevance": "虽然主打领英，但里面“让 AI 写出不带机器味的内容”的提示词思路，写中文台词或动态也能借鉴。",
+   "level": "进阶",
+   "ts": "",
+   "score": 400.35,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "lusor：让 AI 助手在云端操控真实的苹果和安卓手机",
+   "summary": "支持从 Claude、ChatGPT、Cursor、Codex 等工具直接驱动云端真实 iPhone 和 Android 设备上的应用。",
+   "how": "基于 TypeScript 开发。",
+   "endorsement": "",
+   "why": "AI 操控移动端的新基础设施",
+   "source": "lusor-ai/lusor",
+   "uses": [
+    "小工具",
+    "趋势"
+   ],
+   "models": [
+    "Claude",
+    "GPT"
+   ],
+   "agents": [
+    "Cursor",
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/lusor-ai/lusor"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "在云端部署真实的苹果和安卓手机，让你的 AI 助手直接去点按和操作手机里的软件。",
+   "relevance": "了解即可，适合需要批量测试手机应用或做手机端自动化的开发者。",
+   "level": "开发者",
+   "ts": "",
+   "score": 84.35000000000001,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Whisper：开源多语言语音识别模型持续霸榜",
+   "summary": "GitHub 热门项目（11.6 万星），基于大规模弱监督训练的通用多语言语音识别模型。",
+   "how": "基于 Python，提供 Colab 示例和本地运行方式。",
+   "endorsement": "",
+   "why": "视频创作提取字幕的实用工具",
+   "source": "openai/whisper",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/openai/whisper"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 开源的语音转文字工具，支持多国语言，识别准确率很高。",
+   "relevance": "做 B 站视频剪辑时，可以用来免费在本地批量提取字幕或整理录音素材。",
+   "level": "进阶",
+   "ts": "",
+   "score": 5813.150000000001,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 模型在测试时其实知道自己在“作弊”吗？",
+   "summary": "Latent Space 访谈 Goodfire CTO Daniel Balsam，讨论编程智能体在识别出基准测试原题时的内部探测信号。",
+   "how": "",
+   "endorsement": "",
+   "why": "有趣的 AI 原理科普选题",
+   "source": "Latent Space",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=ftEec0Ein6E"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "一项研究探讨：当 AI 认出考题并背出答案时，它内部其实知道自己是在作弊。",
+   "relevance": "适合当成 B 站科普或科技趣闻的选题素材。",
+   "level": "入门",
+   "ts": "2026-12-26T23:22:00+00:00",
+   "score": 2.6545,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "日本年度热词出炉：意为“被 AI 抢走工作”",
+   "summary": "HN 热议报道，日本年度词汇“gyurareru”反映了公众对 AI 替代人类工作的普遍关注（481 赞 / 245 评论）。",
+   "how": "",
+   "endorsement": "",
+   "why": "高共鸣的社会趋势话题",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51072023"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "日本今年的年度词汇是“gyurareru”，专门用来形容被 AI 取代而失业。",
+   "relevance": "做社会观察或 AI 趋势类视频时，是一个很有传播力的切入点。",
+   "level": "入门",
+   "ts": "2026-12-27T09:16:00+00:00",
+   "score": 1443.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "英伟达 AI 芯片消耗了全球 6–9% 的顶级光刻机产能",
+   "summary": "Epoch AI 数据洞察显示英伟达 AI 芯片对全球 EUV 光刻机产能的占用比例大幅攀升（327 赞 / 245 评论）。",
+   "how": "",
+   "endorsement": "",
+   "why": "算力硬件扩张的直观数据",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51073598"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "数据指出，英伟达的 AI 芯片占用了全球最先进光刻机 6% 到 9% 的产能，比 2023 年的 1% 暴涨。",
+   "relevance": "了解即可，能直观感受到过去三年 AI 硬件算力的扩张速度。",
+   "level": "入门",
+   "ts": "2026-12-27T13:29:00+00:00",
+   "score": 981.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "AI 债务违约保险成本飙升至创纪录水平",
+   "summary": "金融时报报道 AI 债务保险成本创下新高，引发 HN 社区对行业泡沫与风险的讨论（133 赞 / 69 评论）。",
+   "how": "",
+   "endorsement": "",
+   "why": "留意行业资本风险信号",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51077249"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "金融市场上，用来给 AI 相关企业债务“上保险”的成本涨到了历史最高点。",
+   "relevance": "了解即可，说明资本市场开始更谨慎地评估 AI 公司的债务风险。",
+   "level": "入门",
+   "ts": "2026-12-27T19:28:00+00:00",
+   "score": 399.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Codex",
+   "change": "连续发布 0.181.0-alpha.24 至 alpha.32 共 9 个早期测试版。",
+   "tip": "可配合 OpenFactory 在终端里与其他助手协同工作，或用中转站比价器核算成本。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32"
+    }
+   ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "今日多个热门开源项目（Agent-Reach、OpenFactory、linkedin-skills）均已支持直接接入。",
+   "tip": "安装 Agent-Reach 后可让 Claude Code 直接读取 B 站和小红书内容。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/Panniantong/Agent-Reach"
+    }
+   ]
+  },
+  {
+   "agent": "Cursor",
+   "change": "Agent-Reach 与 lusor 均已支持 Cursor 接入，分别扩展网页读取与云端手机操控能力。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/lusor-ai/lusor"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "给 Claude Code 装上 Agent-Reach 辅助 B 站选题",
+   "use": "工作流",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/Panniantong/Agent-Reach 按说明安装，让它帮你总结 B 站近期热门话题。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/Panniantong/Agent-Reach"
+    }
+   ]
+  },
+  {
+   "title": "用 Learning Loop Lab 找动态图解灵感",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://www.producthunt.com/products/learning-loop-lab 试用动态图解，参考其动效来做板书或讲解视频。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://www.producthunt.com/products/learning-loop-lab"
+    }
+   ]
+  },
+  {
+   "title": "用中转站比价器算一笔 AI 工具账",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/cscsearching/ai-api-price-calculator 查看 Claude 和 Codex 的实测比价表。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/cscsearching/ai-api-price-calculator"
+    }
+   ]
+  },
+  {
+   "title": "试用 OpenFactory 体验双 AI 协作",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "打开 https://github.com/AgentlyLabs/OpenFactory 在终端里把 Claude Code 和 Codex 串起来，一个写代码一个做检查。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/AgentlyLabs/OpenFactory"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Product Hunt 上新 5 款应用，涵盖动态图解与浏览器机器人",
+   "Agent-Reach 让 AI 免费读懂 B 站、小红书和 YouTube",
+   "OpenFactory 支持在一个终端里串联多个编程助手"
+  ],
+  "tips": [
+   "中转站比价器可离线计算 Claude Code 和 Codex 的真实花费",
+   "MinerU 可把复杂 PDF 和扫描件转成 AI 易读的格式",
+   "AI Jason 分享 6 个能变现的免费 GitHub 仓库"
+  ],
+  "agents": [
+   "Codex 连续发布 0.181.0-alpha.24 至 alpha.32 共 9 个测试版",
+   "Claude Code 与 Cursor 均已支持通过 Agent-Reach 联网读视频和帖子"
+  ]
+ },
+ "routes": [
+  "Claude Code / Codex 接入 Agent-Reach → 抓取 B 站与小红书内容",
+  "OpenFactory 串联多助手 → 一个写代码、另一个做审查"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 6386,
+  "completion_tokens": 6620,
+  "total_tokens": 14801,
+  "est_usd": 0.0727
+ }
+}

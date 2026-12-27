@@ -1,15 +1,15 @@
 {
-  "run_date": "2026-12-27",
-  "generated_at": "2026-12-26T23:19:13.684443+00:00",
+  "run_date": "2026-12-28",
+  "generated_at": "2026-12-27T23:18:37.004076+00:00",
   "totals": {
     "sources": 32,
     "ok": 29,
     "warn": 1,
     "error": 1,
     "disabled": 1,
-    "fetched_count": 1038,
-    "filtered_count": 98,
-    "new_count": 13
+    "fetched_count": 1023,
+    "filtered_count": 95,
+    "new_count": 27
   },
   "results": [
     {
@@ -18,9 +18,9 @@
       "section": "tools",
       "status": "ok",
       "fetched_count": 10,
-      "filtered_count": 1,
+      "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 183,
+      "elapsed_ms": 189,
       "error": "",
       "note": ""
     },
@@ -31,8 +31,8 @@
       "status": "ok",
       "fetched_count": 10,
       "filtered_count": 10,
-      "new_count": 1,
-      "elapsed_ms": 126,
+      "new_count": 9,
+      "elapsed_ms": 129,
       "error": "",
       "note": ""
     },
@@ -44,7 +44,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 498,
+      "elapsed_ms": 166,
       "error": "",
       "note": ""
     },
@@ -56,7 +56,7 @@
       "fetched_count": 9,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 311,
+      "elapsed_ms": 137,
       "error": "",
       "note": ""
     },
@@ -68,7 +68,7 @@
       "fetched_count": 10,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 624,
+      "elapsed_ms": 610,
       "error": "",
       "note": ""
     },
@@ -80,7 +80,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 514,
+      "elapsed_ms": 172,
       "error": "",
       "note": ""
     },
@@ -92,7 +92,7 @@
       "fetched_count": 45,
       "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 47,
+      "elapsed_ms": 60,
       "error": "",
       "note": ""
     },
@@ -104,7 +104,7 @@
       "fetched_count": 147,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 199,
+      "elapsed_ms": 279,
       "error": "",
       "note": ""
     },
@@ -116,7 +116,7 @@
       "fetched_count": 167,
       "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 528,
+      "elapsed_ms": 568,
       "error": "",
       "note": ""
     },
@@ -128,7 +128,7 @@
       "fetched_count": 178,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 339,
+      "elapsed_ms": 335,
       "error": "",
       "note": ""
     },
@@ -140,7 +140,7 @@
       "fetched_count": 20,
       "filtered_count": 5,
       "new_count": 0,
-      "elapsed_ms": 133,
+      "elapsed_ms": 117,
       "error": "",
       "note": ""
     },
@@ -152,7 +152,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 269,
+      "elapsed_ms": 162,
       "error": "",
       "note": ""
     },
@@ -162,9 +162,9 @@
       "section": "youtube",
       "status": "ok",
       "fetched_count": 15,
-      "filtered_count": 0,
-      "new_count": 0,
-      "elapsed_ms": 174,
+      "filtered_count": 1,
+      "new_count": 1,
+      "elapsed_ms": 241,
       "error": "",
       "note": ""
     },
@@ -176,7 +176,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 366,
+      "elapsed_ms": 308,
       "error": "",
       "note": ""
     },
@@ -188,7 +188,7 @@
       "fetched_count": 15,
       "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 304,
+      "elapsed_ms": 213,
       "error": "",
       "note": ""
     },
@@ -200,7 +200,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 173,
+      "elapsed_ms": 381,
       "error": "",
       "note": ""
     },
@@ -212,7 +212,7 @@
       "fetched_count": 15,
       "filtered_count": 4,
       "new_count": 0,
-      "elapsed_ms": 306,
+      "elapsed_ms": 224,
       "error": "",
       "note": ""
     },
@@ -222,9 +222,9 @@
       "section": "youtube",
       "status": "ok",
       "fetched_count": 15,
-      "filtered_count": 2,
-      "new_count": 0,
-      "elapsed_ms": 473,
+      "filtered_count": 3,
+      "new_count": 1,
+      "elapsed_ms": 112,
       "error": "",
       "note": ""
     },
@@ -236,7 +236,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 472,
+      "elapsed_ms": 386,
       "error": "",
       "note": ""
     },
@@ -248,7 +248,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 368,
+      "elapsed_ms": 395,
       "error": "",
       "note": ""
     },
@@ -271,8 +271,8 @@
       "status": "ok",
       "fetched_count": 30,
       "filtered_count": 12,
-      "new_count": 1,
-      "elapsed_ms": 137,
+      "new_count": 0,
+      "elapsed_ms": 187,
       "error": "",
       "note": ""
     },
@@ -282,9 +282,9 @@
       "section": "showcase",
       "status": "ok",
       "fetched_count": 50,
-      "filtered_count": 2,
-      "new_count": 1,
-      "elapsed_ms": 121,
+      "filtered_count": 6,
+      "new_count": 5,
+      "elapsed_ms": 120,
       "error": "",
       "note": ""
     },
@@ -296,7 +296,7 @@
       "fetched_count": 21,
       "filtered_count": 21,
       "new_count": 0,
-      "elapsed_ms": 1025,
+      "elapsed_ms": 968,
       "error": "",
       "note": ""
     },
@@ -308,7 +308,7 @@
       "fetched_count": 122,
       "filtered_count": 3,
       "new_count": 0,
-      "elapsed_ms": 1346,
+      "elapsed_ms": 1106,
       "error": "",
       "note": ""
     },
@@ -317,10 +317,10 @@
       "source_name": "B站 AI 创造公开赛精选",
       "section": "showcase",
       "status": "ok",
-      "fetched_count": 10,
+      "fetched_count": 0,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 29511,
+      "elapsed_ms": 21812,
       "error": "",
       "note": ""
     },
@@ -329,10 +329,10 @@
       "source_name": "GitHub Trending (Daily)",
       "section": "community",
       "status": "ok",
-      "fetched_count": 14,
-      "filtered_count": 11,
-      "new_count": 4,
-      "elapsed_ms": 4232,
+      "fetched_count": 11,
+      "filtered_count": 9,
+      "new_count": 6,
+      "elapsed_ms": 3525,
       "error": "",
       "note": ""
     },
@@ -343,20 +343,20 @@
       "status": "ok",
       "fetched_count": 15,
       "filtered_count": 7,
-      "new_count": 1,
+      "new_count": 2,
       "elapsed_ms": 585,
       "error": "",
-      "note": "已过滤可疑仓库: putramartins6/opencode-ai (405 stars but 0 forks (likely star-farmed)); Cuongb79/plandex (405 stars but 0 forks (likely star-farmed)); barbar4-wang1992/swe-agent (404 stars but 0 forks (likely star-farmed)); alekseevgrigory/mcp-inspector (404 stars but 0 forks (likely star-farmed)); forgwe958/claude-code-cli (403 stars but 0 forks (likely star-farmed)); adelcetin/openhands (402 stars but 0 forks (likely star-farmed)); margaretthompson1990/claude-code-skills (401 stars but 0 forks (likely star-farmed)); nugroho-jose/mcp-hub (401 stars but 0 forks (likely star-farmed))"
+      "note": "已过滤可疑仓库: putramartins6/opencode-ai (443 stars but 0 forks (likely star-farmed)); margaretthompson1990/claude-code-skills (441 stars but 0 forks (likely star-farmed)); kevincarter5229/claude-code-hooks (440 stars but 0 forks (likely star-farmed)); adelcetin/openhands (440 stars but 0 forks (likely star-farmed)); nugroho-jose/mcp-hub (440 stars but 0 forks (likely star-farmed)); crngo/mcp-cli (438 stars but 0 forks (likely star-farmed)); raniaalmeida54/windsurf-rules (438 stars but 0 forks (likely star-farmed)); Osen556/smol-developer (437 stars but 0 forks (likely star-farmed))"
     },
     {
       "source_id": "hacker_news_front",
       "source_name": "Hacker News Front Page",
       "section": "community",
       "status": "ok",
-      "fetched_count": 4,
-      "filtered_count": 4,
-      "new_count": 4,
-      "elapsed_ms": 222,
+      "fetched_count": 3,
+      "filtered_count": 3,
+      "new_count": 3,
+      "elapsed_ms": 255,
       "error": "",
       "note": ""
     },
@@ -365,10 +365,10 @@
       "source_name": "Show HN (AI Projects)",
       "section": "community",
       "status": "ok",
-      "fetched_count": 21,
-      "filtered_count": 5,
-      "new_count": 1,
-      "elapsed_ms": 372,
+      "fetched_count": 20,
+      "filtered_count": 0,
+      "new_count": 0,
+      "elapsed_ms": 317,
       "error": "",
       "note": ""
     },
@@ -380,7 +380,7 @@
       "fetched_count": 0,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 150,
+      "elapsed_ms": 252,
       "error": "HTTP Error 410: Gone",
       "note": ""
     },
@@ -392,7 +392,7 @@
       "fetched_count": 0,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 2092,
+      "elapsed_ms": 2152,
       "error": "@googledevs: HTTPError: HTTP Error 410: Gone / @GoogleAIStudio: HTTPError: HTTP Error 410: Gone / @OfficialLoganK: HTTPError: HTTP Error 410: Gone / @antigravity: HTTPError: HTTP Error 410: Gone / @GoogleDeepMind: HTTPError: HTTP Error 410: Gone / @GeminiApp: HTTPError: HTTP Error 410: Gone / @ClaudeDevs: HTTPError: HTTP Error 410: Gone / @claudeai: HTTPError: HTTP Error 410: Gone / @OpenAIDevs: HTTPError: HTTP Error 410: Gone / @tripoai: HTTPError: HTTP Error 410: Gone / @huggingface: HTTPError: HTTP Error 410: Gone / @Alibaba_Qwen: HTTPError: HTTP Error 410: Gone / @deepseek_ai: HTTPError: HTTP Error 410: Gone / @Kimi_Moonshot: HTTPError: HTTP Error 410: Gone / @Zai_org: HTTPError: HTTP Error 410: Gone / @MiniMax_AI: HTTPError: HTTP Error 410: Gone / @Hailuo_AI: HTTPError: HTTP Error 410: Gone / @TencentHunyuan: HTTPError: HTTP Error 410: Gone / @Kling_ai: HTTPError: HTTP Error 410: Gone / @runwayml: HTTPError: HTTP Error 410: Gone / @LumaLabsAI: HTTPError: HTTP Error 410: Gone / @AIatMeta: HTTPError: HTTP Error 410: Gone / @thsottiaux: HTTPError: HTTP Error 410: Gone / @bcherny: HTTPError: HTTP Error 410: Gone",
       "note": "社区作品 0 条，官方动态 0 条"
     }
