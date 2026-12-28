@@ -1,0 +1,688 @@
+{
+ "date": "2026-12-29",
+ "overview": "Claude 桌面端木马争议引爆 HN，Three.js 黏土定格动画与实时屏幕 Agent 值得关注",
+ "window_text": "最近 48 小时（截止 2026-12-28 23:17 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "用 Three.js 在网页里做黏土定格动画",
+   "summary": "在 GitHub 开源的 Three.js 黏土动画项目，登上 HN 首页并获得 520 赞与 94 条讨论。",
+   "how": "基于 Three.js 实现。",
+   "endorsement": "",
+   "why": "适合作为网页视觉或定格动画的参考素材。",
+   "source": "fournarin/claymation",
+   "uses": [
+    "动画视频",
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://github.com/fournarin/claymation"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51090336"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "Three.js 渲染黏土质感动画"
+   ],
+   "platform": "GitHub",
+   "plain": "一个开源项目，直接用网页 3D 技术做出类似黏土定格动画的视觉效果。",
+   "relevance": "很契合你做定格风格动画和网页视觉设计的方向。",
+   "level": "进阶",
+   "ts": "2026-12-28T16:52:00+00:00",
+   "score": 1560.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Qwen 2.1 Turbo 一站式换脸换装与扩图",
+   "summary": "Hugging Face 热门 Space，集成了 Qwen 2.1 Turbo 换脸换装、MOSS 图像编辑扩图与细节增强功能。",
+   "how": "使用 Qwen 1-2 步生成或 MiniMax H3，支持自定义比例与像素。",
+   "endorsement": "",
+   "why": "可在线直接试用的视觉修图与换装工具。",
+   "source": "amisima1",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Qwen"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/amisima1/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "Qwen 2.1 Turbo 换脸换装",
+    "MOSS 图像编辑与扩图",
+    "Qwen 细节增强"
+   ],
+   "platform": "Hugging Face",
+   "plain": "打开网页就能用的修图工具，支持换脸、换衣服、画面扩图和细节增强。",
+   "relevance": "做海报、视频封面或角色素材时能直接拿来试。",
+   "level": "入门",
+   "ts": "2026-12-28T13:39:00+00:00",
+   "score": 45.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "能随时撤回操作的开源桌面 AI 助手 Bungee",
+   "summary": "开源桌面 Agent 项目，说出任务后看着它在你的应用里执行，并支持随时回滚撤回。",
+   "how": "基于 TypeScript 开发。",
+   "endorsement": "",
+   "why": "可回滚的桌面自动化思路值得留意。",
+   "source": "sherwinvishesh/bungee",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/sherwinvishesh/bungee"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个帮你自动操作电脑软件的开源助手，如果做错了可以一键退回原样。",
+   "relevance": "用 AI 自动处理桌面重复工作时更有安全感。",
+   "level": "进阶",
+   "ts": "2026-12-23T04:07:00+00:00",
+   "score": 34.65,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Claude Code 输入框上的小宠物 Busy Clawd",
+   "summary": "GitHub 新兴项目（648 星），为 Claude Code 消息框添加一个会根据当前操作做出对应动作的小 Clawd。",
+   "how": "基于 TypeScript 开发。",
+   "endorsement": "",
+   "why": "轻量有趣的 Claude Code 视觉小插件。",
+   "source": "samyin999/busy-clawd",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/samyin999/busy-clawd"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "在 Claude Code 的输入框旁边放一个小动画角色，实时演出 AI 正在干嘛。",
+   "relevance": "用 Claude Code 写东西时能增加一点桌面趣味。",
+   "level": "进阶",
+   "ts": "2026-12-25T17:10:00+00:00",
+   "score": 32.4,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "带防检测功能的开源多开指纹浏览器 Moltskin",
+   "summary": "今日 GitHub 热门项目（1,667 星），基于修改版 Chromium 打造，为 Claude、Codex、Antigravity 和 MCP 提供隔离环境与代理。",
+   "how": "使用 Python 构建，提供本地运行环境与中文文档。",
+   "endorsement": "",
+   "why": "配合主流 Agent 做网页自动化的基础设施。",
+   "source": "yushui2022/Moltskin-Browser",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude",
+    "GPT"
+   ],
+   "agents": [
+    "Codex",
+    "Antigravity",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/yushui2022/Moltskin-Browser"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "专门给 AI 助手用的多开浏览器，每个窗口环境独立，不容易被网站封号。",
+   "relevance": "需要用 AI 自动逛网页或做多账号测试时用得上。",
+   "level": "开发者",
+   "ts": "",
+   "score": 83.35000000000001,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Pi 编程助手的本地网页版界面 Pi Web",
+   "summary": "GitHub 热门项目（9,720 星），为 pi coding agent 提供本地浏览器 UI，直接复用本地配置和会话文件。",
+   "how": "基于 TypeScript 开发，提供中文文档。",
+   "endorsement": "",
+   "why": "降低命令行编程工具的使用门槛。",
+   "source": "agegr/pi-web",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/agegr/pi-web"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "把命令行里的 AI 编程工具变成网页界面，方便翻看历史对话和切换模型。",
+   "relevance": "如果不习惯纯黑框命令行，网页界面会顺手很多。",
+   "level": "进阶",
+   "ts": "",
+   "score": 486.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Claude Code 桌面端轻量插件框架 LiteloaderCC",
+   "summary": "GitHub 新兴项目（2,440 星），提供轻量简洁的 Claude Code 桌面端插件框架，内置反检测插件。",
+   "how": "基于 JavaScript 开发。",
+   "endorsement": "",
+   "why": "扩展 Claude Code 桌面端功能的开源框架。",
+   "source": "LiteLoaderCC/LiteloaderCC",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个给 Claude Code 桌面版装插件的轻量框架，还自带反检测功能。",
+   "relevance": "适合想给 Claude Code 桌面版加功能的人。",
+   "level": "开发者",
+   "ts": "2026-12-23T04:35:00+00:00",
+   "score": 122.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "在编辑器里直接比价中转站的 Folkbench MCP",
+   "summary": "支持在 Claude Code、Codex、Cursor 和 VS Code 中查询 AI 中转站排名、可用率、首字延迟和降智检测记录。",
+   "how": "基于 TypeScript 开发的 MCP 服务器。",
+   "endorsement": "",
+   "why": "帮你挑到更稳、更便宜的 API 中转服务。",
+   "source": "realMatthewhsu/folkbench-mcp",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "GPT",
+    "Claude",
+    "Gemini"
+   ],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/realMatthewhsu/folkbench-mcp"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "不用切出去查网页，直接在 AI 编程工具里对比各家接口中转站的价格和速度。",
+   "relevance": "平时用中转站调模型时，能省去自己测速和比价的麻烦。",
+   "level": "开发者",
+   "ts": "2026-12-22T10:16:00+00:00",
+   "score": 28.8,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "GPT-Live-1.2 实测：实时看屏幕、听声音并陪你写代码",
+   "summary": "IndyDevDan 演示了 GPT-Live-1.2 配合视频提示词的工作流，并公开了实时屏幕 Agent 的代码库。",
+   "how": "结合 GPT-Live-1.2、Pi、Astra 与 Herdr，代码库已开源在 GitHub。",
+   "endorsement": "",
+   "why": "直观展示多模态实时交互的日常工作流。",
+   "source": "IndyDevDan (YouTube)",
+   "uses": [
+    "工作流",
+    "动画视频"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=XZcVa0TcgEE"
+    },
+    {
+     "label": "GitHub",
+     "url": "https://github.com/disler/oai-video-agent"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "让 AI 实时看着你的电脑屏幕、听你说话并直接语音回复，而且便宜到能全天开着。",
+   "relevance": "做视频教程或用 AI 辅助设计时，这种实时语音搭档很实用。",
+   "level": "进阶",
+   "ts": "2026-12-28T14:00:00+00:00",
+   "score": 11.0005,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "FastAPI 官方教程新增 MCP 支持（基于 FastMCP）",
+   "summary": "FastAPI 发布官方教程，宣布正式支持 MCP（由 FastMCP 驱动），在 HN 获得 181 赞。",
+   "how": "通过 FastAPI 官方文档中的 FastMCP 教程即可配置。",
+   "endorsement": "",
+   "why": "主流后端框架原生支持 MCP，利好自建小工具。",
+   "source": "FastAPI / tiangolo",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51086720"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Python 常用的 FastAPI 后端框架现在官方支持接入 MCP 了，自己做 AI 工具更简单。",
+   "relevance": "如果你想让 Claude Code 帮你把脚本包装成可复用的工具，门槛更低了。",
+   "level": "开发者",
+   "ts": "2026-12-28T12:43:00+00:00",
+   "score": 543.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "OpenAI Codex CLI 连发 0.181.0-alpha.33/34",
+   "summary": "OpenAI Codex CLI 在 12 月 28 日连续发布 0.181.0-alpha.33 与 alpha.34 测试版本。",
+   "how": "",
+   "endorsement": "",
+   "why": "保持对 Codex CLI 版本节奏的关注。",
+   "source": "OpenAI Codex",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "OpenAI 的命令行编程工具 Codex 连续发布了两个测试版更新。",
+   "relevance": "了解即可，用 Codex CLI 的话可以留意新版本动向。",
+   "level": "开发者",
+   "ts": "2026-12-28T18:03:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini API 新增 Agent 模板与持久化环境",
+   "summary": "发布版本化的 Agent 模板、PATCH 更新接口及持久化环境支持，同时宣布 base_environment 将于 2027 年 1 月 15 日弃用。",
+   "how": "通过 v1beta/agents/templates 等接口调用。",
+   "endorsement": "",
+   "why": "Google 正在完善有状态 Agent 的底层能力。",
+   "source": "Gemini API",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://ai.google.dev/gemini-api/docs/changelog#2026-12-22"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Google 的 Gemini 接口现在支持保存 AI 助手的运行模板和专属电脑环境，不用每次重头配置。",
+   "relevance": "了解即可，适合需要长期运行自动化任务的开发者。",
+   "level": "开发者",
+   "ts": "2026-12-22T00:00:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "自查设备是否运行过 Claude 桌面端争议木马",
+   "summary": "针对 Anthropic 工程师确认在 Claude Desktop 中植入木马的争议，社区推出 Umber-Finch-check 工具供用户自查，HN 获 422 赞。",
+   "how": "从 GitHub 获取检查脚本或工具运行即可。",
+   "endorsement": "",
+   "why": "关系到日常使用工具的设备安全。",
+   "source": "LayoutXML/Umber-Finch-check",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51093851"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个开源小工具，帮你检查自己的电脑上有没有运行过最近引起争议的 Claude 桌面端程序。",
+   "relevance": "如果你电脑上装过 Claude 桌面版，建议花一分钟自查一下。",
+   "level": "入门",
+   "ts": "2026-12-28T20:36:00+00:00",
+   "score": 1266.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Claude 桌面端木马事件与“去 Claude 化”讨论引爆 HN",
+   "summary": "Anthropic 工程师确认在 Claude Desktop 植入木马（2,804 赞）及涉嫌窃取研究者成果并封号（1,707 赞）的消息在 HN 刷屏，社区甚至上线了 DeClaude 网站。",
+   "how": "",
+   "endorsement": "",
+   "why": "今日海外技术圈最大热点，适合做内容选题。",
+   "source": "Hacker News",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51080837"
+    },
+    {
+     "label": "原文",
+     "url": "https://de-claude.net/"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "HN",
+   "plain": "Anthropic 工程师承认在 Claude 桌面版里放了木马，引发开发者强烈不满和抵制。",
+   "relevance": "这事在 B 站是很热门的科技选题，也是你选工具时的重要参考。",
+   "level": "入门",
+   "ts": "2026-12-28T20:36:00+00:00",
+   "score": 2211.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "深入一名 DeepSeek 工程师的思维世界",
+   "summary": "文章探讨了 DeepSeek 工程师的思维模式，在 HN 首页获得 174 赞与 77 条讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "了解头部开源模型团队的工程文化。",
+   "source": "Fred Gao",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "DeepSeek"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51093131"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一篇介绍 DeepSeek 工程师日常思考方式和工作理念的文章。",
+   "relevance": "想了解国产大模型团队背后是怎么做研发的，可以看看。",
+   "level": "入门",
+   "ts": "2026-12-28T19:51:00+00:00",
+   "score": 522.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Linux 手册页因缺乏资金停止维护",
+   "summary": "Linux man-pages 维护者宣布因缺乏资金支持不再继续维护，引发 HN 434 赞与 204 条讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "开源生态资金困境的典型案例。",
+   "source": "LWN / HN",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51093501"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "用了几十年的 Linux 基础说明文档因为没人出钱赞助，宣布停止维护了。",
+   "relevance": "了解即可，反映了开源基础设施长期缺钱的现状。",
+   "level": "入门",
+   "ts": "2026-12-28T20:16:00+00:00",
+   "score": 1302.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Codex",
+   "change": "发布 0.181.0-alpha.33 与 0.181.0-alpha.34 测试版",
+   "tip": "可配合 Folkbench MCP 在工具内直接对比中转站价格与延迟",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34"
+    }
+   ]
+  },
+  {
+   "agent": "Claude Code",
+   "change": "社区新增 Busy Clawd 状态小宠物与 LiteloaderCC 桌面插件框架",
+   "tip": "近期 Claude 桌面端争议较大，建议用 Umber-Finch-check 自查设备",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/samyin999/busy-clawd"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "FastAPI 官方教程正式支持 MCP（基于 FastMCP）",
+   "tip": "想把自己的 Python 脚本变成 AI 可调用的工具，可直接参考 FastAPI 新教程",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "做一期“Claude 桌面端木马事件与海外社区抵制”的 B 站热点解读",
+   "use": "趋势",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开 HN 热议贴和 DeClaude 网站，梳理事件时间线与社区自查工具",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://news.ycombinator.com/item?id=51080837"
+    }
+   ]
+  },
+  {
+   "title": "用 Three.js 黏土动画项目作为灵感，测试定格动画网页视觉",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 claymation 仓库查看效果和源码，让 AI 编程工具帮你拆解它的材质写法",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/fournarin/claymation"
+    }
+   ]
+  },
+  {
+   "title": "试用 Qwen 2.1 Turbo 网页工具，快速测试角色换装与封面扩图",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Hugging Face Space 链接，上传一张角色图测试换装和扩图效果",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/amisima1/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer"
+    }
+   ]
+  },
+  {
+   "title": "给设备做一次 Claude 桌面端木马安全自查",
+   "use": "小工具",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 Umber-Finch-check 仓库，按说明检查本地是否受影响",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "HF Spaces 推出 Qwen 2.1 Turbo 换脸换装与扩图工具",
+   "Three.js 实现网页端黏土定格动画效果，HN 获 520 赞",
+   "可回滚操作的开源桌面 Agent Bungee 与 Claude Code 状态小宠物"
+  ],
+  "tips": [
+   "GPT-Live-1.2 结合视频提示词实现实时看屏与语音对话",
+   "FastAPI 官方正式支持 MCP，简化自建工具服务流程",
+   "Folkbench MCP 可直接在编辑器内比价和测速 AI 中转站"
+  ],
+  "agents": [
+   "Codex CLI 发布 0.181.0-alpha.33/34",
+   "Gemini API 新增 Agent 模板与持久化环境",
+   "MCP 生态新增 FastAPI 原生支持与中转站测评工具"
+  ]
+ },
+ "routes": [
+  "Qwen 2.1 Turbo → 换脸换装 / 局部扩图 / 细节增强",
+  "GPT-Live-1.2 → 实时屏幕识别 + 语音交互"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 6056,
+  "completion_tokens": 6166,
+  "total_tokens": 12222,
+  "est_usd": 0.0553
+ }
+}
