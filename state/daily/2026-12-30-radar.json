@@ -1,0 +1,740 @@
+{
+ "date": "2026-12-30",
+ "overview": "Claude Code 视频与网页滚动技能集中上新，浏览器动态设计与 3D 人像驱动工具可在线试玩。",
+ "window_text": "最近 48 小时（截止 2026-12-29 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "浏览器直接驱动 3D 人像表演",
+   "summary": "Hugging Face Spaces 热门应用 PortraitOrbit，支持在浏览器中用 Hybrid Track 4 驱动 3D 人像表演。",
+   "how": "基于 Hybrid Track 4 在浏览器端运行",
+   "endorsement": "",
+   "why": "免配置在线试玩 3D 角色动画，适合短片前期测试",
+   "source": "rafaelcaricio",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"
+    }
+   ],
+   "top": true,
+   "category": "3D",
+   "pipeline": [
+    "浏览器打开 Space",
+    "Hybrid Track 4 驱动 3D 人像"
+   ],
+   "platform": "Hugging Face",
+   "plain": "不用下载软件，在网页里就能让 3D 人物头像动起来做表情。",
+   "relevance": "做 B 站虚拟角色或短片概念测试时能直接拿来试。",
+   "level": "入门",
+   "ts": "2026-12-25T17:03:00+00:00",
+   "score": 79.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "面向 AI 的浏览器端动态设计工具 Nuko",
+   "summary": "Product Hunt 上新的浏览器端动态设计工具 Nuko，主打对 AI 友好的动效制作体验。",
+   "how": "",
+   "endorsement": "",
+   "why": "可直接试用的网页端动效工具，契合视觉与动画方向",
+   "source": "Tapdig Soltanov",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/nuko"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "浏览器打开 Nuko",
+    "AI 辅助制作动态设计"
+   ],
+   "platform": "Product Hunt",
+   "plain": "在网页里做动态图形设计的工具，专门针对 AI 协作做了优化。",
+   "relevance": "跟你做 SVG 动画、板书和视觉设计的工作流很贴合。",
+   "level": "入门",
+   "ts": "2026-12-29T06:38:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Trinkets：带动态效果的迷你 SVG 插画",
+   "summary": "Product Hunt 发布的 AI 类别新品 Trinkets，提供带动画效果的迷你 SVG 插画。",
+   "how": "",
+   "endorsement": "",
+   "why": "轻量级动态 SVG 插画，适合网页与视觉设计配图",
+   "source": "Jay Kadam",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/trinkets"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "一组自带微动画的小巧矢量插画，可以直接拿去配网页或视频。",
+   "relevance": "做 SVG 动画和网页海报时能直接当素材参考。",
+   "level": "入门",
+   "ts": "2026-12-29T07:28:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "ClipStyles：配合 Claude 的短视频剪辑工具",
+   "summary": "Product Hunt 新品 ClipStyles，定位为配合 Claude 使用的视频编辑器，可直接输出成品短视频。",
+   "how": "配合 Claude 进行视频剪辑输出",
+   "endorsement": "",
+   "why": "直接面向短视频成品的 AI 剪辑工具，贴合内容创作",
+   "source": "ROHIT TIWARI",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/clipstyles"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "Claude 接入 ClipStyles",
+    "自动剪辑生成短视频"
+   ],
+   "platform": "Product Hunt",
+   "plain": "给 Claude 配的视频剪辑工具，能直接帮你剪出成品短视频。",
+   "relevance": "做 B 站短片或切片时可以看看它的自动剪辑效果。",
+   "level": "入门",
+   "ts": "2026-12-28T11:22:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Latte：让 Claude Code 在你睡觉时继续干活",
+   "summary": "Product Hunt 新品 Latte，支持将 Claude Code 任务加入队列后关闭笔记本，由工具在后台完成。",
+   "how": "为 Claude Code 提供任务队列与离线执行",
+   "endorsement": "",
+   "why": "解决 Claude Code 长任务需要守在电脑前的问题",
+   "source": "Harsh Soni",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/latte"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "排好 Claude Code 任务",
+    "合上电脑离线运行"
+   ],
+   "platform": "Product Hunt",
+   "plain": "把要做的任务排好队交给 Claude Code，合上笔记本电脑也能继续跑。",
+   "relevance": "用 Claude Code 做长时间任务时不用一直盯着屏幕。",
+   "level": "入门",
+   "ts": "2026-12-28T14:51:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "TinyASR：支持 75 种语言的离线语音转文字",
+   "summary": "Product Hunt 上线 TinyASR by Telegram，支持 75 种语言的离线语音转文字，每个模型约 35 MB。",
+   "how": "",
+   "endorsement": "",
+   "why": "体积小且支持离线的多语言语音转文字工具",
+   "source": "Shruti Tripathi",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/telegram-messenger"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "Telegram 推出的本地语音转文字工具，不联网也能用，单个模型只有约 35MB。",
+   "relevance": "做视频字幕或整理口播素材时可以当轻量离线工具。",
+   "level": "入门",
+   "ts": "2026-12-28T12:18:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "NVIDIA 开源安全电脑自动化智能体 NOCA",
+   "summary": "NVIDIA Open Computer Agent (NOCA) 登上 Product Hunt，是一个用于安全电脑自动化的开源 AI 智能体。",
+   "how": "",
+   "endorsement": "",
+   "why": "大厂开源的桌面自动化智能体，值得留意其能力边界",
+   "source": "Deepak",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/nvidia"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "英伟达开源的电脑操作助手，能安全地自动帮你点击和操作电脑软件。",
+   "relevance": "了解即可，属于桌面自动化工具的新进展。",
+   "level": "开发者",
+   "ts": "2026-12-29T04:33:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Kanti TTS：只有 254KB 的纯 CPU 开源语音合成模型",
+   "summary": "Show HN 发布 Kanti TTS，包含 254 KB 的 Kanti Tiny 和 5.4 MB 的 Kanti Small，针对常见词提供纯 CPU 神经网络语音合成。",
+   "how": "纯 CPU 运行超轻量神经网络 TTS 模型",
+   "endorsement": "",
+   "why": "极小体积的本地语音合成模型，适合嵌入轻量小项目",
+   "source": "saretup",
+   "uses": [
+    "小工具",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://kantiai.com/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51104266"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "小到只有 254KB 的开源配音模型，不用显卡、纯靠电脑 CPU 就能读出常见词。",
+   "relevance": "做小游戏或轻量本地小工具配音时不用依赖云端接口。",
+   "level": "开发者",
+   "ts": "2026-12-29T14:34:00+00:00",
+   "score": 621.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Stem Fission：Meta 团队开源的新一代音乐分轨模型",
+   "summary": "前 Demucs 团队负责人发布新音乐声源分离模型 Stem Fission，可将歌曲拆分为人声、鼓、贝斯与其他乐器。",
+   "how": "使用开源音乐声源分离模型对音频进行多轨拆分",
+   "endorsement": "",
+   "why": "视频剪辑提取干净伴奏或人声的高效开源方案",
+   "source": "facebookresearch/stem-fission",
+   "uses": [
+    "动画视频",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://github.com/facebookresearch/stem-fission"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51094636"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "输入一首歌曲",
+    "Stem Fission 分离人声与乐器"
+   ],
+   "platform": "GitHub",
+   "plain": "把一首歌里的人声、鼓点、贝斯和其他乐器单独拆出来的开源工具。",
+   "relevance": "做 B 站视频剪辑需要去人声留伴奏时很实用。",
+   "level": "开发者",
+   "ts": "2026-12-28T21:28:00+00:00",
+   "score": 450.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code 技能：丢一个网址，7 秒生成产品宣传片",
+   "summary": "开源 Agent 技能 viral-hook-launch 支持 Claude Code，输入网站链接即可读取 Logo、配色、字体和截图，生成 7 秒发布视频。",
+   "how": "作为 Claude Code 的 Agent Skill 运行，自动读取网页视觉元素合成动态图形视频",
+   "endorsement": "",
+   "why": "一键把网页变成 7 秒动态宣传片，省去手动剪辑",
+   "source": "atharvamhaske/viral-hook-launch",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/atharvamhaske/viral-hook-launch"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "把你的网站链接发给 AI 助手，它会自动抓 Logo、配色和截图，直接做出一条 7 秒动态宣传片。",
+   "relevance": "做完网页或小工具后，能用它快速生成 B 站演示片头。",
+   "level": "进阶",
+   "ts": "2026-12-23T12:31:00+00:00",
+   "score": 21.200000000000003,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code / Codex 技能：做出随鼠标滚动播放的电影感网页",
+   "summary": "MotionSites 开源免费技能 cinematic-scroll，支持 Claude Code、Codex 和 Cursor，提供 10 种滚动网页设计及对应构建提示词。",
+   "how": "在 Claude Code、Codex 或 Cursor 中加载技能并选用内置滚动设计提示词",
+   "endorsement": "",
+   "why": "直接提升 AI 生成网页的动态视觉质感",
+   "source": "Motionsites-AI/cinematic-scroll",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/Motionsites-AI/cinematic-scroll"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "内置 10 套滚动动画方案和提示词，让 AI 帮你做出像电影一样随鼠标滚动播放的网页。",
+   "relevance": "和你用 ai-design 做高审美网页的习惯非常搭。",
+   "level": "进阶",
+   "ts": "2026-12-25T04:56:00+00:00",
+   "score": 25.400000000000002,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "一键把 AI 小游戏发布到 B 站、TapTap 等 13 个平台",
+   "summary": "开源 Agent 技能 ai-minigame-publisher 支持 Claude Code，可一键将 AI 小游戏发布至抖音、B 站小游戏、TapTap、小红书等 13 个平台。",
+   "how": "在 Claude Code 中调用该技能完成多平台小游戏打包与发布",
+   "endorsement": "",
+   "why": "打通 AI 小游戏做好之后的国内多平台分发最后一公里",
+   "source": "paipiange2/ai-minigame-publisher",
+   "uses": [
+    "游戏",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/paipiange2/ai-minigame-publisher"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "做好一个网页小游戏后，用这个技能一键打包发布到 B 站小游戏、TapTap、抖音等 13 个平台。",
+   "relevance": "用 AI 做出小游戏后，能直接一键投到 B 站和 TapTap。",
+   "level": "进阶",
+   "ts": "2026-12-26T06:02:00+00:00",
+   "score": 21.75,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "GFlow：用自己的 Google Flow 账号给 AI 助手生图生视频",
+   "summary": "TypeScript 开源项目 gflow4ai 为 Windows 提供本地工作台，使 Claude、ChatGPT、Cursor 或任何 MCP/REST 智能体都能调用用户的 Google Flow 账号创作图像和视频。",
+   "how": "在 Windows 运行开源工作台，通过 MCP 或 REST 接口连接 Claude、Cursor 等工具",
+   "endorsement": "",
+   "why": "把生图生视频能力直接接进 Claude 和 Cursor 工作流",
+   "source": "andrew-babo/gflow4ai",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [
+    "Claude",
+    "GPT"
+   ],
+   "agents": [
+    "Cursor",
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/andrew-babo/gflow4ai"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "开源的 Windows 本地工具，让 Claude、Cursor 等助手直接用你自己的 Google Flow 账号生成图片和视频。",
+   "relevance": "做视频或视觉素材时，能让编程助手直接联动生图生视频。",
+   "level": "进阶",
+   "ts": "2026-12-29T09:47:00+00:00",
+   "score": 103.10000000000001,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "支持简体中文的「去 AI 味」文本润色技能",
+   "summary": "开源技能 not-just-x 提供英文、印尼语和简体中文（beta）的去 AI 味与拟人化改写，可识别机器写作习惯并保留原有事实与声音，无需前沿大模型即可运行。",
+   "how": "作为 Agent Skill 加载并检测、改写文本中的 AI 写作习惯",
+   "endorsement": "",
+   "why": "直接辅助中文剧本与台词润色，减少 AI 套话感",
+   "source": "farrashaykar/not-just-x",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/farrashaykar/not-just-x"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "专门抓出文章里机器味太重的套话，保留事实和原本语气，目前已支持简体中文测试。",
+   "relevance": "写中文剧本、台词和 B 站口播稿时能用来顺一遍去套话。",
+   "level": "进阶",
+   "ts": "2026-12-28T07:09:00+00:00",
+   "score": 32.9,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "开源微信客户端，支持命令行和 AI 智能体接入",
+   "summary": "GitHub 热榜第一梯队项目 agent-wechat（5,096 星，Rust 编写），提供开源微信客户端替代方案，支持桌面端、CLI、HTTP API 与 OpenClaw AI 智能体。",
+   "how": "无需官方微信客户端，通过 Rust 实现的 CLI 或 HTTP API 接入 AI 智能体",
+   "endorsement": "",
+   "why": "高星开源项目，为个人微信工作流自动化提供新底座",
+   "source": "thisnick/agent-wechat",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/thisnick/agent-wechat"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "不需要运行官方微信，就能通过桌面端、命令行或接口让 AI 智能体收发微信。",
+   "relevance": "想折腾微信自动回复或消息整理小工具时可以参考。",
+   "level": "开发者",
+   "ts": "",
+   "score": 254.8,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "不到 1MB 的纯汇编现代浏览器引擎，自带 10 个 MCP 工具",
+   "summary": "开源项目 assemblium 用不到 1 MB 的纯 x86-64 NASM 汇编实现现代网页与 AI 智能体浏览器，无外部依赖，内置 10 工具 MCP、Playwright CDP 及 WebGPU 支持。",
+   "how": "纯 x86-64 NASM 汇编编写，提供 MCP 与 CDP 接口供智能体调用",
+   "endorsement": "",
+   "why": "极简体积的智能体专用浏览器，技术实现极具话题性",
+   "source": "abedelez/assemblium",
+   "uses": [
+    "趋势",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/abedelez/assemblium"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "有人用纯汇编语言写了个不到 1MB 的现代浏览器，专门给 AI 智能体上网和自动化操作用。",
+   "relevance": "了解即可，属于极客向的底层技术奇观。",
+   "level": "开发者",
+   "ts": "2026-12-27T20:51:00+00:00",
+   "score": 20.150000000000002,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "未来的计算形态是一场对话：语音智能体谁先挂电话？",
+   "summary": "Daily 联合创始人、Pipecat 作者 Kwindla Hultman Kramer 做客 Latent Space 播客，以语音智能体挂断时机为例拆解对话式软件的测试与构建难点。",
+   "how": "",
+   "endorsement": "",
+   "why": "一线语音开源项目作者分享对话式 AI 的真实工程细节",
+   "source": "Latent Space",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=Qsw8ZwEOick"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "当人和语音助手互相道别时谁先挂断，这个细节背后藏着做好对话式软件的核心难点。",
+   "relevance": "做语音交互视频选题或了解语音助手体验细节时值得一看。",
+   "level": "入门",
+   "ts": "2026-12-29T21:56:00+00:00",
+   "score": 0.054,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Marlin-4B：2.6GB 小模型在 115T/s 速度下击败更大参数模型",
+   "summary": "Marlin-4B 登上 HN 首页，2.6 GB 体积在 115T/s 推理速度下表现超越 Mistral 24B 和 Gemma 12B。",
+   "how": "",
+   "endorsement": "",
+   "why": "轻量本地模型性价比持续提升，适合关注本地运行趋势",
+   "source": "simeronAI/marlin",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/simeronAI/marlin"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51105330"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个只有 2.6GB 的小模型，跑出每秒 115 个词的速度，效果还超过了更大的开源模型。",
+   "relevance": "了解即可，说明本地小模型在速度和效果上都在快速进步。",
+   "level": "开发者",
+   "ts": "2026-12-29T15:45:00+00:00",
+   "score": 1236.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "社区新增 7 秒宣传片生成、电影感滚动网页、13 平台小游戏发布等技能，并出现离线任务队列工具 Latte",
+   "tip": "用 viral-hook-launch 技能直接把做好的网页链接转成 7 秒发布宣传片",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/atharvamhaske/viral-hook-launch"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "可接入开源技能 cinematic-scroll，直接调用 10 套电影感滚动网页设计",
+   "tip": "配合内置滚动设计提示词，快速生成随鼠标滚动播放的展示页",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/Motionsites-AI/cinematic-scroll"
+    }
+   ]
+  },
+  {
+   "agent": "Cursor",
+   "change": "支持接入 cinematic-scroll 滚动网页技能及 Windows 本地生图生视频工作台 gflow4ai",
+   "tip": "在 Windows 上通过 gflow4ai 让 Cursor 直接调用自有 Google Flow 账号出图",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/andrew-babo/gflow4ai"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "新增支持生图生视频的 gflow4ai 接口，以及内置 10 工具 MCP 的纯汇编浏览器 assemblium",
+   "tip": "Windows 用户可通过 MCP 接口把 Google Flow 媒体生成能力接入常用助手",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/andrew-babo/gflow4ai"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "用 Claude Code 技能给自己的网页做一条 7 秒宣传片",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/atharvamhaske/viral-hook-launch，按说明把技能装进 Claude Code，输入一个你做过的网页链接试试效果",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/atharvamhaske/viral-hook-launch"
+    }
+   ]
+  },
+  {
+   "title": "给 ai-design 加上电影感滚动网页效果",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/Motionsites-AI/cinematic-scroll，挑一套喜欢的滚动设计提示词，让 Claude Code 或 Codex 帮你跑出一个演示页面",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/Motionsites-AI/cinematic-scroll"
+    }
+   ]
+  },
+  {
+   "title": "测试简体中文「去 AI 味」润色技能",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/farrashaykar/not-just-x，找一段你之前让 AI 写的中文口播稿或台词跑一遍 beta 版去 AI 味改写",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/farrashaykar/not-just-x"
+    }
+   ]
+  },
+  {
+   "title": "在线试玩 3D 人像驱动与浏览器动效工具",
+   "use": "3D",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "分别打开 https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio 和 https://www.producthunt.com/products/nuko 试玩，看看适不适合拍一期网页端 AI 动画工具盘点",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "HF Spaces 上线 Hybrid Track 4 浏览器 3D 人像驱动",
+   "Product Hunt 出现 SVG 动态插画、AI 动效与视频剪辑工具",
+   "Show HN 推出 254KB 纯 CPU 语音合成与音乐分轨模型"
+  ],
+  "tips": [
+   "Claude Code 新增 7 秒宣传片、电影感滚动网页与多平台小游戏发布技能",
+   "GFlow 开源工具支持用自有 Google Flow 账号为 Agent 生图和生视频",
+   "中文去 AI 味技能支持简体中文文本润色与人工感优化"
+  ],
+  "agents": [
+   "Claude Code：新增多款视频制作、网页动效与小游戏发布技能",
+   "Cursor / Codex：可接入电影感滚动网页技能与 GFlow 生图工具",
+   "MCP：新增 10 工具纯汇编浏览器引擎与多款可接入的开源服务"
+  ]
+ },
+ "routes": [
+  "输入网站链接 → Claude Code 技能读取品牌色与截图 → 生成 7 秒宣传视频",
+  "写好提示词 → Claude Code / Codex / Cursor 调用滚动技能 → 生成电影感网页",
+  "Claude / Cursor 接入 GFlow → 调用自有 Google Flow 账号 → 生成图像与视频"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 6278,
+  "completion_tokens": 7022,
+  "total_tokens": 13300,
+  "est_usd": 0.0621
+ }
+}

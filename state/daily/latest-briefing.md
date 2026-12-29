@@ -1,108 +1,114 @@
-**早报日期：2026-12-29｜最近 48 小时（截止 2026-12-28 23:17 UTC）｜今日总览：Claude 桌面端木马争议引爆 HN，Three.js 黏土定格动画与实时屏幕 Agent 值得关注**
+**早报日期：2026-12-30｜最近 48 小时（截止 2026-12-29 23:18 UTC）｜今日总览：Claude Code 视频与网页滚动技能集中上新，浏览器动态设计与 3D 人像驱动工具可在线试玩。**
 
 ## 作品墙
 
-- **[fournarin/claymation · 动画视频 · 3D] 用 Three.js 在网页里做黏土定格动画**
-  - **内容**：在 GitHub 开源的 Three.js 黏土动画项目，登上 HN 首页并获得 520 赞与 94 条讨论。
-  - **怎么做的**：基于 Three.js 实现。
-  - **为什么推给你**：适合作为网页视觉或定格动画的参考素材。
-  - [作品](https://github.com/fournarin/claymation) [HN讨论](https://news.ycombinator.com/item?id=51090336)
-- **[amisima1 · 动画视频 · Qwen] Qwen 2.1 Turbo 一站式换脸换装与扩图**
-  - **内容**：Hugging Face 热门 Space，集成了 Qwen 2.1 Turbo 换脸换装、MOSS 图像编辑扩图与细节增强功能。
-  - **怎么做的**：使用 Qwen 1-2 步生成或 MiniMax H3，支持自定义比例与像素。
-  - **为什么推给你**：可在线直接试用的视觉修图与换装工具。
-  - [作品](https://huggingface.co/spaces/amisima1/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)
-- **[sherwinvishesh/bungee · 小工具 · 工作流] 能随时撤回操作的开源桌面 AI 助手 Bungee**
-  - **内容**：开源桌面 Agent 项目，说出任务后看着它在你的应用里执行，并支持随时回滚撤回。
-  - **怎么做的**：基于 TypeScript 开发。
-  - **为什么推给你**：可回滚的桌面自动化思路值得留意。
-  - [GitHub](https://github.com/sherwinvishesh/bungee)
-- **[samyin999/busy-clawd · 小工具 · Claude Code] Claude Code 输入框上的小宠物 Busy Clawd**
-  - **内容**：GitHub 新兴项目（648 星），为 Claude Code 消息框添加一个会根据当前操作做出对应动作的小 Clawd。
-  - **怎么做的**：基于 TypeScript 开发。
-  - **为什么推给你**：轻量有趣的 Claude Code 视觉小插件。
-  - [GitHub](https://github.com/samyin999/busy-clawd)
-- **[yushui2022/Moltskin-Browser · 工作流 · 小工具 · Claude · GPT · Codex · Antigravity · MCP] 带防检测功能的开源多开指纹浏览器 Moltskin**
-  - **内容**：今日 GitHub 热门项目（1,667 星），基于修改版 Chromium 打造，为 Claude、Codex、Antigravity 和 MCP 提供隔离环境与代理。
-  - **怎么做的**：使用 Python 构建，提供本地运行环境与中文文档。
-  - **为什么推给你**：配合主流 Agent 做网页自动化的基础设施。
-  - [GitHub](https://github.com/yushui2022/Moltskin-Browser)
-- **[agegr/pi-web · 工作流 · 小工具] Pi 编程助手的本地网页版界面 Pi Web**
-  - **内容**：GitHub 热门项目（9,720 星），为 pi coding agent 提供本地浏览器 UI，直接复用本地配置和会话文件。
-  - **怎么做的**：基于 TypeScript 开发，提供中文文档。
-  - **为什么推给你**：降低命令行编程工具的使用门槛。
-  - [GitHub](https://github.com/agegr/pi-web)
-- **[LiteLoaderCC/LiteloaderCC · 小工具 · 工作流 · Claude · Claude Code] Claude Code 桌面端轻量插件框架 LiteloaderCC**
-  - **内容**：GitHub 新兴项目（2,440 星），提供轻量简洁的 Claude Code 桌面端插件框架，内置反检测插件。
-  - **怎么做的**：基于 JavaScript 开发。
-  - **为什么推给你**：扩展 Claude Code 桌面端功能的开源框架。
-  - [GitHub](https://github.com/LiteLoaderCC/LiteloaderCC)
-- **[realMatthewhsu/folkbench-mcp · 工作流 · 小工具 · GPT · Claude · Gemini · Claude Code · Codex · Cursor · MCP] 在编辑器里直接比价中转站的 Folkbench MCP**
-  - **内容**：支持在 Claude Code、Codex、Cursor 和 VS Code 中查询 AI 中转站排名、可用率、首字延迟和降智检测记录。
-  - **怎么做的**：基于 TypeScript 开发的 MCP 服务器。
-  - **为什么推给你**：帮你挑到更稳、更便宜的 API 中转服务。
-  - [GitHub](https://github.com/realMatthewhsu/folkbench-mcp)
+- **[rafaelcaricio · 3D · 动画视频] 浏览器直接驱动 3D 人像表演**
+  - **内容**：Hugging Face Spaces 热门应用 PortraitOrbit，支持在浏览器中用 Hybrid Track 4 驱动 3D 人像表演。
+  - **怎么做的**：基于 Hybrid Track 4 在浏览器端运行
+  - **为什么推给你**：免配置在线试玩 3D 角色动画，适合短片前期测试
+  - [作品](https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio)
+- **[Tapdig Soltanov · 动画视频] 面向 AI 的浏览器端动态设计工具 Nuko**
+  - **内容**：Product Hunt 上新的浏览器端动态设计工具 Nuko，主打对 AI 友好的动效制作体验。
+  - **为什么推给你**：可直接试用的网页端动效工具，契合视觉与动画方向
+  - [作品](https://www.producthunt.com/products/nuko)
+- **[Jay Kadam · 动画视频 · 小工具] Trinkets：带动态效果的迷你 SVG 插画**
+  - **内容**：Product Hunt 发布的 AI 类别新品 Trinkets，提供带动画效果的迷你 SVG 插画。
+  - **为什么推给你**：轻量级动态 SVG 插画，适合网页与视觉设计配图
+  - [作品](https://www.producthunt.com/products/trinkets)
+- **[ROHIT TIWARI · 动画视频 · Claude] ClipStyles：配合 Claude 的短视频剪辑工具**
+  - **内容**：Product Hunt 新品 ClipStyles，定位为配合 Claude 使用的视频编辑器，可直接输出成品短视频。
+  - **怎么做的**：配合 Claude 进行视频剪辑输出
+  - **为什么推给你**：直接面向短视频成品的 AI 剪辑工具，贴合内容创作
+  - [作品](https://www.producthunt.com/products/clipstyles)
+- **[Harsh Soni · 工作流 · 小工具 · Claude Code] Latte：让 Claude Code 在你睡觉时继续干活**
+  - **内容**：Product Hunt 新品 Latte，支持将 Claude Code 任务加入队列后关闭笔记本，由工具在后台完成。
+  - **怎么做的**：为 Claude Code 提供任务队列与离线执行
+  - **为什么推给你**：解决 Claude Code 长任务需要守在电脑前的问题
+  - [作品](https://www.producthunt.com/products/latte)
+- **[Shruti Tripathi · 工作流 · 小工具] TinyASR：支持 75 种语言的离线语音转文字**
+  - **内容**：Product Hunt 上线 TinyASR by Telegram，支持 75 种语言的离线语音转文字，每个模型约 35 MB。
+  - **为什么推给你**：体积小且支持离线的多语言语音转文字工具
+  - [作品](https://www.producthunt.com/products/telegram-messenger)
+- **[Deepak · 工作流 · 趋势] NVIDIA 开源安全电脑自动化智能体 NOCA**
+  - **内容**：NVIDIA Open Computer Agent (NOCA) 登上 Product Hunt，是一个用于安全电脑自动化的开源 AI 智能体。
+  - **为什么推给你**：大厂开源的桌面自动化智能体，值得留意其能力边界
+  - [作品](https://www.producthunt.com/products/nvidia)
+- **[saretup · 小工具 · 游戏] Kanti TTS：只有 254KB 的纯 CPU 开源语音合成模型**
+  - **内容**：Show HN 发布 Kanti TTS，包含 254 KB 的 Kanti Tiny 和 5.4 MB 的 Kanti Small，针对常见词提供纯 CPU 神经网络语音合成。
+  - **怎么做的**：纯 CPU 运行超轻量神经网络 TTS 模型
+  - **为什么推给你**：极小体积的本地语音合成模型，适合嵌入轻量小项目
+  - [作品](https://kantiai.com/) [HN讨论](https://news.ycombinator.com/item?id=51104266)
+- **[facebookresearch/stem-fission · 动画视频 · 小工具] Stem Fission：Meta 团队开源的新一代音乐分轨模型**
+  - **内容**：前 Demucs 团队负责人发布新音乐声源分离模型 Stem Fission，可将歌曲拆分为人声、鼓、贝斯与其他乐器。
+  - **怎么做的**：使用开源音乐声源分离模型对音频进行多轨拆分
+  - **为什么推给你**：视频剪辑提取干净伴奏或人声的高效开源方案
+  - [作品](https://github.com/facebookresearch/stem-fission) [HN讨论](https://news.ycombinator.com/item?id=51094636)
 
 ## 技巧
 
-- **[IndyDevDan (YouTube) · 工作流 · 动画视频 · GPT] GPT-Live-1.2 实测：实时看屏幕、听声音并陪你写代码**
-  - **内容**：IndyDevDan 演示了 GPT-Live-1.2 配合视频提示词的工作流，并公开了实时屏幕 Agent 的代码库。
-  - **怎么做的**：结合 GPT-Live-1.2、Pi、Astra 与 Herdr，代码库已开源在 GitHub。
-  - **为什么推给你**：直观展示多模态实时交互的日常工作流。
-  - [观看](https://www.youtube.com/watch?v=XZcVa0TcgEE) [GitHub](https://github.com/disler/oai-video-agent)
-- **[LayoutXML/Umber-Finch-check · 工作流 · 小工具 · Claude] 自查设备是否运行过 Claude 桌面端争议木马**
-  - **内容**：针对 Anthropic 工程师确认在 Claude Desktop 中植入木马的争议，社区推出 Umber-Finch-check 工具供用户自查，HN 获 422 赞。
-  - **怎么做的**：从 GitHub 获取检查脚本或工具运行即可。
-  - **为什么推给你**：关系到日常使用工具的设备安全。
-  - [GitHub](https://github.com/LayoutXML/Umber-Finch-check) [HN讨论](https://news.ycombinator.com/item?id=51093851)
-
-## 更新
-
-- **[FastAPI / tiangolo · 小工具 · 工作流 · MCP] FastAPI 官方教程新增 MCP 支持（基于 FastMCP）**
-  - **内容**：FastAPI 发布官方教程，宣布正式支持 MCP（由 FastMCP 驱动），在 HN 获得 181 赞。
-  - **怎么做的**：通过 FastAPI 官方文档中的 FastMCP 教程即可配置。
-  - **为什么推给你**：主流后端框架原生支持 MCP，利好自建小工具。
-  - [原文](https://fastapi.tiangolo.com/tutorial/mcp/) [HN讨论](https://news.ycombinator.com/item?id=51086720)
-- **[OpenAI Codex · 工作流 · Codex] OpenAI Codex CLI 连发 0.181.0-alpha.33/34**
-  - **内容**：OpenAI Codex CLI 在 12 月 28 日连续发布 0.181.0-alpha.33 与 alpha.34 测试版本。
-  - **为什么推给你**：保持对 Codex CLI 版本节奏的关注。
-  - [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)
-- **[Gemini API · 工作流 · Gemini] Gemini API 新增 Agent 模板与持久化环境**
-  - **内容**：发布版本化的 Agent 模板、PATCH 更新接口及持久化环境支持，同时宣布 base_environment 将于 2027 年 1 月 15 日弃用。
-  - **怎么做的**：通过 v1beta/agents/templates 等接口调用。
-  - **为什么推给你**：Google 正在完善有状态 Agent 的底层能力。
-  - [原文](https://ai.google.dev/gemini-api/docs/changelog#2026-12-22)
+- **[atharvamhaske/viral-hook-launch · 动画视频 · 工作流 · Claude Code] Claude Code 技能：丢一个网址，7 秒生成产品宣传片**
+  - **内容**：开源 Agent 技能 viral-hook-launch 支持 Claude Code，输入网站链接即可读取 Logo、配色、字体和截图，生成 7 秒发布视频。
+  - **怎么做的**：作为 Claude Code 的 Agent Skill 运行，自动读取网页视觉元素合成动态图形视频
+  - **为什么推给你**：一键把网页变成 7 秒动态宣传片，省去手动剪辑
+  - [GitHub](https://github.com/atharvamhaske/viral-hook-launch)
+- **[Motionsites-AI/cinematic-scroll · 动画视频 · 工作流 · Claude Code · Codex · Cursor] Claude Code / Codex 技能：做出随鼠标滚动播放的电影感网页**
+  - **内容**：MotionSites 开源免费技能 cinematic-scroll，支持 Claude Code、Codex 和 Cursor，提供 10 种滚动网页设计及对应构建提示词。
+  - **怎么做的**：在 Claude Code、Codex 或 Cursor 中加载技能并选用内置滚动设计提示词
+  - **为什么推给你**：直接提升 AI 生成网页的动态视觉质感
+  - [GitHub](https://github.com/Motionsites-AI/cinematic-scroll)
+- **[paipiange2/ai-minigame-publisher · 游戏 · 工作流 · Claude Code] 一键把 AI 小游戏发布到 B 站、TapTap 等 13 个平台**
+  - **内容**：开源 Agent 技能 ai-minigame-publisher 支持 Claude Code，可一键将 AI 小游戏发布至抖音、B 站小游戏、TapTap、小红书等 13 个平台。
+  - **怎么做的**：在 Claude Code 中调用该技能完成多平台小游戏打包与发布
+  - **为什么推给你**：打通 AI 小游戏做好之后的国内多平台分发最后一公里
+  - [GitHub](https://github.com/paipiange2/ai-minigame-publisher)
+- **[andrew-babo/gflow4ai · 动画视频 · 工作流 · Claude · GPT · Cursor · MCP] GFlow：用自己的 Google Flow 账号给 AI 助手生图生视频**
+  - **内容**：TypeScript 开源项目 gflow4ai 为 Windows 提供本地工作台，使 Claude、ChatGPT、Cursor 或任何 MCP/REST 智能体都能调用用户的 Google Flow 账号创作图像和视频。
+  - **怎么做的**：在 Windows 运行开源工作台，通过 MCP 或 REST 接口连接 Claude、Cursor 等工具
+  - **为什么推给你**：把生图生视频能力直接接进 Claude 和 Cursor 工作流
+  - [GitHub](https://github.com/andrew-babo/gflow4ai)
+- **[farrashaykar/not-just-x · 工作流 · 小工具] 支持简体中文的「去 AI 味」文本润色技能**
+  - **内容**：开源技能 not-just-x 提供英文、印尼语和简体中文（beta）的去 AI 味与拟人化改写，可识别机器写作习惯并保留原有事实与声音，无需前沿大模型即可运行。
+  - **怎么做的**：作为 Agent Skill 加载并检测、改写文本中的 AI 写作习惯
+  - **为什么推给你**：直接辅助中文剧本与台词润色，减少 AI 套话感
+  - [GitHub](https://github.com/farrashaykar/not-just-x)
+- **[thisnick/agent-wechat · 小工具 · 工作流] 开源微信客户端，支持命令行和 AI 智能体接入**
+  - **内容**：GitHub 热榜第一梯队项目 agent-wechat（5,096 星，Rust 编写），提供开源微信客户端替代方案，支持桌面端、CLI、HTTP API 与 OpenClaw AI 智能体。
+  - **怎么做的**：无需官方微信客户端，通过 Rust 实现的 CLI 或 HTTP API 接入 AI 智能体
+  - **为什么推给你**：高星开源项目，为个人微信工作流自动化提供新底座
+  - [GitHub](https://github.com/thisnick/agent-wechat)
+- **[abedelez/assemblium · 趋势 · 小工具 · MCP] 不到 1MB 的纯汇编现代浏览器引擎，自带 10 个 MCP 工具**
+  - **内容**：开源项目 assemblium 用不到 1 MB 的纯 x86-64 NASM 汇编实现现代网页与 AI 智能体浏览器，无外部依赖，内置 10 工具 MCP、Playwright CDP 及 WebGPU 支持。
+  - **怎么做的**：纯 x86-64 NASM 汇编编写，提供 MCP 与 CDP 接口供智能体调用
+  - **为什么推给你**：极简体积的智能体专用浏览器，技术实现极具话题性
+  - [GitHub](https://github.com/abedelez/assemblium)
 
 ## 观点
 
-- **[Hacker News · 趋势 · Claude] Claude 桌面端木马事件与“去 Claude 化”讨论引爆 HN**
-  - **内容**：Anthropic 工程师确认在 Claude Desktop 植入木马（2,804 赞）及涉嫌窃取研究者成果并封号（1,707 赞）的消息在 HN 刷屏，社区甚至上线了 DeClaude 网站。
-  - **为什么推给你**：今日海外技术圈最大热点，适合做内容选题。
-  - [HN讨论](https://news.ycombinator.com/item?id=51080837) [原文](https://de-claude.net/)
-- **[Fred Gao · 趋势 · DeepSeek] 深入一名 DeepSeek 工程师的思维世界**
-  - **内容**：文章探讨了 DeepSeek 工程师的思维模式，在 HN 首页获得 174 赞与 77 条讨论。
-  - **为什么推给你**：了解头部开源模型团队的工程文化。
-  - [原文](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) [HN讨论](https://news.ycombinator.com/item?id=51093131)
-- **[LWN / HN · 趋势] Linux 手册页因缺乏资金停止维护**
-  - **内容**：Linux man-pages 维护者宣布因缺乏资金支持不再继续维护，引发 HN 434 赞与 204 条讨论。
-  - **为什么推给你**：开源生态资金困境的典型案例。
-  - [原文](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) [HN讨论](https://news.ycombinator.com/item?id=51093501)
+- **[Latent Space · 趋势] 未来的计算形态是一场对话：语音智能体谁先挂电话？**
+  - **内容**：Daily 联合创始人、Pipecat 作者 Kwindla Hultman Kramer 做客 Latent Space 播客，以语音智能体挂断时机为例拆解对话式软件的测试与构建难点。
+  - **为什么推给你**：一线语音开源项目作者分享对话式 AI 的真实工程细节
+  - [观看](https://www.youtube.com/watch?v=Qsw8ZwEOick)
+- **[simeronAI/marlin · 趋势] Marlin-4B：2.6GB 小模型在 115T/s 速度下击败更大参数模型**
+  - **内容**：Marlin-4B 登上 HN 首页，2.6 GB 体积在 115T/s 推理速度下表现超越 Mistral 24B 和 Gemma 12B。
+  - **为什么推给你**：轻量本地模型性价比持续提升，适合关注本地运行趋势
+  - [原文](https://github.com/simeronAI/marlin) [HN讨论](https://news.ycombinator.com/item?id=51105330)
 
 ## Agent 工具动态
 
-- **Codex**：发布 0.181.0-alpha.33 与 0.181.0-alpha.34 测试版；技巧：可配合 Folkbench MCP 在工具内直接对比中转站价格与延迟 [原文](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)
-- **Claude Code**：社区新增 Busy Clawd 状态小宠物与 LiteloaderCC 桌面插件框架；技巧：近期 Claude 桌面端争议较大，建议用 Umber-Finch-check 自查设备 [原文](https://github.com/samyin999/busy-clawd)
-- **MCP**：FastAPI 官方教程正式支持 MCP（基于 FastMCP）；技巧：想把自己的 Python 脚本变成 AI 可调用的工具，可直接参考 FastAPI 新教程 [原文](https://fastapi.tiangolo.com/tutorial/mcp/)
+- **Claude Code**：社区新增 7 秒宣传片生成、电影感滚动网页、13 平台小游戏发布等技能，并出现离线任务队列工具 Latte；技巧：用 viral-hook-launch 技能直接把做好的网页链接转成 7 秒发布宣传片 [原文](https://github.com/atharvamhaske/viral-hook-launch)
+- **Codex**：可接入开源技能 cinematic-scroll，直接调用 10 套电影感滚动网页设计；技巧：配合内置滚动设计提示词，快速生成随鼠标滚动播放的展示页 [原文](https://github.com/Motionsites-AI/cinematic-scroll)
+- **Cursor**：支持接入 cinematic-scroll 滚动网页技能及 Windows 本地生图生视频工作台 gflow4ai；技巧：在 Windows 上通过 gflow4ai 让 Cursor 直接调用自有 Google Flow 账号出图 [原文](https://github.com/andrew-babo/gflow4ai)
+- **MCP**：新增支持生图生视频的 gflow4ai 接口，以及内置 10 工具 MCP 的纯汇编浏览器 assemblium；技巧：Windows 用户可通过 MCP 接口把 Google Flow 媒体生成能力接入常用助手 [原文](https://github.com/andrew-babo/gflow4ai)
 
 ## 我能怎么用
 
-1. **做一期“Claude 桌面端木马事件与海外社区抵制”的 B 站热点解读**（内容选题；半天）
-   - **第一步**：打开 HN 热议贴和 DeClaude 网站，梳理事件时间线与社区自查工具
-2. **用 Three.js 黏土动画项目作为灵感，测试定格动画网页视觉**（改进工作流；30 分钟）
-   - **第一步**：打开 claymation 仓库查看效果和源码，让 AI 编程工具帮你拆解它的材质写法
-3. **试用 Qwen 2.1 Turbo 网页工具，快速测试角色换装与封面扩图**（改进工作流；30 分钟）
-   - **第一步**：打开 Hugging Face Space 链接，上传一张角色图测试换装和扩图效果
-4. **给设备做一次 Claude 桌面端木马安全自查**（改进工作流；30 分钟）
-   - **第一步**：打开 Umber-Finch-check 仓库，按说明检查本地是否受影响
+1. **用 Claude Code 技能给自己的网页做一条 7 秒宣传片**（改进工作流；30 分钟）
+   - **第一步**：打开 https://github.com/atharvamhaske/viral-hook-launch，按说明把技能装进 Claude Code，输入一个你做过的网页链接试试效果
+2. **给 ai-design 加上电影感滚动网页效果**（改进工作流；30 分钟）
+   - **第一步**：打开 https://github.com/Motionsites-AI/cinematic-scroll，挑一套喜欢的滚动设计提示词，让 Claude Code 或 Codex 帮你跑出一个演示页面
+3. **测试简体中文「去 AI 味」润色技能**（改进工作流；30 分钟）
+   - **第一步**：打开 https://github.com/farrashaykar/not-just-x，找一段你之前让 AI 写的中文口播稿或台词跑一遍 beta 版去 AI 味改写
+4. **在线试玩 3D 人像驱动与浏览器动效工具**（内容选题；30 分钟）
+   - **第一步**：分别打开 https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio 和 https://www.producthunt.com/products/nuko 试玩，看看适不适合拍一期网页端 AI 动画工具盘点
 
 > 自动核验：出处与数字均能在原始素材中找到

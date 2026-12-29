@@ -1,122 +1,141 @@
-# AI Radar 每日原始情报 (2026-12-29)
+# AI Radar 每日原始情报 (2026-12-30)
 
-- 生成时间: `2026-12-28 23:17:28 UTC`
+- 生成时间: `2026-12-29 23:18:08 UTC`
 - 时间窗口: 最近 `48` 小时
-- 收录条目: `20` 条
+- 收录条目: `23` 条
 
 ## 1. 可以直接试的 AI 作品与应用（HF Spaces / Product Hunt / TapTap / B站）
 
 ### Hugging Face Spaces
 
-- **[Qwen 2.1 Turbo | Character Swap | Outfit Swap | MOSS | Face Swap (amisima1/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)](https://huggingface.co/spaces/amisima1/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer)**
-  - Hugging Face Trending Spaces · 2026-12-28 13:39 UTC · by amisima1 · 45 likes · `#gradio` `#image-to-image` `#image-editing` `#outpainting`
-  - Character Swap · Qwen 1–2 steps or MiniMax H3 · Ratio & px
+- **[PortraitOrbit — Hybrid Track 4 Studio (rafaelcaricio/portrait-acting-studio)](https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio)**
+  - Hugging Face Trending Spaces · 2026-12-25 17:03 UTC · by rafaelcaricio · 79 likes · `#static`
+  - Animate a 3D portrait with Hybrid Track 4 in your browser
+
+### Product Hunt
+
+- **[Trinkets](https://www.producthunt.com/products/trinkets)**
+  - Product Hunt · AI · 2026-12-29 07:28 UTC · by Jay Kadam
+  - Tiny animated SVG illustrations Discussion | Link
+- **[Nuko](https://www.producthunt.com/products/nuko)**
+  - Product Hunt · AI · 2026-12-29 06:38 UTC · by Tapdig Soltanov
+  - AI-friendly browser-based motion design tool Discussion | Link
+- **[NVIDIA Open Computer Agent (NOCA)](https://www.producthunt.com/products/nvidia)**
+  - Product Hunt · AI · 2026-12-29 04:33 UTC · by Deepak    🏆
+  - Open-source AI agent for secure computer automation Discussion | Link
+- **[Step Code](https://www.producthunt.com/products/step-3-5-flash)**
+  - Product Hunt · AI · 2026-12-29 03:06 UTC · by Zac Zuo
+  - StepFun’s coding agent for long-running tasks Discussion | Link
+- **[Latte](https://www.producthunt.com/products/latte)**
+  - Product Hunt · AI · 2026-12-28 14:51 UTC · by Harsh Soni
+  - Queue up Claude Code, close your laptop, go to bed Discussion | Link
+- **[Ask by AllthingsPM](https://www.producthunt.com/products/all-things-pm-ai-pm-course)**
+  - Product Hunt · AI · 2026-12-28 14:32 UTC · by Arpit Ranjan
+  - Ask a product question, see who said it and where Discussion | Link
+- **[TinyASR by Telegram](https://www.producthunt.com/products/telegram-messenger)**
+  - Product Hunt · AI · 2026-12-28 12:18 UTC · by Shruti Tripathi
+  - Offline speech to text in 75 languages, about 35 MB a model Discussion | Link
+- **[ClipStyles](https://www.producthunt.com/products/clipstyles)**
+  - Product Hunt · AI · 2026-12-28 11:22 UTC · by ROHIT TIWARI
+  - The video editor for Claude that makes finished reels Discussion | Link
 
 ## 2. 核心工具更新与 Changelog
 
-### OpenAI Codex
-
-- **[0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34)**
-  - OpenAI Codex CLI Releases · 2026-12-28 18:03 UTC · by github-actions[bot]
-  - Release 0.181.0-alpha.34
-- **[0.181.0-alpha.33](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33)**
-  - OpenAI Codex CLI Releases · 2026-12-28 07:01 UTC · by github-actions[bot]
-  - Release 0.181.0-alpha.33
-
-### Gemini API
-
-- **[Gemini API 更新 · 2026-12-22](https://ai.google.dev/gemini-api/docs/changelog#2026-12-22)**
-  - Gemini API Release Notes · 2026-12-22 00:00 UTC
-  - {12-22-2026} Agent templates, stateful managed agents, and base_environment deprecation (effective January 15, 2027): Released versioned Agent templates (/v1beta/agents/templates), PATCH /v1beta/agents/{id}, and persistent agent-owned environments (environment and environment_id on Agent) on v1beta. Managed agents created with environment or from a template provision a persistent sandbox reused automatically across interactions (omit environment on interactions.create to resume it, and deleting the agent deletes its owned environment). Agent.base_environment is now deprecated and scheduled…
+_暂无符合时间窗口的新内容。_
 
 ## 3. YouTube 精选视频
 
-### Practitioner
+### Podcast
 
-- **[GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr](https://www.youtube.com/watch?v=XZcVa0TcgEE)**
-  - IndyDevDan (YouTube) · 2026-12-28 14:00 UTC · by IndyDevDan · 22,001 views
-  - Your agent can finally SEE your screen, HEAR your voice, and TALK back in real time. 👀 For the first time, it is cheap enough to leave running all day. 🎥 VIDEO REFERENCES • Live Screen Agent Codebase: https://github.com/disler/oai-video-agent • M5 Mac Studio Video: https://youtu.be/NiFJ-ooQJIo • Tiny Software Factories: https://youtu.be/1v7ldJiyH-Y • Master Agentic Engineering…
+- **[The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](https://www.youtube.com/watch?v=Qsw8ZwEOick)**
+  - Latent Space (YouTube) · 2026-12-29 21:56 UTC · by Latent Space · 108 views
+  - A voice agent says goodbye. You say goodbye. Who hangs up? That tiny decision tells you a lot about how hard it is to build software you can talk to. Kwindla Hultman Kramer (@kwindla), Daily cofounder, Pipecat creator and Head of Open Source at Deepgram, joins swyx to explain how he tests a whole phone call, what happens when you interrupt an agent, and why he built a multiplayer game to explore…
 
 ## 4. 开源与技术社区
 
 ### GitHub Trending
 
-- **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)**
-  - GitHub Trending (Daily) · ★ 1,667 · Python
-  - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). https://moltskin.org/zh/ Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents English · 简体中文 Website · Tutorials · Features · Downloads · AI & MCP · Docs · Community Moltskin is a local-first, MIT open-source…
-- **[agegr/pi-web](https://github.com/agegr/pi-web)**
-  - GitHub Trending (Daily) · ★ 9,720 · TypeScript
-  - Web UI for the pi coding agent https://agegr.github.io/pi-web/ Pi Web 中文文档 | 日本語 | Русский Local browser UI for the pi coding agent . Pi Web uses the same local configuration and session files as pi, so you can browse and resume conversations, run agent turns, configure models and resources, and inspect project files from a browser. Features Session workspace : browse, resume, rename, export, and…
+- **[thisnick/agent-wechat](https://github.com/thisnick/agent-wechat)**
+  - GitHub Trending (Daily) · ★ 5,096 · Rust
+  - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 https://thisnick.github.io/agent-wechat/ Agent WeChat English | 简体中文 Open source WeChat client alternative for desktop, AI agents, and automation. 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without…
 
 ### GitHub 新兴 Agent / MCP 工具
 
-- **[samyin999/busy-clawd](https://github.com/samyin999/busy-clawd)**
-  - GitHub Emerging AI / MCP / Skills · 2026-12-25 17:10 UTC · by samyin999 · ★ 648 · TypeScript
-  - A small Clawd on Claude Code's message box who acts out what Claude is doing
-- **[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)**
-  - GitHub Emerging AI / MCP / Skills · 2026-12-23 04:35 UTC · by LiteLoaderCC · ★ 2,440 · JavaScript · `#anthropic` `#anthropic-claude` `#claude` `#claude-code`
-  - 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
-- **[sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee)**
-  - GitHub Emerging AI / MCP / Skills · 2026-12-23 04:07 UTC · by sherwinvishesh · ★ 693 · TypeScript · `#accessibility` `#ai-agent` `#ai-agents` `#anthropic`
-  - The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.
-- **[realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp)**
-  - GitHub Emerging AI / MCP / Skills · 2026-12-22 10:16 UTC · by realMatthewhsu · ★ 576 · TypeScript · `#agent-skills` `#ai-api` `#api-pricing` `#api-relay`
-  - Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。
+- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-29 09:47 UTC · by andrew-babo · ★ 2,062 · TypeScript · `#ai-agents` `#chatgpt` `#claude` `#cursor`
+  - GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
+- **[every-app/openhawk](https://github.com/every-app/openhawk)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-28 18:16 UTC · by every-app · ★ 476 · TypeScript · `#analytics` `#cloudflare-workers` `#error-tracking` `#mcp`
+  - The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source.
+- **[farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-28 07:09 UTC · by farrashaykar · ★ 658 · JavaScript · `#agent-skills` `#ai-writing` `#anti-slop` `#chinese`
+  - Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.
+- **[abedelez/assemblium](https://github.com/abedelez/assemblium)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-27 20:51 UTC · by abedelez · ★ 403 · Assembly · `#assembly` `#browser-engine` `#headless-browser` `#http3`
+  - A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-tool MCP, Playwright CDP, DOOM & WebGPU AVX2 JIT — Linux, Windows & macOS.
+- **[paipiange2/ai-minigame-publisher](https://github.com/paipiange2/ai-minigame-publisher)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-26 06:02 UTC · by paipiange2 · ★ 435 · JavaScript · `#agent-skill` `#ai-agent` `#bilibili` `#claude-code`
+  - One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)
+- **[Motionsites-AI/cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-25 04:56 UTC · by Motionsites-AI · ★ 508 · JavaScript · `#agent-skill` `#cinematic` `#claude-code` `#claude-skill`
+  - Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.
+- **[atharvamhaske/viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch)**
+  - GitHub Emerging AI / MCP / Skills · 2026-12-23 12:31 UTC · by atharvamhaske · ★ 424 · TypeScript · `#agent-skills` `#claude-code` `#launch-video` `#motion-graphics`
+  - Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fonts and screenshots. See films made with it at viralhooklaunch.lol
 
 ### Hacker News 热议
 
-- **[Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en)**
-  - Hacker News Front Page · 2026-12-28 20:39 UTC · by hdjY28 · 149 pts / 17 comments · [HN 讨论](https://news.ycombinator.com/item?id=51093899) · `#story` `#author_hdjY28` `#story_51093899` `#front_page`
-- **[Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check)**
-  - Hacker News Front Page · 2026-12-28 20:36 UTC · by prototo3 · 422 pts / 137 comments · [HN 讨论](https://news.ycombinator.com/item?id=51093851) · `#story` `#author_prototo3` `#story_51093851` `#front_page`
-- **[Time to DeClaude](https://de-claude.net/)**
-  - Hacker News Front Page · 2026-12-28 20:36 UTC · by hdjY28 · 737 pts / 153 comments · [HN 讨论](https://news.ycombinator.com/item?id=51093837) · `#story` `#author_hdjY28` `#story_51093837` `#front_page`
-- **[Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)**
-  - Hacker News Front Page · 2026-12-28 20:16 UTC · by LawnGnome · 434 pts / 204 comments · [HN 讨论](https://news.ycombinator.com/item?id=51093501) · `#story` `#author_LawnGnome` `#story_51093501` `#front_page`
-- **[The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)**
-  - Hacker News Front Page · 2026-12-28 19:51 UTC · by airhangerf15 · 174 pts / 77 comments · [HN 讨论](https://news.ycombinator.com/item?id=51093131) · `#story` `#author_airhangerf15` `#story_51093131` `#front_page`
-- **[Claymation with Three.js](https://github.com/fournarin/claymation)**
-  - Hacker News Front Page · 2026-12-28 16:52 UTC · by _doctor_love · 520 pts / 94 comments · [HN 讨论](https://news.ycombinator.com/item?id=51090336) · `#story` `#author__doctor_love` `#story_51090336` `#front_page`
-- **[FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)**
-  - Hacker News Front Page · 2026-12-28 12:43 UTC · by tiangolo · 181 pts / 44 comments · [HN 讨论](https://news.ycombinator.com/item?id=51086720) · `#story` `#author_tiangolo` `#story_51086720` `#front_page`
-- **[Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211)**
-  - Hacker News Front Page · 2026-12-28 12:36 UTC · by helsinkiandrew · 1707 pts / 510 comments · [HN 讨论](https://news.ycombinator.com/item?id=51086611) · `#story` `#author_helsinkiandrew` `#story_51086611` `#front_page`
-- **[Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)**
-  - Hacker News Front Page · 2026-12-28 02:32 UTC · by stefan_ · 2804 pts / 746 comments · [HN 讨论](https://news.ycombinator.com/item?id=51080837) · `#story` `#author_stefan_` `#story_51080837` `#front_page`
+- **[Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)**
+  - Hacker News Front Page · 2026-12-29 15:45 UTC · by CostasSarantino · 412 pts / 110 comments · [HN 讨论](https://news.ycombinator.com/item?id=51105330) · `#story` `#author_CostasSarantino` `#story_51105330` `#front_page`
+- **[Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)**
+  - Hacker News Front Page · 2026-12-29 14:16 UTC · by acossta · 1438 pts / 736 comments · [HN 讨论](https://news.ycombinator.com/item?id=51104011) · `#story` `#author_acossta` `#story_51104011` `#front_page`
+  - https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke...
+
+### Show HN 新项目
+
+- **[Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/)**
+  - Show HN (AI Projects) · 2026-12-29 14:34 UTC · by saretup · 207 pts / 77 comments · [HN 讨论](https://news.ycombinator.com/item?id=51104266) · `#story` `#author_saretup` `#story_51104266` `#show_hn`
+  - Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with…
+- **[Show HN: Chorus Review – multimodal review to solve the code review bottleneck](https://buildwithchorus.com/review)**
+  - Show HN (AI Projects) · 2026-12-29 03:15 UTC · by arielr · 52 pts / 1 comments · [HN 讨论](https://news.ycombinator.com/item?id=51098368) · `#story` `#author_arielr` `#story_51098368` `#show_hn`
+  - Hi HN - I'm Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review. We tried stacked PRs which helped some, but still lost a lot of the initial context and reasoning around changes. We also tried spec-driven development with specs posted…
+- **[Show HN: Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission)**
+  - Show HN (AI Projects) · 2026-12-28 21:28 UTC · by Reubend · 150 pts / 45 comments · [HN 讨论](https://news.ycombinator.com/item?id=51094636) · `#story` `#author_Reubend` `#story_51094636` `#show_hn`
+  - Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since that was published, and we worked hard to see…
 
 ## 抓取状态汇总
 
 | 来源 | 分区 | 状态 | 抓取 | 过滤后 | 新增 | 耗时(ms) | 备注 |
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Claude Code Releases | tools | ok | 10 | 0 | 0 | 230 | - |
-| OpenAI Codex CLI Releases | tools | ok | 10 | 10 | 2 | 169 | - |
-| Google Gemini CLI Releases | tools | ok | 10 | 0 | 0 | 198 | - |
+| Claude Code Releases | tools | ok | 10 | 0 | 0 | 270 | - |
+| OpenAI Codex CLI Releases | tools | ok | 10 | 10 | 0 | 177 | - |
+| Google Gemini CLI Releases | tools | ok | 10 | 0 | 0 | 592 | - |
 | MCP Spec Releases | tools | ok | 9 | 0 | 0 | 135 | - |
-| MCP Python SDK Releases | tools | ok | 10 | 0 | 0 | 663 | - |
-| MCP TypeScript SDK Releases | tools | ok | 10 | 0 | 0 | 698 | - |
+| MCP Python SDK Releases | tools | ok | 10 | 0 | 0 | 274 | - |
+| MCP TypeScript SDK Releases | tools | ok | 10 | 0 | 0 | 730 | - |
 | Google Antigravity Blog | tools | ok | 45 | 1 | 0 | 44 | - |
-| Gemini API Release Notes | tools | ok | 148 | 1 | 1 | 384 | - |
-| Claude Platform Release Notes | tools | ok | 167 | 1 | 0 | 634 | - |
-| OpenAI Developers Changelog | tools | ok | 178 | 0 | 0 | 427 | - |
-| Google Developers Blog | tools | ok | 20 | 5 | 0 | 106 | - |
-| Andrej Karpathy (YouTube) | youtube | ok | 15 | 0 | 0 | 146 | - |
-| AI Jason (YouTube) | youtube | ok | 15 | 1 | 0 | 315 | - |
-| IndyDevDan (YouTube) | youtube | ok | 15 | 1 | 1 | 360 | - |
-| Fireship (YouTube) | youtube | ok | 15 | 1 | 0 | 320 | - |
-| AI Explained (YouTube) | youtube | ok | 15 | 0 | 0 | 320 | - |
-| Google for Developers (YouTube) | youtube | ok | 15 | 3 | 0 | 329 | - |
-| Latent Space (YouTube) | youtube | ok | 15 | 2 | 0 | 338 | - |
-| Dwarkesh Patel (YouTube) | youtube | ok | 15 | 1 | 0 | 460 | - |
-| No Priors (YouTube) | youtube | ok | 15 | 1 | 0 | 421 | - |
+| Gemini API Release Notes | tools | ok | 148 | 0 | 0 | 298 | - |
+| Claude Platform Release Notes | tools | ok | 167 | 0 | 0 | 546 | - |
+| OpenAI Developers Changelog | tools | ok | 178 | 0 | 0 | 336 | - |
+| Google Developers Blog | tools | ok | 20 | 5 | 0 | 153 | - |
+| Andrej Karpathy (YouTube) | youtube | ok | 15 | 0 | 0 | 385 | - |
+| AI Jason (YouTube) | youtube | ok | 15 | 1 | 0 | 346 | - |
+| IndyDevDan (YouTube) | youtube | ok | 15 | 1 | 0 | 362 | - |
+| Fireship (YouTube) | youtube | ok | 15 | 0 | 0 | 298 | - |
+| AI Explained (YouTube) | youtube | ok | 15 | 0 | 0 | 424 | - |
+| Google for Developers (YouTube) | youtube | ok | 15 | 1 | 0 | 284 | - |
+| Latent Space (YouTube) | youtube | ok | 15 | 3 | 1 | 343 | - |
+| Dwarkesh Patel (YouTube) | youtube | ok | 15 | 0 | 0 | 435 | - |
+| No Priors (YouTube) | youtube | ok | 15 | 0 | 0 | 235 | - |
 | B 站关注 | bilibili | disabled | 0 | 0 | 0 | 0 | - |
-| Hugging Face Trending Spaces | showcase | ok | 30 | 12 | 1 | 180 | - |
-| Product Hunt · AI | showcase | ok | 50 | 3 | 0 | 131 | - |
-| TapTap 制造 · 官方精选 AI 游戏 | showcase | ok | 21 | 21 | 0 | 882 | - |
-| TapTap 制造更新日志 | tools | ok | 122 | 2 | 0 | 1309 | - |
-| B站 AI 创造公开赛精选 | showcase | ok | 0 | 0 | 0 | 21813 | - |
-| GitHub Trending (Daily) | community | ok | 13 | 11 | 2 | 4216 | - |
-| GitHub Emerging AI / MCP / Skills | community | ok | 15 | 11 | 4 | 602 | 已过滤可疑仓库: farrashaykar/not-just-x (633 stars but 0 forks (likely star-farmed)); crngo/mcp-cli (482 stars but 0 forks (likely star-farmed)); pixelgood8656/devika (481 stars but 0 forks (likely star-farmed)); nugroho-jose/mcp-hub (479 stars but 0 forks (likely star-farmed)) |
-| Hacker News Front Page | community | ok | 11 | 9 | 9 | 342 | - |
-| Show HN (AI Projects) | community | ok | 20 | 0 | 0 | 310 | - |
-| X (twitterapi_io) | x | error | 0 | 0 | 0 | 169 | HTTP Error 410: Gone |
-| X 官方号点名 | official_picks | warn | 0 | 0 | 0 | 2846 | @googledevs: HTTPError: HTTP Error 410: Gone / @GoogleAIStudio: HTTPError: HTTP Error 410: Gone / @OfficialLoganK: HTTPError: HTTP Error 410: Gone / @antigravity: HTTPError: HTTP Error 410: Gone / @GoogleDeepMind: HTTPError: HTTP Error 410: Gone / @GeminiApp: HTTPError: HTTP Error 410: Gone / @ClaudeDevs: HTTPError: HTTP Error 410: Gone / @claudeai: HTTPError: HTTP Error 410: Gone / @OpenAIDevs: HTTPError: HTTP Error 410: Gone / @tripoai: HTTPError: HTTP Error 410: Gone / @huggingface: HTTPError: HTTP Error 410: Gone / @Alibaba_Qwen: HTTPError: HTTP Error 410: Gone / @deepseek_ai: HTTPError: HTTP Error 410: Gone / @Kimi_Moonshot: HTTPError: HTTP Error 410: Gone / @Zai_org: HTTPError: HTTP Error 410: Gone / @MiniMax_AI: HTTPError: HTTP Error 410: Gone / @Hailuo_AI: HTTPError: HTTP Error 410: Gone / @TencentHunyuan: HTTPError: HTTP Error 410: Gone / @Kling_ai: HTTPError: HTTP Error 410: Gone / @runwayml: HTTPError: HTTP Error 410: Gone / @LumaLabsAI: HTTPError: HTTP Error 410: Gone / @AIatMeta: HTTPError: HTTP Error 410: Gone / @thsottiaux: HTTPError: HTTP Error 410: Gone / @bcherny: HTTPError: HTTP Error 410: Gone / 社区作品 0 条，官方动态 0 条 |
+| Hugging Face Trending Spaces | showcase | ok | 30 | 12 | 1 | 134 | - |
+| Product Hunt · AI | showcase | ok | 50 | 9 | 8 | 106 | - |
+| TapTap 制造 · 官方精选 AI 游戏 | showcase | ok | 21 | 21 | 0 | 1049 | - |
+| TapTap 制造更新日志 | tools | ok | 123 | 3 | 0 | 1235 | - |
+| B站 AI 创造公开赛精选 | showcase | ok | 0 | 0 | 0 | 21714 | - |
+| GitHub Trending (Daily) | community | ok | 11 | 10 | 1 | 3740 | - |
+| GitHub Emerging AI / MCP / Skills | community | ok | 15 | 15 | 7 | 783 | - |
+| Hacker News Front Page | community | ok | 2 | 2 | 2 | 192 | - |
+| Show HN (AI Projects) | community | ok | 20 | 3 | 3 | 346 | - |
+| X (twitterapi_io) | x | error | 0 | 0 | 0 | 158 | HTTP Error 410: Gone |
+| X 官方号点名 | official_picks | warn | 0 | 0 | 0 | 2193 | @googledevs: HTTPError: HTTP Error 410: Gone / @GoogleAIStudio: HTTPError: HTTP Error 410: Gone / @OfficialLoganK: HTTPError: HTTP Error 410: Gone / @antigravity: HTTPError: HTTP Error 410: Gone / @GoogleDeepMind: HTTPError: HTTP Error 410: Gone / @GeminiApp: HTTPError: HTTP Error 410: Gone / @ClaudeDevs: HTTPError: HTTP Error 410: Gone / @claudeai: HTTPError: HTTP Error 410: Gone / @OpenAIDevs: HTTPError: HTTP Error 410: Gone / @tripoai: HTTPError: HTTP Error 410: Gone / @huggingface: HTTPError: HTTP Error 410: Gone / @Alibaba_Qwen: HTTPError: HTTP Error 410: Gone / @deepseek_ai: HTTPError: HTTP Error 410: Gone / @Kimi_Moonshot: HTTPError: HTTP Error 410: Gone / @Zai_org: HTTPError: HTTP Error 410: Gone / @MiniMax_AI: HTTPError: HTTP Error 410: Gone / @Hailuo_AI: HTTPError: HTTP Error 410: Gone / @TencentHunyuan: HTTPError: HTTP Error 410: Gone / @Kling_ai: HTTPError: HTTP Error 410: Gone / @runwayml: HTTPError: HTTP Error 410: Gone / @LumaLabsAI: HTTPError: HTTP Error 410: Gone / @AIatMeta: HTTPError: HTTP Error 410: Gone / @thsottiaux: HTTPError: HTTP Error 410: Gone / @bcherny: HTTPError: HTTP Error 410: Gone / 社区作品 0 条，官方动态 0 条 |

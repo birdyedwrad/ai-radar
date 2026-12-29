@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Radar 每日情报 · 2026-12-30</title>
+<style>
+:root{
+  --paper:#FFFFFF; --ink:#111111; --note:#686868; --line:#E5E5E5; --panel:#F1F1F1;
+  --col:720px; --gut:24px; --s1:8px; --s2:16px; --s3:32px; --s4:64px; --s5:128px;
+  --fs-display:96px; --fs-h2:40px; --fs-h3:22px; --fs-body:16px; --fs-note:13px;
+  --ease:cubic-bezier(0.25,0.1,0.25,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Helvetica Neue","PingFang SC","Noto Sans SC",sans-serif;
+  font-size:var(--fs-body);line-height:1.75;-webkit-font-smoothing:antialiased;
+  font-variant-numeric:tabular-nums}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+code{font-family:"SF Mono",Menlo,monospace;font-size:.9em;background:var(--panel);padding:1px 5px}
+.wrap{max-width:calc(var(--col) + 2*var(--gut));margin:0 auto;padding:0 var(--gut)}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;gap:var(--s2);align-items:center;min-height:56px;overflow-x:auto;scrollbar-width:none}
+.topbar .wrap::-webkit-scrollbar{display:none}
+.brand{font-weight:500;letter-spacing:.12em;font-size:var(--fs-note);white-space:nowrap}
+.topbar nav{display:flex;gap:var(--s2);margin-left:auto}
+.topbar nav a{font-size:var(--fs-note);color:var(--note);white-space:nowrap;padding:4px 0;border-bottom:1px solid transparent}
+.topbar nav a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.head{padding:48px 0 var(--s3)}
+.kicker{font-size:var(--fs-note);letter-spacing:.12em;color:var(--note);margin:0}
+.date{font-size:var(--fs-display);font-weight:200;line-height:1;letter-spacing:.02em;margin:var(--s2) 0 var(--s3)}
+.date small{font-size:var(--fs-note);font-weight:400;letter-spacing:.12em;color:var(--note);margin-left:var(--s2)}
+.overview{font-size:var(--fs-h3);font-weight:300;line-height:1.6;margin:0 0 var(--s3);max-width:36em}
+.stats{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);font-size:var(--fs-note);color:var(--note);margin:0;padding:0;list-style:none}
+.stats b{color:var(--ink);font-weight:500}
+.filters{display:flex;flex-wrap:wrap;gap:var(--s1);padding:var(--s2) 0 0;margin-top:var(--s2)}
+.filters .lab{font-size:var(--fs-note);color:var(--note);margin-right:var(--s1);align-self:center}
+.chip{font:inherit;font-size:var(--fs-note);color:var(--ink);background:transparent;border:1px solid var(--line);
+  padding:4px 12px;cursor:pointer;transition:background .4s var(--ease),border-color .4s var(--ease)}
+.chip:hover{border-color:var(--ink)}
+.chip:active{background:var(--panel)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chip:disabled{color:#9A9A9A;border-color:var(--line);cursor:not-allowed;background:transparent}
+.chip .n{margin-left:4px;font-weight:300}
+.toc{list-style:none;margin:var(--s3) 0 0;padding:0;border-top:1px solid var(--ink)}
+.toc li{border-bottom:1px solid var(--line)}
+.toc a{display:grid;grid-template-columns:40px 1fr auto;gap:var(--s2);align-items:baseline;padding:12px 0}
+.toc a:hover .t{border-bottom:1px solid var(--ink)}
+.toc .no{font-size:var(--fs-note);color:var(--note);letter-spacing:.12em}
+.toc .t{font-size:var(--fs-body)}
+.toc .d{display:block;font-size:var(--fs-note);color:var(--note);line-height:1.6}
+.toc .c{font-size:var(--fs-note);color:var(--note);white-space:nowrap}
+.toc .c b{color:var(--ink);font-weight:500}
+section.sec{padding:var(--s3) 0 var(--s3);margin-top:var(--s4);border-top:2px solid var(--ink)}
+.sec-head{display:flex;align-items:baseline;gap:var(--s2);margin-bottom:var(--s1)}
+.sec-no{font-size:var(--fs-note);letter-spacing:.12em;color:var(--note)}
+.sec-count{margin-left:auto;font-size:var(--fs-note);color:var(--note);white-space:nowrap}
+.idx{color:var(--ink);font-weight:500;margin-right:2px}
+.sec h2{font-size:var(--fs-h2);font-weight:200;letter-spacing:.02em;line-height:1.2;margin:0}
+.sec-note{font-size:var(--fs-note);color:var(--note);margin:0 0 var(--s3)}
+.items{list-style:none;margin:0;padding:0}
+.item{padding:var(--s3) 0;border-top:1px solid var(--line)}
+.item:first-child{border-top:0;padding-top:var(--s2)}
+.item.is-hidden{display:none}
+.tagline{font-size:var(--fs-note);letter-spacing:.06em;color:var(--note);margin:0 0 6px}
+.tagline .topic{color:var(--ink)}
+.item h3{font-size:var(--fs-h3);font-weight:400;line-height:1.45;margin:0 0 var(--s1)}
+.lead{margin:0 0 var(--s1)}
+.quote{margin:0 0 var(--s1);padding-left:var(--s2);border-left:1px solid var(--ink);color:var(--ink)}
+.aside{margin:0 0 4px;font-size:var(--fs-note);color:var(--note);line-height:1.7}
+.aside b{font-weight:500;color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s1);font-size:var(--fs-note)}
+.links a{border-bottom:1px solid var(--ink);padding-bottom:1px}
+.links a:hover{color:var(--note);border-bottom-color:var(--note)}
+.with-thumb{display:grid;grid-template-columns:200px 1fr;gap:var(--s3);align-items:start}
+.thumb{display:block;aspect-ratio:16/10;background:var(--panel);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.sec-actions .item h3{font-size:var(--fs-h3)}
+.sec-actions .step{margin:var(--s1) 0 0;padding:var(--s2);background:var(--panel)}
+.sec-actions .step b{font-weight:500}
+.sec-brief .item{padding:12px 0}
+.sec-brief .item h3{font-size:var(--fs-body);font-weight:400;margin:0}
+.sec-brief .item h3{display:block}
+.sec-brief .item .links{margin:2px 0 0}
+.empty{color:var(--note);font-size:var(--fs-note)}
+.raw-tools{display:flex;flex-wrap:wrap;gap:var(--s1);margin-bottom:var(--s2)}
+.raw-q{width:100%;font:inherit;font-size:var(--fs-note);padding:8px 12px;border:1px solid var(--line);margin-bottom:var(--s2)}
+.raw-row{padding:12px 0;border-top:1px solid var(--line);font-size:var(--fs-note);line-height:1.6}
+.raw-row a{font-size:15px}
+.raw-row .m{color:var(--note);display:block}
+.raw-row.is-hidden,.raw-row.is-collapsed{display:none}
+.more{font:inherit;font-size:var(--fs-note);background:none;border:1px solid var(--ink);padding:8px 16px;cursor:pointer;margin-top:var(--s2)}
+.more:hover{background:var(--panel)}
+footer{padding:var(--s4) 0;border-top:1px solid var(--line);font-size:var(--fs-note);color:var(--note)}
+footer a{border-bottom:1px solid var(--note)}
+@media (max-width:640px){
+  :root{--fs-display:56px;--fs-h2:28px;--fs-h3:19px;--gut:16px}
+  .head{padding:var(--s3) 0 var(--s2)}
+  .with-thumb{grid-template-columns:96px 1fr;gap:var(--s2)}
+  .overview{font-size:18px}
+  .sec-head{flex-wrap:wrap;row-gap:4px}
+  .sec-no{width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.topbar,.filters,.raw-tools,.raw-q,.more{display:none}}
+
+:root{--col:980px;
+  --use-bg:#FBEDE3;--use-ink:#8A3B12;--model-bg:#E6F0FB;--model-ink:#0C447C;
+  --agent-bg:#E7F3E1;--agent-ink:#2F5A0F;--plat-bg:#EFEFEF;--plat-ink:#3A3A3A}
+.narrow{max-width:720px}
+.tabs{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);margin:var(--s3) 0 0;padding:0;border-bottom:1px solid var(--line)}
+.tabs .lab,.facets .lab{font-size:var(--fs-note);color:var(--note);align-self:center;min-width:44px}
+.tab{font:inherit;font-size:var(--fs-body);background:none;border:0;border-bottom:2px solid transparent;
+  padding:8px 0;margin-bottom:-1px;color:var(--note);cursor:pointer;transition:color .4s var(--ease),border-color .4s var(--ease)}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{color:var(--use-ink);border-bottom-color:var(--use-ink)}
+.tab .n{font-size:var(--fs-note);margin-left:4px;color:var(--note)}
+.facets{display:flex;flex-wrap:wrap;gap:var(--s1);margin-top:12px;align-items:center}
+.chip[data-k="model"][aria-pressed="true"]{background:var(--model-ink);border-color:var(--model-ink);color:#fff}
+.chip[data-k="agent"][aria-pressed="true"]{background:var(--agent-ink);border-color:var(--agent-ink);color:#fff}
+.chip[data-k="plat"][aria-pressed="true"]{background:var(--plat-ink);border-color:var(--plat-ink);color:#fff}
+.chip[data-k="model"]{border-color:#BBD3EE}.chip[data-k="agent"]{border-color:#C6DFB7}
+.tg{display:inline-block;font-size:12px;line-height:1.6;padding:0 7px;margin:0 6px 4px 0;border-radius:2px;letter-spacing:.02em;white-space:nowrap}
+.tg-use{background:var(--use-bg);color:var(--use-ink)}
+.tg-model{background:var(--model-bg);color:var(--model-ink)}
+.tg-agent{background:var(--agent-bg);color:var(--agent-ink)}
+.tg-plat{background:var(--plat-bg);color:var(--plat-ink)}
+.tags{margin:var(--s1) 0 0}
+.legend{font-size:12px;color:var(--note);margin:12px 0 0}
+.rows{list-style:none;margin:0;padding:0}
+.row{padding:14px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .tagline{margin-bottom:2px}
+.row-title{margin:0 0 4px;font-size:17px;line-height:1.5}
+.row-title a:hover{border-bottom:1px solid var(--ink)}
+.rel{margin:0 0 6px;font-size:14px;color:var(--note)}
+.rel::before{content:"↳ ";color:var(--use-ink)}
+details.fold{margin:4px 0}
+details.fold summary{cursor:pointer;font-size:12px;color:var(--note);list-style:none}
+details.fold summary::-webkit-details-marker{display:none}
+details.fold summary::before{content:"+ "}
+details.fold[open] summary::before{content:"− "}
+.devzone{margin-top:var(--s3);border:1px solid var(--line);padding:12px 16px;max-width:720px}
+.devzone summary{cursor:pointer;font-size:14px;list-style:none}
+.devzone summary::-webkit-details-marker{display:none}
+.devzone summary::before{content:"▸ ";color:var(--note)}
+.devzone[open] summary::before{content:"▾ "}
+.devzone .hint{color:var(--note);font-size:12px;margin-left:var(--s1)}
+abbr.gl{text-decoration:none;border-bottom:1px dashed var(--note);cursor:help}
+.lv{font-size:12px;padding:0 6px;border:1px solid var(--line);border-radius:2px}
+.lv-入门{color:#2F5A0F;border-color:#C6DFB7}
+.lv-进阶{color:#0C447C;border-color:#BBD3EE}
+.lv-开发者{color:#686868}
+.fpanel{margin-top:var(--s2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0}
+.fpanel summary{cursor:pointer;font-size:var(--fs-note);list-style:none}
+.fpanel summary::-webkit-details-marker{display:none}
+.fpanel summary::before{content:"+ ";color:var(--note)}
+.fpanel[open] summary::before{content:"− "}
+.fpanel .hint{color:var(--note);margin-left:var(--s1)}
+.fpanel[open]{padding-bottom:var(--s2)}
+.pager{display:flex;justify-content:space-between;font-size:var(--fs-note);margin-bottom:var(--s2)}
+.pager a{border-bottom:1px solid var(--ink)}
+.pager .off{color:#B5B5B5}
+.stats a{border-bottom:1px solid var(--line)}
+.stats a:hover{border-bottom-color:var(--ink)}
+.sorter{display:flex;gap:var(--s1);align-items:center;margin-top:12px}
+.sorter .lab{font-size:var(--fs-note);color:var(--note);min-width:44px}
+.when{color:var(--note);font-variant-numeric:tabular-nums}
+.legend .tg{margin-right:4px}
+.top3{list-style:none;margin:var(--s2) 0 0;padding:0;border-top:1px solid var(--ink)}
+.top3 li{display:grid;grid-template-columns:32px 1fr;gap:var(--s2);padding:12px 0;border-bottom:1px solid var(--line)}
+.top3 .no{font-size:var(--fs-note);color:var(--note);padding-top:3px}
+.top3 a{font-size:17px}
+.top3 a:hover{border-bottom:1px solid var(--ink)}
+.top3 .why{display:block;font-size:var(--fs-note);color:var(--note)}
+.keypoints{background:var(--panel);padding:var(--s2) var(--s2) var(--s2) 36px;margin:0 0 var(--s3);max-width:720px}
+.keypoints li{margin:2px 0}
+.keypoints .h{list-style:none;margin-left:-20px;font-size:var(--fs-note);letter-spacing:.12em;color:var(--note)}
+.catgroup{margin-bottom:var(--s3)}
+.cat{font-size:var(--fs-note);letter-spacing:.12em;color:var(--note);margin:0 0 var(--s2);font-weight:400}
+.cat b{color:var(--ink);font-weight:500;letter-spacing:.04em;font-size:15px;margin-right:6px}
+.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3) var(--s2);list-style:none;margin:0;padding:0}
+.work h3{font-size:17px!important;line-height:1.45}
+.work .lead{font-size:15px;line-height:1.65}
+.work{display:flex;flex-direction:column;border-top:1px solid var(--line);padding-top:var(--s2)}
+.work .thumb{margin-bottom:var(--s2);aspect-ratio:16/9}
+.work h3{font-size:17px}
+.route{margin:var(--s1) 0 0;font-size:14px;line-height:1.7}
+.route .lbl{font-size:12px;color:var(--note);margin-right:6px}
+.route .step{display:inline-block;border:1px solid var(--line);padding:0 6px;margin:2px 0}
+.route .arr{color:var(--note);margin:0 4px}
+.routes{list-style:none;margin:0;padding:0;max-width:720px}
+.routes li{padding:10px 0;border-top:1px solid var(--line)}
+.agents{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2);list-style:none;margin:0;padding:0}
+.agent{border:1px solid var(--line);padding:var(--s2)}
+.copy{float:right;margin:0 0 0 var(--s1);padding:0 2px;border:0;background:none;font:inherit;font-size:var(--fs-note);
+  letter-spacing:0;color:var(--note);cursor:pointer;border-bottom:1px dotted var(--note)}
+.copy:hover{color:var(--ink);border-bottom-color:var(--ink)}.copy.ok{color:var(--agent-ink);border-bottom-color:transparent}
+.agent h3{font-size:var(--fs-body);font-weight:500;margin:0 0 4px}
+.agent p{margin:0 0 6px;font-size:14px;line-height:1.65}
+.agent .tip{color:var(--note)}
+.none{display:none;color:var(--note);font-size:var(--fs-note);padding:var(--s2) 0}
+.sec.is-empty .none{display:block}
+.sec.is-empty .keypoints{display:none}
+.is-off{display:none!important}
+.out{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3)}
+.out a{border-bottom:1px solid var(--note)}
+/* day menu: fixed sidebar on wide screens, drawer behind the 目录 button elsewhere */
+#menu-t{display:none}
+.side{position:fixed;top:0;left:0;bottom:0;width:208px;overflow-y:auto;background:var(--paper);
+  border-right:1px solid var(--line);padding:16px 16px 48px;z-index:6;font-size:14px}
+.side .home{display:block;font-weight:500;letter-spacing:.12em;font-size:var(--fs-note);margin:4px 0 16px}
+.side details{margin:0 0 8px}
+.side summary{cursor:pointer;font-size:var(--fs-note);letter-spacing:.08em;color:var(--note);padding:4px 0;list-style:none}
+.side summary::-webkit-details-marker{display:none}
+.side summary::before{content:"▸ ";font-size:10px}
+.side details[open] summary::before{content:"▾ "}
+.side ul{list-style:none;margin:0 0 4px;padding:0}
+.side li a{display:flex;justify-content:space-between;padding:3px 8px;border-left:2px solid transparent;color:var(--ink)}
+.side li a:hover{background:var(--panel)}
+.side li a.on{border-left-color:var(--use-ink);background:var(--use-bg);color:var(--use-ink)}
+.side li a .n{color:var(--note);font-size:12px}
+.side li a.month{font-weight:500}
+.side .group{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.menu-close{display:none;float:right;font-size:var(--fs-note);cursor:pointer;color:var(--note)}
+.menu-btn{display:none;font-size:var(--fs-note);border:1px solid var(--ink);padding:2px 10px;cursor:pointer;white-space:nowrap}
+body.has-menu{padding-left:208px}
+@media (max-width:1180px){
+  body.has-menu{padding-left:0}
+  .side{display:none}
+  .menu-btn,.menu-close{display:inline-block}
+  #menu-t:checked ~ .side{display:block;width:min(280px,86vw);box-shadow:0 0 0 100vmax rgba(0,0,0,.25)}
+}
+@media (max-width:1000px){.wall{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.agents{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.wall{grid-template-columns:1fr}}
+@media (max-width:640px){.agents{grid-template-columns:1fr}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;gap:0 var(--s2);scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+  .tab{font-size:15px;white-space:nowrap}.tabs .lab{white-space:nowrap}}
+</style>
+</head>
+<body>
+
+<header class="topbar"><div class="wrap"><a class="brand" href="index.html">AI RADAR</a><nav aria-label="板块导航"><a href="#sec-works">作品墙</a><a href="#sec-tips">技巧与信息差</a><a href="#sec-agents">Agent 工具</a><a href="#sec-actions">我能怎么用</a><a href="#sec-raw">全量</a><a href="index.html">往期</a><a class="ext" href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot ↗</a></nav></div></header>
+<main class="wrap">
+  <div class="head">
+    
+    <p class="kicker">每日情报 · 2026 · 最近 48 小时 · 和 <a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">aihot ↗</a> 互补</p>
+    <p class="date">12.30</p>
+    <p class="overview narrow">Claude Code 视频与网页滚动技能集中上新，浏览器动态设计与 3D 人像驱动工具可在线试玩。</p>
+    <ul class="stats"><li>约 <b>12</b> 分钟读完</li><li>作品 <b>9</b></li><li>技巧与信息差 <b>7</b></li><li>原始 <b>23</b> 条</li><li>核验 <b>出处与数字均能在原始素材中找到</b></li><li>模型 <b>gemini-4-hydrogen</b> · 约 $0.062</li></ul>
+    <div class="tabs" role="tablist" aria-label="按用途切换"><span class="lab">我想做</span><button class="tab" type="button" role="tab" data-use="all" aria-selected="true">全部</button><button class="tab" type="button" role="tab" data-use="游戏" aria-selected="false">AI 游戏<span class="n">2</span></button><button class="tab" type="button" role="tab" data-use="动画视频" aria-selected="false">AI 动画 / 视频<span class="n">8</span></button><button class="tab" type="button" role="tab" data-use="3D" aria-selected="false">3D / 建模<span class="n">1</span></button><button class="tab" type="button" role="tab" data-use="小工具" aria-selected="false">小工具 / Skill<span class="n">8</span></button><button class="tab" type="button" role="tab" data-use="工作流" aria-selected="false">工作流技巧<span class="n">9</span></button><button class="tab" type="button" role="tab" data-use="趋势" aria-selected="false">趋势观点<span class="n">4</span></button></div>
+    <details class="fpanel"><summary>筛选与排序<span class="hint">模型 · Agent · 来源 · 最新 / 最热</span></summary>
+    <div class="facets" role="group" aria-label="按模型筛选"><span class="lab">模型</span><button class="chip" type="button" data-k="model" data-v="Claude" aria-pressed="false">Claude</button><button class="chip" type="button" data-k="model" data-v="GPT" aria-pressed="false">GPT</button></div><div class="facets" role="group" aria-label="按 Agent 筛选"><span class="lab">Agent</span><button class="chip" type="button" data-k="agent" data-v="Claude Code" aria-pressed="false">Claude Code</button><button class="chip" type="button" data-k="agent" data-v="Codex" aria-pressed="false">Codex</button><button class="chip" type="button" data-k="agent" data-v="Cursor" aria-pressed="false">Cursor</button><button class="chip" type="button" data-k="agent" data-v="MCP" aria-pressed="false">MCP</button></div><div class="facets" role="group" aria-label="按来源筛选"><span class="lab">来源</span><button class="chip" type="button" data-k="plat" data-v="YouTube" aria-pressed="false">YouTube</button><button class="chip" type="button" data-k="plat" data-v="GitHub" aria-pressed="false">GitHub</button><button class="chip" type="button" data-k="plat" data-v="Hugging Face" aria-pressed="false">Hugging Face</button><button class="chip" type="button" data-k="plat" data-v="Product Hunt" aria-pressed="false">Product Hunt</button><button class="chip" type="button" data-k="plat" data-v="网站" aria-pressed="false">网站</button></div>
+    <p class="legend">标签颜色：<span class="tg tg-use">用途</span><span class="tg tg-model">模型</span><span class="tg tg-agent">Agent</span><span class="tg tg-plat">来源平台</span></p>
+    <div class="sorter" role="group" aria-label="排序"><span class="lab">排序</span>
+      <button class="chip" type="button" data-sort="default" aria-pressed="true">推荐</button>
+      <button class="chip" type="button" data-sort="new" aria-pressed="false">最新</button>
+      <button class="chip" type="button" data-sort="hot" aria-pressed="false">最热</button></div>
+    </details>
+    <div id="top3"><p class="kicker" style="margin-top:var(--s4)">今天先看这 3 条</p><ol class="top3"><li><span class="no">01</span><span><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio" target="_blank" rel="noopener noreferrer">浏览器直接驱动 3D 人像表演</a><span class="why"><span class="tg tg-plat">Hugging Face</span>rafaelcaricio · 免配置在线试玩 3D 角色动画，适合短片前期测试</span></span></li><li><span class="no">02</span><span><a href="https://www.producthunt.com/products/nuko" target="_blank" rel="noopener noreferrer">面向 AI 的浏览器端动态设计工具 Nuko</a><span class="why"><span class="tg tg-plat">Product Hunt</span>Tapdig Soltanov · 可直接试用的网页端动效工具，契合视觉与动画方向</span></span></li><li><span class="no">03</span><span><a href="https://github.com/atharvamhaske/viral-hook-launch" target="_blank" rel="noopener noreferrer">Claude Code 技能：丢一个网址，7 秒生成产品宣传片</a><span class="why"><span class="tg tg-plat">GitHub</span>atharvamhaske/viral-hook-launch · 一键把网页变成 7 秒动态宣传片，省去手动剪辑</span></span></li></ol></div>
+  </div>
+  <section class="sec sec-works" id="sec-works" aria-labelledby="h-works" data-filterable><div class="sec-head"><span class="sec-no">01</span><h2 id="h-works">作品墙</h2><span class="sec-count"><span class="cnt">9</span> 条</span></div><p class="sec-note">社区用 AI 做出了什么，按类别分组；官方号点名过的排在前面。</p><ul class="keypoints"><li class="h">要点</li><li>HF Spaces 上线 Hybrid Track 4 浏览器 3D 人像驱动</li><li>Product Hunt 出现 SVG 动态插画、AI 动效与视频剪辑工具</li><li>Show HN 推出 254KB 纯 CPU 语音合成与音乐分轨模型</li></ul><div class="catgroup"><p class="cat"><b>AI 动画 / 视频</b><span class="cnt">3</span> 个</p><ol class="rows"><li class="row" data-f data-use="动画视频" data-model="" data-agent="" data-plat="Product Hunt" data-ts="1798526280" data-score="0.0"><p class="tagline"><button class="copy" type="button" data-copy="面向 AI 的浏览器端动态设计工具 Nuko
+作品：https://www.producthunt.com/products/nuko" aria-label="复制标题和链接">复制</button><span class="topic">作品</span> · <span class="tg tg-plat">Product Hunt</span>Tapdig Soltanov · <time class="when">12-29 14:38</time> · <span class="lv lv-入门">入门</span></p><p class="row-title"><a href="https://www.producthunt.com/products/nuko" target="_blank" rel="noopener noreferrer">面向 AI 的浏览器端动态设计工具 Nuko</a></p><p class="lead">在网页里做动态图形设计的工具，专门针对 AI 协作做了优化。</p><p class="rel">跟你做 SVG 动画、板书和视觉设计的工作流很贴合。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　Product Hunt 上新的浏览器端动态设计工具 Nuko，主打对 AI 友好的动效制作体验。</p></details><div class="tags"><span class="tg tg-use">AI 动画 / 视频</span></div></li><li class="row" data-f data-use="动画视频|小工具" data-model="" data-agent="" data-plat="Product Hunt" data-ts="1798529280" data-score="0.0"><p class="tagline"><button class="copy" type="button" data-copy="Trinkets：带动态效果的迷你 SVG 插画
+作品：https://www.producthunt.com/products/trinkets" aria-label="复制标题和链接">复制</button><span class="topic">作品</span> · <span class="tg tg-plat">Product Hunt</span>Jay Kadam · <time class="when">12-29 15:28</time> · <span class="lv lv-入门">入门</span></p><p class="row-title"><a href="https://www.producthunt.com/products/trinkets" target="_blank" rel="noopener noreferrer">Trinkets：带动态效果的迷你 SVG 插画</a></p><p class="lead">一组自带微动画的小巧矢量插画，可以直接拿去配网页或视频。</p><p class="rel">做 SVG 动画和网页海报时能直接当素材参考。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　Product Hunt 发布的 AI 类别新品 Trinkets，提供带动画效果的迷你 SVG 插画。</p></details><div class="tags"><span class="tg tg-use">AI 动画 / 视频</span><span class="tg tg-use">小工具 / Skill</span></div></li><li class="row" data-f data-use="动画视频" data-model="Claude" data-agent="" data-plat="Product Hunt" data-ts="1798456920" data-score="0.0"><p class="tagline"><button class="copy" type="button" data-copy="ClipStyles：配合 Claude 的短视频剪辑工具
+作品：https://www.producthunt.com/products/clipstyles" aria-label="复制标题和链接">复制</button><span class="topic">作品</span> · <span class="tg tg-plat">Product Hunt</span>ROHIT TIWARI · <time class="when">12-28 19:22</time> · <span class="lv lv-入门">入门</span></p><p class="row-title"><a href="https://www.producthunt.com/products/clipstyles" target="_blank" rel="noopener noreferrer">ClipStyles：配合 Claude 的短视频剪辑工具</a></p><p class="lead">给 Claude 配的视频剪辑工具，能直接帮你剪出成品短视频。</p><p class="rel">做 B 站短片或切片时可以看看它的自动剪辑效果。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　Product Hunt 新品 ClipStyles，定位为配合 Claude 使用的视频编辑器，可直接输出成品短视频。</p></details><div class="tags"><span class="tg tg-use">AI 动画 / 视频</span><span class="tg tg-model">Claude</span></div></li></ol></div><div class="catgroup"><p class="cat"><b>3D / 建模</b><span class="cnt">1</span> 个</p><ol class="rows"><li class="row" data-f data-use="3D|动画视频" data-model="" data-agent="" data-plat="Hugging Face" data-ts="1798218180" data-score="79.0"><p class="tagline"><button class="copy" type="button" data-copy="浏览器直接驱动 3D 人像表演
+作品：https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio" aria-label="复制标题和链接">复制</button><span class="topic">作品</span> · <span class="tg tg-plat">Hugging Face</span>rafaelcaricio · <time class="when">12-26 01:03</time> · <span class="lv lv-入门">入门</span></p><p class="row-title"><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio" target="_blank" rel="noopener noreferrer">浏览器直接驱动 3D 人像表演</a></p><p class="lead">不用下载软件，在网页里就能让 3D 人物头像动起来做表情。</p><p class="rel">做 B 站虚拟角色或短片概念测试时能直接拿来试。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　Hugging Face Spaces 热门应用 PortraitOrbit，支持在浏览器中用 Hybrid Track 4 驱动 3D 人像表演。</p></details><div class="tags"><span class="tg tg-use">3D / 建模</span><span class="tg tg-use">AI 动画 / 视频</span></div></li></ol></div><div class="catgroup"><p class="cat"><b>工具 / 应用</b><span class="cnt">3</span> 个</p><ol class="rows"><li class="row" data-f data-use="工作流|小工具" data-model="" data-agent="Claude Code" data-plat="Product Hunt" data-ts="1798469460" data-score="0.0"><p class="tagline"><button class="copy" type="button" data-copy="Latte：让 Claude Code 在你睡觉时继续干活
+作品：https://www.producthunt.com/products/latte" aria-label="复制标题和链接">复制</button><span class="topic">作品</span> · <span class="tg tg-plat">Product Hunt</span>Harsh Soni · <time class="when">12-28 22:51</time> · <span class="lv lv-入门">入门</span></p><p class="row-title"><a href="https://www.producthunt.com/products/latte" target="_blank" rel="noopener noreferrer">Latte：让 Claude Code 在你睡觉时继续干活</a></p><p class="lead">把要做的任务排好队交给 Claude Code，合上笔记本电脑也能继续跑。</p><p class="rel">用 Claude Code 做长时间任务时不用一直盯着屏幕。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　Product Hunt 新品 Latte，支持将 Claude Code 任务加入队列后关闭笔记本，由工具在后台完成。</p></details><div class="tags"><span class="tg tg-use">工作流技巧</span><span class="tg tg-use">小工具 / Skill</span><span class="tg tg-agent">Claude Code</span></div></li><li class="row" data-f data-use="工作流|小工具" data-model="" data-agent="" data-plat="Product Hunt" data-ts="1798460280" data-score="0.0"><p class="tagline"><button class="copy" type="button" data-copy="TinyASR：支持 75 种语言的离线语音转文字
+作品：https://www.producthunt.com/products/telegram-messenger" aria-label="复制标题和链接">复制</button><span class="topic">作品</span> · <span class="tg tg-plat">Product Hunt</span>Shruti Tripathi · <time class="when">12-28 20:18</time> · <span class="lv lv-入门">入门</span></p><p class="row-title"><a href="https://www.producthunt.com/products/telegram-messenger" target="_blank" rel="noopener noreferrer">TinyASR：支持 75 种语言的离线语音转文字</a></p><p class="lead">Telegram 推出的本地语音转文字工具，不联网也能用，单个模型只有约 35MB。</p><p class="rel">做视频字幕或整理口播素材时可以当轻量离线工具。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　Product Hunt 上线 TinyASR by Telegram，支持 75 种语言的离线语音转文字，每个模型约 35 MB。</p></details><div class="tags"><span class="tg tg-use">工作流技巧</span><span class="tg tg-use">小工具 / Skill</span></div></li><li class="row" data-f data-use="工作流|趋势" data-model="" data-agent="" data-plat="Product Hunt" data-ts="1798518780" data-score="0.0"><p class="tagline"><button class="copy" type="button" data-copy="NVIDIA 开源安全电脑自动化智能体 NOCA
+作品：https://www.producthunt.com/products/nvidia" aria-label="复制标题和链接">复制</button><span class="topic">作品</span> · <span class="tg tg-plat">Product Hunt</span>Deepak · <time class="when">12-29 12:33</time> · <span class="lv lv-开发者">开发者</span></p><p class="row-title"><a href="https://www.producthunt.com/products/nvidia" target="_blank" rel="noopener noreferrer">NVIDIA 开源安全电脑自动化智能体 NOCA</a></p><p class="lead">英伟达开源的电脑操作助手，能安全地自动帮你点击和操作电脑软件。</p><p class="rel">了解即可，属于桌面自动化工具的新进展。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　NVIDIA Open Computer Agent (NOCA) 登上 Product Hunt，是一个用于安全电脑自动化的开源 AI 智能体。</p></details><div class="tags"><span class="tg tg-use">工作流技巧</span><span class="tg tg-use">趋势观点</span></div></li></ol></div><div class="catgroup"><p class="cat"><b>其他</b><span class="cnt">2</span> 个</p><ul class="wall"><li class="work" data-f data-use="动画视频|小工具" data-model="" data-agent="" data-plat="GitHub" data-ts="1798493280" data-score="450.0"><a class="thumb" href="https://github.com/facebookresearch/stem-fission" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="https://opengraph.githubassets.com/1/facebookresearch/stem-fission" alt="" loading="lazy" referrerpolicy="no-referrer"></a><p class="tagline"><button class="copy" type="button" data-copy="Stem Fission：Meta 团队开源的新一代音乐分轨模型
+作品：https://github.com/facebookresearch/stem-fission
+HN讨论：https://news.ycombinator.com/item?id=51094636" aria-label="复制标题和链接">复制</button><span class="tg tg-plat">GitHub</span>facebookresearch/stem-fission · <time class="when">12-29 05:28</time> · <span class="lv lv-开发者">开发者</span></p><h3>Stem Fission：Meta 团队开源的新一代音乐分轨模型</h3><p class="lead">把一首歌里的人声、鼓点、贝斯和其他乐器单独拆出来的开源工具。</p><p class="rel">做 B 站视频剪辑需要去人声留伴奏时很实用。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　前 Demucs 团队负责人发布新音乐声源分离模型 Stem Fission，可将歌曲拆分为人声、鼓、贝斯与其他乐器。</p></details><p class="route"><span class="lbl">技术路线</span><span class="step">输入一首歌曲</span><span class="arr">→</span><span class="step">Stem Fission 分离人声与乐器</span></p><div class="tags"><span class="tg tg-use">AI 动画 / 视频</span><span class="tg tg-use">小工具 / Skill</span></div><div class="links"><a href="https://github.com/facebookresearch/stem-fission" target="_blank" rel="noopener noreferrer">作品 ↗</a><a href="https://news.ycombinator.com/item?id=51094636" target="_blank" rel="noopener noreferrer">HN讨论 ↗</a></div></li></ul><ol class="rows"><li class="row" data-f data-use="小工具|游戏" data-model="" data-agent="" data-plat="网站" data-ts="1798554840" data-score="621.0"><p class="tagline"><button class="copy" type="button" data-copy="Kanti TTS：只有 254KB 的纯 CPU 开源语音合成模型
+作品：https://kantiai.com/
+HN讨论：https://news.ycombinator.com/item?id=51104266" aria-label="复制标题和链接">复制</button><span class="topic">作品</span> · <span class="tg tg-plat">网站</span>saretup · <time class="when">12-29 22:34</time> · <span class="lv lv-开发者">开发者</span></p><p class="row-title"><a href="https://kantiai.com/" target="_blank" rel="noopener noreferrer">Kanti TTS：只有 254KB 的纯 CPU 开源语音合成模型</a></p><p class="lead">小到只有 254KB 的开源配音模型，不用显卡、纯靠电脑 CPU 就能读出常见词。</p><p class="rel">做小游戏或轻量本地小工具配音时不用依赖云端接口。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　Show HN 发布 Kanti TTS，包含 254 KB 的 Kanti Tiny 和 5.4 MB 的 Kanti Small，针对常见词提供纯 CPU 神经网络语音合成。</p><p class="aside"><b>怎么做的</b>　纯 CPU 运行超轻量神经网络 TTS 模型</p></details><div class="tags"><span class="tg tg-use">小工具 / Skill</span><span class="tg tg-use">AI 游戏</span></div></li></ol></div><p class="none">这个筛选条件下今天没有内容。</p></section><section class="sec sec-routes" id="sec-routes" aria-labelledby="h-routes"><div class="sec-head"><span class="sec-no">02</span><h2 id="h-routes">今日技术路线</h2><span class="sec-count"><span class="cnt">3</span> 条</span></div><p class="sec-note">今天的作品里反复出现的做法，可以直接照着搭。</p><ul class="routes"><li>输入网站链接 → Claude Code 技能读取品牌色与截图 → 生成 7 秒宣传视频</li><li>写好提示词 → Claude Code / Codex / Cursor 调用滚动技能 → 生成电影感网页</li><li>Claude / Cursor 接入 GFlow → 调用自有 Google Flow 账号 → 生成图像与视频</li></ul><p class="none">这个筛选条件下今天没有内容。</p></section><section class="sec sec-tips" id="sec-tips" aria-labelledby="h-tips" data-filterable><div class="sec-head"><span class="sec-no">03</span><h2 id="h-tips">使用技巧与信息差</h2><span class="sec-count"><span class="cnt">7</span> 条</span></div><p class="sec-note">Agent 工具的新用法、实质变化和可以照做的教程。</p><ul class="keypoints"><li class="h">要点</li><li>Claude Code 新增 7 秒宣传片、电影感滚动网页与多平台小游戏发布技能</li><li>GFlow 开源工具支持用自有 Google Flow 账号为 Agent 生图和生视频</li><li>中文去 AI 味技能支持简体中文文本润色与人工感优化</li></ul><ol class="rows narrow"><li class="row" data-f data-use="动画视频|工作流" data-model="" data-agent="Claude Code" data-plat="GitHub" data-ts="1798029060" data-score="21.2"><p class="tagline"><button class="copy" type="button" data-copy="Claude Code 技能：丢一个网址，7 秒生成产品宣传片
+GitHub：https://github.com/atharvamhaske/viral-hook-launch" aria-label="复制标题和链接">复制</button><span class="topic">技巧</span> · <span class="tg tg-plat">GitHub</span>atharvamhaske/viral-hook-launch · <time class="when">12-23 20:31</time> · <span class="lv lv-进阶">进阶</span></p><p class="row-title"><a href="https://github.com/atharvamhaske/viral-hook-launch" target="_blank" rel="noopener noreferrer">Claude Code 技能：丢一个网址，7 秒生成产品宣传片</a></p><p class="lead">把你的网站链接发给 AI 助手，它会自动抓 Logo、配色和截图，直接做出一条 7 秒动态宣传片。</p><p class="rel">做完网页或小工具后，能用它快速生成 B 站演示片头。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　开源 Agent 技能 viral-hook-launch 支持 Claude Code，输入网站链接即可读取 Logo、配色、字体和截图，生成 7 秒发布视频。</p><p class="aside"><b>怎么做的</b>　作为 Claude Code 的 Agent Skill 运行，自动读取网页视觉元素合成动态图形视频</p></details><div class="tags"><span class="tg tg-use">AI 动画 / 视频</span><span class="tg tg-use">工作流技巧</span><span class="tg tg-agent">Claude Code</span></div></li><li class="row" data-f data-use="动画视频|工作流" data-model="" data-agent="Claude Code|Codex|Cursor" data-plat="GitHub" data-ts="1798174560" data-score="25.4"><p class="tagline"><button class="copy" type="button" data-copy="Claude Code / Codex 技能：做出随鼠标滚动播放的电影感网页
+GitHub：https://github.com/Motionsites-AI/cinematic-scroll" aria-label="复制标题和链接">复制</button><span class="topic">技巧</span> · <span class="tg tg-plat">GitHub</span>Motionsites-AI/cinematic-scroll · <time class="when">12-25 12:56</time> · <span class="lv lv-进阶">进阶</span></p><p class="row-title"><a href="https://github.com/Motionsites-AI/cinematic-scroll" target="_blank" rel="noopener noreferrer">Claude Code / Codex 技能：做出随鼠标滚动播放的电影感网页</a></p><p class="lead">内置 10 套滚动动画方案和提示词，让 AI 帮你做出像电影一样随鼠标滚动播放的网页。</p><p class="rel">和你用 ai-design 做高审美网页的习惯非常搭。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　MotionSites 开源免费技能 cinematic-scroll，支持 Claude Code、Codex 和 Cursor，提供 10 种滚动网页设计及对应构建提示词。</p><p class="aside"><b>怎么做的</b>　在 Claude Code、Codex 或 Cursor 中加载技能并选用内置滚动设计提示词</p></details><div class="tags"><span class="tg tg-use">AI 动画 / 视频</span><span class="tg tg-use">工作流技巧</span><span class="tg tg-agent">Claude Code</span><span class="tg tg-agent">Codex</span><span class="tg tg-agent">Cursor</span></div></li><li class="row" data-f data-use="游戏|工作流" data-model="" data-agent="Claude Code" data-plat="GitHub" data-ts="1798264920" data-score="21.8"><p class="tagline"><button class="copy" type="button" data-copy="一键把 AI 小游戏发布到 B 站、TapTap 等 13 个平台
+GitHub：https://github.com/paipiange2/ai-minigame-publisher" aria-label="复制标题和链接">复制</button><span class="topic">技巧</span> · <span class="tg tg-plat">GitHub</span>paipiange2/ai-minigame-publisher · <time class="when">12-26 14:02</time> · <span class="lv lv-进阶">进阶</span></p><p class="row-title"><a href="https://github.com/paipiange2/ai-minigame-publisher" target="_blank" rel="noopener noreferrer">一键把 AI 小游戏发布到 B 站、TapTap 等 13 个平台</a></p><p class="lead">做好一个网页小游戏后，用这个技能一键打包发布到 B 站小游戏、TapTap、抖音等 13 个平台。</p><p class="rel">用 AI 做出小游戏后，能直接一键投到 B 站和 TapTap。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　开源 Agent 技能 ai-minigame-publisher 支持 Claude Code，可一键将 AI 小游戏发布至抖音、B 站小游戏、TapTap、小红书等 13 个平台。</p><p class="aside"><b>怎么做的</b>　在 Claude Code 中调用该技能完成多平台小游戏打包与发布</p></details><div class="tags"><span class="tg tg-use">AI 游戏</span><span class="tg tg-use">工作流技巧</span><span class="tg tg-agent">Claude Code</span></div></li><li class="row" data-f data-use="动画视频|工作流" data-model="Claude|GPT" data-agent="Cursor|MCP" data-plat="GitHub" data-ts="1798537620" data-score="103.1"><p class="tagline"><button class="copy" type="button" data-copy="GFlow：用自己的 Google Flow 账号给 AI 助手生图生视频
+GitHub：https://github.com/andrew-babo/gflow4ai" aria-label="复制标题和链接">复制</button><span class="topic">技巧</span> · <span class="tg tg-plat">GitHub</span>andrew-babo/gflow4ai · <time class="when">12-29 17:47</time> · <span class="lv lv-进阶">进阶</span></p><p class="row-title"><a href="https://github.com/andrew-babo/gflow4ai" target="_blank" rel="noopener noreferrer">GFlow：用自己的 Google Flow 账号给 AI 助手生图生视频</a></p><p class="lead">开源的 Windows 本地工具，让 Claude、Cursor 等助手直接用你自己的 Google Flow 账号生成图片和视频。</p><p class="rel">做视频或视觉素材时，能让编程助手直接联动生图生视频。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　TypeScript 开源项目 gflow4ai 为 Windows 提供本地工作台，使 Claude、ChatGPT、Cursor 或任何 MCP/REST 智能体都能调用用户的 Google Flow 账号创作图像和视频。</p><p class="aside"><b>怎么做的</b>　在 Windows 运行开源工作台，通过 MCP 或 REST 接口连接 Claude、Cursor 等工具</p></details><div class="tags"><span class="tg tg-use">AI 动画 / 视频</span><span class="tg tg-use">工作流技巧</span><span class="tg tg-model">Claude</span><span class="tg tg-model">GPT</span><span class="tg tg-agent">Cursor</span><span class="tg tg-agent">MCP</span></div></li><li class="row" data-f data-use="工作流|小工具" data-model="" data-agent="" data-plat="GitHub" data-ts="1798441740" data-score="32.9"><p class="tagline"><button class="copy" type="button" data-copy="支持简体中文的「去 AI 味」文本润色技能
+GitHub：https://github.com/farrashaykar/not-just-x" aria-label="复制标题和链接">复制</button><span class="topic">技巧</span> · <span class="tg tg-plat">GitHub</span>farrashaykar/not-just-x · <time class="when">12-28 15:09</time> · <span class="lv lv-进阶">进阶</span></p><p class="row-title"><a href="https://github.com/farrashaykar/not-just-x" target="_blank" rel="noopener noreferrer">支持简体中文的「去 AI 味」文本润色技能</a></p><p class="lead">专门抓出文章里机器味太重的套话，保留事实和原本语气，目前已支持简体中文测试。</p><p class="rel">写中文剧本、台词和 B 站口播稿时能用来顺一遍去套话。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　开源技能 not-just-x 提供英文、印尼语和简体中文（beta）的去 AI 味与拟人化改写，可识别机器写作习惯并保留原有事实与声音，无需前沿大模型即可运行。</p><p class="aside"><b>怎么做的</b>　作为 Agent Skill 加载并检测、改写文本中的 AI 写作习惯</p></details><div class="tags"><span class="tg tg-use">工作流技巧</span><span class="tg tg-use">小工具 / Skill</span></div></li></ol><details class="devzone"><summary>开发者向 · 2 条<span class="hint">更新日志、API、工程讨论，默认收起</span></summary><ol class="rows narrow"><li class="row" data-f data-use="小工具|工作流" data-model="" data-agent="" data-plat="GitHub" data-ts="0" data-score="254.8"><p class="tagline"><button class="copy" type="button" data-copy="开源微信客户端，支持命令行和 AI 智能体接入
+GitHub：https://github.com/thisnick/agent-wechat" aria-label="复制标题和链接">复制</button><span class="topic">技巧</span> · <span class="tg tg-plat">GitHub</span>thisnick/agent-wechat · <span class="lv lv-开发者">开发者</span></p><p class="row-title"><a href="https://github.com/thisnick/agent-wechat" target="_blank" rel="noopener noreferrer">开源微信客户端，支持命令行和 AI 智能体接入</a></p><p class="lead">不需要运行官方微信，就能通过桌面端、命令行或接口让 AI 智能体收发微信。</p><p class="rel">想折腾微信自动回复或消息整理小工具时可以参考。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　GitHub 热榜第一梯队项目 agent-wechat（5,096 星，Rust 编写），提供开源微信客户端替代方案，支持桌面端、CLI、HTTP API 与 OpenClaw AI 智能体。</p><p class="aside"><b>怎么做的</b>　无需官方微信客户端，通过 Rust 实现的 CLI 或 HTTP API 接入 AI 智能体</p></details><div class="tags"><span class="tg tg-use">小工具 / Skill</span><span class="tg tg-use">工作流技巧</span></div></li><li class="row" data-f data-use="趋势|小工具" data-model="" data-agent="MCP" data-plat="GitHub" data-ts="1798404660" data-score="20.2"><p class="tagline"><button class="copy" type="button" data-copy="不到 1MB 的纯汇编现代浏览器引擎，自带 10 个 MCP 工具
+GitHub：https://github.com/abedelez/assemblium" aria-label="复制标题和链接">复制</button><span class="topic">技巧</span> · <span class="tg tg-plat">GitHub</span>abedelez/assemblium · <time class="when">12-28 04:51</time> · <span class="lv lv-开发者">开发者</span></p><p class="row-title"><a href="https://github.com/abedelez/assemblium" target="_blank" rel="noopener noreferrer">不到 1MB 的纯汇编现代浏览器引擎，自带 10 个 MCP 工具</a></p><p class="lead">有人用纯汇编语言写了个不到 1MB 的现代浏览器，专门给 AI 智能体上网和自动化操作用。</p><p class="rel">了解即可，属于极客向的底层技术奇观。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　开源项目 assemblium 用不到 1 MB 的纯 x86-64 NASM 汇编实现现代网页与 AI 智能体浏览器，无外部依赖，内置 10 工具 MCP、Playwright CDP 及 WebGPU 支持。</p><p class="aside"><b>怎么做的</b>　纯 x86-64 NASM 汇编编写，提供 MCP 与 CDP 接口供智能体调用</p></details><div class="tags"><span class="tg tg-use">趋势观点</span><span class="tg tg-use">小工具 / Skill</span><span class="tg tg-agent">MCP</span></div></li></ol></details><p class="none">这个筛选条件下今天没有内容。</p></section><section class="sec sec-agents" id="sec-agents" aria-labelledby="h-agents"><div class="sec-head"><span class="sec-no">04</span><h2 id="h-agents">Agent 工具动态</h2><span class="sec-count"><span class="cnt">4</span> 条</span></div><p class="sec-note">每个工具一张卡：最近的变化和一条技巧。额度重置看 aihot。</p><ul class="keypoints"><li class="h">要点</li><li>Claude Code：新增多款视频制作、网页动效与小游戏发布技能</li><li>Cursor / Codex：可接入电影感滚动网页技能与 GFlow 生图工具</li><li>MCP：新增 10 工具纯汇编浏览器引擎与多款可接入的开源服务</li></ul><ul class="agents"><li class="agent"><h3><button class="copy" type="button" data-copy="Claude Code：社区新增 7 秒宣传片生成、电影感滚动网页、13 平台小游戏发布等技能，并出现离线任务队列工具 Latte
+原文：https://github.com/atharvamhaske/viral-hook-launch" aria-label="复制标题和链接">复制</button><span class="tg tg-agent">Claude Code</span></h3><p>社区新增 7 秒宣传片生成、电影感滚动网页、13 平台小游戏发布等技能，并出现离线任务队列工具 Latte</p><p class="tip">技巧：用 viral-hook-launch 技能直接把做好的网页链接转成 7 秒发布宣传片</p><div class="links"><a href="https://github.com/atharvamhaske/viral-hook-launch" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></li><li class="agent"><h3><button class="copy" type="button" data-copy="Codex：可接入开源技能 cinematic-scroll，直接调用 10 套电影感滚动网页设计
+原文：https://github.com/Motionsites-AI/cinematic-scroll" aria-label="复制标题和链接">复制</button><span class="tg tg-agent">Codex</span></h3><p>可接入开源技能 cinematic-scroll，直接调用 10 套电影感滚动网页设计</p><p class="tip">技巧：配合内置滚动设计提示词，快速生成随鼠标滚动播放的展示页</p><div class="links"><a href="https://github.com/Motionsites-AI/cinematic-scroll" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></li><li class="agent"><h3><button class="copy" type="button" data-copy="Cursor：支持接入 cinematic-scroll 滚动网页技能及 Windows 本地生图生视频工作台 gflow4ai
+原文：https://github.com/andrew-babo/gflow4ai" aria-label="复制标题和链接">复制</button><span class="tg tg-agent">Cursor</span></h3><p>支持接入 cinematic-scroll 滚动网页技能及 Windows 本地生图生视频工作台 gflow4ai</p><p class="tip">技巧：在 Windows 上通过 gflow4ai 让 Cursor 直接调用自有 Google Flow 账号出图</p><div class="links"><a href="https://github.com/andrew-babo/gflow4ai" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></li><li class="agent"><h3><button class="copy" type="button" data-copy="MCP：新增支持生图生视频的 gflow4ai 接口，以及内置 10 工具 MCP 的纯汇编浏览器 assemblium
+原文：https://github.com/andrew-babo/gflow4ai" aria-label="复制标题和链接">复制</button><span class="tg tg-agent">MCP</span></h3><p>新增支持生图生视频的 gflow4ai 接口，以及内置 10 工具 MCP 的纯汇编浏览器 assemblium</p><p class="tip">技巧：Windows 用户可通过 MCP 接口把 Google Flow 媒体生成能力接入常用助手</p><div class="links"><a href="https://github.com/andrew-babo/gflow4ai" target="_blank" rel="noopener noreferrer">原文 ↗</a></div></li></ul><p class="none">这个筛选条件下今天没有内容。</p></section><section class="sec sec-opinions" id="sec-opinions" aria-labelledby="h-opinions" data-filterable><div class="sec-head"><span class="sec-no">05</span><h2 id="h-opinions">观点与讨论</h2><span class="sec-count"><span class="cnt">2</span> 条</span></div><p class="sec-note">圈子里值得知道的看法和争论。</p><ol class="rows narrow"><li class="row" data-f data-use="趋势" data-model="" data-agent="" data-plat="YouTube" data-ts="1798581360" data-score="0.1"><p class="tagline"><button class="copy" type="button" data-copy="未来的计算形态是一场对话：语音智能体谁先挂电话？
+观看：https://www.youtube.com/watch?v=Qsw8ZwEOick" aria-label="复制标题和链接">复制</button><span class="topic">观点</span> · <span class="tg tg-plat">YouTube</span>Latent Space · <time class="when">12-30 05:56</time> · <span class="lv lv-入门">入门</span></p><p class="row-title"><a href="https://www.youtube.com/watch?v=Qsw8ZwEOick" target="_blank" rel="noopener noreferrer">未来的计算形态是一场对话：语音智能体谁先挂电话？</a></p><p class="lead">当人和语音助手互相道别时谁先挂断，这个细节背后藏着做好对话式软件的核心难点。</p><p class="rel">做语音交互视频选题或了解语音助手体验细节时值得一看。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　Daily 联合创始人、Pipecat 作者 Kwindla Hultman Kramer 做客 Latent Space 播客，以语音智能体挂断时机为例拆解对话式软件的测试与构建难点。</p></details><div class="tags"><span class="tg tg-use">趋势观点</span></div></li></ol><details class="devzone"><summary>开发者向 · 1 条<span class="hint">更新日志、API、工程讨论，默认收起</span></summary><ol class="rows narrow"><li class="row" data-f data-use="趋势" data-model="" data-agent="" data-plat="GitHub" data-ts="1798559100" data-score="1236.0"><p class="tagline"><button class="copy" type="button" data-copy="Marlin-4B：2.6GB 小模型在 115T/s 速度下击败更大参数模型
+原文：https://github.com/simeronAI/marlin
+HN讨论：https://news.ycombinator.com/item?id=51105330" aria-label="复制标题和链接">复制</button><span class="topic">观点</span> · <span class="tg tg-plat">GitHub</span>simeronAI/marlin · <time class="when">12-29 23:45</time> · <span class="lv lv-开发者">开发者</span></p><p class="row-title"><a href="https://github.com/simeronAI/marlin" target="_blank" rel="noopener noreferrer">Marlin-4B：2.6GB 小模型在 115T/s 速度下击败更大参数模型</a></p><p class="lead">一个只有 2.6GB 的小模型，跑出每秒 115 个词的速度，效果还超过了更大的开源模型。</p><p class="rel">了解即可，说明本地小模型在速度和效果上都在快速进步。</p><details class="fold"><summary>看细节</summary><p class="aside"><b>原文要点</b>　Marlin-4B 登上 HN 首页，2.6 GB 体积在 115T/s 推理速度下表现超越 Mistral 24B 和 Gemma 12B。</p></details><div class="tags"><span class="tg tg-use">趋势观点</span></div></li></ol></details><p class="none">这个筛选条件下今天没有内容。</p></section><section class="sec sec-actions" id="sec-actions" aria-labelledby="h-actions" data-filterable><div class="sec-head"><span class="sec-no">06</span><h2 id="h-actions">我能怎么用</h2><span class="sec-count"><span class="cnt">4</span> 条</span></div><p class="sec-note">按你的画像挑的下一步，可以直接动手。</p><ol class="items narrow"><li class="item" data-f data-use="动画视频" data-model="" data-agent="" data-plat=""><p class="tagline"><button class="copy" type="button" data-copy="用 Claude Code 技能给自己的网页做一条 7 秒宣传片
+基于：https://github.com/atharvamhaske/viral-hook-launch" aria-label="复制标题和链接">复制</button><span class="idx">01</span> · <span class="tg tg-use">AI 动画 / 视频</span>改进工作流 · 30 分钟</p><h3>用 Claude Code 技能给自己的网页做一条 7 秒宣传片</h3><p class="step"><b>第一步</b>　打开 https://github.com/atharvamhaske/viral-hook-launch，按说明把技能装进 Claude Code，输入一个你做过的网页链接试试效果</p><div class="links"><a href="https://github.com/atharvamhaske/viral-hook-launch" target="_blank" rel="noopener noreferrer">基于 ↗</a></div></li><li class="item" data-f data-use="动画视频" data-model="" data-agent="" data-plat=""><p class="tagline"><button class="copy" type="button" data-copy="给 ai-design 加上电影感滚动网页效果
+基于：https://github.com/Motionsites-AI/cinematic-scroll" aria-label="复制标题和链接">复制</button><span class="idx">02</span> · <span class="tg tg-use">AI 动画 / 视频</span>改进工作流 · 30 分钟</p><h3>给 ai-design 加上电影感滚动网页效果</h3><p class="step"><b>第一步</b>　打开 https://github.com/Motionsites-AI/cinematic-scroll，挑一套喜欢的滚动设计提示词，让 Claude Code 或 Codex 帮你跑出一个演示页面</p><div class="links"><a href="https://github.com/Motionsites-AI/cinematic-scroll" target="_blank" rel="noopener noreferrer">基于 ↗</a></div></li><li class="item" data-f data-use="工作流" data-model="" data-agent="" data-plat=""><p class="tagline"><button class="copy" type="button" data-copy="测试简体中文「去 AI 味」润色技能
+基于：https://github.com/farrashaykar/not-just-x" aria-label="复制标题和链接">复制</button><span class="idx">03</span> · <span class="tg tg-use">工作流技巧</span>改进工作流 · 30 分钟</p><h3>测试简体中文「去 AI 味」润色技能</h3><p class="step"><b>第一步</b>　打开 https://github.com/farrashaykar/not-just-x，找一段你之前让 AI 写的中文口播稿或台词跑一遍 beta 版去 AI 味改写</p><div class="links"><a href="https://github.com/farrashaykar/not-just-x" target="_blank" rel="noopener noreferrer">基于 ↗</a></div></li><li class="item" data-f data-use="3D" data-model="" data-agent="" data-plat=""><p class="tagline"><button class="copy" type="button" data-copy="在线试玩 3D 人像驱动与浏览器动效工具
+基于：https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio" aria-label="复制标题和链接">复制</button><span class="idx">04</span> · <span class="tg tg-use">3D / 建模</span>内容选题 · 30 分钟</p><h3>在线试玩 3D 人像驱动与浏览器动效工具</h3><p class="step"><b>第一步</b>　分别打开 https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio 和 https://www.producthunt.com/products/nuko 试玩，看看适不适合拍一期网页端 AI 动画工具盘点</p><div class="links"><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio" target="_blank" rel="noopener noreferrer">基于 ↗</a></div></li></ol><p class="none">这个筛选条件下今天没有内容。</p></section>
+  
+<section class="sec" id="sec-raw" aria-labelledby="h-raw">
+  <div class="sec-head"><span class="sec-no">全量</span><h2 id="h-raw">今天抓到的全部内容</h2></div>
+  <p class="sec-note">早报从这 23 条里挑出来。按渠道筛选，或搜 @博主、仓库名、关键词。</p>
+  <div class="raw-tools"><button class="chip" type="button" data-cat="all" aria-pressed="true">全部<span class="n">23</span></button><button class="chip" type="button" data-cat="showcase" aria-pressed="false">作品与应用<span class="n">9</span></button><button class="chip" type="button" data-cat="youtube" aria-pressed="false">YouTube<span class="n">1</span></button><button class="chip" type="button" data-cat="github" aria-pressed="false">GitHub<span class="n">8</span></button><button class="chip" type="button" data-cat="hn" aria-pressed="false">HN 讨论<span class="n">5</span></button></div>
+  <input id="raw-q" class="raw-q" type="search" placeholder="搜索全部 23 条…" aria-label="搜索全部内容">
+  <ol class="items"><li class="raw-row" data-cat="showcase" data-s="作品与应用 hugging face spaces portraitorbit — hybrid track 4 studio (rafaelcaricio/portrait-acting-studio) animate a 3d portrait with hybrid track 4 in your browser"><span class="m">作品与应用 · Hugging Face Spaces · Hugging Face Trending Spaces · 2026-12-25 17:03 UTC · by rafaelcaricio · 79 likes · #static</span><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio" target="_blank" rel="noopener noreferrer">PortraitOrbit — Hybrid Track 4 Studio (rafaelcaricio/portrait-acting-studio)</a><span class="m">Animate a 3D portrait with Hybrid Track 4 in your browser</span></li><li class="raw-row" data-cat="showcase" data-s="作品与应用 product hunt trinkets tiny animated svg illustrations discussion | link"><span class="m">作品与应用 · Product Hunt · Product Hunt · AI · 2026-12-29 07:28 UTC · by Jay Kadam</span><a href="https://www.producthunt.com/products/trinkets" target="_blank" rel="noopener noreferrer">Trinkets</a><span class="m">Tiny animated SVG illustrations Discussion | Link</span></li><li class="raw-row" data-cat="showcase" data-s="作品与应用 product hunt nuko ai-friendly browser-based motion design tool discussion | link"><span class="m">作品与应用 · Product Hunt · Product Hunt · AI · 2026-12-29 06:38 UTC · by Tapdig Soltanov</span><a href="https://www.producthunt.com/products/nuko" target="_blank" rel="noopener noreferrer">Nuko</a><span class="m">AI-friendly browser-based motion design tool Discussion | Link</span></li><li class="raw-row" data-cat="showcase" data-s="作品与应用 product hunt nvidia open computer agent (noca) open-source ai agent for secure computer automation discussion | link"><span class="m">作品与应用 · Product Hunt · Product Hunt · AI · 2026-12-29 04:33 UTC · by Deepak</span><a href="https://www.producthunt.com/products/nvidia" target="_blank" rel="noopener noreferrer">NVIDIA Open Computer Agent (NOCA)</a><span class="m">Open-source AI agent for secure computer automation Discussion | Link</span></li><li class="raw-row" data-cat="showcase" data-s="作品与应用 product hunt step code stepfun’s coding agent for long-running tasks discussion | link"><span class="m">作品与应用 · Product Hunt · Product Hunt · AI · 2026-12-29 03:06 UTC · by Zac Zuo</span><a href="https://www.producthunt.com/products/step-3-5-flash" target="_blank" rel="noopener noreferrer">Step Code</a><span class="m">StepFun’s coding agent for long-running tasks Discussion | Link</span></li><li class="raw-row" data-cat="showcase" data-s="作品与应用 product hunt latte queue up claude code, close your laptop, go to bed discussion | link"><span class="m">作品与应用 · Product Hunt · Product Hunt · AI · 2026-12-28 14:51 UTC · by Harsh Soni</span><a href="https://www.producthunt.com/products/latte" target="_blank" rel="noopener noreferrer">Latte</a><span class="m">Queue up Claude Code, close your laptop, go to bed Discussion | Link</span></li><li class="raw-row" data-cat="showcase" data-s="作品与应用 product hunt ask by allthingspm ask a product question, see who said it and where discussion | link"><span class="m">作品与应用 · Product Hunt · Product Hunt · AI · 2026-12-28 14:32 UTC · by Arpit Ranjan</span><a href="https://www.producthunt.com/products/all-things-pm-ai-pm-course" target="_blank" rel="noopener noreferrer">Ask by AllthingsPM</a><span class="m">Ask a product question, see who said it and where Discussion | Link</span></li><li class="raw-row" data-cat="showcase" data-s="作品与应用 product hunt tinyasr by telegram offline speech to text in 75 languages, about 35 mb a model discussion | link"><span class="m">作品与应用 · Product Hunt · Product Hunt · AI · 2026-12-28 12:18 UTC · by Shruti Tripathi</span><a href="https://www.producthunt.com/products/telegram-messenger" target="_blank" rel="noopener noreferrer">TinyASR by Telegram</a><span class="m">Offline speech to text in 75 languages, about 35 MB a model Discussion | Link</span></li><li class="raw-row" data-cat="showcase" data-s="作品与应用 product hunt clipstyles the video editor for claude that makes finished reels discussion | link"><span class="m">作品与应用 · Product Hunt · Product Hunt · AI · 2026-12-28 11:22 UTC · by ROHIT TIWARI</span><a href="https://www.producthunt.com/products/clipstyles" target="_blank" rel="noopener noreferrer">ClipStyles</a><span class="m">The video editor for Claude that makes finished reels Discussion | Link</span></li><li class="raw-row" data-cat="youtube" data-s="youtube podcast the future of computing is a conversation — kwindla hultman kramer, deepgram a voice agent says goodbye. you say goodbye. who hangs up? that tiny decision tells you a lot about how hard it is to build software you can talk to. kwindla hultman kramer (@kwindla), daily cofounder, pipecat creator a…"><span class="m">YouTube · Podcast · Latent Space (YouTube) · 2026-12-29 21:56 UTC · by Latent Space · 108 views</span><a href="https://www.youtube.com/watch?v=Qsw8ZwEOick" target="_blank" rel="noopener noreferrer">The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram</a><span class="m">A voice agent says goodbye. You say goodbye. Who hangs up? That tiny decision tells you a lot about how hard it is to build software you can talk to. Kwindla Hu</span></li><li class="raw-row" data-cat="github" data-s="github github trending thisnick/agent-wechat open source wechat client alternative for desktop, cli, api &amp; ai agents (openclaw) · 开源微信客户端 https://thisnick.github.io/agent-wechat/ agent wechat english | 简体中文 open source wechat client alternative for desktop, ai age…"><span class="m">GitHub · GitHub Trending · GitHub Trending (Daily) · ★ 5,096 · Rust</span><a href="https://github.com/thisnick/agent-wechat" target="_blank" rel="noopener noreferrer">thisnick/agent-wechat</a><span class="m">Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端 https://thisnick.github.io/agent-wechat/ Agent WeChat English | 简体中</span></li><li class="raw-row" data-cat="github" data-s="github github 新兴 agent / mcp 工具 andrew-babo/gflow4ai gflow for ai agents — a free, open-source windows studio that lets claude, chatgpt, cursor or any mcp/rest agent create images and videos with your own google flow accounts."><span class="m">GitHub · GitHub 新兴 Agent / MCP 工具 · GitHub Emerging AI / MCP / Skills · 2026-12-29 09:47 UTC · by andrew-babo · ★ 2,062 · TypeScript · #ai-agents #chatgpt #claude #cursor</span><a href="https://github.com/andrew-babo/gflow4ai" target="_blank" rel="noopener noreferrer">andrew-babo/gflow4ai</a><span class="m">GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google F</span></li><li class="raw-row" data-cat="github" data-s="github github 新兴 agent / mcp 工具 every-app/openhawk the posthog alternative that&#x27;s 10x cheaper, 10x easier to self-host, and 100% open source."><span class="m">GitHub · GitHub 新兴 Agent / MCP 工具 · GitHub Emerging AI / MCP / Skills · 2026-12-28 18:16 UTC · by every-app · ★ 476 · TypeScript · #analytics #cloudflare-workers #error-tracking #mcp</span><a href="https://github.com/every-app/openhawk" target="_blank" rel="noopener noreferrer">every-app/openhawk</a><span class="m">The PostHog alternative that&#x27;s 10x cheaper, 10x easier to self-host, and 100% open source.</span></li><li class="raw-row" data-cat="github" data-s="github github 新兴 agent / mcp 工具 farrashaykar/not-just-x anti-slop and humanizer skill for every medium, in english, indonesian and mandarin (beta). detects machine-made habits, keeps facts and voice. no frontier model required."><span class="m">GitHub · GitHub 新兴 Agent / MCP 工具 · GitHub Emerging AI / MCP / Skills · 2026-12-28 07:09 UTC · by farrashaykar · ★ 658 · JavaScript · #agent-skills #ai-writing #anti-slop #chinese</span><a href="https://github.com/farrashaykar/not-just-x" target="_blank" rel="noopener noreferrer">farrashaykar/not-just-x</a><span class="m">Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier mode</span></li><li class="raw-row" data-cat="github" data-s="github github 新兴 agent / mcp 工具 abedelez/assemblium a full modern web &amp; ai-agent browser in &lt; 1 mb of pure x86-64 nasm assembly (0 libc, 0 external libs): pq tls 1.3 + http/3, h.264 main/aac-lc/mse, shadow dom, set-of-mark, 10-tool mcp, playwright cdp, doom &amp; webgpu avx2…"><span class="m">GitHub · GitHub 新兴 Agent / MCP 工具 · GitHub Emerging AI / MCP / Skills · 2026-12-27 20:51 UTC · by abedelez · ★ 403 · Assembly · #assembly #browser-engine #headless-browser #http3</span><a href="https://github.com/abedelez/assemblium" target="_blank" rel="noopener noreferrer">abedelez/assemblium</a><span class="m">A full modern web &amp; AI-agent browser in &lt; 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, S</span></li><li class="raw-row" data-cat="github" data-s="github github 新兴 agent / mcp 工具 paipiange2/ai-minigame-publisher one-click multi-platform ai mini-game publisher agent skill covering 13 platforms (douyin, bilibili toy, taptap, xiaohongshu, youtube playables, roblox, etc.)"><span class="m">GitHub · GitHub 新兴 Agent / MCP 工具 · GitHub Emerging AI / MCP / Skills · 2026-12-26 06:02 UTC · by paipiange2 · ★ 435 · JavaScript · #agent-skill #ai-agent #bilibili #claude-code</span><a href="https://github.com/paipiange2/ai-minigame-publisher" target="_blank" rel="noopener noreferrer">paipiange2/ai-minigame-publisher</a><span class="m">One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)</span></li><li class="raw-row" data-cat="github" data-s="github github 新兴 agent / mcp 工具 motionsites-ai/cinematic-scroll cinematic scroll websites: make your ai agent build cinematic websites that play as you scroll. a free skill for claude code, codex and cursor, with ten scroll designs and their build prompts. by motionsites."><span class="m">GitHub · GitHub 新兴 Agent / MCP 工具 · GitHub Emerging AI / MCP / Skills · 2026-12-25 04:56 UTC · by Motionsites-AI · ★ 508 · JavaScript · #agent-skill #cinematic #claude-code #claude-skill</span><a href="https://github.com/Motionsites-AI/cinematic-scroll" target="_blank" rel="noopener noreferrer">Motionsites-AI/cinematic-scroll</a><span class="m">Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll </span></li><li class="raw-row" data-cat="github" data-s="github github 新兴 agent / mcp 工具 atharvamhaske/viral-hook-launch agent skill: one website link in, a 7-second launch video out. reads your logo, colour, fonts and screenshots. see films made with it at viralhooklaunch.lol"><span class="m">GitHub · GitHub 新兴 Agent / MCP 工具 · GitHub Emerging AI / MCP / Skills · 2026-12-23 12:31 UTC · by atharvamhaske · ★ 424 · TypeScript · #agent-skills #claude-code #launch-video #motion-graphics</span><a href="https://github.com/atharvamhaske/viral-hook-launch" target="_blank" rel="noopener noreferrer">atharvamhaske/viral-hook-launch</a><span class="m">Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fonts and screenshots. See films made with it at viralhooklaunch.lol</span></li><li class="raw-row" data-cat="hn" data-s="hn 讨论 hacker news 热议 marlin-4b, 2.6 gb model beating mistral 24b and gemma 12b at 115t/s "><span class="m">HN 讨论 · Hacker News 热议 · Hacker News Front Page · 2026-12-29 15:45 UTC · by CostasSarantino · 412 pts / 110 comments · HN 讨论 · #story #author_CostasSarantino #story_51105330 #front_page</span><a href="https://github.com/simeronAI/marlin" target="_blank" rel="noopener noreferrer">Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s</a></li><li class="raw-row" data-cat="hn" data-s="hn 讨论 hacker news 热议 unauthorized exfiltration from a testing environment https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke..."><span class="m">HN 讨论 · Hacker News 热议 · Hacker News Front Page · 2026-12-29 14:16 UTC · by acossta · 1438 pts / 736 comments · HN 讨论 · #story #author_acossta #story_51104011 #front_page</span><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener noreferrer">Unauthorized exfiltration from a testing environment</a><span class="m">https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke...</span></li><li class="raw-row" data-cat="hn" data-s="hn 讨论 show hn 新项目 show hn: kanti tts – 254kb cpu-only, open-source neural tts model kanti tts is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. we are excited to launch preview of two of our models: kant…"><span class="m">HN 讨论 · Show HN 新项目 · Show HN (AI Projects) · 2026-12-29 14:34 UTC · by saretup · 207 pts / 77 comments · HN 讨论 · #story #author_saretup #story_51104266 #show_hn</span><a href="https://kantiai.com/" target="_blank" rel="noopener noreferrer">Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</a><span class="m">Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. </span></li><li class="raw-row" data-cat="hn" data-s="hn 讨论 show hn 新项目 show hn: chorus review – multimodal review to solve the code review bottleneck hi hn - i&#x27;m ariel, founder at chorus i built chorus review because i was frustrated by the review experience on a team of engineers using ai tools. while we were able to build fast, large prs became nearly impossible to…"><span class="m">HN 讨论 · Show HN 新项目 · Show HN (AI Projects) · 2026-12-29 03:15 UTC · by arielr · 52 pts / 1 comments · HN 讨论 · #story #author_arielr #story_51098368 #show_hn</span><a href="https://buildwithchorus.com/review" target="_blank" rel="noopener noreferrer">Show HN: Chorus Review – multimodal review to solve the code review bottleneck</a><span class="m">Hi HN - I&#x27;m Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we wer</span></li><li class="raw-row" data-cat="hn" data-s="hn 讨论 show hn 新项目 show hn: stem fission, a new music source separation model hello all! i’m reuben, and i lead the team that made stem fission, a new music source separation model. it takes a song and separates out the vocals/drums/bass/other instruments inside of it. some of you might remember…"><span class="m">HN 讨论 · Show HN 新项目 · Show HN (AI Projects) · 2026-12-28 21:28 UTC · by Reubend · 150 pts / 45 comments · HN 讨论 · #story #author_Reubend #story_51094636 #show_hn</span><a href="https://github.com/facebookresearch/stem-fission" target="_blank" rel="noopener noreferrer">Show HN: Stem Fission, a new music source separation model</a><span class="m">Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/</span></li></ol>
+  <button id="raw-more" class="more" type="button">展开全部</button>
+</section>
+  <section class="sec" aria-label="aihot 已有的功能"><p class="sec-note">这些 aihot 已经做得很好，直接去看：</p><div class="out"><a href="https://aihot.news/" target="_blank" rel="noopener noreferrer">新闻精选 ↗</a><a href="https://aihot.news/resets" target="_blank" rel="noopener noreferrer">额度重置监控 ↗</a><a href="https://aihot.news/free-tokens" target="_blank" rel="noopener noreferrer">Token 羊毛 ↗</a><a href="https://aihot.news/leaderboard" target="_blank" rel="noopener noreferrer">模型榜 ↗</a></div></section>
+</main>
+<footer><div class="wrap"><a href="2026-12-29-briefing.html">上一期 2026-12-29</a> · <a href="2026-12-30-raw.md">本期原始素材</a> · 风格：极简主义</div></footer>
+<script>
+(function(){
+  var st={use:'all',model:'all',agent:'all',plat:'all'};
+  var tabs=document.querySelectorAll('.tab[data-use]');
+  var chips=document.querySelectorAll('.facets .chip');
+  var items=document.querySelectorAll('[data-f]');
+  var groups=document.querySelectorAll('.catgroup');
+  var secs=document.querySelectorAll('section.sec[data-filterable]');
+  var top=document.getElementById('top3');
+  function has(el,k,v){return v==='all'||('|'+(el.getAttribute('data-'+k)||'')+'|').indexOf('|'+v+'|')>-1;}
+  function apply(){
+    items.forEach(function(el){el.classList.toggle('is-off',!(has(el,'use',st.use)&&has(el,'model',st.model)&&has(el,'agent',st.agent)&&has(el,'plat',st.plat)));});
+    groups.forEach(function(g){var n=g.querySelectorAll('[data-f]:not(.is-off)').length;g.classList.toggle('is-off',!n);
+      var c=g.querySelector('.cat .cnt'); if(c) c.textContent=n;});
+    secs.forEach(function(s){var n=s.querySelectorAll('[data-f]:not(.is-off)').length;s.classList.toggle('is-empty',!n);
+      var c=s.querySelector('.sec-count .cnt'); if(c) c.textContent=n;});
+    if(top) top.classList.toggle('is-off', st.use!=='all'||st.model!=='all'||st.agent!=='all'||st.plat!=='all');
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){st.use=t.getAttribute('data-use');
+    tabs.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false');});apply();});});
+  chips.forEach(function(c){c.addEventListener('click',function(){var k=c.getAttribute('data-k'),v=c.getAttribute('data-v');
+    st[k]=(st[k]===v)?'all':v;
+    chips.forEach(function(x){if(x.getAttribute('data-k')===k)x.setAttribute('aria-pressed',x.getAttribute('data-v')===st[k]?'true':'false');});apply();});});
+  var sorts=document.querySelectorAll('.sorter .chip');
+  document.querySelectorAll('.wall, ol.items, ol.rows').forEach(function(list){
+    Array.prototype.forEach.call(list.children,function(li,i){li.setAttribute('data-ord',i);});});
+  sorts.forEach(function(b){b.addEventListener('click',function(){
+    var mode=b.getAttribute('data-sort');
+    sorts.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+    document.querySelectorAll('.wall, ol.items, ol.rows').forEach(function(list){
+      var lis=Array.prototype.slice.call(list.children);
+      lis.sort(function(a,c){
+        if(mode==='new') return (+c.getAttribute('data-ts')||0)-(+a.getAttribute('data-ts')||0);
+        if(mode==='hot') return (+c.getAttribute('data-score')||0)-(+a.getAttribute('data-score')||0);
+        return (+a.getAttribute('data-ord'))-(+c.getAttribute('data-ord'));
+      });
+      lis.forEach(function(li){list.appendChild(li);});
+    });
+  });});
+  apply();
+  function copyText(t){
+    if(navigator.clipboard&&window.isSecureContext) return navigator.clipboard.writeText(t);
+    return new Promise(function(ok,fail){var ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');
+      ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy')?ok():fail();}catch(e){fail(e);}document.body.removeChild(ta);});
+  }
+  document.addEventListener('click',function(ev){
+    var b=ev.target.closest&&ev.target.closest('.copy'); if(!b) return;
+    ev.preventDefault();
+    copyText(b.getAttribute('data-copy')).then(function(){b.textContent='已复制 ✓';b.classList.add('ok');},
+      function(){b.textContent='复制失败';})
+    .then(function(){setTimeout(function(){b.textContent='复制';b.classList.remove('ok');},1500);});
+  });
+})();
+</script>
+</body>
+</html>
