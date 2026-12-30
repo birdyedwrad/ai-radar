@@ -1,14 +1,14 @@
 {
-  "run_date": "2026-12-30",
-  "generated_at": "2026-12-29T23:18:33.782118+00:00",
+  "run_date": "2026-12-31",
+  "generated_at": "2026-12-30T23:18:40.960922+00:00",
   "totals": {
     "sources": 32,
     "ok": 29,
     "warn": 1,
     "error": 1,
     "disabled": 1,
-    "fetched_count": 1024,
-    "filtered_count": 97,
+    "fetched_count": 1023,
+    "filtered_count": 91,
     "new_count": 23
   },
   "results": [
@@ -20,7 +20,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 270,
+      "elapsed_ms": 277,
       "error": "",
       "note": ""
     },
@@ -30,9 +30,9 @@
       "section": "tools",
       "status": "ok",
       "fetched_count": 10,
-      "filtered_count": 10,
+      "filtered_count": 2,
       "new_count": 0,
-      "elapsed_ms": 177,
+      "elapsed_ms": 196,
       "error": "",
       "note": ""
     },
@@ -44,7 +44,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 592,
+      "elapsed_ms": 227,
       "error": "",
       "note": ""
     },
@@ -56,7 +56,7 @@
       "fetched_count": 9,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 135,
+      "elapsed_ms": 146,
       "error": "",
       "note": ""
     },
@@ -68,7 +68,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 274,
+      "elapsed_ms": 288,
       "error": "",
       "note": ""
     },
@@ -80,7 +80,7 @@
       "fetched_count": 10,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 730,
+      "elapsed_ms": 655,
       "error": "",
       "note": ""
     },
@@ -92,7 +92,7 @@
       "fetched_count": 45,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 44,
+      "elapsed_ms": 110,
       "error": "",
       "note": ""
     },
@@ -104,7 +104,7 @@
       "fetched_count": 148,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 298,
+      "elapsed_ms": 303,
       "error": "",
       "note": ""
     },
@@ -116,7 +116,7 @@
       "fetched_count": 167,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 546,
+      "elapsed_ms": 623,
       "error": "",
       "note": ""
     },
@@ -128,7 +128,7 @@
       "fetched_count": 178,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 336,
+      "elapsed_ms": 382,
       "error": "",
       "note": ""
     },
@@ -140,7 +140,7 @@
       "fetched_count": 20,
       "filtered_count": 5,
       "new_count": 0,
-      "elapsed_ms": 153,
+      "elapsed_ms": 126,
       "error": "",
       "note": ""
     },
@@ -152,7 +152,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 385,
+      "elapsed_ms": 327,
       "error": "",
       "note": ""
     },
@@ -164,7 +164,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 346,
+      "elapsed_ms": 186,
       "error": "",
       "note": ""
     },
@@ -176,7 +176,7 @@
       "fetched_count": 15,
       "filtered_count": 1,
       "new_count": 0,
-      "elapsed_ms": 362,
+      "elapsed_ms": 305,
       "error": "",
       "note": ""
     },
@@ -188,7 +188,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 298,
+      "elapsed_ms": 304,
       "error": "",
       "note": ""
     },
@@ -200,7 +200,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 424,
+      "elapsed_ms": 444,
       "error": "",
       "note": ""
     },
@@ -210,9 +210,9 @@
       "section": "youtube",
       "status": "ok",
       "fetched_count": 15,
-      "filtered_count": 1,
+      "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 284,
+      "elapsed_ms": 345,
       "error": "",
       "note": ""
     },
@@ -222,9 +222,9 @@
       "section": "youtube",
       "status": "ok",
       "fetched_count": 15,
-      "filtered_count": 3,
+      "filtered_count": 4,
       "new_count": 1,
-      "elapsed_ms": 343,
+      "elapsed_ms": 370,
       "error": "",
       "note": ""
     },
@@ -236,7 +236,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 435,
+      "elapsed_ms": 507,
       "error": "",
       "note": ""
     },
@@ -248,7 +248,7 @@
       "fetched_count": 15,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 235,
+      "elapsed_ms": 273,
       "error": "",
       "note": ""
     },
@@ -271,8 +271,8 @@
       "status": "ok",
       "fetched_count": 30,
       "filtered_count": 12,
-      "new_count": 1,
-      "elapsed_ms": 134,
+      "new_count": 3,
+      "elapsed_ms": 225,
       "error": "",
       "note": ""
     },
@@ -282,9 +282,9 @@
       "section": "showcase",
       "status": "ok",
       "fetched_count": 50,
-      "filtered_count": 9,
-      "new_count": 8,
-      "elapsed_ms": 106,
+      "filtered_count": 10,
+      "new_count": 7,
+      "elapsed_ms": 180,
       "error": "",
       "note": ""
     },
@@ -296,7 +296,7 @@
       "fetched_count": 21,
       "filtered_count": 21,
       "new_count": 0,
-      "elapsed_ms": 1049,
+      "elapsed_ms": 1036,
       "error": "",
       "note": ""
     },
@@ -308,7 +308,7 @@
       "fetched_count": 123,
       "filtered_count": 3,
       "new_count": 0,
-      "elapsed_ms": 1235,
+      "elapsed_ms": 1443,
       "error": "",
       "note": ""
     },
@@ -320,7 +320,7 @@
       "fetched_count": 0,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 21714,
+      "elapsed_ms": 21736,
       "error": "",
       "note": ""
     },
@@ -331,8 +331,8 @@
       "status": "ok",
       "fetched_count": 11,
       "filtered_count": 10,
-      "new_count": 1,
-      "elapsed_ms": 3740,
+      "new_count": 3,
+      "elapsed_ms": 3960,
       "error": "",
       "note": ""
     },
@@ -343,8 +343,8 @@
       "status": "ok",
       "fetched_count": 15,
       "filtered_count": 15,
-      "new_count": 7,
-      "elapsed_ms": 783,
+      "new_count": 5,
+      "elapsed_ms": 776,
       "error": "",
       "note": ""
     },
@@ -356,7 +356,7 @@
       "fetched_count": 2,
       "filtered_count": 2,
       "new_count": 2,
-      "elapsed_ms": 192,
+      "elapsed_ms": 357,
       "error": "",
       "note": ""
     },
@@ -365,10 +365,10 @@
       "source_name": "Show HN (AI Projects)",
       "section": "community",
       "status": "ok",
-      "fetched_count": 20,
-      "filtered_count": 3,
-      "new_count": 3,
-      "elapsed_ms": 346,
+      "fetched_count": 19,
+      "filtered_count": 4,
+      "new_count": 2,
+      "elapsed_ms": 507,
       "error": "",
       "note": ""
     },
@@ -380,7 +380,7 @@
       "fetched_count": 0,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 158,
+      "elapsed_ms": 197,
       "error": "HTTP Error 410: Gone",
       "note": ""
     },
@@ -392,7 +392,7 @@
       "fetched_count": 0,
       "filtered_count": 0,
       "new_count": 0,
-      "elapsed_ms": 2193,
+      "elapsed_ms": 2904,
       "error": "@googledevs: HTTPError: HTTP Error 410: Gone / @GoogleAIStudio: HTTPError: HTTP Error 410: Gone / @OfficialLoganK: HTTPError: HTTP Error 410: Gone / @antigravity: HTTPError: HTTP Error 410: Gone / @GoogleDeepMind: HTTPError: HTTP Error 410: Gone / @GeminiApp: HTTPError: HTTP Error 410: Gone / @ClaudeDevs: HTTPError: HTTP Error 410: Gone / @claudeai: HTTPError: HTTP Error 410: Gone / @OpenAIDevs: HTTPError: HTTP Error 410: Gone / @tripoai: HTTPError: HTTP Error 410: Gone / @huggingface: HTTPError: HTTP Error 410: Gone / @Alibaba_Qwen: HTTPError: HTTP Error 410: Gone / @deepseek_ai: HTTPError: HTTP Error 410: Gone / @Kimi_Moonshot: HTTPError: HTTP Error 410: Gone / @Zai_org: HTTPError: HTTP Error 410: Gone / @MiniMax_AI: HTTPError: HTTP Error 410: Gone / @Hailuo_AI: HTTPError: HTTP Error 410: Gone / @TencentHunyuan: HTTPError: HTTP Error 410: Gone / @Kling_ai: HTTPError: HTTP Error 410: Gone / @runwayml: HTTPError: HTTP Error 410: Gone / @LumaLabsAI: HTTPError: HTTP Error 410: Gone / @AIatMeta: HTTPError: HTTP Error 410: Gone / @thsottiaux: HTTPError: HTTP Error 410: Gone / @bcherny: HTTPError: HTTP Error 410: Gone",
       "note": "社区作品 0 条，官方动态 0 条"
     }

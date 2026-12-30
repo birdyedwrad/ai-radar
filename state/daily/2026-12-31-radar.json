@@ -1,0 +1,666 @@
+{
+ "date": "2026-12-31",
+ "overview": "AI 视频与游戏渲染引擎 raea 登顶 GitHub，像素动态光照与设计规范 Skill 集中涌现",
+ "window_text": "最近 48 小时（截止 2026-12-30 23:18 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "raea：告诉 AI 想要什么，本地 GPU 直接渲染视频与 3D 游戏",
+   "summary": "Render Anything Engine 在 GitHub 获得 8,758 星，支持 macOS、Linux 和 Windows，用 TypeScript 结合 Solid 与 Three.js 在本地 GPU 渲染视频、广告、动效、3D 与游戏。",
+   "how": "基于 TypeScript、Solid 和 Three.js，通过本地 GPU 渲染输出。",
+   "endorsement": "",
+   "why": "直接契合动画视频、动效与游戏制作需求",
+   "source": "shinyobjectz/raea",
+   "uses": [
+    "动画视频",
+    "3D",
+    "游戏"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/shinyobjectz/raea"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "TypeScript 编写",
+    "Solid + Three.js 构建",
+    "本地 GPU 渲染视频与 3D 游戏"
+   ],
+   "platform": "GitHub",
+   "plain": "一个在自己电脑显卡上运行的创作引擎，让 AI 用代码帮你生成视频、动态图形、3D 和游戏。",
+   "relevance": "很适合你做 B 站动效短片和游戏原型，不用等云端排队。",
+   "level": "开发者",
+   "ts": "",
+   "score": 437.90000000000003,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "TinyASR：打开网页就能用的 70 多种语言实时语音转文字",
+   "summary": "Hugging Face Spaces 热门项目（66 likes），在浏览器本地实现支持 70 多种语言的实时语音转文字。",
+   "how": "基于静态网页在浏览器内运行。",
+   "endorsement": "",
+   "why": "开箱即用，适合视频配音与素材整理",
+   "source": "mrfakename/tinyasr",
+   "uses": [
+    "小工具",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/mrfakename/tinyasr"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "浏览器端运行",
+    "70+ 语言实时语音转文字"
+   ],
+   "platform": "Hugging Face",
+   "plain": "不用装任何软件，在浏览器里就能把 70 多种语言的说话内容实时转成文字。",
+   "relevance": "做 B 站视频找外语素材或快速听写台词时很顺手。",
+   "level": "入门",
+   "ts": "2026-12-28T09:26:00+00:00",
+   "score": 66.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "AI Study Guide Maker：把笔记和 PDF 一键转成学习指南",
+   "summary": "Hugging Face Trending Spaces 热门应用（191 likes），专门针对笔记、PDF 和讲座内容生成学习指南。",
+   "how": "基于静态页面与文本分析能力构建。",
+   "endorsement": "",
+   "why": "能直接辅助 B 站科普选题的资料整理",
+   "source": "Lynote/ai-study-guide-maker",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/Lynote/ai-study-guide-maker"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "上传笔记 / PDF / 讲义",
+    "AI 自动生成学习指南"
+   ],
+   "platform": "Hugging Face",
+   "plain": "把你的笔记、PDF 文档或课程讲义丢进去，自动帮你整理成条理清晰的学习指南。",
+   "relevance": "做 B 站科普讲解视频前，用来快速梳理长文档资料。",
+   "level": "入门",
+   "ts": "2026-12-29T08:27:00+00:00",
+   "score": 191.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "GNM Face Expression Editor：换脸后直接拉动调整面部表情",
+   "summary": "Hugging Face Spaces 上的 Gradio 交互应用（38 likes），支持先进行人物换脸，再精细调整面部表情。",
+   "how": "基于 Gradio 搭建的在线交互界面。",
+   "endorsement": "",
+   "why": "视频封面与短片人物表情微调工具",
+   "source": "linoyts/gnm-face-expression-editor",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/linoyts/gnm-face-expression-editor"
+    }
+   ],
+   "top": false,
+   "category": "动画视频",
+   "pipeline": [
+    "替换人物面部",
+    "拖拽调整面部表情"
+   ],
+   "platform": "Hugging Face",
+   "plain": "先把人物换进画面里，再像捏脸一样把对方的表情拉成你想要的喜怒哀乐。",
+   "relevance": "做短片或视频封面时，微调人物表情很实用。",
+   "level": "入门",
+   "ts": "2026-12-23T20:29:00+00:00",
+   "score": 38.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "workflou：AI 写完了你的应用，现在用它看清程序怎么跑",
+   "summary": "Product Hunt 上线新品，专门用来可视化展示 AI 生成的应用程序是如何工作的。",
+   "how": "",
+   "endorsement": "",
+   "why": "帮助不写代码的创作者理解 AI 生成的应用",
+   "source": "@Krzysztof",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/workflou"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "AI 帮你把软件写出来之后，这个工具能直观展示整个程序内部是怎么运转的。",
+   "relevance": "用 AI 做小工具时，帮你看懂代码结构、方便后续修改。",
+   "level": "入门",
+   "ts": "2026-12-29T21:55:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Left on README：看看你平时怎么对待编程 Agent，以及花了多少钱",
+   "summary": "Product Hunt 新品，用于追踪你与编程 Agent 的互动方式以及对应的使用成本。",
+   "how": "",
+   "endorsement": "",
+   "why": "直观掌握 AI 编程工具的使用成本",
+   "source": "@Raj",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/left-on-readme"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "统计你和 AI 编程助手打交道的习惯，顺便算清楚它一共花掉了多少费用。",
+   "relevance": "日常用 Claude Code 或 Codex 时，方便复盘花费与提示习惯。",
+   "level": "入门",
+   "ts": "2026-12-29T16:17:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "CPM-o Desktop：在 AI 干活的同时直接和它语音对话",
+   "summary": "Product Hunt 上线的桌面端工具，支持在 AI Agent 执行任务期间实时与其对话交互。",
+   "how": "",
+   "endorsement": "",
+   "why": "提升多任务协作时的自然交互体验",
+   "source": "@Zac Zuo",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/minicpm-4-0"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "不用打字打断它，AI 助手在后台干活的时候，你可以像打电话一样随时和它说话。",
+   "relevance": "写剧本或做设计时，边干活边用嘴指挥 AI。",
+   "level": "入门",
+   "ts": "2026-12-30T02:56:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "bleed：浏览器里的免费设计工具，人类和 AI Agent 共用同一块画布",
+   "summary": "GitHub 新兴项目（417 星），一个本地优先、免账号的浏览器端设计工具，把排版、修图、实时着色器和代码整合在同一画布上供人与 Agent 协作。",
+   "how": "本地优先的浏览器端图形编辑器。",
+   "endorsement": "",
+   "why": "视觉设计与 AI 协作的新画布形态",
+   "source": "anomalyco/bleed",
+   "uses": [
+    "动画视频",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/anomalyco/bleed"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "浏览器内同画布",
+    "排版 + 修图 + 实时着色器 + 代码"
+   ],
+   "platform": "GitHub",
+   "plain": "不用注册账号，打开浏览器就能排版、修图、写特效和写代码，而且 AI 也能直接在这块画布上改图。",
+   "relevance": "很适合你做网页海报、视觉设计，甚至直接让 AI 帮你调效果。",
+   "level": "入门",
+   "ts": "2026-12-29T14:47:00+00:00",
+   "score": 20.85,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "impeccable：给编程 Agent 装上设计词汇表，上线前自动消除 AI 粗糙感",
+   "summary": "GitHub Trending 热门项目（133,963 星，Rust 编写），为编程 Agent 提供设计词汇与审查指令，在交付前自动发现并修复“AI slop”（AI 粗糙感）。",
+   "how": "内置 polish、bolder、critique、audit 等指令直接嵌入 Agent 工作流。",
+   "endorsement": "",
+   "why": "直接提升 AI 生成网页与 UI 的视觉完成度",
+   "source": "pbakaus/impeccable",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pbakaus/impeccable"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "教 AI 编程助手看懂什么是好设计，在作品发布前自动帮你挑毛病、改粗糙的地方。",
+   "relevance": "配合你的 ai-design 流程，让 AI 做的网页和海报更有质感。",
+   "level": "进阶",
+   "ts": "",
+   "score": 6698.150000000001,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "wet-pixels：用 Agent Skill 给像素画加上实时 3D 动态光照与天气",
+   "summary": "GitHub 新兴 Agent Skill 与 Python 工具包（1,735 星），适配各类游戏引擎，可在 Godot 中实现像素画的实时 3D 光照与天气效果。",
+   "how": "基于 Agent Skill、Python 与 Aseprite，支持在 Godot 中实时渲染。",
+   "endorsement": "",
+   "why": "像素风 AI 游戏与视觉效果的实用工具包",
+   "source": "DeadInternetStudios/wet-pixels",
+   "uses": [
+    "游戏",
+    "3D"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    }
+   ],
+   "top": true,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一个给 AI 助手用的像素画技能包，能让平面的像素游戏拥有像 3D 游戏一样的真实光影和下雨等天气效果。",
+   "relevance": "如果你用 AI 做像素风游戏或动态视觉，这个效果提升非常明显。",
+   "level": "开发者",
+   "ts": "2026-12-30T17:21:00+00:00",
+   "score": 86.75,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "game-mechanics-skill：给 Claude Code 注入 20 种趣味游戏设计机制",
+   "summary": "GitHub 新兴项目（354 星），将 @gognaa 分享的 20 种让游戏更好玩的设计机制整理成 Claude Code 专用 Skill。",
+   "how": "作为 Claude Code Skill 直接安装调用。",
+   "endorsement": "",
+   "why": "直接增强 Claude Code 做游戏的设计能力",
+   "source": "luisMDev/game-mechanics-skill",
+   "uses": [
+    "游戏",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/luisMDev/game-mechanics-skill"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "把 20 种让游戏变好玩的经典设计套路打包成技能，直接教给 Claude Code 用。",
+   "relevance": "用 Claude Code 构思或制作小游戏时，直接调用现成的好玩机制。",
+   "level": "进阶",
+   "ts": "2026-12-30T01:21:00+00:00",
+   "score": 17.7,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "better-microcopy：教编程 Agent 写出更清晰的按钮、弹窗与报错文案",
+   "summary": "GitHub 新兴 Agent Skill（352 星，Python 编写），专门指导编程 Agent 撰写更清晰易懂的按钮标签、对话框和错误提示文案。",
+   "how": "作为编程 Agent 的 Skill 使用。",
+   "endorsement": "",
+   "why": "提升自制小工具与网页的界面文案质量",
+   "source": "rileycx/better-microcopy",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/rileycx/better-microcopy"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "让 AI 写的软件界面不再出现别扭的“机器翻译腔”，按钮和报错提示都说人话。",
+   "relevance": "做中文界面或小工具时，能明显改善用户体验。",
+   "level": "进阶",
+   "ts": "2026-12-29T02:06:00+00:00",
+   "score": 17.6,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "phone-cli：免 Xcode 从命令行或 MCP 直接控制真实 iPhone 与 Android",
+   "summary": "GitHub 新兴 MCP 工具（346 星，Rust 编写），支持通过命令行或 MCP 控制真实 iPhone（iOS 27+，无需 Xcode）和 Android 设备。",
+   "how": "基于 Rust、ADB 与 MCP 协议实现跨平台真机控制。",
+   "endorsement": "",
+   "why": "打通 AI Agent 与真实手机的自动化操作",
+   "source": "lusor-ai/phone-cli",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/lusor-ai/phone-cli"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "不用装庞大的苹果开发软件，在电脑上用命令行就能让 AI 直接操作你的真机手机。",
+   "relevance": "想让 AI 帮你自动化测试手机 App 或做手机端小脚本时很方便。",
+   "level": "开发者",
+   "ts": "2026-12-25T19:42:00+00:00",
+   "score": 17.3,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "GitHub Copilot Automations for JetBrains：在 JetBrains IDE 里定时跑 AI 编程任务",
+   "summary": "Product Hunt 上线工具，支持在 JetBrains 系列 IDE 中定时调度并自动执行重复性的 AI 编程任务。",
+   "how": "",
+   "endorsement": "",
+   "why": "了解主流 IDE 定时自动化编程的新动向",
+   "source": "@Shivam👾",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.producthunt.com/products/github-copilot"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "Product Hunt",
+   "plain": "在常用的专业写代码软件里，可以设置闹钟一样让 AI 定时自动执行重复的编程任务。",
+   "relevance": "了解即可，主要面向重度使用 JetBrains 系列软件的开发者。",
+   "level": "开发者",
+   "ts": "2026-12-29T07:13:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "如何直观理解大模型原理：一篇带图解的可视化指南登顶 HN",
+   "summary": "《How LLMs work, an intuitive and visual guide》登上 Hacker News 首页，获得 609 赞和 128 条讨论。",
+   "how": "",
+   "endorsement": "",
+   "why": "适合作为 B 站 AI 科普视频的选题与图解参考",
+   "source": "jonathanhuang",
+   "uses": [
+    "趋势",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51120884"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一篇用直观图画讲清楚 AI 大模型到底是怎么工作的科普文章，在技术社区很火。",
+   "relevance": "如果想在 B 站做一期“大模型到底怎么工作”的科普视频，这是很好的视觉参考。",
+   "level": "入门",
+   "ts": "2026-12-30T16:38:00+00:00",
+   "score": 1827.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "医疗行业里的“Agent 对 Agent”：当 AI 客服打电话遇到另一个 AI",
+   "summary": "Commure 联合创始人兼 CTO 在 Latent Space 播客分享：AI Agent 已承担该公司 70% 的保险申诉撰写，且电话跟进时经常遇到对方也是 AI Agent。",
+   "how": "",
+   "endorsement": "",
+   "why": "生动展现 Agent 普及后的真实商业碰撞",
+   "source": "Latent Space",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "观看",
+     "url": "https://www.youtube.com/watch?v=RlczppXDDs8"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "YouTube",
+   "plain": "一家医疗公司让 AI 帮病人写 70% 的保险申诉，结果打电话跟进时，电话那头接电话的也是另一个 AI。",
+   "relevance": "很有意思的行业观察，适合拿来做 B 站科技闲聊或趋势解读的开头。",
+   "level": "入门",
+   "ts": "2026-12-30T18:47:00+00:00",
+   "score": 0.35150000000000003,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Trapman：专门用来拖住 AI 攻击 Agent、耗光它 Token 的无限迷宫",
+   "summary": "Show HN 热门项目（188 赞 / 49 评论），受 ARTEX 攻击 Agent 启发，构建了一个动态展开的蜜罐迷宫来拖慢攻击型 AI 并消耗其 Token。",
+   "how": "",
+   "endorsement": "",
+   "why": "AI 安全攻防的新奇思路与趣味选题",
+   "source": "colombo-77/trapman",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/colombo-77/trapman"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51102137"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "开发者做了一个会不断延伸的假系统迷宫，专门把来搞破坏的 AI 黑客程序困在里面耗光额度。",
+   "relevance": "了解即可，是个很有创意的 AI 安全攻防思路，也可作趣味选题。",
+   "level": "开发者",
+   "ts": "2026-12-29T11:30:00+00:00",
+   "score": 564.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "社区新增 game-mechanics-skill，内置 20 种趣味游戏设计机制。",
+   "tip": "做小游戏原型时，可直接安装该 Skill 让 Claude Code 调用经典玩法机制。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/luisMDev/game-mechanics-skill"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "新增 phone-cli 工具，支持免 Xcode 从命令行或 MCP 控制真机 iPhone（iOS 27+）与 Android。",
+   "tip": "需要让 Agent 自动化操作真实手机屏幕时，可通过 MCP 接入 phone-cli。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/lusor-ai/phone-cli"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "给 AI 编程助手加上设计审查，消除网页与海报的 AI 粗糙感",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 https://github.com/pbakaus/impeccable，把它的设计词汇和 critique/polish 指令融入你常用的 ai-design 提示词里。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/pbakaus/impeccable"
+    }
+   ]
+  },
+  {
+   "title": "在 Claude Code 里试跑一个带趣味机制的小游戏原型",
+   "use": "游戏",
+   "direction": "做小工具",
+   "time": "半天",
+   "first_step": "访问 https://github.com/luisMDev/game-mechanics-skill 安装 Skill，然后对 Claude Code 说：「用其中的 2 个游戏机制帮我做一个网页小游戏」。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/luisMDev/game-mechanics-skill"
+    }
+   ]
+  },
+  {
+   "title": "用本地 GPU 渲染引擎 raea 测试一条动效短片或 3D 场景",
+   "use": "动画视频",
+   "direction": "改进工作流",
+   "time": "半天",
+   "first_step": "打开 https://github.com/shinyobjectz/raea 查看安装指南，在本地跑通第一个 TypeScript 动效渲染示例。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/shinyobjectz/raea"
+    }
+   ]
+  },
+  {
+   "title": "借用 HN 热门图解指南和“Agent 对 Agent”案例，构思一期 B 站科普视频",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "30 分钟",
+   "first_step": "打开 https://www.jonathanlhuang.com/llms/ 拆解它的可视化讲法，用「当 AI 客服打电话遇到另一个 AI」做视频开头引入。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://www.jonathanlhuang.com/llms/"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "Render Anything Engine (raea) 用 TypeScript 在本地 GPU 生成视频、动效与 3D 游戏",
+   "Hugging Face 上线浏览器端 70+ 语言实时语音转文字 TinyASR 与人脸表情编辑",
+   "Product Hunt 出现 workflou、Left on README 等多款编程 Agent 辅助与成本统计工具"
+  ],
+  "tips": [
+   "impeccable 为编程 Agent 提供设计词汇表，上线前自动审查并消除 AI 粗糙感",
+   "game-mechanics-skill 为 Claude Code 注入 20 种趣味游戏设计机制",
+   "better-microcopy 帮编程 Agent 写出更清晰的按钮标签、弹窗与报错文案"
+  ],
+  "agents": [
+   "Claude Code 新增游戏设计机制 Skill，支持直接调用 20 种核心玩法模式",
+   "MCP 生态新增 phone-cli，支持免 Xcode 从命令行或 MCP 控制真实 iPhone 与 Android"
+  ]
+ },
+ "routes": [
+  "TypeScript + Solid + Three.js → 本地 GPU 渲染视频、动效与 3D 游戏（raea）",
+  "Agent Skill + Python → 像素画实时 3D 动态光照与天气（wet-pixels）"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 5818,
+  "completion_tokens": 6383,
+  "total_tokens": 12201,
+  "est_usd": 0.0566
+ }
+}
