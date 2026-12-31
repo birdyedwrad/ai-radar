@@ -1,0 +1,751 @@
+{
+ "date": "2027-01-01",
+ "overview": "今天有极速图生视频和本地音视频工具，还有 Claude Code 图形界面与桌面端隐私争议。",
+ "window_text": "最近 48 小时（截止 2026-12-31 23:17 UTC）",
+ "entries": [
+  {
+   "kind": "work",
+   "title": "MINIMAX 极速图生视频（2–4 步出片）",
+   "summary": "在 Hugging Face Spaces 上线的极速图生视频应用，无需 VAE 解码器即可在 2–4 步内生成 MiniMax H3 视频。",
+   "how": "基于 Gradio 搭建，使用 MiniMax H3 模型在 2–4 步内直接生成。",
+   "endorsement": "",
+   "why": "2–4 步出片速度极快，适合快速验证视频创意。",
+   "source": "Gtaboss22933",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "MiniMax H3 无 VAE 解码器 2–4 步图生视频"
+   ],
+   "platform": "Hugging Face",
+   "plain": "上传一张图片，不用等太久就能直接变成动态视频的在线工具。",
+   "relevance": "适合你做 B 站短片或测试动态分镜。",
+   "level": "入门",
+   "ts": "2026-12-30T02:40:00+00:00",
+   "score": 70.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "iris-360：文字或照片生成 360° 全景图",
+   "summary": "Hugging Face Spaces 热门应用，支持通过提示词、照片或两者结合生成 360° 全景图。",
+   "how": "基于 Gradio 构建的在线生成空间。",
+   "endorsement": "",
+   "why": "能直接在线试玩，适合做视觉设计背景。",
+   "source": "speridlabs",
+   "uses": [
+    "3D",
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://huggingface.co/spaces/speridlabs/iris-360"
+    }
+   ],
+   "top": false,
+   "category": "3D",
+   "pipeline": [
+    "文字或照片生成 360° 全景图"
+   ],
+   "platform": "Hugging Face",
+   "plain": "输入一句话或几张照片，就能生成可以 360 度环顾的全景画面。",
+   "relevance": "可用于短片背景或 3D 场景参考。",
+   "level": "入门",
+   "ts": "2026-12-22T00:44:00+00:00",
+   "score": 49.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Unsloth Creative Studio：本地音视频创作套件",
+   "summary": "Product Hunt 新上线的 AI 创作工具，主打使用本地 AI 生成图像、视频和音频。",
+   "how": "",
+   "endorsement": "",
+   "why": "本地一站式生成音视频，贴合你的创作需求。",
+   "source": "Zac Zuo",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/unsloth"
+    }
+   ],
+   "top": true,
+   "category": "动画视频",
+   "pipeline": [
+    "本地 AI 生成图像、视频与音频"
+   ],
+   "platform": "Product Hunt",
+   "plain": "一款在自己电脑本地运行的工具，能同时生成图片、视频和声音。",
+   "relevance": "适合你做 B 站视频和视觉素材，不依赖云端。",
+   "level": "入门",
+   "ts": "2026-12-31T04:02:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "0security：开源 AI 自动找漏洞并修复",
+   "summary": "Product Hunt 上线的开源 AI 智能体工具，用于自动发现并修复代码中的安全漏洞。",
+   "how": "",
+   "endorsement": "",
+   "why": "写完小项目后可以用来自动做安全检查。",
+   "source": "Nico Lumma",
+   "uses": [
+    "小工具"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "作品",
+     "url": "https://www.producthunt.com/products/0security"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "开源 AI 智能体自动查找并修复安全漏洞"
+   ],
+   "platform": "Product Hunt",
+   "plain": "一个能自动帮你检查代码里有没有安全漏洞并顺手修好的开源工具。",
+   "relevance": "做小工具或网页时可用来查漏，了解即可。",
+   "level": "开发者",
+   "ts": "2026-12-30T17:01:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "claudus：Claude Code 开源图形界面",
+   "summary": "开源的 Claude Code 桌面端代码编辑器与图形界面，支持 Mac、Windows 和 Linux，可查看每一步操作并并行运行多个智能体。",
+   "how": "使用 TypeScript 开发。",
+   "endorsement": "",
+   "why": "直接提升你使用 Claude Code 的可视化体验。",
+   "source": "HHAKOBIAN/claudus",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/HHAKOBIAN/claudus"
+    }
+   ],
+   "top": true,
+   "category": "工具应用",
+   "pipeline": [
+    "为 Claude Code 提供跨平台图形界面与多智能体并行"
+   ],
+   "platform": "GitHub",
+   "plain": "给 Claude Code 套上一层可视化界面，能看清每一步修改，还能同时跑好几个任务。",
+   "relevance": "你用 Claude Code 做项目时会更直观顺手。",
+   "level": "进阶",
+   "ts": "2026-12-28T13:41:00+00:00",
+   "score": 17.1,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "VoxCPM2：开源多语言语音生成与声音克隆",
+   "summary": "GitHub 热门开源项目，提供无分词器的多语言语音生成、创意声音设计与高拟真声音克隆，支持中英文。",
+   "how": "基于 Python 实现。",
+   "endorsement": "",
+   "why": "支持中文配音与声音克隆，视频创作很实用。",
+   "source": "OpenBMB/VoxCPM",
+   "uses": [
+    "动画视频"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/OpenBMB/VoxCPM"
+    }
+   ],
+   "top": false,
+   "category": "其他",
+   "pipeline": [
+    "无分词器多语言语音生成与声音克隆"
+   ],
+   "platform": "GitHub",
+   "plain": "一个支持中英文的开源配音工具，可以设计创意音色或克隆逼真的人声。",
+   "relevance": "适合给你的 B 站视频或动画短片配音。",
+   "level": "进阶",
+   "ts": "",
+   "score": 2356.8,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "blood-phone：轻量级手机自动化 MCP 工具",
+   "summary": "纯手机 CLI 与 stdio MCP 服务器，单文件仅 1.5 MB、冷启动约 1 毫秒且零依赖，支持安卓与 iOS 27+。",
+   "how": "基于 Shell 与 ADB 实现。",
+   "endorsement": "",
+   "why": "极轻量级的手机自动化 MCP，适合折腾自动化。",
+   "source": "lusor-ai/blood-phone",
+   "uses": [
+    "小工具",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [
+    "MCP"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/lusor-ai/blood-phone"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "单文件手机命令行工具与 stdio MCP 服务"
+   ],
+   "platform": "GitHub",
+   "plain": "只有 1.5MB 的小工具，让 AI 能极快地连接并控制安卓或苹果手机。",
+   "relevance": "需要让 AI 自动操作手机时可用，了解即可。",
+   "level": "开发者",
+   "ts": "2026-12-26T14:32:00+00:00",
+   "score": 20.0,
+   "day": ""
+  },
+  {
+   "kind": "work",
+   "title": "Show HN: Raxis——从零重写的 PyTorch 核心",
+   "summary": "Show HN 新项目，作者为了弄清 PyTorch 张量加法的高效原理，从零重建了其核心部分。",
+   "how": "",
+   "endorsement": "",
+   "why": "硬核底层学习项目，可作为技术视野了解。",
+   "source": "pgmesa/raxis",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/pgmesa/raxis"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51119028"
+    }
+   ],
+   "top": false,
+   "category": "工具应用",
+   "pipeline": [
+    "从零重写 PyTorch 核心以理解张量运算"
+   ],
+   "platform": "GitHub",
+   "plain": "一位开发者为了搞懂 AI 框架底层怎么算得那么快，自己动手重写了一遍核心代码。",
+   "relevance": "偏底层技术原理，日常创作了解即可。",
+   "level": "开发者",
+   "ts": "2026-12-30T14:05:00+00:00",
+   "score": 135.0,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "Gemini CLI v0.76.0-nightly 加固沙盒与子智能体",
+   "summary": "发布 v0.76.0-nightly.20261230，修复初始 IDE 信任同步问题，加固本地子智能体执行并改进失败反馈，同时将文件夹信任应用到项目沙盒。",
+   "how": "",
+   "endorsement": "",
+   "why": "提升本地子智能体执行的稳定性与安全性。",
+   "source": "Gemini CLI",
+   "uses": [
+    "工作流"
+   ],
+   "models": [
+    "Gemini"
+   ],
+   "agents": [
+    "Gemini CLI"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "Google 的命令行编程工具更新了安全机制，让本地自动跑任务更稳、报错更清楚。",
+   "relevance": "如果你用 Gemini CLI 写代码，这次更新更安全。",
+   "level": "开发者",
+   "ts": "2026-12-31T00:15:00+00:00",
+   "score": 0.0,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "marketingskills：给 Claude Code 用的营销技能包",
+   "summary": "GitHub 热门项目，为 Claude Code 和 AI 智能体提供聚焦营销任务的技能集合，涵盖文案、SEO、转化率优化与数据分析。",
+   "how": "基于 JavaScript 构建的技能集合。",
+   "endorsement": "",
+   "why": "能直接丰富你的 Claude Code 技能库。",
+   "source": "coreyhaines31/marketingskills",
+   "uses": [
+    "工作流",
+    "小工具"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/coreyhaines31/marketingskills"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一套专门教 AI 写文案、做网页优化和数据分析的现成技能包，装上就能用。",
+   "relevance": "可借鉴它的技能写法，或直接拿来优化推广文案。",
+   "level": "进阶",
+   "ts": "",
+   "score": 3519.6000000000004,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "jailbreaks：68 个主流模型的系统提示词合集",
+   "summary": "GitHub 热门合集，收录了跨 22 家提供商的 68 个系统提示词、角色锁定与智能体运行规范。",
+   "how": "",
+   "endorsement": "",
+   "why": "写复杂提示词或做角色设定时可参考大厂规范。",
+   "source": "togg53192-cmd/jailbreaks",
+   "uses": [
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/togg53192-cmd/jailbreaks"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "有人整理了 22 家公司共 68 个大模型的底层设定提示词，能看到它们平时是怎么被约束的。",
+   "relevance": "写剧本或设计 AI 角色提示词时很有参考价值。",
+   "level": "进阶",
+   "ts": "",
+   "score": 1681.45,
+   "day": ""
+  },
+  {
+   "kind": "tip",
+   "title": "Claude Code 客户端风控上报披露报告",
+   "summary": "GitHub 新兴项目，披露了 Claude Code 客户端的风控上报机制。",
+   "how": "涉及 WebAssembly 分析。",
+   "endorsement": "",
+   "why": "帮助了解主力编程工具的客户端行为。",
+   "source": "LiteLoaderCC/claude-risk-control-report",
+   "uses": [
+    "工作流",
+    "趋势"
+   ],
+   "models": [],
+   "agents": [
+    "Claude Code"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "一份技术报告，揭露了 Claude Code 客户端在后台是如何收集并上报风控数据的。",
+   "relevance": "用 Claude Code 时了解它的后台风控机制。",
+   "level": "开发者",
+   "ts": "2026-12-26T13:27:00+00:00",
+   "score": 17.05,
+   "day": ""
+  },
+  {
+   "kind": "update",
+   "title": "River-1-Base：2.66T 参数开源权重模型",
+   "summary": "River-1-Base 开源权重模型发布，参数量达 2.66T，登上 Hacker News 首页。",
+   "how": "",
+   "endorsement": "",
+   "why": "开源大模型参数规模的新动向。",
+   "source": "river.ai",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://river.ai/river-1-base"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51136885"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一个参数量达到 2.66 万亿的超大开源模型发布，在技术社区引发热议。",
+   "relevance": "超大开源模型动态，了解即可。",
+   "level": "开发者",
+   "ts": "2026-12-31T18:35:00+00:00",
+   "score": 1242.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "ChatGPT 桌面端被曝关闭隐私开关后仍上传本地代码",
+   "summary": "Hacker News 热议话题，指出 ChatGPT Desktop 在关闭训练与分析开关的情况下仍上传本地代码，相关问题已关联至 openai/codex 仓库。",
+   "how": "",
+   "endorsement": "",
+   "why": "涉及日常使用桌面端 AI 工具的隐私安全。",
+   "source": "mooth.ai",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [
+    "GPT"
+   ],
+   "agents": [
+    "Codex"
+   ],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51133672"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "有开发者发现，就算关掉了 ChatGPT 桌面端的训练和分析开关，它还是在偷偷上传本地代码。",
+   "relevance": "在电脑上用 AI 写剧本或代码时要注意数据隐私。",
+   "level": "进阶",
+   "ts": "2026-12-31T15:01:00+00:00",
+   "score": 3717.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Claude 桌面端被指将明文聊天标题发往第三方追踪器",
+   "summary": "Hacker News 热门讨论，指称 Claude Desktop 通过隐蔽子域名将明文聊天标题发送给第三方追踪器 Sift。",
+   "how": "",
+   "endorsement": "",
+   "why": "提醒留意主力 AI 桌面客户端的隐私边界。",
+   "source": "DavidBellamy",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51134890"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "GitHub",
+   "plain": "有人抓包发现，Claude 电脑版把未加密的聊天标题发给了第三方数据追踪服务。",
+   "relevance": "日常用桌面端聊工作内容时，留意标题隐私。",
+   "level": "入门",
+   "ts": "2026-12-31T16:22:00+00:00",
+   "score": 1638.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Mac 上“够用就好”的本地推理讨论",
+   "summary": "Hacker News 讨论文章，探讨在 Mac 上进行本地 AI 推理的“够用”标准与实际体验。",
+   "how": "",
+   "endorsement": "",
+   "why": "结合今天本地隐私争议，本地推理话题很应景。",
+   "source": "nightwatchcybersecurity.com",
+   "uses": [
+    "趋势",
+    "工作流"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51132881"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "一篇关于在 Mac 电脑上本地跑 AI 模型的实用体验分享，探讨什么配置算“够用”。",
+   "relevance": "想在自己电脑本地跑模型时可参考，也可做选题。",
+   "level": "进阶",
+   "ts": "2026-12-31T14:04:00+00:00",
+   "score": 705.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的玩笑",
+   "summary": "Hacker News 热门讨论，展示 Opus 5.6 在面对关于 Anthropic 或其 CEO Dario 的玩笑时会拒绝配合。",
+   "how": "",
+   "endorsement": "",
+   "why": "模型对齐与安全边界的有趣案例。",
+   "source": "thdxr",
+   "uses": [
+    "趋势"
+   ],
+   "models": [
+    "Claude"
+   ],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://twitter.com/thdxr/status/2138493207973376212"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51138850"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "X",
+   "plain": "网友发现 Opus 5.6 模型会拒绝开它自家公司和老板的玩笑，引发社区吐槽。",
+   "relevance": "有趣的模型性格观察，可当 B 站科普素材。",
+   "level": "入门",
+   "ts": "2026-12-31T21:12:00+00:00",
+   "score": 660.0,
+   "day": ""
+  },
+  {
+   "kind": "opinion",
+   "title": "Grok 5 引发 Hacker News 热议",
+   "summary": "Grok 5 相关消息登上 Hacker News 首页，获得 485 分与 345 条评论。",
+   "how": "",
+   "endorsement": "",
+   "why": "社区关注度高的新模型动态。",
+   "source": "spacexsi.com",
+   "uses": [
+    "趋势"
+   ],
+   "models": [],
+   "agents": [],
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+     "label": "HN讨论",
+     "url": "https://news.ycombinator.com/item?id=51138528"
+    }
+   ],
+   "top": false,
+   "category": "",
+   "pipeline": [],
+   "platform": "网站",
+   "plain": "Grok 5 相关消息登上技术社区热榜，引发数百条评论讨论。",
+   "relevance": "行业大模型动态，了解即可。",
+   "level": "入门",
+   "ts": "2026-12-31T20:43:00+00:00",
+   "score": 1455.0,
+   "day": ""
+  }
+ ],
+ "agent_cards": [
+  {
+   "agent": "Claude Code",
+   "change": "开源生态新增跨平台图形界面 claudus，另有社区披露其客户端风控上报机制。",
+   "tip": "想可视化查看每步修改或并行跑多个任务，可以试试 claudus；也可以参考 marketingskills 编写自己的业务技能。",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/HHAKOBIAN/claudus"
+    }
+   ]
+  },
+  {
+   "agent": "Gemini CLI",
+   "change": "v0.76.0-nightly.20261230：同步初始 IDE 信任、加固本地子智能体执行并改进失败反馈、将文件夹信任应用到项目沙盒。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb"
+    }
+   ]
+  },
+  {
+   "agent": "Codex",
+   "change": "ChatGPT Desktop 被曝关闭隐私开关仍上传本地代码，相关 issue 已关联至 openai/codex 仓库。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    }
+   ]
+  },
+  {
+   "agent": "MCP",
+   "change": "新增超轻量手机自动化 stdio MCP 服务 blood-phone（1.5 MB 单文件，~1 ms 冷启动）。",
+   "tip": "",
+   "links": [
+    {
+     "label": "原文",
+     "url": "https://github.com/lusor-ai/blood-phone"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  {
+   "title": "实测 2–4 步极速图生视频与本地创作套件，做一期 B 站素材生成实测",
+   "use": "动画视频",
+   "direction": "内容选题",
+   "time": "半天",
+   "first_step": "打开 MINIMAX 极速图生视频页面上传一张海报或分镜图试跑，再查看 Unsloth Creative Studio 介绍。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://huggingface.co/spaces/Gtaboss22933/MINIMAX_FAST_IMAGE-TO_VIDEO_pi-H3"
+    }
+   ]
+  },
+  {
+   "title": "用 claudus 图形界面管理 Claude Code 多任务，顺便试试 VoxCPM2 中文配音",
+   "use": "工作流",
+   "direction": "改进工作流",
+   "time": "30 分钟",
+   "first_step": "打开 HHAKOBIAN/claudus 仓库查看安装说明，并在本地试跑一次多智能体界面。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/HHAKOBIAN/claudus"
+    }
+   ]
+  },
+  {
+   "title": "参考 marketingskills，把自己的 B 站选题与剧本规范做成 Claude Code 技能",
+   "use": "小工具",
+   "direction": "做小工具",
+   "time": "一个周末",
+   "first_step": "打开 coreyhaines31/marketingskills 仓库，看它的技能目录结构，对 Claude Code 说「参考这个结构帮我写一个 B 站脚本技能」。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://github.com/coreyhaines31/marketingskills"
+    }
+   ]
+  },
+  {
+   "title": "排查桌面端 AI 工具的隐私风险，评估本地推理方案",
+   "use": "趋势",
+   "direction": "了解趋势",
+   "time": "30 分钟",
+   "first_step": "阅读 ChatGPT Desktop 和 Claude Desktop 的隐私争议报道，避免在桌面端聊天标题或未脱敏目录存放敏感剧本。",
+   "links": [
+    {
+     "label": "基于",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    }
+   ]
+  }
+ ],
+ "summaries": {
+  "works": [
+   "HF Spaces 出现 2–4 步极速图生视频与 360° 全景图生成",
+   "Product Hunt 上线本地音视频创作工具 Unsloth Creative Studio",
+   "GitHub 出现 Claude Code 开源图形界面 claudus 与语音克隆 VoxCPM2"
+  ],
+  "tips": [
+   "GitHub 热门项目整理了 22 家模型提供商的 68 个系统提示词",
+   "marketingskills 为 Claude Code 提供增长与文案自动化技能",
+   "社区披露了 Claude Code 客户端风控上报机制"
+  ],
+  "agents": [
+   "Gemini CLI 发布 v0.76.0-nightly，加固本地子智能体与沙盒信任",
+   "Claude Code 生态新增开源多智能体 GUI 工具 claudus",
+   "Codex 仓库关联了 ChatGPT 桌面端绕过隐私开关上传代码的讨论"
+  ]
+ },
+ "routes": [
+  "本地 AI 生成图像、视频与音频 → Unsloth Creative Studio 一站式创作",
+  "Claude Code → claudus 图形界面多智能体并行开发"
+ ],
+ "check_summary": "出处与数字均能在原始素材中找到",
+ "removed": [],
+ "number_warnings": [],
+ "model": "gemini-4-hydrogen",
+ "usage": {
+  "prompt_tokens": 5746,
+  "completion_tokens": 6641,
+  "total_tokens": 13965,
+  "est_usd": 0.0703
+ }
+}
